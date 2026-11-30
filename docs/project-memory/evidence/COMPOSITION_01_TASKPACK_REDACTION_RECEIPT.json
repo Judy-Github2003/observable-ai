@@ -1,0 +1,50 @@
+{
+  "task": "COMPOSITION-01",
+  "kind": "REDACTED_DERIVATIVE",
+  "original_filename": "COMPOSITION_01_TASKPACK.zip",
+  "original_archive_sha256": "62545ee6e13ac0c1b71a6b455146e8c88051892a1bd51548c78ad2a933c357e9",
+  "original_archive_bytes": 34699,
+  "derivative_filename": "CMP01_PUBLIC_DERIVATIVE.zip",
+  "derivative_archive_sha256": "e15b4648cfb7c96d67d7eee4252348f941b22166cb8034fd340d76f31a05668e",
+  "derivative_archive_bytes": 34659,
+  "crc_verdict": "PASS",
+  "rebuilt_manifest": "PASS",
+  "separate_extraction_and_manifest_verdict": "PASS",
+  "original_manifest_entries_verified": 23,
+  "derivative_manifest_entries_verified": 23,
+  "total_members": 24,
+  "unchanged_contents": 19,
+  "path_placeholder": "[PROJECT_ROOT]",
+  "changed_members": [
+    {
+      "member": "00_START_HERE/CODEX_MASTER_PROMPT.md",
+      "original_sha256": "d96a57f1985b88e26e775785bc500fd38eac87bdc552a2a969f11c71126c7ab0",
+      "derivative_sha256": "a4830a5d7ed9c45216460abc203d7cf45f67f7c9d85ab3c5308d10f9b2fe3800",
+      "path_replacements": 5
+    },
+    {
+      "member": "02_BASELINE_AND_ASSETS/BASELINE.md",
+      "original_sha256": "f8afeaab7d885c90bcc6e79f7b87b013d87a87a076c764de431d48924a83d706",
+      "derivative_sha256": "b3e1842a4aa9c83c834b83b98fd83f814e04624b0833ec3a72c48a739e85160b",
+      "path_replacements": 6
+    },
+    {
+      "member": "13_TEMPLATES/ASSET_MANIFEST_TEMPLATE.json",
+      "original_sha256": "1214901c7eecba2f6d4368074119f8b8a5d96fd1c5b2f80b6ba255ce269f14a0",
+      "derivative_sha256": "ececd29fd841cb5d6f5cb848acbe7d326494ae2893c3233efa1d8b7d883a097d",
+      "path_replacements": 6
+    },
+    {
+      "member": "CODEX_PROMPT_STANDALONE.md",
+      "original_sha256": "d96a57f1985b88e26e775785bc500fd38eac87bdc552a2a969f11c71126c7ab0",
+      "derivative_sha256": "a4830a5d7ed9c45216460abc203d7cf45f67f7c9d85ab3c5308d10f9b2fe3800",
+      "path_replacements": 5
+    },
+    {
+      "member": "SHA256SUMS",
+      "original_sha256": "7966c575a37e23f112757431f27a999b21be8e6315c02e397392bd0a45c6174b",
+      "derivative_sha256": "6ea19431d4de1622f2ac7d2db138043464e82e521879f0db71456fa5f99ac6f3",
+      "path_replacements": 0
+    }
+  ]
+}
