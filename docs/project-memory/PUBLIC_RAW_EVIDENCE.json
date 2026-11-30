@@ -1,0 +1,65 @@
+[
+  {
+    "candidate": "COMPOSITION_01_SUMMARY.md",
+    "status": "APPROVED_CHECKS_PASSED",
+    "members": 1,
+    "sha256": "d82a774269f9823960e5ca3edd7a5384a7dd7f111807221b41b5d7788172dadc",
+    "github_path": "docs/project-memory/evidence/COMPOSITION_01_SUMMARY.md"
+  },
+  {
+    "candidate": "EXECUTABLE_MEMORY_01_SUMMARY.md",
+    "status": "APPROVED_CHECKS_PASSED",
+    "members": 1,
+    "sha256": "b29e72b6fd228e4bb02fceba20e22f76e43338c5e3f5c841addea803bce054b9",
+    "github_path": "docs/project-memory/evidence/EXECUTABLE_MEMORY_01_SUMMARY.md"
+  },
+  {
+    "candidate": "SEMANTIC_IOC_01_SUMMARY.md",
+    "status": "APPROVED_CHECKS_PASSED",
+    "members": 1,
+    "sha256": "5f8a38f029442dce4ffccf35f43556d01baeb4fe125da0bbb2794c4b5ed08d65",
+    "github_path": "docs/project-memory/evidence/SEMANTIC_IOC_01_SUMMARY.md"
+  },
+  {
+    "candidate": "2026-10-18_LABEL_ANCHORING.md",
+    "status": "APPROVED_CHECKS_PASSED",
+    "members": 1,
+    "sha256": "856aeb6a934c815b74f55d5a8f5da63bd1374817b295d594e06dc3647089e38c",
+    "github_path": "docs/project-memory/evidence/2026-10-18_LABEL_ANCHORING.md"
+  },
+  {
+    "candidate": "2026-10-18_SOURCE_SELECTION_AB.md",
+    "status": "APPROVED_CHECKS_PASSED",
+    "members": 1,
+    "sha256": "690a3d116e596ca0f57f71875772108705993a7d58be5ab8a6fdf0eacb1f9f79",
+    "github_path": "docs/project-memory/evidence/2026-10-18_SOURCE_SELECTION_AB.md"
+  },
+  {
+    "candidate": "2026-11-05_B0_OPEN_ISSUES.md",
+    "status": "APPROVED_CHECKS_PASSED",
+    "members": 1,
+    "sha256": "9198499b639ab8c7d3f566259455863a72f69b960253b9c153d0360b18418949",
+    "github_path": "docs/project-memory/evidence/2026-11-05_B0_OPEN_ISSUES.md"
+  },
+  {
+    "candidate": "2026-11-05_E3_C1_REPORT.md",
+    "status": "APPROVED_CHECKS_PASSED",
+    "members": 1,
+    "sha256": "dc81a9168e4f16adac7ed4bb7cb270ea5cc042101f7ecad7546dde8cc336351b",
+    "github_path": "docs/project-memory/evidence/2026-11-05_E3_C1_REPORT.md"
+  },
+  {
+    "candidate": "2026-11-15_E4_AUDIT.md",
+    "status": "APPROVED_CHECKS_PASSED",
+    "members": 1,
+    "sha256": "390dd7ac0bef40a39bf539dca7f3e6224043724a731f17ce8b6c9d2b190f155d",
+    "github_path": "docs/project-memory/evidence/2026-11-15_E4_AUDIT.md"
+  },
+  {
+    "candidate": "2026-11-15_E4_DEV002_REPORT.md",
+    "status": "APPROVED_CHECKS_PASSED",
+    "members": 1,
+    "sha256": "05a7306dbbbd2ffcd5be77215718eaeea7cf8cdde96afe27b54035dc1a207f73",
+    "github_path": "docs/project-memory/evidence/2026-11-15_E4_DEV002_REPORT.md"
+  }
+]

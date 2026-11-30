@@ -1,0 +1,3 @@
+file,contents,format
+ARTIFACT_INDEX.csv.gz,全部公开文件元数据记录,gzip CSV
+UPLOAD_MANIFEST.csv,逐件原件发布状态,CSV

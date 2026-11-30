@@ -1,0 +1,2 @@
+file,contents,format
+ARCHIVE_MEMBER_INDEX.csv.gz,成员 ID、父包、大小、CRC 和读取状态,gzip CSV
