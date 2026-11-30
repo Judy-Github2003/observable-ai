@@ -1,0 +1,94 @@
+work_id,period,work_item,recorded_state,key_result_or_scope,evidence_boundary
+ORIGIN-01,2026-10-17,自主逻辑AI Phase 0/1,DESIGN,五层架构、PostgreSQL字典知识底座、显式知识与研究循环,设计不是部署完成
+COG-01,2026-10-18,认知飞轮数据库基线,HISTORICAL_BASELINE,"8 sources; 24,390,559 entries; 31,072,709 senses; 300,061 noise checks; 2,038 propositions",历史库内核实快照
+SEM-PLAN-01,2026-10-26,语义优先自主学习AI研究方案,DESIGN,多猜想、反例验证、技能复用、课程与迁移,研究构想
+V1,2026-11-04,精确问答记忆,LIMITED,精确键SQLite记忆；miss调用教师,不是语义学习
+V2,2026-11-04/05,有限假设搜索,LIMITED,有限schema/假设空间内枚举、询问、淘汰,不等于开放发明
+B0-M0..M6,2026-11-05,类型化能力底座,ENGINEERING,Typed IR、解释器、能力注册/版本/依赖/激活/撤销、有限组合,开发者测试，不是独立闭卷
+E3-A0..A9,2026-11-05/08,开放表征与学习诊断,ENGINEERING_LIMITED,观察碰撞、预算、探测、诊断整合,诊断不等于表征进化
+PACK-02R/C8-03,2026-11-06,四属性主动学习,PARTIAL/PAUSED,6 worlds，5完成S→T；W4缺If；C4/C8 paused,受限微世界
+MRX-01,2026-11-06,自主发现结构不足,PARTIAL,27 worlds；7x4 formal runs；L1-L3部分，L4/L5未达成,未证明开放学习策略
+MRX-01R,2026-11-06,证据账本/可辨识性/策略对照,PARTIAL,20 worlds x 6 conditions；L1 achieved，L2 partial,L4/L5未达成
+MRX-02,2026-11-06,动态实验决策,BLOCKED,Gate1/2 pass；Gate3 fail；未跑160次正式考试,按任务书停止
+MRX-02B,2026-11-06/07,候选生命周期和G0-G4,PARTIAL,生命周期与G0-G4完成；G4 false,未完成归因闭环
+MRX-02C,2026-11-06/07,主动辨识与XOR,LIMITED,W4 query 27/27；XOR heldout 12/27,受限世界
+MRX-02E,2026-11-07,两次失败后的第三步重规划,PARTIAL,DNF→IF→CNF；第二反馈改变第三步未证明,LEVEL4_PARTIAL
+EH-001/002/003,2026-11-07,Engineering Harness,ENGINEERING,来源计量、quickTest 14项、observation零淘汰,工程改进
+MRX-NEXT/LIVE/CAUSAL,2026-11-07,可见证据、行动前假说、因果消融,MIXED/NEGATIVE,L1 mechanism-only；L2 pair未找到；L3 inconclusive；C3/C4未证明,建议暂停MRX假说线路
+SD-01,2026-11-07,通用组合候选,NOT_DEMONSTRATED,SD0 limited；SD1仅program instance,无XOR结构/成本收益
+SD-02,2026-11-07,typed anti-unification,NOT_DEMONSTRATED,fixture有typed holes；可执行但未注册,G3未证明
+SD-03,2026-11-07/08,真实学生来源LGG与宏,NOT_DEMONSTRATED,16 pairs中14退化、2 typecheck失败；无verified source pool,G1未证明
+SD-03-E1/E2/E2.2/E2.3,2026-11-07/08,递归组合、查询、局部修复,MIXED/NEGATIVE,E1局部20/21；E2无收益；E2.2有正有负；E2.3回归失败/timeout,保留负结果
+GNJV-01,2026-11-08,主动策略对照,NO_ACTIVE_ADVANTAGE,ACTIVE与FIXED 12/12相同,阴性
+BMNV-01,2026-11-09,记忆/语法微世界,LIMITED,3072/3072；少读6.7%；语法发明NOT_DEMONSTRATED,受控任务
+DMRV-01,2026-11-09,元策略选择,LIMITED,META 80/128 vs GLOBAL 64/128,动作集预定义
+ADMROV-01,2026-11-09,独立审计,UNKNOWN,任务/官方包/独立审计存在,完整指标待核
+ABDMNV-01-M1,2026-11-09,概念/Term/证据IR,LIMITED,58/58报告测试；未接B0；无学习器,契约/样例
+ABDMNV-01-M2,2026-11-09,组合查询/存储,LIMITED,202/202、418/418、69.2%等不同口径,保留负世界
+FMPS-01/02/02.1,2026-11-09/11,多视图/组合泛化,NEGATIVE,对象组128/128；未见组合0 correct/22 wrong/10 abstain,组合泛化未证明
+X01-SLICE1,2026-11-11,概念到B0桥接,LIMITED,14契约检查；窄布尔切片,复杂关系/量词受限
+DATA-00/00R/01/01R/02/02R/02R1,2026-11-11/12,字典与知识数据治理,ARTIFACTS_PRESENT,多轮任务/结果包存在,逐轮数据指标待原包核
+CHAR-LEARN-01/01B/R1,2026-11-12/13,字符/义项学习,MIXED/CONFLICTED,01B报告17/20；R1 before/after hash相同；transfer unsupported,报告间冲突
+ZH-DATA-03/R/R2/R3,2026-11-13,中文数据底座,ARTIFACTS_PRESENT,多轮导出/内部包/审计文件,逐轮数据质量待原包核
+ARLS-01/R1/R2/R2.1,2026-11-14/15,理论与架构复核,DOCUMENT_REVIEW,L1-L4；L2阴性、L3未实现、L4有限,不是运行时实验
+E0-P/FGS1,2026-11-15,实验草案与任务计划,PLAN,多轮任务包和DeepSeek计划,不能写成已学会
+E4/TF2M,2026-11-15,真实Kotlin学生实验,ARTIFACTS_PRESENT,源码/结果/审计包存在,逐项分数待原包核
+SL01/SL02/SL02R/SL03/SL04,2026-11-15/16,自主概念、生成式概念、诊断、程序构造和组合语义,ARTIFACTS_PRESENT,多轮Kotlin源码、DEV和修复包,逐项结果待原包核
+G1.1,2026-11-16,MiniCPM神经学生接入,LIMITED,14/30→20/30 dev；3/10→6/10 holdout,复杂AST 3题全败
+G1.2,2026-11-16,AST/反馈修订,NEGATIVE_FOR_FEEDBACK_GAIN,DSL合法率21-25%→100%；dev18/27；holdout9/30；反馈无额外收益,上下文丢失
+G1.2r,2026-11-16,反馈工程修复,ENGINEERING_PASS/LEARNING_NEGATIVE,dev S2 18/27、S3 16/27；holdout各3/30；S3重试0救回,未证明反馈学习
+ACT-01,2026-11-16,MiniCPM+DSH工具操作,BLOCKED,7场景；T05缺OS级沙箱,非正式完成
+RECOVERY-01,2026-11-16/17,项目档案与Git恢复,ENGINEERING_COMPLETE,93会话文件恢复；38/38索引会话可解析,a837aee7尾部仍缺
+OA-NEXT-01,2026-11-17,四领域pilot/模型恢复/Git收尾,ARTIFACTS_PRESENT,结果包和PR #1存在,PR未合并
+CAPABILITY-01,2026-11-17,四领域能力积累端到端,END_TO_END_FAIL,32复用题只答对9；语义能力0次调用,能力可执行但入口未路由
+ONI-PREP-01/ONI-01,2026-11-17,MiniCPM义项注入准备/实验,LIMITED,真实Transformer前向注入与下游测量,开放语义退化
+ONI-01R1,2026-11-18,结构化注入,ARTIFACTS_PRESENT,结果包存在,详细成绩待核
+ONI-INVEST-01,2026-11-18,内部知识图谱测绘,ARTIFACTS_PRESENT,结果包存在,详细数量待核
+ONI-NST-00/01,2026-11-18,四域架构/共享认知状态,NO_UNIQUE_HIDDEN_STATE_BENEFIT,去隐藏状态对照四域总分相同,未证明神经读口必要
+OA-26-FUSION-01..04,2026-11-19,26方向神经显式融合,MIXED/NOT_PROVEN,FUSION03严格因果见证1/30；FUSION04受控111/192与NO_H相同,四域端到端未证明
+OA-PERF-01,2026-11-19,性能瓶颈与优化,ARTIFACTS_PRESENT,环境/瓶颈/优化报告,逐项数值待核
+V04/V05/CE01/R02,2026-11-20,Classizer/SCE双路线研究,MIXED,CE01关系路径有因果参与；双实例/开放跨度弱；R02无唯一胜者,参数量不同
+R03-PILOT,2026-11-21,1B模型pilot,FORWARD_ONLY,"987,252,481参数BF16前向；正式训练0",非正式训练
+DS01/DS02,2026-11-21,R03调查与执行试验,LIMITED_ENGINEERING,20 CPU微更新；224/224 storage字节一致；评估缺陷,不是1B训练
+DATA-RECON-01/DATA-PROD-01/02,2026-11-21,数据重建/知识生产,ARTIFACTS_PRESENT,DATA-PROD-02知识视图数量已汇总,非训练准入
+DATA-READY-01/02/03,2026-11-21,知识视图与来源治理,READY_WITH_QUARANTINE,V1.2.1 SQLite integrity ok；Methods执行回执0,不是模型已学习
+HYBRID-CONTROL-01,2026-11-22,旧10+4控制器,ENGINEERING_LIMITED,25项测试；无optimizer更新/可靠自主路由,被12+12决策取代
+DATA-EXPANSION-03,2026-11-22,数据扩充盘点,NO_NEW_TRAINING_DATA,新增0 Token/0训练行,盘点资产保留
+DATA-EXPANSION-04/04R1,2026-11-23,数据生产引擎与修复,MIXED,旧dedup有丢数据风险；04R1 11/11自定义故障注入,真实OS中断测试仍缺
+M06-BUDGET-V2-01,2026-11-23,M06六路与预算V2,ALPHA_ENGINEERING,A-F路径、局部干预、28原环境测试；27独立复核1 timeout,未证明训练收益
+GLM-TRIAL-04R2,2026-11-23,GLM历史修复与独立评审,LIMITED/NEGATIVE,3559/3559数学验证；P0/P1仍有缺陷；84/100人工交付分,无生产训练，后续停用GLM
+FRONTIER-WATCHLIST,2026-11-23,前沿技术候选,REFERENCE_ONLY,16项候选归档,不构成任务授权
+DATA-PRODUCTION-05/06/07/08,2026-11-25,数据生产增量,ARTIFACTS_PRESENT,05-07任务/结果包；08 Lite任务包,详细行数/准入未知
+OL01,2026-11-25,Classizer/M06/R03联合训练接线,ENGINEERING_ONLY,初版4.055B配置；4 AdamW/12 samples,不是能力提升
+OL02,2026-11-25,控制器/状态机/预算接线,ARTIFACTS_PRESENT,任务与结果包存在,细项待原包核
+OL03/OL03-SW,2026-11-25/26,云端训练部署/软件收尾,ENGINEERING_CLOSEOUT,FORCE-001后执行链改造,目标GPU训练要另证
+DATA-SWEEP-01/02/03,2026-11-26,数据盘点/生产扫描,ARTIFACTS_PRESENT,三轮任务/结果包存在,细项未知
+GPU-ACCEPTANCE-R1/RDA-90,2026-11-26,云端硬件/授权原型,PROTOTYPE_ONLY,隔离测试通过；生产策略未签/未部署,无GPU训练
+FORCE-001,2026-11-26,执行链切换,ENGINEERING_CHANGE,退役旧项目审批依赖；保留资产/数据/断点校验,不代表训练完成
+SCIENCE-VAULT-ACQUISITION-01,2026-11-26,科学资料获取,TASK_ONLY,任务包存在,结果未找到
+TRAIN-01-LM512,2026-11-26,正式LM训练512步,REAL_TRAINING,RTX PRO 6000 Blackwell；512 AdamW；4个断点,不等于机制训练
+GLOBAL-KNOWLEDGE-VAULT-01,2026-11-26,全局知识库,RESULT_PACKAGE_EXISTS,任务与结果ZIP存在,指标待原包核
+MECH-VAL-01,2026-11-26,机制验证第一轮,MIXED,4060 GPU 4200更新；CPU 1800；M06-only 57.17% vs LM52.72%,未连接目标云端，组合无显著收益
+MECH-VAL-02-P1/P2,2026-11-27,机制验证第二轮,P1_READ_ONLY; P2_PACKAGE_EXISTS,P1不执行；P2目标3.897B/PRO6000因果patch,逐机制最终结果待核
+SYSTEM-LEARNING-01,2026-11-27,36受控世界程序化学习,POSITIVE_LIMITED,S2/S3/S4 93.8% post; restart89.9%; transfer91.0%,DSL/世界字段预给
+TRAIN-FIT-01,2026-11-27,四臂目标规模训练,NEGATIVE_FOR_T11,"4x512更新；T00 13/42,T10 15/42,T01 16/42,T11 0/42",封存预测未完整取回
+TRAIN-FIT-01-POSTMORTEM,2026-11-27,训练负结果复盘,ARTIFACT_EXISTS,Postmortem ZIP存在,细项待原包核
+PROGRAM-01/SEMANTIC-PROGRAM-01/01R/02,2026-11-28,语义程序接入,MIXED,"结构帧28/28；NL 39/75,19/43,21/43",NL入口是瓶颈
+PROGRAM-RESEARCH-01,2026-11-28,程序学习库对照,NO_LIBRARY_GAIN,旧10/48、新12/48、关库12/48、MiniCPM28/48,学习库开关无差
+PROGRAM-RESEARCH-02,2026-11-28,程序研究第二轮,RESULT_PACKAGE_EXISTS,任务/结果包存在,逐项数据未知
+PROGRAM-ATTRIBUTION-01,2026-11-28,程序归因实验,RESULT_PACKAGE_EXISTS,任务/结果包存在,逐项数据未知
+EXECUTABLE-SEMANTIC-01,2026-11-29,可执行语义E01,POSITIVE_LIMITED,32/62→41/62；+9，32旧正确保持,受控轮次
+EXECUTABLE-SEMANTIC-02,2026-11-29,可执行语义E02,POSITIVE_LIMITED,78/129→95/129；+17；L1+6/L2+2/L3+0/L4+9,transfer_holder受控交接
+EXECUTABLE-SEMANTIC-03,2026-11-29,可执行语义E03,UNKNOWN,任务/结果包存在,分数未恢复
+EXECUTABLE-SEMANTIC-04,2026-11-29,可执行语义E04,MIXED,"431/431执行图；P3 158/325；L3 2/40,L4 4/31,L5 2/30",误写/来源完整性问题
+EXECUTABLE-SEMANTIC-05,2026-11-29,可执行语义E05,UNKNOWN,任务/结果包存在,分数未恢复
+EXECUTABLE-SEMANTIC-05R1,2026-11-29,可执行语义修订,MIXED/NEGATIVE,"495,774 Lexeme; P4 53/497; G0/37; A0/84; forbidden write5/503",新组合/迁移弱
+EXECUTABLE-SEMANTIC-05R2,2026-11-29,可执行语义修订2,UNKNOWN/PAUSE_FOR_GE01,任务/结果包存在；启动GE01时需安全暂停,完整结果待核
+GRAMMAR-ENGINE-01,2026-11-29,递归组合语法原型研究,RESULT_PACKAGE_EXISTS,任务书含100开发/30未见/20负控/20回归要求,结果细项待核
+GRAMMAR-ENGINE-02,2026-11-29,递归Chart/谓语/Authority,PARTIAL,313 senses；46 forbidden writes,局部正确
+GRAMMAR-ENGINE-03,2026-11-29,禁写/合法写入修复,SHADOW_ONLY,禁写46→0；合法录入8/14→12/14,未发布
+EXECUTABLE-MEMORY-01,2026-11-30,内嵌可执行记忆,MIXED,"54/54 assertions;313/313 Sense; NL holdout0/18,0/12",人工query frame10/11
+SEMANTIC-IOC-00,2026-11-30,语义IOC归档,ENGINEERING_COMPLETE,官方文档/兼容矩阵/离线复验,精确测试数未知
+SEMANTIC-IOC-01,2026-11-30,Python/Kotlin IOC四臂,RESULT_PACKAGE_EXISTS,P0/P1/K0/K1; E1-E8,逐臂结果未知
+COMPOSITION-01,2026-11-30,结构组合与Composite固化,POSITIVE_LIMITED,54/54; B0 0/54;20发布;60/60迁移;36/36恢复,自然语言改写0/2
+EL01,2026-11-30,ELU教学效率研究,PLANNED,30-50 ELU;200-400场景;T0-T4对照,尚未执行
