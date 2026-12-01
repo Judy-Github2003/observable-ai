@@ -1,0 +1,15 @@
+{
+  "worktree_initial_crlf_schema_sha256": "56ca8cb270fe5d93fb94f24dada8c993e657f81853060d4634b7636cc151c07c",
+  "frozen_lf_schema_sha256": "592fdb290bdd246aff7ec1379ea4b0331f23e374a4669adda5b665ac396792d1",
+  "normalized_schema_bytes_equal": true,
+  "parsed_schema_equal": true,
+  "complete_conversion_receipt_key_match": {
+    "converter_commit": true,
+    "draft2020_12_sample_stride_per_file": true,
+    "ir_version": true,
+    "resource_manifest_sha256": true,
+    "schema_sha256": false,
+    "sources": true
+  },
+  "worktree_line_endings_repaired": true
+}

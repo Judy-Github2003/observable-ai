@@ -1,0 +1,29 @@
+{
+  "mapping_id": "XW-EXAMPLE-001",
+  "source_role": {
+    "scheme": "PropBank",
+    "role_id": "ARG0",
+    "label": "ARG0"
+  },
+  "target_role": {
+    "scheme": "VerbNet",
+    "role_id": "Agent",
+    "label": "Agent"
+  },
+  "relation": "contextual_candidate",
+  "scope": {
+    "predicate_sense": "specific roleset required",
+    "roleset": "must be supplied",
+    "frame": null,
+    "verb_class": "must be supplied"
+  },
+  "evidence": [
+    {
+      "source": "SemLink / predicate-specific alignment",
+      "reference": "record the exact mapping record and version",
+      "note": "This is not a global ARG0=Agent rule."
+    }
+  ],
+  "confidence": null,
+  "status": "PROPOSED"
+}

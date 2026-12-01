@@ -1,0 +1,410 @@
+{
+  "ir_version": "0.2.0",
+  "document": {
+    "document_id": "SYN-LEND-001",
+    "language": "zh-Hans",
+    "text": "小王把书借给小李。",
+    "text_sha256": "7e595769f1a5b0761d5ce6720ba247839d9a02b4a1ac432fb41555a3c7fe83b9",
+    "offset_unit": "unicode_codepoint",
+    "end_exclusive": true,
+    "genre": "synthetic",
+    "split": "example"
+  },
+  "status": "RESOLVED",
+  "provenance": {
+    "pipeline_id": "synthetic-example",
+    "pipeline_version": "1.0",
+    "source_records": [
+      {
+        "source_id": "SYNTHETIC_EXAMPLE",
+        "record_id": "SYN-LEND-001",
+        "source_file_sha256": null
+      }
+    ],
+    "tools": [],
+    "transformations": [
+      {
+        "step": "manual_synthetic_annotation",
+        "version": "1.0"
+      }
+    ],
+    "license_lineage": [
+      {
+        "source_id": "SYNTHETIC_EXAMPLE",
+        "license": "original_author_created",
+        "license_url": null
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "token_id": "t1",
+      "form": "小王",
+      "lemma": "小王",
+      "upos": "PROPN",
+      "xpos": null,
+      "feats": {},
+      "span": {
+        "start": 0,
+        "end": 2,
+        "offset_unit": "unicode_codepoint",
+        "end_exclusive": true
+      },
+      "source_record_ids": [
+        "SYN-LEND-001"
+      ]
+    },
+    {
+      "token_id": "t2",
+      "form": "把",
+      "lemma": "把",
+      "upos": "ADP",
+      "xpos": null,
+      "feats": {},
+      "span": {
+        "start": 2,
+        "end": 3,
+        "offset_unit": "unicode_codepoint",
+        "end_exclusive": true
+      },
+      "source_record_ids": [
+        "SYN-LEND-001"
+      ]
+    },
+    {
+      "token_id": "t3",
+      "form": "书",
+      "lemma": "书",
+      "upos": "NOUN",
+      "xpos": null,
+      "feats": {},
+      "span": {
+        "start": 3,
+        "end": 4,
+        "offset_unit": "unicode_codepoint",
+        "end_exclusive": true
+      },
+      "source_record_ids": [
+        "SYN-LEND-001"
+      ]
+    },
+    {
+      "token_id": "t4",
+      "form": "借给",
+      "lemma": "借给",
+      "upos": "VERB",
+      "xpos": null,
+      "feats": {},
+      "span": {
+        "start": 4,
+        "end": 6,
+        "offset_unit": "unicode_codepoint",
+        "end_exclusive": true
+      },
+      "source_record_ids": [
+        "SYN-LEND-001"
+      ]
+    },
+    {
+      "token_id": "t5",
+      "form": "小李",
+      "lemma": "小李",
+      "upos": "PROPN",
+      "xpos": null,
+      "feats": {},
+      "span": {
+        "start": 6,
+        "end": 8,
+        "offset_unit": "unicode_codepoint",
+        "end_exclusive": true
+      },
+      "source_record_ids": [
+        "SYN-LEND-001"
+      ]
+    },
+    {
+      "token_id": "t6",
+      "form": "。",
+      "lemma": "。",
+      "upos": "PUNCT",
+      "xpos": null,
+      "feats": {},
+      "span": {
+        "start": 8,
+        "end": 9,
+        "offset_unit": "unicode_codepoint",
+        "end_exclusive": true
+      },
+      "source_record_ids": [
+        "SYN-LEND-001"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "head_id": "t4",
+      "dependent_id": "t1",
+      "relation": "SUBJECT",
+      "relation_scheme": "OA_SYNTHETIC",
+      "source_relation": "synthetic_subject",
+      "source_record_id": "SYN-LEND-001"
+    },
+    {
+      "head_id": "t4",
+      "dependent_id": "t2",
+      "relation": "DISPOSAL_MARKER",
+      "relation_scheme": "OA_SYNTHETIC",
+      "source_relation": "synthetic_ba_marker",
+      "source_record_id": "SYN-LEND-001"
+    },
+    {
+      "head_id": "t4",
+      "dependent_id": "t3",
+      "relation": "OBJECT",
+      "relation_scheme": "OA_SYNTHETIC",
+      "source_relation": "synthetic_object",
+      "source_record_id": "SYN-LEND-001"
+    },
+    {
+      "head_id": "t4",
+      "dependent_id": "t5",
+      "relation": "RECIPIENT",
+      "relation_scheme": "OA_SYNTHETIC",
+      "source_relation": "synthetic_recipient",
+      "source_record_id": "SYN-LEND-001"
+    },
+    {
+      "head_id": "t4",
+      "dependent_id": "t6",
+      "relation": "PUNCT",
+      "relation_scheme": "OA_SYNTHETIC",
+      "source_relation": "synthetic_punct",
+      "source_record_id": "SYN-LEND-001"
+    }
+  ],
+  "mentions": [
+    {
+      "mention_id": "m1",
+      "span": {
+        "start": 0,
+        "end": 2,
+        "offset_unit": "unicode_codepoint",
+        "end_exclusive": true
+      },
+      "surface": "小王",
+      "lemma": "小王",
+      "mention_type": "entity",
+      "sense_candidates": [],
+      "selected_sense_id": null,
+      "selection_status": "UNKNOWN",
+      "source_record_ids": [
+        "SYN-LEND-001"
+      ]
+    },
+    {
+      "mention_id": "m2",
+      "span": {
+        "start": 3,
+        "end": 4,
+        "offset_unit": "unicode_codepoint",
+        "end_exclusive": true
+      },
+      "surface": "书",
+      "lemma": "书",
+      "mention_type": "entity",
+      "sense_candidates": [],
+      "selected_sense_id": null,
+      "selection_status": "UNKNOWN",
+      "source_record_ids": [
+        "SYN-LEND-001"
+      ]
+    },
+    {
+      "mention_id": "m3",
+      "span": {
+        "start": 4,
+        "end": 6,
+        "offset_unit": "unicode_codepoint",
+        "end_exclusive": true
+      },
+      "surface": "借给",
+      "lemma": "借给",
+      "mention_type": "predicate",
+      "sense_candidates": [
+        {
+          "source_id": "SYNTHETIC_EXAMPLE",
+          "sense_id": "SYN-LEND-VERB",
+          "label": "synthetic lending predicate",
+          "score": null
+        }
+      ],
+      "selected_sense_id": "SYN-LEND-VERB",
+      "selection_status": "SELECTED",
+      "source_record_ids": [
+        "SYN-LEND-001"
+      ]
+    },
+    {
+      "mention_id": "m4",
+      "span": {
+        "start": 6,
+        "end": 8,
+        "offset_unit": "unicode_codepoint",
+        "end_exclusive": true
+      },
+      "surface": "小李",
+      "lemma": "小李",
+      "mention_type": "entity",
+      "sense_candidates": [],
+      "selected_sense_id": null,
+      "selection_status": "UNKNOWN",
+      "source_record_ids": [
+        "SYN-LEND-001"
+      ]
+    }
+  ],
+  "predicates": [
+    {
+      "predicate_id": "p1",
+      "mention_id": "m3",
+      "predicate_sense_candidates": [
+        {
+          "source_id": "SYNTHETIC_EXAMPLE",
+          "sense_id": "SYN-LEND-VERB",
+          "label": "synthetic lending predicate",
+          "score": null
+        }
+      ],
+      "selected_predicate_sense_id": "SYN-LEND-VERB",
+      "source_schemes": [
+        "OA_SYNTHETIC"
+      ],
+      "argument_ids": [
+        "a1",
+        "a2",
+        "a3"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "argument_id": "a1",
+      "predicate_id": "p1",
+      "role": {
+        "scheme": "OA_SYNTHETIC",
+        "source_role_id": "LENDER",
+        "label": "出借方"
+      },
+      "span": {
+        "start": 0,
+        "end": 2,
+        "offset_unit": "unicode_codepoint",
+        "end_exclusive": true
+      },
+      "mention_id": "m1",
+      "mapping_candidates": [],
+      "status": "OBSERVED"
+    },
+    {
+      "argument_id": "a2",
+      "predicate_id": "p1",
+      "role": {
+        "scheme": "OA_SYNTHETIC",
+        "source_role_id": "LENT_ITEM",
+        "label": "出借物"
+      },
+      "span": {
+        "start": 3,
+        "end": 4,
+        "offset_unit": "unicode_codepoint",
+        "end_exclusive": true
+      },
+      "mention_id": "m2",
+      "mapping_candidates": [],
+      "status": "OBSERVED"
+    },
+    {
+      "argument_id": "a3",
+      "predicate_id": "p1",
+      "role": {
+        "scheme": "OA_SYNTHETIC",
+        "source_role_id": "BORROWER",
+        "label": "借入方"
+      },
+      "span": {
+        "start": 6,
+        "end": 8,
+        "offset_unit": "unicode_codepoint",
+        "end_exclusive": true
+      },
+      "mention_id": "m4",
+      "mapping_candidates": [],
+      "status": "OBSERVED"
+    }
+  ],
+  "frames": [
+    {
+      "frame_instance_id": "f1",
+      "frame_source_id": "SYNTHETIC_EXAMPLE",
+      "frame_name": "LENDING_SYNTHETIC",
+      "target_mention_id": "m3",
+      "elements": [
+        {
+          "source_role_id": "LENDER",
+          "role_name": "出借方",
+          "span": {
+            "start": 0,
+            "end": 2,
+            "offset_unit": "unicode_codepoint",
+            "end_exclusive": true
+          },
+          "mention_id": "m1"
+        },
+        {
+          "source_role_id": "LENT_ITEM",
+          "role_name": "出借物",
+          "span": {
+            "start": 3,
+            "end": 4,
+            "offset_unit": "unicode_codepoint",
+            "end_exclusive": true
+          },
+          "mention_id": "m2"
+        },
+        {
+          "source_role_id": "BORROWER",
+          "role_name": "借入方",
+          "span": {
+            "start": 6,
+            "end": 8,
+            "offset_unit": "unicode_codepoint",
+            "end_exclusive": true
+          },
+          "mention_id": "m4"
+        }
+      ]
+    }
+  ],
+  "operators": [],
+  "goal_candidates": [],
+  "evidence": [
+    {
+      "evidence_id": "ev1",
+      "kind": "SYNTHETIC_EXAMPLE",
+      "source_id": "SYNTHETIC_EXAMPLE",
+      "record_id": "SYN-LEND-001",
+      "span": {
+        "start": 0,
+        "end": 9,
+        "offset_unit": "unicode_codepoint",
+        "end_exclusive": true
+      },
+      "value": "Illustrative annotation only; not UD / CFN / CPB gold.",
+      "confidence": null
+    }
+  ],
+  "record_kind": "synthetic_sentence",
+  "source_native": {},
+  "knowledge": {},
+  "diagnostics": []
+}

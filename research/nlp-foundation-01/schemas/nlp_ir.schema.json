@@ -1,0 +1,867 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Observable AI NLP-IR",
+  "description": "Versioned, provenance-preserving intermediate representation. Source-specific labels must not be collapsed.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "ir_version",
+    "document",
+    "status",
+    "provenance",
+    "tokens",
+    "dependencies",
+    "mentions",
+    "predicates",
+    "arguments",
+    "frames",
+    "operators",
+    "goal_candidates",
+    "evidence",
+    "record_kind",
+    "source_native",
+    "knowledge",
+    "diagnostics"
+  ],
+  "properties": {
+    "ir_version": {
+      "const": "0.2.0"
+    },
+    "document": {
+      "$ref": "#/$defs/document"
+    },
+    "status": {
+      "enum": [
+        "RESOLVED",
+        "UNKNOWN",
+        "AMBIGUOUS",
+        "REJECTED",
+        "ERROR"
+      ]
+    },
+    "provenance": {
+      "$ref": "#/$defs/provenance"
+    },
+    "tokens": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/token"
+      }
+    },
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/dependency"
+      }
+    },
+    "mentions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/mention"
+      }
+    },
+    "predicates": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/predicate"
+      }
+    },
+    "arguments": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/argument"
+      }
+    },
+    "frames": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/frame"
+      }
+    },
+    "operators": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/operator"
+      }
+    },
+    "goal_candidates": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/goalCandidate"
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evidence"
+      }
+    },
+    "record_kind": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_native": {
+      "type": "object"
+    },
+    "knowledge": {
+      "type": "object"
+    },
+    "diagnostics": {
+      "type": "array",
+      "items": {
+        "type": [
+          "string",
+          "object"
+        ]
+      }
+    }
+  },
+  "$defs": {
+    "span": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "start",
+        "end",
+        "offset_unit",
+        "end_exclusive"
+      ],
+      "properties": {
+        "start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "offset_unit": {
+          "const": "unicode_codepoint"
+        },
+        "end_exclusive": {
+          "const": true
+        }
+      }
+    },
+    "document": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "document_id",
+        "language",
+        "text",
+        "text_sha256",
+        "offset_unit",
+        "end_exclusive"
+      ],
+      "properties": {
+        "document_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "language": {
+          "type": "string",
+          "minLength": 2
+        },
+        "text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "text_sha256": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "offset_unit": {
+          "const": "unicode_codepoint"
+        },
+        "end_exclusive": {
+          "const": true
+        },
+        "normalized_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "alignment_map": {
+          "type": [
+            "array",
+            "null"
+          ]
+        },
+        "genre": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "split": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "pipeline_id",
+        "pipeline_version",
+        "source_records",
+        "tools",
+        "transformations",
+        "license_lineage"
+      ],
+      "properties": {
+        "pipeline_id": {
+          "type": "string"
+        },
+        "pipeline_version": {
+          "type": "string"
+        },
+        "source_records": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "source_id",
+              "record_id"
+            ],
+            "properties": {
+              "source_id": {
+                "type": "string"
+              },
+              "record_id": {
+                "type": "string"
+              },
+              "source_file_sha256": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          },
+          "minItems": 1
+        },
+        "tools": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "version"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "version": {
+                "type": "string"
+              },
+              "model_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "transformations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "step",
+              "version"
+            ],
+            "properties": {
+              "step": {
+                "type": "string"
+              },
+              "version": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "license_lineage": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "source_id",
+              "license"
+            ],
+            "properties": {
+              "source_id": {
+                "type": "string"
+              },
+              "license": {
+                "type": "string"
+              },
+              "license_url": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          },
+          "minItems": 1
+        }
+      }
+    },
+    "token": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "token_id",
+        "form",
+        "span"
+      ],
+      "properties": {
+        "token_id": {
+          "type": "string"
+        },
+        "form": {
+          "type": "string"
+        },
+        "lemma": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "upos": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "xpos": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "feats": {
+          "type": "object"
+        },
+        "span": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/span"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_record_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "dependency": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "dependent_id",
+        "relation",
+        "relation_scheme"
+      ],
+      "properties": {
+        "head_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "dependent_id": {
+          "type": "string"
+        },
+        "relation": {
+          "type": "string"
+        },
+        "relation_scheme": {
+          "type": "string"
+        },
+        "source_relation": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_record_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "senseCandidate": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "source_id",
+        "sense_id"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string"
+        },
+        "sense_id": {
+          "type": "string"
+        },
+        "label": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "score": {
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      }
+    },
+    "mention": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "mention_id",
+        "span",
+        "surface",
+        "mention_type",
+        "sense_candidates",
+        "selection_status"
+      ],
+      "properties": {
+        "mention_id": {
+          "type": "string"
+        },
+        "span": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/span"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "surface": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "lemma": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "mention_type": {
+          "enum": [
+            "lexical",
+            "entity",
+            "predicate",
+            "pronoun",
+            "other",
+            "unknown"
+          ]
+        },
+        "sense_candidates": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/senseCandidate"
+          }
+        },
+        "selected_sense_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "selection_status": {
+          "enum": [
+            "SELECTED",
+            "UNRESOLVED",
+            "AMBIGUOUS",
+            "UNKNOWN"
+          ]
+        },
+        "source_record_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "predicate": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "predicate_id",
+        "mention_id",
+        "predicate_sense_candidates",
+        "argument_ids"
+      ],
+      "properties": {
+        "predicate_id": {
+          "type": "string"
+        },
+        "mention_id": {
+          "type": "string"
+        },
+        "predicate_sense_candidates": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/senseCandidate"
+          }
+        },
+        "selected_predicate_sense_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_schemes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "argument_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "argument": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "argument_id",
+        "predicate_id",
+        "role",
+        "span",
+        "status"
+      ],
+      "properties": {
+        "argument_id": {
+          "type": "string"
+        },
+        "predicate_id": {
+          "type": "string"
+        },
+        "role": {
+          "type": "object",
+          "required": [
+            "scheme",
+            "source_role_id",
+            "label"
+          ],
+          "properties": {
+            "scheme": {
+              "type": "string"
+            },
+            "source_role_id": {
+              "type": "string"
+            },
+            "label": {
+              "type": "string"
+            }
+          }
+        },
+        "span": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/span"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "mention_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "mapping_candidates": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "status": {
+          "enum": [
+            "OBSERVED",
+            "CANDIDATE",
+            "AMBIGUOUS",
+            "UNKNOWN"
+          ]
+        }
+      }
+    },
+    "frame": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "frame_instance_id",
+        "frame_source_id",
+        "frame_name",
+        "target_mention_id",
+        "elements"
+      ],
+      "properties": {
+        "frame_instance_id": {
+          "type": "string"
+        },
+        "frame_source_id": {
+          "type": "string"
+        },
+        "frame_name": {
+          "type": "string"
+        },
+        "target_mention_id": {
+          "type": "string"
+        },
+        "elements": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "source_role_id",
+              "role_name",
+              "span"
+            ],
+            "properties": {
+              "source_role_id": {
+                "type": "string"
+              },
+              "role_name": {
+                "type": "string"
+              },
+              "span": {
+                "anyOf": [
+                  {
+                    "$ref": "#/$defs/span"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "mention_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "operator": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "operator_id",
+        "type",
+        "span",
+        "scope_status"
+      ],
+      "properties": {
+        "operator_id": {
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "NEGATION",
+            "CONDITION",
+            "MODALITY",
+            "TENSE",
+            "ASPECT",
+            "QUANTIFICATION",
+            "COORDINATION",
+            "QUOTATION",
+            "FOCUS",
+            "COMPARISON",
+            "OTHER"
+          ]
+        },
+        "span": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/span"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "scope_span": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/span"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "target_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "scope_status": {
+          "enum": [
+            "RESOLVED",
+            "AMBIGUOUS",
+            "UNKNOWN"
+          ]
+        }
+      }
+    },
+    "goalCandidate": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "candidate_id",
+        "concept",
+        "roles",
+        "status",
+        "evidence_ids",
+        "executable",
+        "scope",
+        "authority_requirements"
+      ],
+      "properties": {
+        "candidate_id": {
+          "type": "string"
+        },
+        "concept": {
+          "type": "string"
+        },
+        "entity": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "roles": {
+          "type": "object"
+        },
+        "scope": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "authority_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "status": {
+          "enum": [
+            "CANDIDATE",
+            "AMBIGUOUS",
+            "UNKNOWN",
+            "REJECTED"
+          ]
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "reason": {
+          "type": "string"
+        },
+        "executable": {
+          "const": false
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "evidence_id",
+        "kind",
+        "source_id",
+        "record_id"
+      ],
+      "properties": {
+        "evidence_id": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "SOURCE_ANNOTATION",
+            "PARSER_OUTPUT",
+            "LEXICAL_LOOKUP",
+            "MODEL_SUGGESTION",
+            "HUMAN_ADJUDICATION",
+            "DETERMINISTIC_TRANSFORM",
+            "FORMAL_VALIDATION",
+            "SYNTHETIC_EXAMPLE"
+          ]
+        },
+        "source_id": {
+          "type": "string"
+        },
+        "record_id": {
+          "type": "string"
+        },
+        "span": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/span"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "value": {},
+        "confidence": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    }
+  }
+}

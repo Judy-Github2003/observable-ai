@@ -1,0 +1,15 @@
+{
+  "record_count": 1990222,
+  "converted_sources": 11,
+  "exact_schema_records": 1990222,
+  "replayed_sources": 11,
+  "byte_identical_receipt_probe_sources": 3,
+  "initial_receipt_difference": "schema raw newline encoding only",
+  "combined_normalized_bytes": 3734849642,
+  "conversion_manifest_sha256": "e764b8a9498cde7b2ff47a2319f170ddc3b3f17cd28f96f3803a9799283c1666",
+  "status": "PASS",
+  "frozen_artifacts_verified": 2,
+  "frozen_reference_files_verified": 25,
+  "models_in_study_runtime": 0,
+  "network_or_subprocess_events_in_offline_conversion_and_mapping": 0
+}

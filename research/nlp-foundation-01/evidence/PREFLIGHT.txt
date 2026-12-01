@@ -1,0 +1,35 @@
+{
+  "git_head": "b9c1c820885a68ef0c29a8d9813219232841ac99",
+  "current_task_id": "NLP-FOUNDATION-01",
+  "authorized_action": "NLP-FOUNDATION-01",
+  "active_pack": {
+    "id": "NLP-FOUNDATION-01",
+    "title": "NLP-FOUNDATION-01 成熟 NLP 资源与离线 NLP-IR",
+    "status": "IN_PROGRESS",
+    "tasks": [
+      "NLP-FOUNDATION-01"
+    ],
+    "authorized_by": "research_owner",
+    "authorized_action": "NLP-FOUNDATION-01",
+    "started_at": "2026-12-01",
+    "boundary": "在独立工作树审计并取得正式 NLP 资源，构建离线 NLP-IR 和项目候选映射，保留来源和许可。",
+    "patch_used": "0/1",
+    "approval_reference": {
+      "at": "2026-12-01T04:28:46.344005+00:00",
+      "actor": "research_owner",
+      "executed_by": "Codex",
+      "authority_source": "current chat explicitly requested execution of attached NLP-FOUNDATION-01 workpack",
+      "decision": "2026-12-01：明确允许你干，开始吧（回复登记和独立 worktree 请求）",
+      "bundle_sha256": "2ff070de1a7e4695294484fd64a14f038a2ebd9c0a893859438292e578efd52e",
+      "scope": "在独立工作树审计并取得正式 NLP 资源，构建离线 NLP-IR 和项目候选映射，保留来源和许可。"
+    }
+  },
+  "patch_used": null,
+  "repair_authorizations": [],
+  "workstate": {
+    "ok": true,
+    "problems": [],
+    "path": "experiments\\representation-evolution-e3\\WORKSTATE.md"
+  }
+}
+AUTHORIZED: NLP-FOUNDATION-01

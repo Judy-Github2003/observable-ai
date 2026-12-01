@@ -1,0 +1,32 @@
+test_alternative_entities_have_distinct_goal_ids (test_ir.IRTests.test_alternative_entities_have_distinct_goal_ids) ... ok
+test_atomic_output_requires_new_target_and_rolls_back_on_failure (test_ir.IRTests.test_atomic_output_requires_new_target_and_rolls_back_on_failure) ... ok
+test_corrupt_references_or_alignment_fail (test_ir.IRTests.test_corrupt_references_or_alignment_fail) ... ok
+test_deterministic_namespaces_and_null_source_text (test_ir.IRTests.test_deterministic_namespaces_and_null_source_text) ... ok
+test_goal_candidates_never_executable_and_check_scope (test_ir.IRTests.test_goal_candidates_never_executable_and_check_scope) ... ok
+test_offsets_do_not_split_unicode (test_ir.IRTests.test_offsets_do_not_split_unicode) ... ok
+test_reject_changed_input_and_traversal (test_ir.IRTests.test_reject_changed_input_and_traversal) ... ok
+test_roles_are_contextual_and_ambiguous (test_ir.IRTests.test_roles_are_contextual_and_ambiguous) ... ok
+test_schema_and_examples (test_ir.IRTests.test_schema_and_examples) ... ok
+test_static_mappings_remain_review_only (test_ir.IRTests.test_static_mappings_remain_review_only) ... ok
+test_data_pickle_hash_and_opcode_guard (test_lexical.LexicalTests.test_data_pickle_hash_and_opcode_guard) ... ok
+test_kdml_hierarchy_roles_and_alternatives (test_lexical.LexicalTests.test_kdml_hierarchy_roles_and_alternatives) ... ok
+test_real_cow_omw_graph (test_lexical.LexicalTests.test_real_cow_omw_graph) ... ok
+test_wn_lmf_ids_and_preserved_native_fields (test_lexical.LexicalTests.test_wn_lmf_ids_and_preserved_native_fields) ... ok
+test_wndb_retains_lexical_pointer_and_satellite_pos (test_lexical.LexicalTests.test_wndb_retains_lexical_pointer_and_satellite_pos) ... ok
+test_chinese_frames_and_standoff_dialect (test_predicate.PredicateAdapterTest.test_chinese_frames_and_standoff_dialect) ... ok
+test_frame_role_uri_links_and_exact_repeated_unicode_text (test_predicate.PredicateAdapterTest.test_frame_role_uri_links_and_exact_repeated_unicode_text) ... ok
+test_frames_without_verified_offsets_still_keep_native_fields (test_predicate.PredicateAdapterTest.test_frames_without_verified_offsets_still_keep_native_fields) ... ok
+test_nested_verbnet_roles_stay_local_with_parent_reference (test_predicate.PredicateAdapterTest.test_nested_verbnet_roles_stay_local_with_parent_reference) ... ok
+test_skeleton_placeholder_and_two_predicate_columns (test_predicate.PredicateAdapterTest.test_skeleton_placeholder_and_two_predicate_columns) ... ok
+test_standoff_constituent_pointers_are_not_character_spans (test_predicate.PredicateAdapterTest.test_standoff_constituent_pointers_are_not_character_spans) ... ok
+test_inclusive_offsets_and_scoped_fe_reference (test_syntax.FrameTests.test_inclusive_offsets_and_scoped_fe_reference) ... ok
+test_missing_frame_and_out_of_bounds_argument_are_unresolved (test_syntax.FrameTests.test_missing_frame_and_out_of_bounds_argument_are_unresolved) ... ok
+test_exact_spans_with_repeated_forms_and_codepoints (test_syntax.SyntaxTests.test_exact_spans_with_repeated_forms_and_codepoints) ... ok
+test_malformed_block_preserved_without_stopping_next_sentence (test_syntax.SyntaxTests.test_malformed_block_preserved_without_stopping_next_sentence) ... ok
+test_multiword_empty_and_enhanced_nodes (test_syntax.SyntaxTests.test_multiword_empty_and_enhanced_nodes) ... ok
+test_partial_alignment_refuses_to_skip_an_unmatched_character (test_syntax.SyntaxTests.test_partial_alignment_refuses_to_skip_an_unmatched_character) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 27.487s
+
+OK
