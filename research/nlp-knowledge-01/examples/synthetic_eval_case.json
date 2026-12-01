@@ -1,0 +1,24 @@
+{
+  "case_id": "SYN-AMB-001",
+  "family": "POLYSEMY_AMBIGUITY",
+  "query": {
+    "type": "LIST_SENSES",
+    "surface_form": "示例词",
+    "source_id": "SYNTHETIC_EXAMPLE",
+    "context": null
+  },
+  "expected_status": "AMBIGUOUS",
+  "expected": {
+    "candidate_senses": [
+      "sense-a",
+      "sense-b"
+    ],
+    "selected_sense": null
+  },
+  "split": "DEV",
+  "source_ids": [
+    "SYNTHETIC_EXAMPLE"
+  ],
+  "critical_control": true,
+  "notes": "Synthetic case only. No real upstream annotation."
+}

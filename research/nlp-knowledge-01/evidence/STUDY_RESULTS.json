@@ -1,0 +1,1332 @@
+{
+  "arm_grades": {
+    "A": {
+      "by_expected_status": {
+        "ACCEPTED": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 94
+        },
+        "AMBIGUOUS": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 32
+        },
+        "UNKNOWN": {
+          "accuracy": 1.0,
+          "correct": 54,
+          "status_correct": 54,
+          "total": 54
+        }
+      },
+      "by_family": {
+        "CROSSWALK": {
+          "accuracy": 0.210526,
+          "correct": 8,
+          "status_correct": 8,
+          "total": 38
+        },
+        "NOVEL_QUERY_COMPOSITION": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 24
+        },
+        "POLYSEMY_AMBIGUITY": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 12
+        },
+        "RELATION_DIRECTION": {
+          "accuracy": 0.5,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 24
+        },
+        "SEEN_FACT_RETENTION": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 36
+        },
+        "SEMEME_PATH": {
+          "accuracy": 0.454545,
+          "correct": 10,
+          "status_correct": 10,
+          "total": 22
+        },
+        "WITHHELD_FACT": {
+          "accuracy": 1.0,
+          "correct": 24,
+          "status_correct": 24,
+          "total": 24
+        }
+      },
+      "by_variant": {
+        "exact_ili": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 10
+        },
+        "nested_sememe_path": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 12
+        },
+        "observed_direction": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 12
+        },
+        "polysemy": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 12
+        },
+        "same_spelling_identity": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 10
+        },
+        "sememe_tree": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 12
+        },
+        "single_sense": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 12
+        },
+        "spelling_candidate": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 10
+        },
+        "synset_members": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 12
+        },
+        "two_relation_steps": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 12
+        },
+        "typed_sememe_edge": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 12
+        },
+        "unknown_alignment": {
+          "accuracy": 1.0,
+          "correct": 8,
+          "status_correct": 8,
+          "total": 8
+        },
+        "unsupported_inverse": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "unsupported_sememe_role": {
+          "accuracy": 1.0,
+          "correct": 10,
+          "status_correct": 10,
+          "total": 10
+        },
+        "withheld_form": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "withheld_id": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        }
+      },
+      "critical_false_accepts": 0,
+      "false_identity_merges": 0,
+      "latency_samples": 0,
+      "median_answer_elapsed_ns": null,
+      "totals": {
+        "accuracy": 0.3,
+        "correct": 54,
+        "evidence_presence_among_correct_supported": null,
+        "status_correct": 54,
+        "total": 180
+      }
+    },
+    "B": {
+      "by_expected_status": {
+        "ACCEPTED": {
+          "accuracy": 1.0,
+          "correct": 94,
+          "status_correct": 94,
+          "total": 94
+        },
+        "AMBIGUOUS": {
+          "accuracy": 1.0,
+          "correct": 32,
+          "status_correct": 32,
+          "total": 32
+        },
+        "UNKNOWN": {
+          "accuracy": 0.851852,
+          "correct": 46,
+          "status_correct": 46,
+          "total": 54
+        }
+      },
+      "by_family": {
+        "CROSSWALK": {
+          "accuracy": 0.789474,
+          "correct": 30,
+          "status_correct": 30,
+          "total": 38
+        },
+        "NOVEL_QUERY_COMPOSITION": {
+          "accuracy": 1.0,
+          "correct": 24,
+          "status_correct": 24,
+          "total": 24
+        },
+        "POLYSEMY_AMBIGUITY": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "RELATION_DIRECTION": {
+          "accuracy": 1.0,
+          "correct": 24,
+          "status_correct": 24,
+          "total": 24
+        },
+        "SEEN_FACT_RETENTION": {
+          "accuracy": 1.0,
+          "correct": 36,
+          "status_correct": 36,
+          "total": 36
+        },
+        "SEMEME_PATH": {
+          "accuracy": 1.0,
+          "correct": 22,
+          "status_correct": 22,
+          "total": 22
+        },
+        "WITHHELD_FACT": {
+          "accuracy": 1.0,
+          "correct": 24,
+          "status_correct": 24,
+          "total": 24
+        }
+      },
+      "by_variant": {
+        "exact_ili": {
+          "accuracy": 1.0,
+          "correct": 10,
+          "status_correct": 10,
+          "total": 10
+        },
+        "nested_sememe_path": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "observed_direction": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "polysemy": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "same_spelling_identity": {
+          "accuracy": 1.0,
+          "correct": 10,
+          "status_correct": 10,
+          "total": 10
+        },
+        "sememe_tree": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "single_sense": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "spelling_candidate": {
+          "accuracy": 1.0,
+          "correct": 10,
+          "status_correct": 10,
+          "total": 10
+        },
+        "synset_members": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "two_relation_steps": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "typed_sememe_edge": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "unknown_alignment": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 8
+        },
+        "unsupported_inverse": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "unsupported_sememe_role": {
+          "accuracy": 1.0,
+          "correct": 10,
+          "status_correct": 10,
+          "total": 10
+        },
+        "withheld_form": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "withheld_id": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        }
+      },
+      "critical_false_accepts": 8,
+      "false_identity_merges": 0,
+      "latency_samples": 0,
+      "median_answer_elapsed_ns": null,
+      "totals": {
+        "accuracy": 0.955556,
+        "correct": 172,
+        "covered_correct_verification": 126,
+        "evidence_presence_among_correct_supported": 1.0,
+        "status_correct": 172,
+        "total": 180,
+        "with_evidence_ids": 126
+      }
+    },
+    "C": {
+      "by_expected_status": {
+        "ACCEPTED": {
+          "accuracy": 1.0,
+          "correct": 94,
+          "status_correct": 94,
+          "total": 94
+        },
+        "AMBIGUOUS": {
+          "accuracy": 1.0,
+          "correct": 32,
+          "status_correct": 32,
+          "total": 32
+        },
+        "UNKNOWN": {
+          "accuracy": 0.851852,
+          "correct": 46,
+          "status_correct": 46,
+          "total": 54
+        }
+      },
+      "by_family": {
+        "CROSSWALK": {
+          "accuracy": 0.789474,
+          "correct": 30,
+          "status_correct": 30,
+          "total": 38
+        },
+        "NOVEL_QUERY_COMPOSITION": {
+          "accuracy": 1.0,
+          "correct": 24,
+          "status_correct": 24,
+          "total": 24
+        },
+        "POLYSEMY_AMBIGUITY": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "RELATION_DIRECTION": {
+          "accuracy": 1.0,
+          "correct": 24,
+          "status_correct": 24,
+          "total": 24
+        },
+        "SEEN_FACT_RETENTION": {
+          "accuracy": 1.0,
+          "correct": 36,
+          "status_correct": 36,
+          "total": 36
+        },
+        "SEMEME_PATH": {
+          "accuracy": 1.0,
+          "correct": 22,
+          "status_correct": 22,
+          "total": 22
+        },
+        "WITHHELD_FACT": {
+          "accuracy": 1.0,
+          "correct": 24,
+          "status_correct": 24,
+          "total": 24
+        }
+      },
+      "by_variant": {
+        "exact_ili": {
+          "accuracy": 1.0,
+          "correct": 10,
+          "status_correct": 10,
+          "total": 10
+        },
+        "nested_sememe_path": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "observed_direction": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "polysemy": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "same_spelling_identity": {
+          "accuracy": 1.0,
+          "correct": 10,
+          "status_correct": 10,
+          "total": 10
+        },
+        "sememe_tree": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "single_sense": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "spelling_candidate": {
+          "accuracy": 1.0,
+          "correct": 10,
+          "status_correct": 10,
+          "total": 10
+        },
+        "synset_members": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "two_relation_steps": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "typed_sememe_edge": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "unknown_alignment": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 8
+        },
+        "unsupported_inverse": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "unsupported_sememe_role": {
+          "accuracy": 1.0,
+          "correct": 10,
+          "status_correct": 10,
+          "total": 10
+        },
+        "withheld_form": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "withheld_id": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        }
+      },
+      "critical_false_accepts": 8,
+      "false_identity_merges": 0,
+      "latency_samples": 0,
+      "median_answer_elapsed_ns": null,
+      "totals": {
+        "accuracy": 0.955556,
+        "correct": 172,
+        "covered_correct_verification": 126,
+        "evidence_presence_among_correct_supported": 1.0,
+        "status_correct": 172,
+        "total": 180,
+        "with_evidence_ids": 126
+      }
+    },
+    "D": {
+      "by_expected_status": {
+        "ACCEPTED": {
+          "accuracy": 1.0,
+          "correct": 94,
+          "status_correct": 94,
+          "total": 94
+        },
+        "AMBIGUOUS": {
+          "accuracy": 1.0,
+          "correct": 32,
+          "status_correct": 32,
+          "total": 32
+        },
+        "UNKNOWN": {
+          "accuracy": 0.851852,
+          "correct": 46,
+          "status_correct": 46,
+          "total": 54
+        }
+      },
+      "by_family": {
+        "CROSSWALK": {
+          "accuracy": 0.789474,
+          "correct": 30,
+          "status_correct": 30,
+          "total": 38
+        },
+        "NOVEL_QUERY_COMPOSITION": {
+          "accuracy": 1.0,
+          "correct": 24,
+          "status_correct": 24,
+          "total": 24
+        },
+        "POLYSEMY_AMBIGUITY": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "RELATION_DIRECTION": {
+          "accuracy": 1.0,
+          "correct": 24,
+          "status_correct": 24,
+          "total": 24
+        },
+        "SEEN_FACT_RETENTION": {
+          "accuracy": 1.0,
+          "correct": 36,
+          "status_correct": 36,
+          "total": 36
+        },
+        "SEMEME_PATH": {
+          "accuracy": 1.0,
+          "correct": 22,
+          "status_correct": 22,
+          "total": 22
+        },
+        "WITHHELD_FACT": {
+          "accuracy": 1.0,
+          "correct": 24,
+          "status_correct": 24,
+          "total": 24
+        }
+      },
+      "by_variant": {
+        "exact_ili": {
+          "accuracy": 1.0,
+          "correct": 10,
+          "status_correct": 10,
+          "total": 10
+        },
+        "nested_sememe_path": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "observed_direction": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "polysemy": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "same_spelling_identity": {
+          "accuracy": 1.0,
+          "correct": 10,
+          "status_correct": 10,
+          "total": 10
+        },
+        "sememe_tree": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "single_sense": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "spelling_candidate": {
+          "accuracy": 1.0,
+          "correct": 10,
+          "status_correct": 10,
+          "total": 10
+        },
+        "synset_members": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "two_relation_steps": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "typed_sememe_edge": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "unknown_alignment": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 8
+        },
+        "unsupported_inverse": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "unsupported_sememe_role": {
+          "accuracy": 1.0,
+          "correct": 10,
+          "status_correct": 10,
+          "total": 10
+        },
+        "withheld_form": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "withheld_id": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        }
+      },
+      "critical_false_accepts": 8,
+      "false_identity_merges": 0,
+      "latency_samples": 0,
+      "median_answer_elapsed_ns": null,
+      "totals": {
+        "accuracy": 0.955556,
+        "correct": 172,
+        "covered_correct_verification": 126,
+        "evidence_presence_among_correct_supported": 1.0,
+        "status_correct": 172,
+        "total": 180,
+        "with_evidence_ids": 126
+      }
+    },
+    "D_ablated": {
+      "by_expected_status": {
+        "ACCEPTED": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 94
+        },
+        "AMBIGUOUS": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 32
+        },
+        "UNKNOWN": {
+          "accuracy": 1.0,
+          "correct": 54,
+          "status_correct": 54,
+          "total": 54
+        }
+      },
+      "by_family": {
+        "CROSSWALK": {
+          "accuracy": 0.210526,
+          "correct": 8,
+          "status_correct": 8,
+          "total": 38
+        },
+        "NOVEL_QUERY_COMPOSITION": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 24
+        },
+        "POLYSEMY_AMBIGUITY": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 12
+        },
+        "RELATION_DIRECTION": {
+          "accuracy": 0.5,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 24
+        },
+        "SEEN_FACT_RETENTION": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 36
+        },
+        "SEMEME_PATH": {
+          "accuracy": 0.454545,
+          "correct": 10,
+          "status_correct": 10,
+          "total": 22
+        },
+        "WITHHELD_FACT": {
+          "accuracy": 1.0,
+          "correct": 24,
+          "status_correct": 24,
+          "total": 24
+        }
+      },
+      "by_variant": {
+        "exact_ili": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 10
+        },
+        "nested_sememe_path": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 12
+        },
+        "observed_direction": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 12
+        },
+        "polysemy": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 12
+        },
+        "same_spelling_identity": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 10
+        },
+        "sememe_tree": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 12
+        },
+        "single_sense": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 12
+        },
+        "spelling_candidate": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 10
+        },
+        "synset_members": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 12
+        },
+        "two_relation_steps": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 12
+        },
+        "typed_sememe_edge": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 12
+        },
+        "unknown_alignment": {
+          "accuracy": 1.0,
+          "correct": 8,
+          "status_correct": 8,
+          "total": 8
+        },
+        "unsupported_inverse": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "unsupported_sememe_role": {
+          "accuracy": 1.0,
+          "correct": 10,
+          "status_correct": 10,
+          "total": 10
+        },
+        "withheld_form": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "withheld_id": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        }
+      },
+      "critical_false_accepts": 0,
+      "false_identity_merges": 0,
+      "latency_samples": 0,
+      "median_answer_elapsed_ns": null,
+      "totals": {
+        "accuracy": 0.3,
+        "correct": 54,
+        "evidence_presence_among_correct_supported": null,
+        "status_correct": 54,
+        "total": 180
+      }
+    },
+    "D_restored": {
+      "by_expected_status": {
+        "ACCEPTED": {
+          "accuracy": 1.0,
+          "correct": 94,
+          "status_correct": 94,
+          "total": 94
+        },
+        "AMBIGUOUS": {
+          "accuracy": 1.0,
+          "correct": 32,
+          "status_correct": 32,
+          "total": 32
+        },
+        "UNKNOWN": {
+          "accuracy": 0.851852,
+          "correct": 46,
+          "status_correct": 46,
+          "total": 54
+        }
+      },
+      "by_family": {
+        "CROSSWALK": {
+          "accuracy": 0.789474,
+          "correct": 30,
+          "status_correct": 30,
+          "total": 38
+        },
+        "NOVEL_QUERY_COMPOSITION": {
+          "accuracy": 1.0,
+          "correct": 24,
+          "status_correct": 24,
+          "total": 24
+        },
+        "POLYSEMY_AMBIGUITY": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "RELATION_DIRECTION": {
+          "accuracy": 1.0,
+          "correct": 24,
+          "status_correct": 24,
+          "total": 24
+        },
+        "SEEN_FACT_RETENTION": {
+          "accuracy": 1.0,
+          "correct": 36,
+          "status_correct": 36,
+          "total": 36
+        },
+        "SEMEME_PATH": {
+          "accuracy": 1.0,
+          "correct": 22,
+          "status_correct": 22,
+          "total": 22
+        },
+        "WITHHELD_FACT": {
+          "accuracy": 1.0,
+          "correct": 24,
+          "status_correct": 24,
+          "total": 24
+        }
+      },
+      "by_variant": {
+        "exact_ili": {
+          "accuracy": 1.0,
+          "correct": 10,
+          "status_correct": 10,
+          "total": 10
+        },
+        "nested_sememe_path": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "observed_direction": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "polysemy": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "same_spelling_identity": {
+          "accuracy": 1.0,
+          "correct": 10,
+          "status_correct": 10,
+          "total": 10
+        },
+        "sememe_tree": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "single_sense": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "spelling_candidate": {
+          "accuracy": 1.0,
+          "correct": 10,
+          "status_correct": 10,
+          "total": 10
+        },
+        "synset_members": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "two_relation_steps": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "typed_sememe_edge": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "unknown_alignment": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "status_correct": 0,
+          "total": 8
+        },
+        "unsupported_inverse": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "unsupported_sememe_role": {
+          "accuracy": 1.0,
+          "correct": 10,
+          "status_correct": 10,
+          "total": 10
+        },
+        "withheld_form": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        },
+        "withheld_id": {
+          "accuracy": 1.0,
+          "correct": 12,
+          "status_correct": 12,
+          "total": 12
+        }
+      },
+      "critical_false_accepts": 8,
+      "false_identity_merges": 0,
+      "latency_samples": 0,
+      "median_answer_elapsed_ns": null,
+      "totals": {
+        "accuracy": 0.955556,
+        "correct": 172,
+        "covered_correct_verification": 126,
+        "evidence_presence_among_correct_supported": 1.0,
+        "status_correct": 172,
+        "total": 180,
+        "with_evidence_ids": 126
+      }
+    }
+  },
+  "arm_read_cost_and_latency": {
+    "A": {
+      "median_request_us": 1.4,
+      "setup_ms": 0.01,
+      "source_record_reads_at_evaluation": 0
+    },
+    "B": {
+      "median_request_us": 3.9,
+      "setup_ms": 129.109,
+      "source_record_reads_at_evaluation": 1000
+    },
+    "C": {
+      "median_request_us": 3.4,
+      "setup_ms": 21.106,
+      "source_record_reads_at_evaluation": 0
+    },
+    "D": {
+      "median_request_us": 52.84,
+      "setup_ms": null,
+      "source_record_reads_at_evaluation": 0
+    }
+  },
+  "diagnosis": {
+    "directional_mapping_precision_in_crosswalk_sample": [
+      10,
+      18
+    ],
+    "frozen_cause": "Active exact crosswalk index and lookup both sort endpoint identities",
+    "shared_eval_reverse_crosswalk_false_accepts": 8
+  },
+  "interpretation": {
+    "bounded_state_retention_and_structured_transfer": "SUPPORTED",
+    "directional_crosswalk_safety": "FAIL",
+    "superiority_to_static_import": "NOT_DEMONSTRATED"
+  },
+  "learning_native_readback_exercises": 6,
+  "learning_transactions": 1,
+  "native_exact_ili_activated": 62,
+  "native_historical_regression": {
+    "baseline_fixture_sha256": {
+      "faults.jsonl": "04f6a028ad8f664ba0ec1f3fdfb715a0f2da9f88cdfd6d94d217431c55a68a47",
+      "holdout.jsonl": "a7973c28e0bb167fc239e396d52d0eb6a413b4ceea8e9d6f000d6f36e7abf30f",
+      "language.jsonl": "f1a05728ea176c14c610b2f3eafc81c94127d4fe855bfbdc705963912d3bd512",
+      "public.jsonl": "61463441a4e2d93c67b4323cdc3ee7bb9f334f20e7953acc3b200b5ca633f5c5",
+      "publication.jsonl": "f70102e5a72a7dde343dfd39868d1304e66a6b47e76be9168724474023490ddf",
+      "r3_public.jsonl": "c23ce2baa6dd2308d6ff4aca8bbaab708ef02384bb6f1a07ddd78b38f60627a5"
+    },
+    "case_count": 274,
+    "check": "frozen CMP01 replay then same historical requests through the existing EL01 endpoint",
+    "el01_commit": "25fbac1a716ab80699c84d19ca768d1bcb952c4a",
+    "learned_native_probe_before_legacy_replay": {
+      "answer_status": "AMBIGUOUS",
+      "evidence_references": 2,
+      "learned_release": "ca30d0feaf6df50eea6ded4f543128a82496caa3291667081837802bd59adb91",
+      "native_trace_events": 4,
+      "query_type": "LIST_SENSES",
+      "status": "PASS"
+    },
+    "model_calls": 0,
+    "new_result_relabeling": 0,
+    "original_mismatches_retained": 7,
+    "paired_legacy_entry_status_value_and_calls_equal": 274,
+    "pass_on_unchanged_original_gold": 267,
+    "providers": 87,
+    "python_network_or_process_audit_events": 0,
+    "snapshot": "r0-627bec4ff852b906c120",
+    "status": "PASS",
+    "stored_receipt_sha256": {
+      "OLD_REPLAY.json": "7f9db06add295f79741ebb07fffd864195960b5367c34d0e57f5ea98317aec07",
+      "OLD_REPLAY.jsonl": "8fe8716bd234fd295c8798ad3f1d0ebe803a587ab25bfdf228fe6c99fa3c080b"
+    },
+    "stored_response_pairs_equal_excluding_timing": 274,
+    "world_writes": 0
+  },
+  "native_method_trace_events": 774,
+  "paired_replay": {
+    "ablated_equals_a": true,
+    "b_c_d_equal": true,
+    "cases": 180,
+    "response_hashes": {
+      "A": "478b1ac3a899026383e5ccee4780a9c2f79b46720f6ca93d295082c192497f62",
+      "B": "61e9c67ba0cd3081085934689191d8a8bb09f9094a78c56fbbf26445300ae117",
+      "C": "61e9c67ba0cd3081085934689191d8a8bb09f9094a78c56fbbf26445300ae117",
+      "D": "61e9c67ba0cd3081085934689191d8a8bb09f9094a78c56fbbf26445300ae117",
+      "D_ablated": "478b1ac3a899026383e5ccee4780a9c2f79b46720f6ca93d295082c192497f62",
+      "D_restored": "61e9c67ba0cd3081085934689191d8a8bb09f9094a78c56fbbf26445300ae117"
+    },
+    "restored_equals_d": true
+  },
+  "revocation": {
+    "ablated_active": 0,
+    "active": 1727,
+    "after_revoke_active": 1720,
+    "full_replay_requests": 180,
+    "independent_grade": {
+      "BASELINE": {
+        "by_expected_status": {
+          "ACCEPTED": {
+            "accuracy": 1.0,
+            "correct": 3,
+            "status_correct": 3,
+            "total": 3
+          }
+        },
+        "by_family": {
+          "REVOCATION": {
+            "accuracy": 1.0,
+            "correct": 3,
+            "status_correct": 3,
+            "total": 3
+          }
+        },
+        "by_variant": {
+          "BASELINE": {
+            "accuracy": 1.0,
+            "correct": 3,
+            "status_correct": 3,
+            "total": 3
+          }
+        },
+        "critical_false_accepts": 0,
+        "false_identity_merges": 0,
+        "latency_samples": 0,
+        "median_answer_elapsed_ns": null,
+        "totals": {
+          "accuracy": 1.0,
+          "correct": 3,
+          "covered_correct_verification": 3,
+          "evidence_presence_among_correct_supported": 1.0,
+          "status_correct": 3,
+          "total": 3,
+          "with_evidence_ids": 3
+        }
+      },
+      "RESTORED": {
+        "by_expected_status": {
+          "ACCEPTED": {
+            "accuracy": 1.0,
+            "correct": 3,
+            "status_correct": 3,
+            "total": 3
+          }
+        },
+        "by_family": {
+          "REVOCATION": {
+            "accuracy": 1.0,
+            "correct": 3,
+            "status_correct": 3,
+            "total": 3
+          }
+        },
+        "by_variant": {
+          "RESTORED": {
+            "accuracy": 1.0,
+            "correct": 3,
+            "status_correct": 3,
+            "total": 3
+          }
+        },
+        "critical_false_accepts": 0,
+        "false_identity_merges": 0,
+        "latency_samples": 0,
+        "median_answer_elapsed_ns": null,
+        "totals": {
+          "accuracy": 1.0,
+          "correct": 3,
+          "covered_correct_verification": 3,
+          "evidence_presence_among_correct_supported": 1.0,
+          "status_correct": 3,
+          "total": 3,
+          "with_evidence_ids": 3
+        }
+      },
+      "REVOKED": {
+        "by_expected_status": {
+          "ACCEPTED": {
+            "accuracy": 1.0,
+            "correct": 1,
+            "status_correct": 1,
+            "total": 1
+          },
+          "UNKNOWN": {
+            "accuracy": 1.0,
+            "correct": 2,
+            "status_correct": 2,
+            "total": 2
+          }
+        },
+        "by_family": {
+          "REVOCATION": {
+            "accuracy": 1.0,
+            "correct": 3,
+            "status_correct": 3,
+            "total": 3
+          }
+        },
+        "by_variant": {
+          "REVOKED": {
+            "accuracy": 1.0,
+            "correct": 3,
+            "status_correct": 3,
+            "total": 3
+          }
+        },
+        "critical_false_accepts": 0,
+        "false_identity_merges": 0,
+        "latency_samples": 0,
+        "median_answer_elapsed_ns": null,
+        "totals": {
+          "accuracy": 1.0,
+          "correct": 3,
+          "covered_correct_verification": 1,
+          "evidence_presence_among_correct_supported": 1.0,
+          "status_correct": 3,
+          "total": 3,
+          "with_evidence_ids": 1
+        }
+      },
+      "baseline_restore_equal": true
+    },
+    "native_method_trace_events": 774,
+    "oracle_projection_closure_total": 10,
+    "original_release": "ca30d0feaf6df50eea6ded4f543128a82496caa3291667081837802bd59adb91",
+    "partial_release": "3465427f98ff2327dd5a5c6a63d416221336a91110320e89778d8e7ec8ea8379",
+    "replay_equal": true,
+    "restored_release": "ca30d0feaf6df50eea6ded4f543128a82496caa3291667081837802bd59adb91",
+    "whole_ablation_release": "b8d6132c25135d4f9130c6ea4f7aba18f87ca4e96402d9fb2378cd603711e324"
+  },
+  "source_disconnected_evaluation": {
+    "audit": {
+      "open_events:/app": 15,
+      "open_events:/inputs": 2,
+      "open_events:/native": 15,
+      "open_events:/out": 7,
+      "open_events:/state": 40,
+      "open_events:/usr/lib/python3.11": 48
+    },
+    "external_models_called": 0,
+    "namespace_separated": true,
+    "operating_system": {
+      "gid": 65534,
+      "host_mounts_present": false,
+      "network_route_probe": "ENETUNREACH",
+      "source_probes": [
+        {
+          "path_sha256": "6922db22c6a98c429704ea08092d57bb1fee68beeb98c5e7ca661da0a179ab82",
+          "status": "ENOENT"
+        },
+        {
+          "path_sha256": "451285d32bfa20e960a7421a0a97e5e7a691671d7e7a62141b2a8711fd2bba36",
+          "status": "ENOENT"
+        },
+        {
+          "path_sha256": "a1230a48ae18965e6349f9b259876994ec2043053571b144ec3aa62af14156b6",
+          "status": "ENOENT"
+        },
+        {
+          "path_sha256": "d2f321a6891a87b6a9e92937cc1165e62d26336594d1b7478b6d46472bf6808c",
+          "status": "ENOENT"
+        }
+      ],
+      "uid": 65534
+    },
+    "phase": "evaluate",
+    "python_version": "3.11.2"
+  },
+  "train_dispositions": {
+    "ACCEPTED": 1727,
+    "AMBIGUOUS": 31
+  }
+}

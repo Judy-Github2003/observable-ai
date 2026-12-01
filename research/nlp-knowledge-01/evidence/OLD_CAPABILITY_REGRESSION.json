@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "check": "frozen CMP01 replay then same historical requests through the existing EL01 endpoint",
+  "el01_commit": "25fbac1a716ab80699c84d19ca768d1bcb952c4a",
+  "snapshot": "r0-627bec4ff852b906c120",
+  "providers": 87,
+  "case_count": 274,
+  "stored_response_pairs_equal_excluding_timing": 274,
+  "paired_legacy_entry_status_value_and_calls_equal": 274,
+  "pass_on_unchanged_original_gold": 267,
+  "original_mismatches_retained": 7,
+  "new_result_relabeling": 0,
+  "model_calls": 0,
+  "world_writes": 0,
+  "python_network_or_process_audit_events": 0,
+  "learned_native_probe_before_legacy_replay": {
+    "status": "PASS",
+    "learned_release": "ca30d0feaf6df50eea6ded4f543128a82496caa3291667081837802bd59adb91",
+    "query_type": "LIST_SENSES",
+    "answer_status": "AMBIGUOUS",
+    "native_trace_events": 4,
+    "evidence_references": 2
+  },
+  "baseline_fixture_sha256": {
+    "public.jsonl": "61463441a4e2d93c67b4323cdc3ee7bb9f334f20e7953acc3b200b5ca633f5c5",
+    "language.jsonl": "f1a05728ea176c14c610b2f3eafc81c94127d4fe855bfbdc705963912d3bd512",
+    "holdout.jsonl": "a7973c28e0bb167fc239e396d52d0eb6a413b4ceea8e9d6f000d6f36e7abf30f",
+    "r3_public.jsonl": "c23ce2baa6dd2308d6ff4aca8bbaab708ef02384bb6f1a07ddd78b38f60627a5",
+    "publication.jsonl": "f70102e5a72a7dde343dfd39868d1304e66a6b47e76be9168724474023490ddf",
+    "faults.jsonl": "04f6a028ad8f664ba0ec1f3fdfb715a0f2da9f88cdfd6d94d217431c55a68a47"
+  },
+  "stored_receipt_sha256": {
+    "OLD_REPLAY.jsonl": "8fe8716bd234fd295c8798ad3f1d0ebe803a587ab25bfdf228fe6c99fa3c080b",
+    "OLD_REPLAY.json": "7f9db06add295f79741ebb07fffd864195960b5367c34d0e57f5ea98317aec07"
+  }
+}
