@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Observable AI executable Def record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "def_id",
+    "version",
+    "input_signature",
+    "output_signature",
+    "preconditions",
+    "postconditions",
+    "implementation_ref",
+    "failure_states",
+    "evidence_ids",
+    "tests"
+  ],
+  "properties": {
+    "def_id": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "input_signature": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "output_signature": {
+      "type": "object"
+    },
+    "preconditions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "postconditions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "implementation_ref": {
+      "type": "string"
+    },
+    "failure_states": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "tests": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "deterministic": {
+      "type": "boolean"
+    },
+    "state_effects": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "versioning_policy": {
+      "type": "string"
+    }
+  }
+}

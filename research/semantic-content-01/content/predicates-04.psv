@@ -1,0 +1,21 @@
+# Codex teacher batch 0004. Lemma|sense key|event family|subject slot|object slot|third slot|Chinese sense contract
+编排|arrange-performance|PRODUCTION_CHOREOGRAPHY|director:person,organization|performance:thing,event,abstract| |按表现要求设计节目、动作或演出片段的次序
+排练|rehearse|SOCIAL_REHEARSAL|performer:person,organization|production:thing,event,abstract| |在正式演出之前练习预先设计的角色和程序
+演奏|play-music|PRODUCTION_MUSICAL_PERFORMANCE|musician:person,organization|music:thing,abstract| |借乐器使曲目或乐段成为可听的音乐表演
+朗诵|recite-aloud|PRODUCTION_RECITATION|speaker:person,organization|text:thing,abstract| |按重音、节奏和语调把文学或其他文本读出
+彩排|dress-rehearsal|SOCIAL_DRESS_REHEARSAL|performer:person,organization|||采用接近正式活动的完整条件做总预演
+展出|exhibit|OBSERVATION_PUBLIC_EXHIBITION|exhibitor:person,organization|item:thing,abstract| |使作品或展品在特定场所和期限供观赏
+放映|project-film|PRODUCTION_SCREENING|operator:person,organization,thing|film:thing,abstract| |经设备把影片影像和声音呈现给观众
+雕刻|carve-in-relief|CREATION_CARVING|maker:person,thing|material:thing| |以刻削方式使材料产生图案、文字或形体
+绘制|draw-design|CREATION_DRAWING|maker:person,organization,thing|representation:thing,abstract| |借绘画记号制成可观察的图形、图样或地图
+漆饰|apply-finish|MANIPULATION_SURFACE_FINISH|operator:person,thing|surface:thing| |用涂层装饰材料表面并保护已有底层
+塑造|shape-forms|CREATION_SHAPING|maker:person,organization,thing|result:thing,person,abstract| |使物形、人物形象或特质获得特定形态
+铸造|cast-material|CREATION_CASTING|maker:person,organization,thing|artifact:thing| |用模形使成型材料取得特定形状
+印刷|reproduce-in-print|PRODUCTION_PRINTING|printer:person,organization,thing|text:thing,abstract| |把文字或图案按版式复制到媒介形成可读件
+装订|bind-pages|PRODUCTION_BINDING|binder:person,organization,thing|pages:thing| |把已分开的书页固定在一起形成可翻阅物
+镶嵌|inlay|MANIPULATION_INLAY|maker:person,organization,thing|component:thing| |把材料嵌入载体表面的构形空间形成装饰或拼接
+布置|arrange-space|PLACEMENT_ARRANGE|planner:person,organization|space:thing,location| |按用途把地点或物件组织成可使用布置
+倒入|pour-into|PLACEMENT_POUR|mover:person,thing|theme:thing|location:location|通过倾斜容器使流体沿流路进入选定容纳位置
+抛下|throw-down|MOTION_THROW_DOWN|mover:person,thing|theme:thing| |使手中物件脱离持有并沿下方落去
+接住|catch-moving|MOTION_CATCH|catcher:person,thing|theme:thing| |通过及时接触使原来运动中的对象不继续掉落
+接驳|connect-transport|MOTION_TRANSFER_CONNECTION|operator:person,organization,thing|connected:location,thing| |使不同路线接续从而能由一个环节进入下一个
