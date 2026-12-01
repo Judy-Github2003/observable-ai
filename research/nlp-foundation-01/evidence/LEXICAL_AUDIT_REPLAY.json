@@ -1,0 +1,92 @@
+{
+  "wn_lmf": {
+    "cow": {
+      "counts": {
+        "Requires": 1,
+        "LexicalEntry": 82660,
+        "entries_with_pronunciation": 82404,
+        "Sense": 105175,
+        "Synset": 46189,
+        "native_definitions": 7858,
+        "native_examples": 614,
+        "synsets_with_members": 46147,
+        "native_zh_definitions": 6534,
+        "synset_member_links": 105175,
+        "relation_links": 14704
+      },
+      "unresolved": {
+        "sense_synset": 0,
+        "member_sense": 0
+      },
+      "requires": [
+        {
+          "id": "omw-en",
+          "version": "2.0"
+        }
+      ]
+    },
+    "omw_en": {
+      "counts": {
+        "LexicalEntry": 156584,
+        "entries_with_pronunciation": 0,
+        "Sense": 206978,
+        "Synset": 117659,
+        "native_definitions": 117659,
+        "native_examples": 48310,
+        "synsets_with_members": 117659,
+        "native_zh_definitions": 0,
+        "SyntacticBehaviour": 35,
+        "synset_member_links": 206978,
+        "relation_links": 377583
+      },
+      "unresolved": {
+        "sense_synset": 0,
+        "member_sense": 0
+      },
+      "requires": []
+    },
+    "shared_ili": {
+      "unique": 44156,
+      "unresolved": 2033
+    },
+    "matching_rule": "Exact source ILI values only, no inferred synonym identity"
+  },
+  "PWN-3.0": {
+    "counts": {
+      "synset": 117659,
+      "archive_member_header": 8,
+      "lemma_index": 155287,
+      "lexical_sense": 206941,
+      "exception_form": 5952,
+      "lexicon_metadata": 45
+    },
+    "references": 791474,
+    "unresolved": {},
+    "unparsed_samples": []
+  },
+  "PWN-3.1": {
+    "counts": {
+      "synset": 117791,
+      "archive_member_header": 8,
+      "lemma_index": 155467,
+      "lexical_sense": 207235,
+      "exception_form": 5952
+    },
+    "references": 792673,
+    "unresolved": {},
+    "unparsed_samples": []
+  },
+  "HOWNET-OPEN": {
+    "counts": {
+      "sememe": 2540,
+      "sememe_relation": 3316,
+      "sememe_sense": 237974
+    },
+    "distinct_nonempty_forms": {
+      "zh": 135008,
+      "en": 122172
+    },
+    "diagnostics": {},
+    "unsupported_sample_ids": []
+  }
+}

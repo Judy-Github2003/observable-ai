@@ -1,0 +1,1934 @@
+[
+  {
+    "source_id": "COW-1.1",
+    "title": "Chinese Open Wordnet",
+    "version": "1.1",
+    "language": "cmn-Hans",
+    "source_url": "https://github.com/bond-lab/cow/releases/download/v1.1/cow-1.1.tar.xz",
+    "retrieved_at": "2026-12-01",
+    "access_status": "ACQUIRED",
+    "access_agreement": "Official public data download",
+    "code_license": "N/A (data-only use)",
+    "data_license": "COW WordNet-style license",
+    "model_license": "N/A",
+    "corpus_text_license": "N/A",
+    "license_url": "https://bond-lab.github.io/cow/LICENSE",
+    "attribution_text": "Chinese Open Wordnet; Shan Wang and Francis Bond (2013), Building the Chinese Open Wordnet: Starting from Core Synsets.",
+    "version_pin": "GitHub v1.1, 75d76e52c80895052e181ee22859c405474015ff",
+    "commercial_use": "Allowed under upstream notice",
+    "redistribution_raw": "Allowed with full notice and disclaimer",
+    "redistribution_derived": "Allowed with full notice and disclaimer",
+    "share_alike": false,
+    "redistributed_here": false,
+    "archive_sha256": "93e9357dda50a38ce626904c2229479afa177df74d9c504aebfeba06ff2f241e",
+    "files": [
+      {
+        "path": "lexical/cow-1.1.tar.xz",
+        "url": "https://github.com/bond-lab/cow/releases/download/v1.1/cow-1.1.tar.xz",
+        "source_url": "https://github.com/bond-lab/cow/releases/download/v1.1/cow-1.1.tar.xz",
+        "sha256": "93e9357dda50a38ce626904c2229479afa177df74d9c504aebfeba06ff2f241e",
+        "bytes": 2902528,
+        "adapter": "wn_lmf",
+        "lmf_member": "cow/cow-1.1.xml"
+      }
+    ],
+    "archive_members": [
+      {
+        "path": "cow/LICENSE",
+        "sha256": "83057684550fb35f34125f49bc5027dd419b856b9347ed76fd53fdc632a33b2b",
+        "bytes": 1614,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "cow/README.md",
+        "sha256": "3c02262e889f62800ed9111a8eb73b1de4feb353901f6417ba8659f6fa5fb1a5",
+        "bytes": 3350,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "cow/citation.bib",
+        "sha256": "84061cb131713a8fc60ec2ee831765f65bbbbe6c6f15159acc91a618a0695895",
+        "bytes": 3536,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "cow/cow-1.1.xml",
+        "sha256": "c07e0c1e9870e344674df76d3dd50eb912c829301795c2141fa5d563d32ef13f",
+        "bytes": 31024330,
+        "conversion_scope": "normalizer input"
+      }
+    ],
+    "source_reported_counts": {
+      "synsets": 46189,
+      "synsets_with_words": 46147,
+      "lexical_entries": 82660,
+      "entries_with_pinyin": 82404,
+      "senses": 105175,
+      "chinese_definitions": 6534,
+      "examples": 614
+    },
+    "upstream_archive_sha256": "93e9357dda50a38ce626904c2229479afa177df74d9c504aebfeba06ff2f241e",
+    "native_format": "WN-LMF 1.4",
+    "source_reference": "https://github.com/bond-lab/cow/releases/tag/v1.1",
+    "license_locator": "cow/LICENSE",
+    "requires": [
+      "OMW-EN-2.0"
+    ],
+    "limitations": [
+      "Distribution omits OMW shared structure. Release includes upstream model-assisted and curated changes. CILI IDs are references, no CILI corpus included."
+    ],
+    "counts": {
+      "synsets": 46189,
+      "synsets_with_members": 46147,
+      "lexical_entries": 82660,
+      "entries_with_pronunciation": 82404,
+      "native_definitions": 7858,
+      "native_chinese_definitions": 6534,
+      "native_examples": 614,
+      "senses": 105175,
+      "native_relation_links": 14704,
+      "intra_file_dangling_references": 0,
+      "omw_exact_ili_unique": 44156,
+      "omw_exact_ili_unresolved": 2033
+    }
+  },
+  {
+    "source_id": "OMW-EN-2.0",
+    "title": "OMW English WordNet based on PWN 3.0",
+    "version": "2.0",
+    "language": "en",
+    "source_url": "https://github.com/omwn/omw-data/releases/download/v2.0/omw-en-2.0.tar.xz",
+    "retrieved_at": "2026-12-01",
+    "access_status": "ACQUIRED",
+    "access_agreement": "Official public data download",
+    "code_license": "N/A (data-only use)",
+    "data_license": "Princeton WordNet 3.0 license",
+    "model_license": "N/A",
+    "corpus_text_license": "N/A",
+    "license_url": "https://wordnet.princeton.edu/license-and-commercial-use",
+    "attribution_text": "Open Multilingual Wordnet. Christiane Fellbaum, ed. (1998), WordNet: An Electronic Lexical Database. MIT Press.",
+    "version_pin": "GitHub v2.0, f75be19ec590da12a7a5665e361690b5badb7a25",
+    "commercial_use": "Allowed under upstream notice",
+    "redistribution_raw": "Allowed with full notice and disclaimer",
+    "redistribution_derived": "Allowed with full notice and disclaimer",
+    "share_alike": false,
+    "redistributed_here": false,
+    "archive_sha256": "0e09dfb7f096bc3f10b9de68ffecf13839fa22ae46fd9b227cec890d204ca1dc",
+    "files": [
+      {
+        "path": "lexical/omw-en-2.0.tar.xz",
+        "url": "https://github.com/omwn/omw-data/releases/download/v2.0/omw-en-2.0.tar.xz",
+        "source_url": "https://github.com/omwn/omw-data/releases/download/v2.0/omw-en-2.0.tar.xz",
+        "sha256": "0e09dfb7f096bc3f10b9de68ffecf13839fa22ae46fd9b227cec890d204ca1dc",
+        "bytes": 11288332,
+        "adapter": "wn_lmf",
+        "lmf_member": "omw-en/omw-en.xml"
+      }
+    ],
+    "archive_members": [
+      {
+        "path": "omw-en/LICENSE",
+        "sha256": "7731175a77952e259390b496fab905e57118b8d19ad3a8383c67eee724ff443f",
+        "bytes": 1625,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "omw-en/citation.bib",
+        "sha256": "75855a94ae09c9b719e814ee5b03fae1813368c5d7d276b5051eb2c88f60a200",
+        "bytes": 193,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "omw-en/README.md",
+        "sha256": "042ca1338eaf7207b6a662891aec596fcc7365d31bd4c5fec11730b79dd47bb9",
+        "bytes": 6787,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "omw-en/omw-en.xml",
+        "sha256": "3ab4c3e4324a6d1676cf23ea3eafdd8f858f92969bf85108d049db6b7e4539bd",
+        "bytes": 115222150,
+        "conversion_scope": "normalizer input"
+      }
+    ],
+    "source_reported_counts": {},
+    "upstream_archive_sha256": "0e09dfb7f096bc3f10b9de68ffecf13839fa22ae46fd9b227cec890d204ca1dc",
+    "native_format": "WN-LMF 1.4",
+    "source_reference": "https://github.com/omwn/omw-data/releases/tag/v2.0",
+    "license_locator": "omw-en/LICENSE",
+    "limitations": [
+      "Independent WN-LMF representation of PWN 3.0; not interchangeable by label with Princeton WNDB."
+    ],
+    "counts": {
+      "synsets": 117659,
+      "lexical_entries": 156584,
+      "senses": 206978,
+      "native_definitions": 117659,
+      "native_examples": 48310,
+      "native_relation_links": 377583,
+      "intra_file_dangling_references": 0
+    }
+  },
+  {
+    "source_id": "HOWNET-OPEN",
+    "title": "OpenHowNet official API core data bundle",
+    "version": "official-api-sha256-daaa31e2627e",
+    "language": "zh+en",
+    "source_url": "https://thunlp.oss-cn-qingdao.aliyuncs.com/OpenHowNet/resources.zip",
+    "retrieved_at": "2026-12-01",
+    "access_status": "ACQUIRED",
+    "access_agreement": "Publisher documented public OpenHowNet.download() for API bundle. Standalone text core is a separate official application route.",
+    "code_license": "MIT",
+    "data_license": "UNKNOWN_DATA_SPECIFIC_TERMS",
+    "model_license": "N/A",
+    "corpus_text_license": "N/A",
+    "license_url": "https://hownet.thunlp.org/download",
+    "attribution_text": "Fanchao Qi et al. (2019), OpenHowNet: An Open Sememe-based Lexical Knowledge Base; Zhendong Dong and Qiang Dong (2003), HowNet: A Hybrid Language and Knowledge Resource.",
+    "version_pin": "Physical API bundle SHA-256; Download.py at 7b1e7122fab19d09c6ae4a8e25da055249de2d8d, no bundle release number",
+    "commercial_use": "UNKNOWN",
+    "redistribution_raw": "UNKNOWN / withheld",
+    "redistribution_derived": "UNKNOWN / withheld",
+    "share_alike": null,
+    "redistributed_here": false,
+    "archive_sha256": "daaa31e2627e099e03ce15371f472c6f9ec5b3aac71a4e5e2ab5c4f4f38c44d4",
+    "files": [
+      {
+        "path": "lexical/resources.zip",
+        "url": "https://thunlp.oss-cn-qingdao.aliyuncs.com/OpenHowNet/resources.zip",
+        "source_url": "https://thunlp.oss-cn-qingdao.aliyuncs.com/OpenHowNet/resources.zip",
+        "sha256": "daaa31e2627e099e03ce15371f472c6f9ec5b3aac71a4e5e2ab5c4f4f38c44d4",
+        "bytes": 74698239,
+        "adapter": "hownet_core"
+      }
+    ],
+    "archive_members": [
+      {
+        "path": "sememe_triples_taxonomy.txt",
+        "sha256": "d1b44ef0385c243b8f4661b39348df359b764247d2d1d0dd263ad31e6deb73a0",
+        "bytes": 139473,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "babel_data",
+        "sha256": "9ab2c0a333c1bfa5cced294d6d5ec63d22c29287746f9848e97c5eb87f3c93f2",
+        "bytes": 166195309,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "HowNet_dict_complete",
+        "sha256": "053b029f75bd4916c4cd5af9b32b23e411e633466d70c942e282258e87342126",
+        "bytes": 97668631,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "sememe_all",
+        "sha256": "f1140a9af990de29b8e9dddb5d732e1359409a05a78c54d2bff08f5abe578e84",
+        "bytes": 53826,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "sememe_sense_dic",
+        "sha256": "476f8b42f911e8873a4898da3093eb133173e8e96080ff1ef2e1e882795e6356",
+        "bytes": 20237315,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "sense_tree",
+        "sha256": "c5ad185af03c16b68890a605249edeee4915491889a947e9e5b8d0292ab3ad52",
+        "bytes": 33055635,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "synonym",
+        "sha256": "d1a6c0fe7978cd5b9f16e5bf8eeb6cdca60af52a9aa2a4390fa17fd5f39fb7b8",
+        "bytes": 5375441,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "sememe_sim_table",
+        "sha256": "5b3cb333c4b4648eadb40dff8427047e6b42a6d86f0b5578a0af16ef9e043201",
+        "bytes": 49946672,
+        "conversion_scope": "archive-only frozen by member hash"
+      }
+    ],
+    "source_reported_counts": {
+      "api_readme_concepts_or_senses": 237973,
+      "api_usage_senses": 237974,
+      "sememes": 2540,
+      "website_concepts": 35202
+    },
+    "native_format": "Official ZIP with data-only Python dictionary and source taxonomy text",
+    "source_reference": "https://github.com/thunlp/OpenHowNet/blob/7b1e7122fab19d09c6ae4a8e25da055249de2d8d/OpenHowNet/Download.py",
+    "formal_text_route": "https://hownet.thunlp.org/download",
+    "code_license_url": "https://github.com/thunlp/OpenHowNet/blob/7b1e7122fab19d09c6ae4a8e25da055249de2d8d/LICENSE",
+    "limitations": [
+      "Official site uses general MIT wording for OpenHowNet. No independent version-specific data notice in archive. Raw and normalized data stay local.",
+      "API bundle core has no explicit original sentiment and example fields; formal application route required for standalone text comparison.",
+      "BabelNet extension, object-pickled sense_tree, auxiliary synonym and similarity tables are archived-only; KDML tree parsed from raw Def."
+    ],
+    "counts": {
+      "sense_dict": 237974,
+      "sememe_all": 2540,
+      "native_taxonomy_rows": 3316,
+      "kdml_parsed": 237974,
+      "kdml_unresolved_sememe_labels": 0,
+      "distinct_nonempty_chinese_forms": 135008,
+      "distinct_nonempty_english_forms": 122172,
+      "taxonomy_unresolved_endpoints": 0,
+      "kdml_unsupported": 0
+    },
+    "formal_text_status": "ACCESS_PENDING",
+    "formal_text_blocker": "Secure connection to the application page failed certificate hostname verification on the local route. No application or direct standalone text download was attempted."
+  },
+  {
+    "source_id": "PWN-3.0",
+    "title": "Princeton WordNet",
+    "version": "3.0",
+    "language": "en",
+    "source_url": "https://wordnetcode.princeton.edu/3.0/WordNet-3.0.tar.gz",
+    "retrieved_at": "2026-12-01",
+    "access_status": "ACQUIRED",
+    "access_agreement": "Official public data download",
+    "code_license": "Princeton WordNet 3.0 license (source bundled, not executed)",
+    "data_license": "Princeton WordNet 3.0 license",
+    "model_license": "N/A",
+    "corpus_text_license": "N/A",
+    "license_url": "https://wordnet.princeton.edu/license-and-commercial-use",
+    "attribution_text": "WordNet 3.0 Copyright 2006 by Princeton University. Cite Princeton WordNet 3.0 per https://wordnet.princeton.edu/citing-wordnet.",
+    "version_pin": "3.0",
+    "commercial_use": "Allowed under upstream notice",
+    "redistribution_raw": "Allowed with full notice and disclaimer",
+    "redistribution_derived": "Allowed with full notice and disclaimer",
+    "share_alike": false,
+    "redistributed_here": false,
+    "archive_sha256": "640db279c949a88f61f851dd54ebbb22d003f8b90b85267042ef85a3781d3a52",
+    "files": [
+      {
+        "path": "lexical/WordNet-3.0.tar.gz",
+        "url": "https://wordnetcode.princeton.edu/3.0/WordNet-3.0.tar.gz",
+        "source_url": "https://wordnetcode.princeton.edu/3.0/WordNet-3.0.tar.gz",
+        "sha256": "640db279c949a88f61f851dd54ebbb22d003f8b90b85267042ef85a3781d3a52",
+        "bytes": 11537239,
+        "adapter": "princeton_wndb",
+        "wndb_members": [
+          "WordNet-3.0/dict/data.noun",
+          "WordNet-3.0/dict/data.verb",
+          "WordNet-3.0/dict/data.adj",
+          "WordNet-3.0/dict/data.adv",
+          "WordNet-3.0/dict/index.noun",
+          "WordNet-3.0/dict/index.verb",
+          "WordNet-3.0/dict/index.adj",
+          "WordNet-3.0/dict/index.adv",
+          "WordNet-3.0/dict/index.sense",
+          "WordNet-3.0/dict/noun.exc",
+          "WordNet-3.0/dict/verb.exc",
+          "WordNet-3.0/dict/adj.exc",
+          "WordNet-3.0/dict/adv.exc",
+          "WordNet-3.0/dict/lexnames"
+        ]
+      }
+    ],
+    "archive_members": [
+      {
+        "path": "WordNet-3.0/README",
+        "sha256": "adad8d28ddea1db05b67ba1ac23506b025d29e0bcbf23bb35dde346089d8808d",
+        "bytes": 4129,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/acinclude.m4",
+        "sha256": "ef0cce3a3c161a9ceabc87e66497ebd714a46f5a3ae41695b8148773b747cd3a",
+        "bytes": 9509,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/configure.ac",
+        "sha256": "e677911fe2ccf7566a25bcef7d32d2f63afa0b2d554e15a2915976eb7eb0d682",
+        "bytes": 1889,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/aclocal.m4",
+        "sha256": "d11e0ad9549b2ed8503cf7f1f4048df95bb7c21cfb80cd9a1a386c6bb1d011fb",
+        "bytes": 38522,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/Makefile.am",
+        "sha256": "eda8a7dda33474260de5dae978cf6fc63ee5b88ea0c268f40af38a421e5c57d7",
+        "bytes": 114,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/Makefile.in",
+        "sha256": "1865afd98a730aeddd1fa19f731227b6ec6d1d042969b26c870d1e8ea39e7a49",
+        "bytes": 18253,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/config.h.in",
+        "sha256": "9da8a4b27ce1bf41d94e42054df0c3c579df322dfc0ddd4ed2d6a698fcec71b5",
+        "bytes": 2252,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/configure",
+        "sha256": "6db955ba3626be1b796376c1b5bb283276c0e3735a2aa21f5d33e9c447829f14",
+        "bytes": 173969,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/AUTHORS",
+        "sha256": "ec0f74168664174da409affe446e59ddb186c44caa8d869b82e05b8d2d58ec5f",
+        "bytes": 103,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/COPYING",
+        "sha256": "7731175a77952e259390b496fab905e57118b8d19ad3a8383c67eee724ff443f",
+        "bytes": 1625,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/ChangeLog",
+        "sha256": "0456825983038ec1db1378fbc31a0aeda2d39a61d77c4d461c09d454897dffbc",
+        "bytes": 438,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/INSTALL",
+        "sha256": "bb08d925462193f950bb6a00b35b454d6f211bd451da8732ee42259651c04e3c",
+        "bytes": 12550,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/NEWS",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/compile",
+        "sha256": "10db5ecee310e743dcc31c30c87fd744659017ce2ac0465713c727715d56543d",
+        "bytes": 3642,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/depcomp",
+        "sha256": "e58fb517a89dd97d6d9d37f9343d763ea9b83cef20600c73ac418472dbb9708b",
+        "bytes": 15205,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/install-sh",
+        "sha256": "952d1b09277450838e3385f71dd36c9cb8ae44eb8e64ca5ca261ff9b02547fef",
+        "bytes": 9212,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/missing",
+        "sha256": "c0f7c408506b42c3595c79106f6339d9303c553bce3626bba955eaf3889dff5f",
+        "bytes": 10678,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/LICENSE",
+        "sha256": "7731175a77952e259390b496fab905e57118b8d19ad3a8383c67eee724ff443f",
+        "bytes": 1625,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/html/Makefile",
+        "sha256": "bc63bcb4401edfe60ac967476cb3627c75754a5bcfb7e1f459c63e27c0a690a2",
+        "bytes": 9520,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/html/Makefile.am",
+        "sha256": "5705c9552e23526550617d5090c71ecb61943c587b2047a786db47ed73791ed3",
+        "bytes": 418,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/html/Makefile.in",
+        "sha256": "e20e6f9c89dad2f53435f29ea6f57b121d890d9bede7c8a45fbc43bb108d8218",
+        "bytes": 9329,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/html/binsrch.3WN.html",
+        "sha256": "e9f48fbde0290b980531b3ca3f2115dc3ad94e6660edf1e5cfdc442ee1d98547",
+        "bytes": 3159,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/html/cntlist.5WN.html",
+        "sha256": "0b5d1584e571b5628294d94755e5a6fd7f87d3c2f88500393eb136d9c0ce835b",
+        "bytes": 5041,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/html/grind.1WN.html",
+        "sha256": "10e7626b2e0d9c241b740f2bcb14c364223404b369119628a0d2cdb19cd5e0c2",
+        "bytes": 7829,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/html/lexnames.5WN.html",
+        "sha256": "b240068e6e15d5121094c1f3d636addbd096b977c014b8df9cbe89b89d0c84c5",
+        "bytes": 10180,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/html/morph.3WN.html",
+        "sha256": "06490992ae3bd708adb7ce5e425ecc5e9f29dba54afa65c06c34358074031d7b",
+        "bytes": 4906,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/html/morphy.7WN.html",
+        "sha256": "8c72a10a3a2ee791134e56ef8af3c1dfcfe8d909f288e9d5ffa4498ed6a6ac66",
+        "bytes": 11601,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/html/prologdb.5WN.html",
+        "sha256": "9351ecd4ec0352f495293e0008ee48952f8fef64bb02232bacadfd019f026f42",
+        "bytes": 13757,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/html/senseidx.5WN.html",
+        "sha256": "a0ed9b1a2d785be3d89754ab729d50738e4b0d5a0faf45f81fb738de4e3225f8",
+        "bytes": 8540,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/html/uniqbeg.7WN.html",
+        "sha256": "51e234cd11cfe0152f9b0fe90616718eb3f8e4c2a51422f713cb2e7d08a809da",
+        "bytes": 1606,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/html/wn.1WN.html",
+        "sha256": "e41b19a8ddb9c7eb9a83a5c4092ef83261112ad958343d057877ac981dfc0b1d",
+        "bytes": 16825,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/html/wnb.1WN.html",
+        "sha256": "e559e744b69dd563637f43a5ff199f022b379fa4b8f4c36e48f589e16205d748",
+        "bytes": 24681,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/html/wndb.5WN.html",
+        "sha256": "bcada15b654f194bd71015de1abbf9e1cebbbd5236889fa2eef049970471f92d",
+        "bytes": 18282,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/html/wngloss.7WN.html",
+        "sha256": "5fa4438487aeaa86789a2628aed4f5ce9efc15113eba9ddf72d9cc047d591e59",
+        "bytes": 12987,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/html/wngroups.7WN.html",
+        "sha256": "c0c0b854178b961dc3e492a62f38231f49533c5c053db843d162c1746163822a",
+        "bytes": 2451,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/html/wninput.5WN.html",
+        "sha256": "b142e141e86e5d90a152599379777efc3fccfa3bfe6bd1a66fad435cc2c12fd1",
+        "bytes": 24757,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/html/wnintro.1WN.html",
+        "sha256": "82da51ec8437599f0cfb2c097a03c888dcd95c41937f7170c53645ffcfd9d861",
+        "bytes": 2828,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/html/wnintro.3WN.html",
+        "sha256": "d1ff819a23332f6148eb3162a1b10ee6f2c631d1e74be8174b9f39a5fe98ab4f",
+        "bytes": 11969,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/html/wnintro.5WN.html",
+        "sha256": "27bfcfd2fe07f5daf071caa839593f8d13252f44f9ec51bb05901f04c41741e6",
+        "bytes": 2986,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/html/wnintro.7WN.html",
+        "sha256": "1784158f450a14f260f611f5af10ca300a8556b301b2c74ab90d7d7b65740b1c",
+        "bytes": 2108,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/html/wnlicens.7WN.html",
+        "sha256": "e32b958779c6704fa6a4f521262fd94f36e055efd581688f9fb76d5b4cf56808",
+        "bytes": 2259,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/html/wnpkgs.7WN.html",
+        "sha256": "3fb60eea38f6291af6be0a2a1f35519d1cdddb74de169f43910b20620ec4bb07",
+        "bytes": 4751,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/html/wnsearch.3WN.html",
+        "sha256": "6092b75e9aa69e6bddb5be3c0ecc93ca48be14e18388d9ccbdd1938ee051e23e",
+        "bytes": 19946,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/html/wnstats.7WN.html",
+        "sha256": "237d9f2d6b5e7d7ecdcf47699cc52ed0cd6247989198bf8945fec5001813e855",
+        "bytes": 4074,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/html/wnutil.3WN.html",
+        "sha256": "0351988bc3b5a74cc99f5225f1b6f296193d9f3d844b924d7e2fc8a7fc8e3f23",
+        "bytes": 7270,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/man/Makefile",
+        "sha256": "d8ceedc57a75df215fe2bcb084c983c3754386b4c0bde15da58c74441f6f45cf",
+        "bytes": 14801,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/man/Makefile.am",
+        "sha256": "14799b807527d27c6164b0a2d062869fc3bceb730f64f9767829d9a4bd0543e1",
+        "bytes": 227,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/man/Makefile.in",
+        "sha256": "eda961b1cc7a11cbb9051711f4d2fb5248314639b7cf78850088164660514435",
+        "bytes": 14611,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/man/binsrch.3",
+        "sha256": "fdc425fadd07e1e7f70d8a59d82eaecd2d0a66de2fb2935e1a1bd6b3d7957636",
+        "bytes": 2022,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/man/cntlist.5",
+        "sha256": "96ca8f9f9260146228ef6d9da2b2351362f47a4b54c31e0586b9c6cef3f100f5",
+        "bytes": 3423,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/man/grind.1",
+        "sha256": "073e8d86af5d817c35d11c6cfbb6c2cf3f9df79451ddfa2300f69f7c6cdb912c",
+        "bytes": 5384,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/man/lexnames.5",
+        "sha256": "7253237fb4ec2d969f87d893a4c66402ebc6694ebf7273d276e506ff1545e705",
+        "bytes": 4886,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/man/morph.3",
+        "sha256": "8034070d37d3b95477c1b861f05939a64fc2608dfebfacb84ad4db858090b099",
+        "bytes": 3369,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/man/morphy.7",
+        "sha256": "62c857aba793776afde6451abcd518e2badfbc2dee54e33e07566c05c630c42f",
+        "bytes": 7647,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/man/prologdb.5",
+        "sha256": "91249fcb23bfb315e3d3066c4e7ebc29cf19d549e6a0bb8ce667ff6bc4d2702a",
+        "bytes": 10227,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/man/senseidx.5",
+        "sha256": "895a1fb5f38b3aec1f6781126e4f193ffa9d3286b1ab7808f87a68d3baccb700",
+        "bytes": 6118,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/man/uniqbeg.7",
+        "sha256": "25acef5452f7dbe5244055f6c4444c2b232eeac98f3104aea0af0742938d286c",
+        "bytes": 653,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/man/wn.1",
+        "sha256": "b7eaa60997dc8b08c0cd848a306856dd7ca748de3cc34dc8d79f81e278f50d87",
+        "bytes": 13425,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/man/wnb.1",
+        "sha256": "bbcb713d68c5d16c916a4cd139d6454b3fd3de5a72eeed55cf8e3f502c0ca99b",
+        "bytes": 20123,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/man/wndb.5",
+        "sha256": "4cfa6a3c38faa95d0c5d587fd17366b2d6fea79f81b2ecb8fc6422a5678faa17",
+        "bytes": 14144,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/man/wngloss.7",
+        "sha256": "930e95ec8a68da4a2e3e5ddbf1b995322b1c75dc67a5538a90ad9bbeed3a31cf",
+        "bytes": 10526,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/man/wngroups.7",
+        "sha256": "1d19187df79acd8643cbb59b5cd7b2fc8cab4aaca7d2bc8c04683f38badd2072",
+        "bytes": 1147,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/man/wninput.5",
+        "sha256": "30cf993e76dbb4e1dcdf0e4bb3dceda9258c9803212731c283f837737652ead7",
+        "bytes": 17236,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/man/wnintro.1",
+        "sha256": "3c0e159a4b772edc07f2b6ec66d30282076880a7b23f10581ddb1c7e26b4c841",
+        "bytes": 1466,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/man/wnintro.3",
+        "sha256": "b6bb37d1b3fd253a6a4945ded22186de92c60a6979f023f58f0ed49d0954d516",
+        "bytes": 7543,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/man/wnintro.5",
+        "sha256": "63fb02a7f0387a5cbd573ab689c9d79155c3a50ec15542262149b06a92ae0a11",
+        "bytes": 1815,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/man/wnintro.7",
+        "sha256": "a871a805a99ca7259acd17fb59aa4a6fa5fc7f65220f54140a1f35cb9ee45931",
+        "bytes": 1112,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/man/wnlicens.7",
+        "sha256": "3fec59a2304a77d3dd4c9c6a9d583fd2878047236fcaccf4c3861308bb6edde4",
+        "bytes": 1757,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/man/wnpkgs.7",
+        "sha256": "a6798f39ef278f5057e0885164b1a6eef2e2ee140beacdeb8ea342c3c2e90026",
+        "bytes": 2929,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/man/wnsearch.3",
+        "sha256": "7d15c7493a3b57840907077e27a1d3410a6f9ffc400c2b09b0c140652fec62bb",
+        "bytes": 13345,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/man/wnstats.7",
+        "sha256": "1ea584f0296fb5ab8c42dc8aa53b11ce2019b1ced61b12ca5438621692fdb6ba",
+        "bytes": 1418,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/man/wnutil.3",
+        "sha256": "118b30a2febd158f564e4d787f60bb99fd1eff0552ad49c02e50534e0ea3db61",
+        "bytes": 5750,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/pdf/Makefile.am",
+        "sha256": "175fb10459681032c1f8ecab6eaf1aa0b01b2f9a6249827f2102199058eb3d25",
+        "bytes": 343,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/pdf/Makefile.in",
+        "sha256": "bee74b8b9059d428e55b1b1895a54f873a170b3012e68ec5d94fc5adb3c448f3",
+        "bytes": 9233,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/pdf/Makefile",
+        "sha256": "880205a58ed12374c393a3810d0a2c4846e6a2e1084b4d09f69ea7e318df07ac",
+        "bytes": 9423,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/pdf/binsrch.3.pdf",
+        "sha256": "c6d76a1993ab505325ac8f07358b6e4147c561593bd049f86ee4889b722257b3",
+        "bytes": 3069,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/pdf/cntlist.5.pdf",
+        "sha256": "1288de69dede31fdf9fedb6bfb29f7ab1f0739390e775d613b7eea76a9c7a98d",
+        "bytes": 4851,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/pdf/grind.1.pdf",
+        "sha256": "e7b1c52ec0a3c3c0297c36708f8c9fb7625db3c0cc024d1b1c723ece3da7e3cc",
+        "bytes": 6378,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/pdf/lexnames.5.pdf",
+        "sha256": "54e7b6b40453fd9837975372edb491b88fe1aa0a235c6db7ab67206425d439e7",
+        "bytes": 5885,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/pdf/morph.3.pdf",
+        "sha256": "52202321584b1aa0df484ee3066895e3b89553934224fcca5dc4b0cbaf008767",
+        "bytes": 4846,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/pdf/morphy.7.pdf",
+        "sha256": "b1ddf24d3b12460570cad52cc715807f509cac9e4e2189702cb6161e6a0335d5",
+        "bytes": 9046,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/pdf/prologdb.5.pdf",
+        "sha256": "73e3bbc8c18233b1d498ce21a612256054d7951742eec89789fab1d190bca68d",
+        "bytes": 10703,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/pdf/senseidx.5.pdf",
+        "sha256": "670efb3e174e42fd08f7d9427d90c528910d287be76bb19c1e2818f42fe38374",
+        "bytes": 6941,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/pdf/uniqbeg.7.pdf",
+        "sha256": "de2885d2aee5565b56cc9a39cff76436b191bdb9c72610d89525407e80634dc2",
+        "bytes": 1832,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/pdf/wn.1.pdf",
+        "sha256": "fa063ede024d31b9ea15b67e2ba9d2f22c80516aaac6533ef4898a2e472c2c00",
+        "bytes": 13813,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/pdf/wnb.1.pdf",
+        "sha256": "227d7435e0f5203eec70759483d7c7dd27511e6d81354b1d3ed9708082f32a52",
+        "bytes": 21246,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/pdf/wndb.5.pdf",
+        "sha256": "2a015db35653b833a93d8328a59c8b087b84bc108086f6cee164ad78c1123280",
+        "bytes": 15522,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/pdf/wngloss.7.pdf",
+        "sha256": "6686877131f6a3eb189ed4c2ab6659dc430b394fa0f02176a4482ca3c564b7e7",
+        "bytes": 11720,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/pdf/wngroups.7.pdf",
+        "sha256": "85876891c7d5defacad97458415c6ac794ccb396df1235486a520ec7d35ad8d6",
+        "bytes": 2399,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/pdf/wninput.5.pdf",
+        "sha256": "6130738a1c8e4cd0d10fa0d6f4f22b27c3b336c9a123195b917cd4540b1897ab",
+        "bytes": 18469,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/pdf/wnintro.1.pdf",
+        "sha256": "f3f5ab84cfe4d908d3ee0a985a3d0ab3370df304ed01ac3c9e3aba1aa6ead47d",
+        "bytes": 2705,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/pdf/wnintro.3.pdf",
+        "sha256": "8bb7f429519050e379f61bd710cc9a8d64023bb892abf876627776eb984a3d0f",
+        "bytes": 9480,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/pdf/wnintro.5.pdf",
+        "sha256": "667a2e7f3ebd11e7a6a408b32b8fda881c970d94196f8b44236e9debab630294",
+        "bytes": 2925,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/pdf/wnintro.7.pdf",
+        "sha256": "a7e5958815b99bded3afb9fab82d1ec68b5c4fca98d90a7d701f3011d0f21934",
+        "bytes": 2230,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/pdf/wnlicens.7.pdf",
+        "sha256": "5a446d9be87fec8d7c485c619b7cdf2e987b6b65543bea03f59e2dc0fafadf14",
+        "bytes": 2697,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/pdf/wnpkgs.7.pdf",
+        "sha256": "1faa9c23bd79fa19484e4cbec0766ec3380aa1bd086d0ad28a77aba9c18c0723",
+        "bytes": 4297,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/pdf/wnsearch.3.pdf",
+        "sha256": "838520a2d6afa8fb26ff9b51ff2a09b19e99768d669877625e20cac3c9ab5928",
+        "bytes": 15646,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/pdf/wnstats.7.pdf",
+        "sha256": "aeca922653ca50bbe0cf9a46f0e1f48a69f1be7a2d8f443da210e2e03096cb6b",
+        "bytes": 2713,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/pdf/wnutil.3.pdf",
+        "sha256": "5af6e66488bdfa60d7cc3c0a84f7c924fbff912bc1a0d9534c390f2d4331cc8d",
+        "bytes": 7397,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/ps/Makefile.am",
+        "sha256": "ccead5b8500792514909eac42cb541580a7dd69237f504702fba82f085c94399",
+        "bytes": 320,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/ps/Makefile.in",
+        "sha256": "a7065405daf50dac8f1e7bb00f9a6c9f1d8b50c47a39b514a979e1eeb4aa671d",
+        "bytes": 9183,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/ps/Makefile",
+        "sha256": "ec4b6cc8d0c736637ce13563282dba1eb824d062a3e4ab5411b5164e6e7474d8",
+        "bytes": 9372,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/ps/binsrch.3.ps",
+        "sha256": "0898513028a1f778b8dff12898b01dca536662255622d702eb6948fa065c23d2",
+        "bytes": 9752,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/ps/cntlist.5.ps",
+        "sha256": "b1a1245a8d5077d1d9f23af416076e688cccd0a197fc7a2ff6a5a74c7dd5ce1f",
+        "bytes": 12170,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/ps/grind.1.ps",
+        "sha256": "42d1c360cff5f9b31524952b83c6985281706e35751579982d45b713e8956956",
+        "bytes": 16888,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/ps/lexnames.5.ps",
+        "sha256": "e883e62357e42cf7f5fb88eeaf0963653fe11425bbd25283e36f1516f66b07c5",
+        "bytes": 13977,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/ps/morph.3.ps",
+        "sha256": "d7443a4b8a6232793cd3d8aea2e3b4611e5f87ea379bb12abc4a58d63fec79d7",
+        "bytes": 12223,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/ps/morphy.7.ps",
+        "sha256": "32d92cccbbcfba58adbb4b326ad0f26459a9b7c2eed30d4dd2332ea8f6e415ec",
+        "bytes": 21595,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/ps/prologdb.5.ps",
+        "sha256": "2d94ecc44570545f5035fb8f0093bd48f340391e0552780d9c4462ecfa91f90f",
+        "bytes": 29136,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/ps/senseidx.5.ps",
+        "sha256": "a6513590a45470ede57859c0f13399ae41905d88608011af673c6785b59e0ce7",
+        "bytes": 18862,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/ps/uniqbeg.7.ps",
+        "sha256": "e427b66d0d50efc774729d2439f5aabeea6b32d68ca6176c1ce24b5e3efcbc0b",
+        "bytes": 6319,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/ps/wn.1.ps",
+        "sha256": "6a3063cbcf6821bc6aea16931303bebc00d6f3c36dd6ee295b75903c3654b2d8",
+        "bytes": 34540,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/ps/wnb.1.ps",
+        "sha256": "4340d2b92d0155e18d2f304afa21a4a3b3cbd663762300b4de25f80d0e93a5ab",
+        "bytes": 41530,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/ps/wndb.5.ps",
+        "sha256": "a22da0eb3d9626ca858c80a2d6186e78d1975c0e0bb4d95e5201d5924c686ead",
+        "bytes": 34638,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/ps/wngloss.7.ps",
+        "sha256": "a609180f57410e41fba5a0cf29e5bca63802c6da9f483d0d770dbb2f3fe5a4f7",
+        "bytes": 25451,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/ps/wngroups.7.ps",
+        "sha256": "0852bdb0f40ed6d2e567b4bb33d756c4c96c98604f7357d664bf8a158260b5cb",
+        "bytes": 7618,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/ps/wninput.5.ps",
+        "sha256": "93500e6d9b6fc5a6c31075329696415cad791959cb3e72acfe604275715c801c",
+        "bytes": 40253,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/ps/wnintro.1.ps",
+        "sha256": "cc1651f0c01e465b9c7dcce23f826dc0acd3d4a9dafca38c7888e3723c51876a",
+        "bytes": 8357,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/ps/wnintro.3.ps",
+        "sha256": "8a600bad9dd36cf343ef007179f6797dcae507522500b43cd86971346fc6cac3",
+        "bytes": 21975,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/ps/wnintro.5.ps",
+        "sha256": "9ded0352c46602b766f1e1c245d35031c061dc522503c717af74416512a75aa6",
+        "bytes": 8796,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/ps/wnintro.7.ps",
+        "sha256": "70b31aa38d9a333636aba1da71820716fcb67e6306074b34f549d7bbd4392aa0",
+        "bytes": 7397,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/ps/wnlicens.7.ps",
+        "sha256": "d46d4244e7334f0e6627023ae3611408aa355890051c69c3c4098dc00e0d6107",
+        "bytes": 7618,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/ps/wnpkgs.7.ps",
+        "sha256": "b0c36b57bbd6f0ebd635cb9066a267aefa5dc30bc1e1fd6b9aab47e38a2703d5",
+        "bytes": 12342,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/ps/wnsearch.3.ps",
+        "sha256": "86733b7e2e19220a0ac0171d6ff82681f4474b95fabe97cb06377703338fb347",
+        "bytes": 40524,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/ps/wnstats.7.ps",
+        "sha256": "4e1ce01f70e28c107e7e9b0c4a3ccffa59750b3bc1337bea15ec088b07ab7451",
+        "bytes": 10488,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/ps/wnutil.3.ps",
+        "sha256": "47048b27578f8c63a77d80cc0c11a1e6a41f5526b561473f4e673b7d51050369",
+        "bytes": 18518,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/Makefile.am",
+        "sha256": "e9c3949b7ff9a4848e3b4ebb23b21b8b5deeb643eb2d086baf334058d3b0ce1d",
+        "bytes": 26,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/Makefile.in",
+        "sha256": "634501a40a05ae67ca17df154aa18c19e883dd3ff9b761ffacf3ebd1e59241d9",
+        "bytes": 13135,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/doc/Makefile",
+        "sha256": "2e3b550abea60821ad9e2c85c9b26153850b1ff702daa125032eadfb563061b5",
+        "bytes": 13318,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/dict/Makefile.am",
+        "sha256": "feba59e08ec442e2ee87312baa36c8ca32d2b54cba36f71b6c4b6fefade7edda",
+        "bytes": 255,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/dict/verb.Framestext",
+        "sha256": "e7edc9055e1fafb77622e1df54cb22da82bf5853527687c2b1409acd9c0dc49b",
+        "bytes": 1125,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/dict/Makefile.in",
+        "sha256": "646d7603262b302348ed4dc57b7030ff1b731a3b50d8cf0676b29c9b43b351c0",
+        "bytes": 9154,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/dict/Makefile",
+        "sha256": "cde8c0781342a45ef9930abfe50d889334daeb45728e4df6b71cbda4032a9dec",
+        "bytes": 9338,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/dict/adj.exc",
+        "sha256": "8824cc24bbedd797b9702316b27f07cd4c2b76b629539f0a1276f03926758016",
+        "bytes": 23019,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "WordNet-3.0/dict/adv.exc",
+        "sha256": "e7291461b629abfe63301bbe1998cee09fd575ed7107abd7ea9763adb05bf0a8",
+        "bytes": 85,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "WordNet-3.0/dict/noun.exc",
+        "sha256": "2b5d675c380b39ecf595af9fa9d4e7feb1d58c643b0bff08c40ed5bfe41fab7a",
+        "bytes": 38301,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "WordNet-3.0/dict/verb.exc",
+        "sha256": "dbbcf9a601b2d77e934e413b91d90e88ec7f933a8b77cfc00602a923b891b42c",
+        "bytes": 38033,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "WordNet-3.0/dict/index.adj",
+        "sha256": "42f58dda2c7cff66eb8fa55ba62e0a873a9b3f43c878e8201108f5dab6dcff28",
+        "bytes": 824127,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "WordNet-3.0/dict/index.adv",
+        "sha256": "6f5465ed5758fe9c8a2f7ec17b1300f3aa875756c70ff7cba162f7e71bcf88ea",
+        "bytes": 162816,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "WordNet-3.0/dict/index.noun",
+        "sha256": "a490d99d93d017bf4822fe2f0ffa51fd73911ce271dc7535fade21f8814b5a04",
+        "bytes": 4786655,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "WordNet-3.0/dict/index.sense",
+        "sha256": "68b3a468cddfd8e92134b9b0624339a02a1b837159243c297c5f138a3d618392",
+        "bytes": 7294043,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "WordNet-3.0/dict/index.verb",
+        "sha256": "c7c79b558d787f1e31c6f8b3eeadb8fcbb26a64545ecc1241e21d9b61f95ee8e",
+        "bytes": 523980,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "WordNet-3.0/dict/data.adj",
+        "sha256": "f24b635368be441501c9b8001e9271fd3b30b203f00d91e332979e6f8fe35646",
+        "bytes": 3155426,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "WordNet-3.0/dict/data.adv",
+        "sha256": "e66dbbda0e0359e41b7f225bff71dd0c263dc7c66c1b61abc9ba334973d92979",
+        "bytes": 516696,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "WordNet-3.0/dict/data.noun",
+        "sha256": "489f145e0f68877c0be5bd0eb4117adaaac52f38f6204eb8d85dbe2158b614cc",
+        "bytes": 15300280,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "WordNet-3.0/dict/data.verb",
+        "sha256": "7fff397e93b4fb152fdaee116747cf1c40d7badedccb4b63f5503e8e962d9102",
+        "bytes": 2772517,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "WordNet-3.0/dict/frames.vrb",
+        "sha256": "e7edc9055e1fafb77622e1df54cb22da82bf5853527687c2b1409acd9c0dc49b",
+        "bytes": 1125,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/dict/sentidx.vrb",
+        "sha256": "129e267389fe88ea413b90addda3fcfb2a42b009339298b60711676b2b5d9bf0",
+        "bytes": 73166,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/dict/sents.vrb",
+        "sha256": "6fb59507c96c4aeb267e016ce4a654a1791a438815de98c52e7975df20db15c9",
+        "bytes": 5319,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/dict/cntlist",
+        "sha256": "2694cf6c60234cb5b997c5d02ce50663a73b3ad204afc59644d32451dd24fbf2",
+        "bytes": 911244,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/dict/cntlist.rev",
+        "sha256": "a198580b8f705fa02797bba8b13e5cbe4a9f9f40cb1697e774c7fc6a5865b035",
+        "bytes": 911244,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/dict/log.grind.3.0",
+        "sha256": "ed6a273c25e5e615d57889b0e5af28d2ffc60168d51151768b6682da20e918b0",
+        "bytes": 2517,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/dict/lexnames",
+        "sha256": "4767e2a1c6e68c1a93aa6b7c4ef7ebe9a815b50d7d5aac2788696f2cf3633bf1",
+        "bytes": 803,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "WordNet-3.0/include/Makefile.am",
+        "sha256": "3ac3a22db67970f58f716c78fad00fa78c38ada8912b48f7f965e6ee80612e35",
+        "bytes": 36,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/include/Makefile.in",
+        "sha256": "3739f3bf7d1e6fd110c53ce93fe8c6b603d4c48dd78267c3c9f5f8436810b2a2",
+        "bytes": 14375,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/include/Makefile",
+        "sha256": "b09ee44b40a391b5038680e52188f9cf86249cd248aa62c9b05fefbe772e4e1b",
+        "bytes": 14562,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/include/wngrind.h",
+        "sha256": "bfd1cc8cca643832c683bd1e505c8fb66f977f5752649a6320d0e5d18207c98f",
+        "bytes": 5516,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/include/wn.h",
+        "sha256": "07b287d07a2dde1f5168d15d49a5a407b7b70248df38d098bbc3681c44df6472",
+        "bytes": 18520,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/include/tk/tk.h",
+        "sha256": "46cce18f6ccbaaf4cc97b1e078ec17658790b2277cc20c9326ee76789949f17a",
+        "bytes": 57193,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/include/tk/Makefile.am",
+        "sha256": "e056a444614bab0df2f8d49897dd7ef78cd513d9ceee50bf137e12b7f7bef0e5",
+        "bytes": 82,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/include/tk/tkDecls.h",
+        "sha256": "c2e02cfb20fc293791c1b83f7f1c0d67bb9473924f7e2380e3854119a43eca9a",
+        "bytes": 90179,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/include/tk/Makefile.in",
+        "sha256": "5ec346648764cd0d7e82396dbdc905379a65fd80e53c87d4ea991e7f115949a2",
+        "bytes": 8957,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/include/tk/Makefile",
+        "sha256": "d8aff487a08474e51d4500d7b7c823d567f1ed248864cb38c82943e844cd3927",
+        "bytes": 9150,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/include/wn.h~",
+        "sha256": "8c03724733b576bf038542e976a18992f5bdbb7bea09ee58a7ea330116c1507e",
+        "bytes": 18466,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/lib/Makefile.am",
+        "sha256": "67818d702d0fb3e64b48128c496029bcbcb2854455db477bf53aa74135367f07",
+        "bytes": 204,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/lib/Makefile.in",
+        "sha256": "c13f4372dfb4e90190ba29bd72a0e158ff1b717525d6c94bb84bec9f57eaea48",
+        "bytes": 29757,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/lib/binsrch.c",
+        "sha256": "a304c8f5b1b5fbec252bce0c9c51c5264b5c366e59ef11248e074752e288de70",
+        "bytes": 5261,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/lib/morph.c",
+        "sha256": "26e8cab6cd34ff4627522637b1111861737dade7c6bd029280f84ad40fe2f93a",
+        "bytes": 10924,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/lib/search.c",
+        "sha256": "7a97d1ae7ed762e854650b87246945b7b04d70bd269cfa5dda31ef0758859cdb",
+        "bytes": 65562,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/lib/wnglobal.c",
+        "sha256": "8f4d721c8c86cf36d01eb9a97413082c15fbca7cedeb369c0161aac8753b13a0",
+        "bytes": 4395,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/lib/wnhelp.c",
+        "sha256": "e27a76030fc0a37f78540bc016e245954e9f46bde0a8c69a3b62e308de6752fa",
+        "bytes": 13100,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/lib/wnrtl.c",
+        "sha256": "680556a40a4a12d99d9290fd03356cef847d4cee33a465472f5ba6200450eecc",
+        "bytes": 2187,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/lib/wnutil.c",
+        "sha256": "327abc5e02ee0d4bda5f5eef54c774ac69c1fb2a78691c8cb087a81cdc23c8f3",
+        "bytes": 16113,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/lib/wnres/Makefile.am",
+        "sha256": "999205e7b8285ef08431051e8316f3f8e9706ccf32c7d8600cfbbf7ff8ba7f4d",
+        "bytes": 135,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/lib/wnres/Makefile.in",
+        "sha256": "983f9f9a88d4d2e7db989aa5f661e1d355a96439faf25c11987a3e677505f9d1",
+        "bytes": 9070,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/lib/wnres/license.txt",
+        "sha256": "0ff0ae73f732d20adf6ed3f01ccedc15efd397eae98b4b1685533e2674e9b070",
+        "bytes": 1658,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/lib/wnres/wn.xbm",
+        "sha256": "4ae88eba338723425591a075f2d847fff2d2d5b3b45d3a5e5d5cc36c98ec9e5c",
+        "bytes": 12397,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/lib/wnres/wnb.man",
+        "sha256": "406c1d51c0fe889608a4bad326e5d532a1eb820dc513cf11b62cd89b8f63522c",
+        "bytes": 20762,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/lib/wnres/wngloss.man",
+        "sha256": "06b06918f72039870f99f60e4b6ce2fca5a9522ffe434d5cb8cf99cae5848250",
+        "bytes": 10122,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/src/Makefile.am",
+        "sha256": "88c0e92c1158ede7e88abcd75b1106e0687047ce4189026625372adc84164f6d",
+        "bytes": 402,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/src/Makefile.in",
+        "sha256": "95d5830a0d619ce8b1bc7f247efb7d297ec0ebe0d89ff5860dbd01798ef74353",
+        "bytes": 19389,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/src/tkAppInit.c",
+        "sha256": "9cd5294e29d857693ed053bbe6141ad22a155bcf35c6c41c8d157071780022da",
+        "bytes": 4492,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/src/stubs.c",
+        "sha256": "77edef7db75336992e90d1e41c068a4ef701da5657afc3db87946c04102cd149",
+        "bytes": 8398,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/src/wn.c",
+        "sha256": "57e7f68f92eca4f6e655836dec2fda24b6859df141ccf0cf593b6a9d5c51b100",
+        "bytes": 13480,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "WordNet-3.0/src/wnb",
+        "sha256": "544427f03ab38d8d2602ceef40973b10497f7f38c4ef3a375334703897a31124",
+        "bytes": 56788,
+        "conversion_scope": "archive-only frozen by member hash"
+      }
+    ],
+    "source_reported_counts": {
+      "synsets": 117659,
+      "word_sense_pairs": 206941
+    },
+    "native_format": "Princeton WNDB",
+    "source_reference": "https://wordnetcode.princeton.edu/3.0/",
+    "license_locator": "WordNet-3.0/LICENSE",
+    "source_reported_counts_reference": "https://wordnet.princeton.edu/documentation/wnstats7wn",
+    "limitations": [
+      "Legacy source files, examples/verb sentence standoff files and application source inventories retained as archive-only."
+    ],
+    "counts": {
+      "synsets": 117659,
+      "lexical_senses": 206941,
+      "lemma_indices": 155287,
+      "exception_forms": 5952,
+      "lexicographer_indices": 45,
+      "verified_references": 791474,
+      "parse_errors": 0,
+      "intra_file_dangling_references": 0
+    }
+  },
+  {
+    "source_id": "PWN-3.1",
+    "title": "Princeton WordNet database",
+    "version": "3.1",
+    "language": "en",
+    "source_url": "https://wordnetcode.princeton.edu/wn3.1.dict.tar.gz",
+    "retrieved_at": "2026-12-01",
+    "access_status": "ACQUIRED",
+    "access_agreement": "Official public data download",
+    "code_license": "N/A (data-only use)",
+    "data_license": "Princeton WordNet 3.1 license",
+    "model_license": "N/A",
+    "corpus_text_license": "N/A",
+    "license_url": "https://wordnet.princeton.edu/license-and-commercial-use",
+    "attribution_text": "WordNet 3.1 Copyright 2011 by Princeton University. Cite Princeton WordNet 3.1 per https://wordnet.princeton.edu/citing-wordnet.",
+    "version_pin": "3.1",
+    "commercial_use": "Allowed under upstream notice",
+    "redistribution_raw": "Allowed with full notice and disclaimer",
+    "redistribution_derived": "Allowed with full notice and disclaimer",
+    "share_alike": false,
+    "redistributed_here": false,
+    "archive_sha256": "3f7d8be8ef6ecc7167d39b10d66954ec734280b5bdcd57f7d9eafe429d11c22a",
+    "files": [
+      {
+        "path": "lexical/wn3.1.dict.tar.gz",
+        "url": "https://wordnetcode.princeton.edu/wn3.1.dict.tar.gz",
+        "source_url": "https://wordnetcode.princeton.edu/wn3.1.dict.tar.gz",
+        "sha256": "3f7d8be8ef6ecc7167d39b10d66954ec734280b5bdcd57f7d9eafe429d11c22a",
+        "bytes": 16358468,
+        "adapter": "princeton_wndb",
+        "wndb_members": [
+          "dict/data.noun",
+          "dict/data.verb",
+          "dict/data.adj",
+          "dict/data.adv",
+          "dict/index.noun",
+          "dict/index.verb",
+          "dict/index.adj",
+          "dict/index.adv",
+          "dict/index.sense",
+          "dict/noun.exc",
+          "dict/verb.exc",
+          "dict/adj.exc",
+          "dict/adv.exc",
+          "dict/cousin.exc"
+        ]
+      }
+    ],
+    "archive_members": [
+      {
+        "path": "dict/sents.vrb",
+        "sha256": "6fb59507c96c4aeb267e016ce4a654a1791a438815de98c52e7975df20db15c9",
+        "bytes": 5319,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/noun.exc",
+        "sha256": "fbde4026e4732d8698ca605edfd18cc0274312cf3751513d182bd2d89e47ce34",
+        "bytes": 38301,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "dict/verb.Framestext",
+        "sha256": "e7edc9055e1fafb77622e1df54cb22da82bf5853527687c2b1409acd9c0dc49b",
+        "bytes": 1125,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/index.adj",
+        "sha256": "7d2b4d4037f0571ca309ce2ebadbe860a1607d494a70cd40f9bd61bc25a57016",
+        "bytes": 825353,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "dict/data.noun",
+        "sha256": "2cad22fe43461ee7ae61a564ae6a518c57445c8597e53542caddb5c26a6a5d94",
+        "bytes": 15325523,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "dict/data.verb",
+        "sha256": "eb1cf196dab6e1b815a1c86fa20c909fb7413b2f34250d7fe60a0fb35ef59e03",
+        "bytes": 2778475,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "dict/index.sense",
+        "sha256": "a09db263da96dbb3273064c60546530dee5927a2e5a39c90fb576cdbebbb1a22",
+        "bytes": 7304224,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "dict/data.adv",
+        "sha256": "aea301f39ac1b24be9a880dbc6cc6331bc5391f58c7525a1b298a13c922f2ed3",
+        "bytes": 520168,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "dict/adv.exc",
+        "sha256": "e7291461b629abfe63301bbe1998cee09fd575ed7107abd7ea9763adb05bf0a8",
+        "bytes": 85,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "dict/index.noun",
+        "sha256": "799fad7c8084eb0f6f2a32ec737a251c85f51adb8b2603eb02bfebc4ce5ffa3d",
+        "bytes": 4792749,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "dict/cntlist.rev",
+        "sha256": "a198580b8f705fa02797bba8b13e5cbe4a9f9f40cb1697e774c7fc6a5865b035",
+        "bytes": 911244,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/adj.exc",
+        "sha256": "8824cc24bbedd797b9702316b27f07cd4c2b76b629539f0a1276f03926758016",
+        "bytes": 23019,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "dict/index.verb",
+        "sha256": "e65b2d67274c8a5f9ba6f696fdc73f4546db2a138b362a3be582e3787c879c7a",
+        "bytes": 524435,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "dict/sentidx.vrb",
+        "sha256": "129e267389fe88ea413b90addda3fcfb2a42b009339298b60711676b2b5d9bf0",
+        "bytes": 73166,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/cousin.exc",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "dict/data.adj",
+        "sha256": "ca1033bf627eb95f6cbb2864f8990be8e6a01a3c182e7d7c7094ccf8ead242cc",
+        "bytes": 3167437,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "dict/log.grind.3.1",
+        "sha256": "7449fca5a8d02910d9ad891ef87ca58c2b0f6b0a3fe84bdcb027d9ba4bbacf0a",
+        "bytes": 2511,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/adj.all",
+        "sha256": "6fe1a0238ec3b13c2982be155d3b6001dff63c4e91fae6c51c572580971f0890",
+        "bytes": 2034655,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/adj.ppl",
+        "sha256": "f9ade7334683ae6fcec665b5afcf21af239e24371f1170d86d64b747554ab747",
+        "bytes": 7673,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/adv.all",
+        "sha256": "c3978e084a70ad8d3932ec72d15418a5dfe0f7205674a2553c6120b026a3dcbf",
+        "bytes": 478142,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/verb.emotion",
+        "sha256": "c43b53d9da1e1cfddbe1112add79243a48d2162d230188b824dde915104e2d1d",
+        "bytes": 60848,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/verb.communication",
+        "sha256": "7c5fa5f87efe32f06aa1cbf0f27a336d8a12d85b1ec494ae58b8e625774114f1",
+        "bytes": 288753,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/noun.quantity",
+        "sha256": "912799b97749241051e6be897ccefaf4dc4ecbbc48b512cbcdc265b1f07d416b",
+        "bytes": 152470,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/verb.cognition",
+        "sha256": "2cccd80506fcdb2ca9dc7f067245dda8a16a006a3b4121dd3b769c2ac295a2b1",
+        "bytes": 132943,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/noun.feeling",
+        "sha256": "19b05ca50d8859cd63e207b9db52f56e68ff1d1d56d46dbf5971f74807996a09",
+        "bytes": 63940,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/noun.person",
+        "sha256": "8fda967f1ccfd6fbb688284a6782d3c8e7c1f3e4a6b3fdcc08bd8f2d93809c17",
+        "bytes": 1481893,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/adj.pert",
+        "sha256": "edd26fcd317671c380b754d3dae46198e55a065c10966c7e733e9d7ecc517a7f",
+        "bytes": 551434,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/noun.cognition",
+        "sha256": "3baecd81698acf54c280a80faae5d0fe9e24967767f9c8f5beafc8a333dc1ffd",
+        "bytes": 486105,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/noun.substance",
+        "sha256": "d58b19ea2707340c931e960df6fdd6433dc0c1219328668f143cfdb7f5e6d5c1",
+        "bytes": 394810,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/verb.social",
+        "sha256": "16ff0e0b928357972a3e50b0996359c5714783a6f595f9c5cfa0fa3c8d205f6b",
+        "bytes": 201624,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/noun.food",
+        "sha256": "256a53392d16d7a30e560cf8527f815c4b04c39efa644d6c962d6ffdb0e8f827",
+        "bytes": 269371,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/cntlist",
+        "sha256": "2694cf6c60234cb5b997c5d02ce50663a73b3ad204afc59644d32451dd24fbf2",
+        "bytes": 911244,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/noun.communication",
+        "sha256": "ca1f5564871bdc6bc8e49f8fad03b3bf6ad939aca683556f80dfdd3c4acd28bf",
+        "bytes": 777725,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/verb.motion",
+        "sha256": "908728aa356320fcf04a778baf2483dc2335eb37e767110f49433d1fb0ab832b",
+        "bytes": 210462,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/noun.artifact",
+        "sha256": "a1581a99972da8045cd83a43a31bae55cb38ea42dc23dd720e98fd763060548e",
+        "bytes": 1416396,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/noun.phenomenon",
+        "sha256": "8ccb4a6c48c83aff05fa70a4a2657e03afea3ed051f2a946b3a61db4e52684e4",
+        "bytes": 97387,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/noun.animal",
+        "sha256": "c652bd10f24e44d18944c98135c3aeb542ca589fc3b9e9d8226707f3be4edda9",
+        "bytes": 933739,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/verb.contact",
+        "sha256": "583454fb3a41ffcdb4b652cee8250e5d114c3659a50e4cb17580f3724fdf0549",
+        "bytes": 323481,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/verb.perception",
+        "sha256": "a3bbdf2f718949335f795abedc711cffb8612b5afaed53d3f368c73642743238",
+        "bytes": 77010,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/verb.stative",
+        "sha256": "276604e91e1eaf3e47560105c2c0dcf3f510bacab48ef31be92d9efaab8f6ce6",
+        "bytes": 126021,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/noun.motive",
+        "sha256": "2b0b70ad6c8f063a075d0d550aa25adfdde8e72c46df05a123cbef3bd8a7ed89",
+        "bytes": 6111,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/verb.weather",
+        "sha256": "453fdd31b6aa64528d3d774ed9b9303473de8d9d6ce636463d6eeac6f5ad42e6",
+        "bytes": 13569,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/noun.body",
+        "sha256": "1164f2e958e1406f56454c85cc9defeb7f86ea6a4ea3f8cecdc550e1f935ce9a",
+        "bytes": 286123,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/noun.event",
+        "sha256": "e0d9d96e9087407d0acabbbbc7f8c67fbf1d453c60990ad992efd2d1d41a1da0",
+        "bytes": 157756,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/noun.object",
+        "sha256": "207b7c6e26118941e906acbf7e3d918d308d5030e6a54f7de67b9ce6f74c402a",
+        "bytes": 215337,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/verb.Framestext",
+        "sha256": "e7edc9055e1fafb77622e1df54cb22da82bf5853527687c2b1409acd9c0dc49b",
+        "bytes": 1125,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/noun.time",
+        "sha256": "fb108b7d5f889ed2c60885719ceded833e8ee5c84ac1f8a1c8ad182085486858",
+        "bytes": 137748,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/noun.possession",
+        "sha256": "7c52b8a61250599e4aeac7f343396cf166c44a1297b3ecce3c540eaad4cc8e32",
+        "bytes": 139144,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/verb.competition",
+        "sha256": "5c558961d447366be14e474c12cfc4c2c64d1b1fa5e2519b84e8f90d1ff2b158",
+        "bytes": 65810,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/verb.change",
+        "sha256": "240331fdf134e0db4c0070378c473ff0406ae5724c69b8f0ef69ff9c551700ee",
+        "bytes": 387190,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/verb.possession",
+        "sha256": "4ffc9d7711e03ec99cbaafe64f2ff50cd1fbd255f374ccef866fb06388e70d19",
+        "bytes": 135168,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/noun.location",
+        "sha256": "4bcf0608b7c436e73f9182fc256047cec38b5dae96197709600362cf8e4caa58",
+        "bytes": 449694,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/noun.relation",
+        "sha256": "f87d0238fe4f7ddfb9e1600c4d201f9343972b1c96bedf11e644294332675b8e",
+        "bytes": 65623,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/noun.state",
+        "sha256": "53f216ccc5ddf787cbfbfa2def0b5b824c1c3620ed1335b4ddb7d93dd570aeed",
+        "bytes": 523910,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/noun.group",
+        "sha256": "5151adb4128c497ef82c5de52b9481074740fe2e653dfd9313820ca97b575aaa",
+        "bytes": 397164,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/verb.creation",
+        "sha256": "6f63a55571716189986ea142843893ddaedcd1207b9bc95e5c626cfb0f48d57f",
+        "bytes": 119022,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/noun.shape",
+        "sha256": "c4b53dd91eb46b57818f3290db03bcc6e7049afc352ef367ef09f4c4a63005f3",
+        "bytes": 46086,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/noun.plant",
+        "sha256": "04c17a08e5caf9a57a56c000846eb1f82d5c82ad45a1f4db74744e57fa0ca47a",
+        "bytes": 1263989,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/verb.consumption",
+        "sha256": "c0d184b6f6eab199f84520f99bb01478d5ec50e895443ab98ecc6537c20dcff8",
+        "bytes": 39416,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/noun.Tops",
+        "sha256": "45e84b65785d244e495b90be950f13dd12fe7e9fd2b437dd8ee64391fba16f0e",
+        "bytes": 8519,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/noun.attribute",
+        "sha256": "592dec1c486f8b1de8106a66675b2cd6c554edcc66739eb84dcf3c3b4f6cd426",
+        "bytes": 506779,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/noun.act",
+        "sha256": "87350673316d387ce233e1a95fbcda31105e160d2411c99aa2716ec3e6bd2c3a",
+        "bytes": 1011777,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/verb.body",
+        "sha256": "f09e449f77ab20c314db35db5eab8c8e86d85f4a7126b209858b0f51a2470f26",
+        "bytes": 89102,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/dbfiles/noun.process",
+        "sha256": "e4d05e7540a86edc2e48a5f66f8a5701294eb569d561a9c969b7637d41fcf703",
+        "bytes": 127393,
+        "conversion_scope": "archive-only frozen by member hash"
+      },
+      {
+        "path": "dict/index.adv",
+        "sha256": "0ea0811bb06eeeb973805ab0b066cb724ebc9dc01f07583582b59579a5b4a36c",
+        "bytes": 162795,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "dict/verb.exc",
+        "sha256": "dbbcf9a601b2d77e934e413b91d90e88ec7f933a8b77cfc00602a923b891b42c",
+        "bytes": 38033,
+        "conversion_scope": "normalizer input"
+      },
+      {
+        "path": "dict/cntlist",
+        "sha256": "2694cf6c60234cb5b997c5d02ce50663a73b3ad204afc59644d32451dd24fbf2",
+        "bytes": 911244,
+        "conversion_scope": "archive-only frozen by member hash"
+      }
+    ],
+    "source_reported_counts": {},
+    "native_format": "Princeton WNDB",
+    "source_reference": "https://wordnetcode.princeton.edu/",
+    "license_locator": "dict/data.noun, numbered license header rows 1–29",
+    "limitations": [
+      "Database-only distribution. Princeton offsets and sense inventories are release-scoped."
+    ],
+    "counts": {
+      "synsets": 117791,
+      "lexical_senses": 207235,
+      "lemma_indices": 155467,
+      "exception_forms": 5952,
+      "verified_references": 792673,
+      "parse_errors": 0,
+      "intra_file_dangling_references": 0
+    }
+  }
+]

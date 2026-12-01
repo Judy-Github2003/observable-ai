@@ -1,0 +1,143 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Observable AI role crosswalk candidate",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "mapping_id",
+    "source_role",
+    "target_role",
+    "relation",
+    "scope",
+    "evidence",
+    "status"
+  ],
+  "properties": {
+    "mapping_id": {
+      "type": "string"
+    },
+    "source_role": {
+      "type": "object",
+      "required": [
+        "scheme",
+        "role_id"
+      ],
+      "properties": {
+        "scheme": {
+          "type": "string"
+        },
+        "role_id": {
+          "type": "string"
+        },
+        "label": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "target_role": {
+      "type": "object",
+      "required": [
+        "scheme",
+        "role_id"
+      ],
+      "properties": {
+        "scheme": {
+          "type": "string"
+        },
+        "role_id": {
+          "type": "string"
+        },
+        "label": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "relation": {
+      "enum": [
+        "equivalent",
+        "narrower_than",
+        "broader_than",
+        "overlaps",
+        "related_to",
+        "contextual_candidate",
+        "unmapped"
+      ]
+    },
+    "scope": {
+      "type": "object",
+      "properties": {
+        "predicate_sense": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "roleset": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "frame": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "verb_class": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source",
+          "reference"
+        ],
+        "properties": {
+          "source": {
+            "type": "string"
+          },
+          "reference": {
+            "type": "string"
+          },
+          "note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "confidence": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "status": {
+      "enum": [
+        "PROPOSED",
+        "REVIEWED",
+        "ACCEPTED",
+        "REJECTED",
+        "UNKNOWN"
+      ]
+    }
+  }
+}
