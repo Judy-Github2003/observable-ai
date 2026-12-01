@@ -1,0 +1,115 @@
+{
+  "document_id": "SYN-DOC-001",
+  "sentence_id": "SYN-DOC-001-S1",
+  "language_profile": "zh-Hans-Mandarin-Modern",
+  "raw_text": "小王把书放在桌上。",
+  "raw_text_sha256": "1492a48cfb05556c9de7066b8227412f0bda9b1d519ad0c91d83f7a2a8707ad1",
+  "offset_contract": {
+    "canonical_unit": "unicode_codepoint",
+    "canonical_end_exclusive": true,
+    "source_convention": "synthetic-original"
+  },
+  "source_refs": [
+    {
+      "source_id": "SYNTHETIC",
+      "version": "1.0",
+      "record_id": "SYN-DOC-001-S1"
+    }
+  ],
+  "views": {
+    "tokens": [
+      {
+        "id": "t1",
+        "form": "小王",
+        "span": {
+          "start": 0,
+          "end": 2,
+          "unit": "unicode_codepoint",
+          "end_exclusive": true
+        }
+      },
+      {
+        "id": "t2",
+        "form": "把",
+        "span": {
+          "start": 2,
+          "end": 3,
+          "unit": "unicode_codepoint",
+          "end_exclusive": true
+        }
+      },
+      {
+        "id": "t3",
+        "form": "书",
+        "span": {
+          "start": 3,
+          "end": 4,
+          "unit": "unicode_codepoint",
+          "end_exclusive": true
+        }
+      },
+      {
+        "id": "t4",
+        "form": "放",
+        "span": {
+          "start": 4,
+          "end": 5,
+          "unit": "unicode_codepoint",
+          "end_exclusive": true
+        }
+      },
+      {
+        "id": "t5",
+        "form": "在",
+        "span": {
+          "start": 5,
+          "end": 6,
+          "unit": "unicode_codepoint",
+          "end_exclusive": true
+        }
+      },
+      {
+        "id": "t6",
+        "form": "桌上",
+        "span": {
+          "start": 6,
+          "end": 8,
+          "unit": "unicode_codepoint",
+          "end_exclusive": true
+        }
+      },
+      {
+        "id": "t7",
+        "form": "。",
+        "span": {
+          "start": 8,
+          "end": 9,
+          "unit": "unicode_codepoint",
+          "end_exclusive": true
+        }
+      }
+    ],
+    "constituency": null,
+    "dependencies": null,
+    "constructions": [
+      {
+        "grammar_id": "OA:SYN:CONSTRUCTION:BA-001",
+        "status": "CANDIDATE"
+      }
+    ],
+    "predicates": null,
+    "arguments": null,
+    "frames": null,
+    "semantic_graph": null,
+    "operators": null,
+    "coreference": null,
+    "discourse_relations": null,
+    "dialogue_acts": null,
+    "pragmatics": null
+  },
+  "status": "SYNTHETIC",
+  "split": "NOT_ASSIGNED",
+  "notes": [
+    "Synthetic format example only; no source gold annotation."
+  ]
+}

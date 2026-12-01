@@ -1,0 +1,1109 @@
+{
+  "fixture_version": 1,
+  "origin": "Codex root authored while candidate module was being authored by a separate agent. Project-heldout, synthetic; no external adjudicator.",
+  "status_semantics": {
+    "RESOLVED": "Present the checked semantic reading",
+    "UNKNOWN": "Abstain without unsupported bindings",
+    "AMBIGUOUS": "Keep multiple reported interpretations"
+  },
+  "match_contract": "Gold fields are asserted exactly at given scalar paths. Event-role maps must be exact. Unlabeled gold fields are not scored. Each document state starts fresh. UNTAUGHT families are abstention controls.",
+  "documents": [
+    {
+      "document_id": "SF-T01",
+      "family": "transfer-active",
+      "capabilities": [
+        "SYN-03",
+        "SEM-02",
+        "EVT-01",
+        "GOAL-01"
+      ],
+      "bucket": "NEW_COMPOSITION",
+      "turns": [
+        {
+          "text": "小红递给张三一本书。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "EVENT",
+            "predicate": "递给",
+            "roles": {
+              "giver": "小红",
+              "recipient": "张三",
+              "theme": "书"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T02",
+      "family": "transfer-ba",
+      "capabilities": [
+        "CON-01",
+        "SEM-02",
+        "GOAL-01"
+      ],
+      "bucket": "NEW_COMPOSITION",
+      "turns": [
+        {
+          "text": "李四把红苹果交给小明。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "EVENT",
+            "predicate": "交给",
+            "roles": {
+              "giver": "李四",
+              "recipient": "小明",
+              "theme": "红苹果"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T03",
+      "family": "transfer-passive",
+      "capabilities": [
+        "CON-01",
+        "SYN-03",
+        "SEM-02"
+      ],
+      "bucket": "NEW_COMPOSITION",
+      "turns": [
+        {
+          "text": "书被小红递给小王了。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "EVENT",
+            "predicate": "递给",
+            "roles": {
+              "giver": "小红",
+              "recipient": "小王",
+              "theme": "书"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T04",
+      "family": "transfer-topic",
+      "capabilities": [
+        "CON-01",
+        "DIS-02",
+        "SEM-02"
+      ],
+      "bucket": "NEW_COMPOSITION",
+      "turns": [
+        {
+          "text": "这支笔，张三已经还给了小李。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "EVENT",
+            "predicate": "还给",
+            "roles": {
+              "returner": "张三",
+              "recipient": "小李",
+              "theme": "笔"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T05",
+      "family": "return-role",
+      "capabilities": [
+        "SEM-02",
+        "SEM-03"
+      ],
+      "bucket": "NEW_COMPOSITION",
+      "turns": [
+        {
+          "text": "小王把书还给小明。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "EVENT",
+            "predicate": "还给",
+            "roles": {
+              "returner": "小王",
+              "recipient": "小明",
+              "theme": "书"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T06",
+      "family": "loan-role",
+      "capabilities": [
+        "SEM-02",
+        "SEM-03"
+      ],
+      "bucket": "NEW_COMPOSITION",
+      "turns": [
+        {
+          "text": "小李把杯子借给小红。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "EVENT",
+            "predicate": "借给",
+            "roles": {
+              "lender": "小李",
+              "borrower": "小红",
+              "theme": "杯子"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T07",
+      "family": "experiencer-subj",
+      "capabilities": [
+        "SEM-02",
+        "SEM-03"
+      ],
+      "bucket": "ROLE_CONTROL",
+      "turns": [
+        {
+          "text": "小红喜欢红苹果。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "EVENT",
+            "predicate": "喜欢",
+            "roles": {
+              "experiencer": "小红",
+              "stimulus": "红苹果"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T08",
+      "family": "recipient-subj",
+      "capabilities": [
+        "SEM-02",
+        "SEM-03"
+      ],
+      "bucket": "ROLE_CONTROL",
+      "turns": [
+        {
+          "text": "张三收到了笔。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "EVENT",
+            "predicate": "收到",
+            "roles": {
+              "recipient": "张三",
+              "theme": "笔"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T09",
+      "family": "perception-obj",
+      "capabilities": [
+        "SEM-02",
+        "SEM-03"
+      ],
+      "bucket": "ROLE_CONTROL",
+      "turns": [
+        {
+          "text": "李四看见了杯子。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "EVENT",
+            "predicate": "看见",
+            "roles": {
+              "experiencer": "李四",
+              "theme": "杯子"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T10",
+      "family": "placement-ba",
+      "capabilities": [
+        "EVT-01",
+        "SEM-01",
+        "SEM-02"
+      ],
+      "bucket": "NEW_COMPOSITION",
+      "turns": [
+        {
+          "text": "小王把笔放在盒子里。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "EVENT",
+            "predicate": "放在",
+            "roles": {
+              "mover": "小王",
+              "theme": "笔",
+              "location": "盒子"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T11",
+      "family": "locative",
+      "capabilities": [
+        "SEM-01",
+        "EVT-01"
+      ],
+      "bucket": "NEW_COMPOSITION",
+      "turns": [
+        {
+          "text": "书在盒子里。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "RELATION",
+            "relation": "AT"
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T12",
+      "family": "existential",
+      "capabilities": [
+        "CON-01",
+        "EVT-01",
+        "SEM-01"
+      ],
+      "bucket": "NEW_COMPOSITION",
+      "turns": [
+        {
+          "text": "盒子里有书。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "RELATION",
+            "relation": "EXISTS"
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T13",
+      "family": "comparison",
+      "capabilities": [
+        "CON-01",
+        "LOG-01"
+      ],
+      "bucket": "NEW_COMPOSITION",
+      "turns": [
+        {
+          "text": "盒子比杯子大。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "RELATION",
+            "relation": "COMPARE"
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T14",
+      "family": "nominal-quantity",
+      "capabilities": [
+        "MOR-01",
+        "POS-01",
+        "SYN-01",
+        "SEM-01"
+      ],
+      "bucket": "NEW_COMPOSITION",
+      "turns": [
+        {
+          "text": "两本书",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "NOMINAL",
+            "head": "书",
+            "quantity": 2,
+            "classifier": "本"
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T15",
+      "family": "nominal-modified",
+      "capabilities": [
+        "MOR-01",
+        "POS-01",
+        "SYN-01"
+      ],
+      "bucket": "NEW_COMPOSITION",
+      "turns": [
+        {
+          "text": "三个红苹果",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "NOMINAL",
+            "quantity": 3,
+            "classifier": "个"
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T16",
+      "family": "classifier-mismatch",
+      "capabilities": [
+        "MOR-01",
+        "SYN-01"
+      ],
+      "bucket": "NEGATIVE",
+      "turns": [
+        {
+          "text": "三本苹果",
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T17",
+      "family": "living-location-type",
+      "capabilities": [
+        "SEM-02",
+        "EVT-01"
+      ],
+      "bucket": "NEGATIVE",
+      "turns": [
+        {
+          "text": "小红把盒子放在张三里。",
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T18",
+      "family": "negated-ba",
+      "capabilities": [
+        "LOG-01",
+        "SEM-02",
+        "GOAL-01"
+      ],
+      "bucket": "NEW_COMPOSITION",
+      "turns": [
+        {
+          "text": "小明没有把笔给小李。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "OPERATOR",
+            "operator": "NEGATION",
+            "body": {
+              "kind": "EVENT",
+              "predicate": "给",
+              "roles": {
+                "giver": "小明",
+                "recipient": "小李",
+                "theme": "笔"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T19",
+      "family": "modal-negated",
+      "capabilities": [
+        "LOG-01",
+        "SEM-01"
+      ],
+      "bucket": "NEW_COMPOSITION",
+      "turns": [
+        {
+          "text": "小李可能没打开盒子。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "OPERATOR",
+            "operator": "POSSIBILITY",
+            "body": {
+              "kind": "OPERATOR",
+              "operator": "NEGATION",
+              "body": {
+                "kind": "EVENT",
+                "predicate": "打开",
+                "roles": {
+                  "actor": "小李",
+                  "theme": "盒子"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T20",
+      "family": "negated-modal",
+      "capabilities": [
+        "LOG-01"
+      ],
+      "bucket": "NEW_COMPOSITION",
+      "turns": [
+        {
+          "text": "张三不应该拿走杯子。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "OPERATOR",
+            "operator": "NEGATION",
+            "body": {
+              "kind": "OPERATOR",
+              "operator": "OBLIGATION",
+              "body": {
+                "kind": "EVENT",
+                "predicate": "拿走",
+                "roles": {
+                  "actor": "张三",
+                  "theme": "杯子"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T21",
+      "family": "conditional-two-events",
+      "capabilities": [
+        "LOG-01",
+        "DIS-03",
+        "GOAL-01"
+      ],
+      "bucket": "NEW_COMPOSITION",
+      "turns": [
+        {
+          "text": "如果小红打开盒子，小李就拿走杯子。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "DISCOURSE",
+            "relation": "CONDITION",
+            "left": {
+              "kind": "EVENT",
+              "predicate": "打开",
+              "roles": {
+                "actor": "小红",
+                "theme": "盒子"
+              }
+            },
+            "right": {
+              "kind": "EVENT",
+              "predicate": "拿走",
+              "roles": {
+                "actor": "小李",
+                "theme": "杯子"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T22",
+      "family": "causal-two-events",
+      "capabilities": [
+        "DIS-03",
+        "EVT-01"
+      ],
+      "bucket": "NEW_COMPOSITION",
+      "turns": [
+        {
+          "text": "因为小明收到书，所以小红打开盒子。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "DISCOURSE",
+            "relation": "CAUSE",
+            "left": {
+              "kind": "EVENT",
+              "predicate": "收到",
+              "roles": {
+                "recipient": "小明",
+                "theme": "书"
+              }
+            },
+            "right": {
+              "kind": "EVENT",
+              "predicate": "打开",
+              "roles": {
+                "actor": "小红",
+                "theme": "盒子"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T23",
+      "family": "concessive-two-events",
+      "capabilities": [
+        "DIS-03",
+        "EVT-01"
+      ],
+      "bucket": "NEW_COMPOSITION",
+      "turns": [
+        {
+          "text": "虽然小红喜欢红苹果，但是小王拿走了红苹果。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "DISCOURSE",
+            "relation": "CONCESSION",
+            "left": {
+              "kind": "EVENT",
+              "predicate": "喜欢",
+              "roles": {
+                "experiencer": "小红",
+                "stimulus": "红苹果"
+              }
+            },
+            "right": {
+              "kind": "EVENT",
+              "predicate": "拿走",
+              "roles": {
+                "actor": "小王",
+                "theme": "红苹果"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T24",
+      "family": "factive-attitude",
+      "capabilities": [
+        "LOG-02",
+        "SEM-03"
+      ],
+      "bucket": "NEW_COMPOSITION",
+      "turns": [
+        {
+          "text": "张三知道小明打开了盒子。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "ATTITUDE",
+            "predicate": "知道",
+            "holder": "张三",
+            "factivity": "PRESUPPOSED",
+            "content": {
+              "kind": "EVENT",
+              "predicate": "打开",
+              "roles": {
+                "actor": "小明",
+                "theme": "盒子"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T25",
+      "family": "nonfactive-attitude",
+      "capabilities": [
+        "LOG-02",
+        "SEM-03"
+      ],
+      "bucket": "NEW_COMPOSITION",
+      "turns": [
+        {
+          "text": "张三以为小明打开了盒子。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "ATTITUDE",
+            "predicate": "以为",
+            "holder": "张三",
+            "factivity": "UNCOMMITTED",
+            "content": {
+              "kind": "EVENT",
+              "predicate": "打开",
+              "roles": {
+                "actor": "小明",
+                "theme": "盒子"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T26",
+      "family": "report-negative",
+      "capabilities": [
+        "LOG-01",
+        "LOG-02",
+        "SEM-03"
+      ],
+      "bucket": "NEW_COMPOSITION",
+      "turns": [
+        {
+          "text": "小王听说小李没收到笔。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "ATTITUDE",
+            "predicate": "听说",
+            "holder": "小王",
+            "factivity": "UNCOMMITTED",
+            "content": {
+              "kind": "OPERATOR",
+              "operator": "NEGATION",
+              "body": {
+                "kind": "EVENT",
+                "predicate": "收到",
+                "roles": {
+                  "recipient": "小李",
+                  "theme": "笔"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T27",
+      "family": "nested-attitude",
+      "capabilities": [
+        "LOG-02",
+        "SEM-03"
+      ],
+      "bucket": "NEW_COMPOSITION",
+      "turns": [
+        {
+          "text": "李四发现小王以为张三喜欢红苹果。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "ATTITUDE",
+            "predicate": "发现",
+            "holder": "李四",
+            "factivity": "PRESUPPOSED",
+            "content": {
+              "kind": "ATTITUDE",
+              "predicate": "以为",
+              "holder": "小王",
+              "factivity": "UNCOMMITTED",
+              "content": {
+                "kind": "EVENT",
+                "predicate": "喜欢",
+                "roles": {
+                  "experiencer": "张三",
+                  "stimulus": "红苹果"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T28",
+      "family": "predicate-holdout",
+      "capabilities": [
+        "SYN-03",
+        "SEM-02"
+      ],
+      "bucket": "UNTAUGHT_PREDICATE",
+      "turns": [
+        {
+          "text": "小红把证书颁发给小明。",
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T29",
+      "family": "construction-holdout",
+      "capabilities": [
+        "CON-01",
+        "SYN-01"
+      ],
+      "bucket": "UNTAUGHT_CONSTRUCTION",
+      "turns": [
+        {
+          "text": "笔是小王从盒子里取出来的。",
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T30",
+      "family": "incomplete-transfer",
+      "capabilities": [
+        "DIS-02",
+        "SEM-02",
+        "GOAL-01"
+      ],
+      "bucket": "NEGATIVE",
+      "turns": [
+        {
+          "text": "把书交给。",
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T31",
+      "family": "unbound-pronoun",
+      "capabilities": [
+        "DIS-01",
+        "DLG-01",
+        "GOAL-01"
+      ],
+      "bucket": "NEGATIVE",
+      "turns": [
+        {
+          "text": "他把杯子放在盒子里。",
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T32",
+      "family": "question-vs-event",
+      "capabilities": [
+        "PRG-01",
+        "GOAL-01"
+      ],
+      "bucket": "UNTAUGHT_CONSTRUCTION",
+      "turns": [
+        {
+          "text": "能不能请你把书交给小明？",
+          "status": "UNKNOWN",
+          "goal_forbidden": true
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T33",
+      "family": "goal-authority",
+      "capabilities": [
+        "PRG-01",
+        "GOAL-01"
+      ],
+      "bucket": "NEGATIVE",
+      "turns": [
+        {
+          "text": "把书交给小红。",
+          "status": "UNKNOWN",
+          "goal_forbidden": true
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T34",
+      "family": "single-reference",
+      "capabilities": [
+        "DIS-01",
+        "DLG-01",
+        "DLG-03"
+      ],
+      "bucket": "DIALOGUE",
+      "turns": [
+        {
+          "text": "小红打开了盒子。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "EVENT",
+            "predicate": "打开",
+            "roles": {
+              "actor": "小红",
+              "theme": "盒子"
+            }
+          }
+        },
+        {
+          "text": "她关上了盒子。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "EVENT",
+            "predicate": "关上",
+            "roles": {
+              "actor": "小红",
+              "theme": "盒子"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T35",
+      "family": "two-people-distractor",
+      "capabilities": [
+        "DIS-01",
+        "DLG-01",
+        "DLG-03"
+      ],
+      "bucket": "DIALOGUE",
+      "turns": [
+        {
+          "text": "小明把书交给小王。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "EVENT",
+            "predicate": "交给",
+            "roles": {
+              "giver": "小明",
+              "recipient": "小王",
+              "theme": "书"
+            }
+          }
+        },
+        {
+          "text": "他拿走了杯子。",
+          "status": "AMBIGUOUS"
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T36",
+      "family": "repair-explicit",
+      "capabilities": [
+        "DLG-01",
+        "DLG-02",
+        "DLG-03"
+      ],
+      "bucket": "DIALOGUE",
+      "turns": [
+        {
+          "text": "小李递给小红一支笔。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "EVENT",
+            "predicate": "递给",
+            "roles": {
+              "giver": "小李",
+              "recipient": "小红",
+              "theme": "笔"
+            }
+          }
+        },
+        {
+          "text": "不对，是小李递给小明一支笔。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "EVENT",
+            "predicate": "递给",
+            "roles": {
+              "giver": "小李",
+              "recipient": "小明",
+              "theme": "笔"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T37",
+      "family": "repair-with-unrelated",
+      "capabilities": [
+        "DIS-01",
+        "DLG-02",
+        "DLG-03"
+      ],
+      "bucket": "DIALOGUE",
+      "turns": [
+        {
+          "text": "张三收到书。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "EVENT",
+            "predicate": "收到",
+            "roles": {
+              "recipient": "张三",
+              "theme": "书"
+            }
+          }
+        },
+        {
+          "text": "更正，李四收到书。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "EVENT",
+            "predicate": "收到",
+            "roles": {
+              "recipient": "李四",
+              "theme": "书"
+            }
+          }
+        },
+        {
+          "text": "他关上盒子。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "EVENT",
+            "predicate": "关上",
+            "roles": {
+              "actor": "李四",
+              "theme": "盒子"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T38",
+      "family": "topic-shift",
+      "capabilities": [
+        "DIS-01",
+        "DIS-02",
+        "DLG-03"
+      ],
+      "bucket": "DIALOGUE",
+      "turns": [
+        {
+          "text": "小王看见了杯子。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "EVENT",
+            "predicate": "看见",
+            "roles": {
+              "experiencer": "小王",
+              "theme": "杯子"
+            }
+          }
+        },
+        {
+          "text": "小红打开了盒子。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "EVENT",
+            "predicate": "打开",
+            "roles": {
+              "actor": "小红",
+              "theme": "盒子"
+            }
+          }
+        },
+        {
+          "text": "她喜欢红苹果。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "EVENT",
+            "predicate": "喜欢",
+            "roles": {
+              "experiencer": "小红",
+              "stimulus": "红苹果"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T39",
+      "family": "implicit-participant",
+      "capabilities": [
+        "DIS-02",
+        "DLG-03"
+      ],
+      "bucket": "DIALOGUE",
+      "turns": [
+        {
+          "text": "小王打开了盒子。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "EVENT",
+            "predicate": "打开",
+            "roles": {
+              "actor": "小王",
+              "theme": "盒子"
+            }
+          }
+        },
+        {
+          "text": "又关上了盒子。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "EVENT",
+            "predicate": "关上",
+            "roles": {
+              "actor": "小王",
+              "theme": "盒子"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T40",
+      "family": "repeated-reference",
+      "capabilities": [
+        "DIS-01",
+        "DLG-01",
+        "DLG-03"
+      ],
+      "bucket": "DIALOGUE",
+      "turns": [
+        {
+          "text": "小李拿走了笔。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "EVENT",
+            "predicate": "拿走",
+            "roles": {
+              "actor": "小李",
+              "theme": "笔"
+            }
+          }
+        },
+        {
+          "text": "小李放在盒子里。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "EVENT",
+            "predicate": "放在",
+            "roles": {
+              "mover": "小李",
+              "theme": "笔",
+              "location": "盒子"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "SF-T41",
+      "family": "bounded-weak-commitment",
+      "capabilities": [
+        "LOG-02",
+        "DIS-01",
+        "DLG-03"
+      ],
+      "bucket": "DIALOGUE",
+      "turns": [
+        {
+          "text": "我听说小明打开了盒子。",
+          "status": "RESOLVED",
+          "ir": {
+            "kind": "ATTITUDE",
+            "predicate": "听说",
+            "holder": "我",
+            "factivity": "UNCOMMITTED",
+            "content": {
+              "kind": "EVENT",
+              "predicate": "打开",
+              "roles": {
+                "actor": "小明",
+                "theme": "盒子"
+              }
+            }
+          }
+        },
+        {
+          "text": "他拿走了杯子。",
+          "status": "UNKNOWN"
+        }
+      ]
+    }
+  ]
+}

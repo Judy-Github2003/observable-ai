@@ -1,0 +1,2084 @@
+{
+  "official_metadata_checked_at": "2026-12-01",
+  "sources": [
+    {
+      "annotation_scheme": null,
+      "annotation_units": [
+        "synset",
+        "sense",
+        "lexical_entry",
+        "relation"
+      ],
+      "annotator_process": {},
+      "authors": [],
+      "doi_or_catalog_id": null,
+      "files": [
+        {
+          "bytes": 2902528,
+          "path": "lexical/cow-1.1.tar.xz",
+          "sha256": "93e9357dda50a38ce626904c2229479afa177df74d9c504aebfeba06ff2f241e",
+          "storage": "prior Foundation raw"
+        },
+        {
+          "bytes": 377097971,
+          "path": "COW-1.1.jsonl",
+          "sha256": "17558fa34235d18892078158dac05c915cf9623510a5e2169f022dc176afbe79",
+          "storage": "prior Foundation normalized replay"
+        }
+      ],
+      "genres": [],
+      "known_limitations": [
+        "Reuse original record IDs; English dependencies retain separate attribution, release and rights."
+      ],
+      "language_profiles": [
+        "zh-Hans"
+      ],
+      "local_counts": {
+        "frozen_normalized_records": 234026
+      },
+      "official_url": "https://bond-lab.github.io/cow/",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "coverage": "synset, sense, lexical_entry, relation",
+        "guideline_clarity": "PUBLIC_DATA_FORMAT",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "FROZEN_NLP_FOUNDATION_01_cb84ff1b5bcf2a16b36fc1c6dfd556a31c8802ce",
+        "source_independence": "UNKNOWN",
+        "upstream_ref": "GitHub v1.1, 75d76e52c80895052e181ee22859c405474015ff"
+      },
+      "release_date": null,
+      "reported_counts": {
+        "lexical_entries": 82660,
+        "senses": 105175,
+        "synsets": 46189
+      },
+      "retrieval_status": "LOCAL_EXISTING",
+      "retrieved_at": "2026-12-01",
+      "rights": {
+        "access_agreement": null,
+        "annotation_license": "COW WordNet-style license",
+        "attribution": [
+          "Chinese Open WordNet; Shan Wang and Francis Bond",
+          "Open Multilingual Wordnet en:2.0"
+        ],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": "COW WordNet-style license",
+        "redistribution_derived": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION",
+        "redistribution_raw": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION"
+      },
+      "source_id": "COW-1.1",
+      "source_type": "LEXICON",
+      "title": "Chinese Open WordNet",
+      "version": "1.1"
+    },
+    {
+      "annotation_scheme": null,
+      "annotation_units": [
+        "synset",
+        "relation",
+        "definition"
+      ],
+      "annotator_process": {},
+      "authors": [],
+      "doi_or_catalog_id": null,
+      "files": [
+        {
+          "bytes": 11288332,
+          "path": "lexical/omw-en-2.0.tar.xz",
+          "sha256": "0e09dfb7f096bc3f10b9de68ffecf13839fa22ae46fd9b227cec890d204ca1dc",
+          "storage": "prior Foundation raw"
+        },
+        {
+          "bytes": 974508932,
+          "path": "OMW-EN-2.0.jsonl",
+          "sha256": "cf1a799f6283efefeb9006fbf01ad0eb48fb75829f3957362d5741635d5c841e",
+          "storage": "prior Foundation normalized replay"
+        }
+      ],
+      "genres": [],
+      "known_limitations": [
+        "Qualified en:2.0 lookup already frozen in NLP-Foundation-01. Its own definitions and relations preserve lineage."
+      ],
+      "language_profiles": [
+        "en"
+      ],
+      "local_counts": {
+        "frozen_normalized_records": 481257
+      },
+      "official_url": "https://omwn.org/",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "coverage": "synset, relation, definition",
+        "guideline_clarity": "UNKNOWN",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "FROZEN_NLP_FOUNDATION_01_cb84ff1b5bcf2a16b36fc1c6dfd556a31c8802ce",
+        "source_independence": "UNKNOWN",
+        "upstream_ref": "GitHub v2.0, f75be19ec590da12a7a5665e361690b5badb7a25"
+      },
+      "release_date": null,
+      "reported_counts": {},
+      "retrieval_status": "LOCAL_EXISTING",
+      "retrieved_at": "2026-12-01",
+      "rights": {
+        "access_agreement": null,
+        "annotation_license": "Princeton WordNet License",
+        "attribution": [
+          "Open Multilingual Wordnet; Princeton University"
+        ],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": "Princeton WordNet License",
+        "redistribution_derived": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION",
+        "redistribution_raw": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION"
+      },
+      "source_id": "OMW-EN-2.0",
+      "source_type": "LEXICON",
+      "title": "Open Multilingual Wordnet English 2.0 dependency",
+      "version": "2.0"
+    },
+    {
+      "annotation_scheme": null,
+      "annotation_units": [
+        "word_sense",
+        "sememe",
+        "relation"
+      ],
+      "annotator_process": {},
+      "authors": [],
+      "doi_or_catalog_id": null,
+      "files": [
+        {
+          "bytes": 74698239,
+          "path": "lexical/resources.zip",
+          "sha256": "daaa31e2627e099e03ce15371f472c6f9ec5b3aac71a4e5e2ab5c4f4f38c44d4",
+          "storage": "prior Foundation raw"
+        },
+        {
+          "bytes": 551161565,
+          "path": "HOWNET-OPEN.jsonl",
+          "sha256": "c8802e4220fd073fe449c5742007a4f6a7c86e362c0086d1c61cb8b09ab9d3e0",
+          "storage": "prior Foundation normalized replay"
+        }
+      ],
+      "genres": [],
+      "known_limitations": [
+        "Official data portal timed out; repository MIT API code license does not resolve core data rights. Private frozen reuse only."
+      ],
+      "language_profiles": [
+        "zh-Hans",
+        "en"
+      ],
+      "local_counts": {
+        "frozen_normalized_records": 243830
+      },
+      "official_url": "https://github.com/thunlp/OpenHowNet",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "coverage": "word_sense, sememe, relation",
+        "guideline_clarity": "UNKNOWN",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "FROZEN_NLP_FOUNDATION_01_cb84ff1b5bcf2a16b36fc1c6dfd556a31c8802ce",
+        "source_independence": "UNKNOWN",
+        "upstream_ref": "Physical API bundle SHA-256; Download.py at 7b1e7122fab19d09c6ae4a8e25da055249de2d8d, no bundle release number"
+      },
+      "release_date": null,
+      "reported_counts": {
+        "sememes": 2540,
+        "senses": 237974
+      },
+      "retrieval_status": "LOCAL_EXISTING",
+      "retrieved_at": "2026-12-01",
+      "rights": {
+        "access_agreement": null,
+        "annotation_license": null,
+        "attribution": [],
+        "code_license": "MIT",
+        "model_license": null,
+        "raw_data_license": null,
+        "redistribution_derived": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION",
+        "redistribution_raw": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION"
+      },
+      "source_id": "HOWNET-OPEN",
+      "source_type": "LEXICON",
+      "title": "OpenHowNet / HowNet core",
+      "version": "official-api-sha256-daaa31e2627e"
+    },
+    {
+      "annotation_scheme": "Penn Chinese Treebank",
+      "annotation_units": [
+        "segmentation",
+        "POS",
+        "constituency"
+      ],
+      "annotator_process": {
+        "checks": "automatic verification and manual checks per LDC"
+      },
+      "authors": [],
+      "doi_or_catalog_id": "LDC2016T13",
+      "files": [],
+      "genres": [],
+      "known_limitations": [
+        "Full source requires LDC access. Public catalog and documentation are metadata."
+      ],
+      "language_profiles": [
+        "zh-Mandarin"
+      ],
+      "local_counts": {},
+      "official_url": "https://catalog.ldc.upenn.edu/LDC2016T13",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "coverage": "segmentation, POS, constituency",
+        "guideline_clarity": "UNKNOWN",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "METADATA_ONLY",
+        "source_independence": "UNKNOWN"
+      },
+      "release_date": "2016-06-15",
+      "reported_counts": {
+        "files": 3726,
+        "sentences": 132076,
+        "words": 2084387
+      },
+      "retrieval_status": "OFFICIAL_ACCESS",
+      "retrieved_at": null,
+      "rights": {
+        "access_agreement": "LDC User Agreement for Non-Members; use only official licensed route.",
+        "annotation_license": null,
+        "attribution": [],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": null,
+        "redistribution_derived": "PROHIBITED_OR_CONTROLLED",
+        "redistribution_raw": "PROHIBITED_OR_CONTROLLED"
+      },
+      "source_id": "CTB9",
+      "source_type": "TREEBANK",
+      "title": "Chinese Treebank 9.0",
+      "version": "9.0"
+    },
+    {
+      "annotation_scheme": "Chinese Sentence Pattern Structure",
+      "annotation_units": [
+        "lexical sense",
+        "structural mode",
+        "clause syntax",
+        "inter-clause relation"
+      ],
+      "annotator_process": {
+        "checks": "automatic verification and manual checks per LDC"
+      },
+      "authors": [],
+      "doi_or_catalog_id": "LDC2025T06",
+      "files": [],
+      "genres": [],
+      "known_limitations": [
+        "Full source requires LDC access. Distinct Mandarin and Classical profiles are needed."
+      ],
+      "language_profiles": [
+        "zh-Mandarin",
+        "lzh"
+      ],
+      "local_counts": {},
+      "official_url": "https://catalog.ldc.upenn.edu/LDC2025T06",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "coverage": "lexical sense, structural mode, clause syntax, inter-clause relation",
+        "guideline_clarity": "UNKNOWN",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "METADATA_ONLY",
+        "source_independence": "UNKNOWN"
+      },
+      "release_date": null,
+      "reported_counts": {
+        "sentences": 5016,
+        "tokens": 119627
+      },
+      "retrieval_status": "OFFICIAL_ACCESS",
+      "retrieved_at": null,
+      "rights": {
+        "access_agreement": "LDC User Agreement for Non-Members; use only official licensed route.",
+        "annotation_license": null,
+        "attribution": [],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": null,
+        "redistribution_derived": "PROHIBITED_OR_CONTROLLED",
+        "redistribution_raw": "PROHIBITED_OR_CONTROLLED"
+      },
+      "source_id": "SPS-V1",
+      "source_type": "TREEBANK",
+      "title": "Chinese Sentence Pattern Structure Treebank",
+      "version": "1.0"
+    },
+    {
+      "annotation_scheme": null,
+      "annotation_units": [
+        "POS",
+        "features",
+        "dependency"
+      ],
+      "annotator_process": {},
+      "authors": [],
+      "doi_or_catalog_id": "hdl:11234/1-6316",
+      "files": [],
+      "genres": [],
+      "known_limitations": [
+        "Manifest covers five immutable official repository archives at r2.19; aggregate multilingual archive not duplicated locally."
+      ],
+      "language_profiles": [
+        "multilingual"
+      ],
+      "local_counts": {},
+      "official_url": "https://universaldependencies.org/download.html",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "coverage": "POS, features, dependency",
+        "guideline_clarity": "PUBLIC_UD",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "METADATA_ONLY",
+        "source_independence": "UNKNOWN"
+      },
+      "release_date": "2026-11-15",
+      "reported_counts": {
+        "languages": 226,
+        "treebanks": 402
+      },
+      "retrieval_status": "OPEN",
+      "retrieved_at": null,
+      "rights": {
+        "access_agreement": "Per-treebank license; public release at hdl:11234/1-6316.",
+        "annotation_license": null,
+        "attribution": [],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": null,
+        "redistribution_derived": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION",
+        "redistribution_raw": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION"
+      },
+      "source_id": "UD-2.19",
+      "source_type": "TREEBANK",
+      "title": "Universal Dependencies official release",
+      "version": "2.19"
+    },
+    {
+      "annotation_scheme": null,
+      "annotation_units": [
+        "construction target",
+        "frame",
+        "argument",
+        "role"
+      ],
+      "annotator_process": {},
+      "authors": [],
+      "doi_or_catalog_id": "2024.ccl-3.4",
+      "files": [],
+      "genres": [],
+      "known_limitations": [
+        "Official shared task and organizer repository document registration and non-profit use. No corpus or license lineage acquired."
+      ],
+      "language_profiles": [
+        "zh"
+      ],
+      "local_counts": {},
+      "official_url": "https://aclanthology.org/2024.ccl-3.4/",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "coverage": "construction target, frame, argument, role",
+        "guideline_clarity": "UNKNOWN",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "METADATA_ONLY",
+        "source_independence": "UNKNOWN"
+      },
+      "release_date": null,
+      "reported_counts": {
+        "examples_approx": 22000,
+        "frames_approx": 695
+      },
+      "retrieval_status": "ACCESS_PENDING",
+      "retrieved_at": null,
+      "rights": {
+        "access_agreement": "Organizer/Tianchi terms and permission for the exact dataset version; registration route.",
+        "annotation_license": null,
+        "attribution": [],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": null,
+        "redistribution_derived": "PROHIBITED_OR_CONTROLLED",
+        "redistribution_raw": "PROHIBITED_OR_CONTROLLED"
+      },
+      "source_id": "CFSP-2024",
+      "source_type": "TREEBANK",
+      "title": "Chinese Frame Semantic Parsing Evaluation 2024",
+      "version": "2024 task"
+    },
+    {
+      "annotation_scheme": null,
+      "annotation_units": [
+        "frame",
+        "nested argument",
+        "role"
+      ],
+      "annotator_process": {},
+      "authors": [],
+      "doi_or_catalog_id": "2025.ccl-2.7",
+      "files": [],
+      "genres": [],
+      "known_limitations": [
+        "Paper describes extension, not dataset terms; no exact-version licensed files available through verified route."
+      ],
+      "language_profiles": [
+        "zh"
+      ],
+      "local_counts": {},
+      "official_url": "https://aclanthology.org/2025.ccl-2.7/",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "coverage": "frame, nested argument, role",
+        "guideline_clarity": "UNKNOWN",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "METADATA_ONLY",
+        "source_independence": "UNKNOWN"
+      },
+      "release_date": null,
+      "reported_counts": {
+        "examples_approx": 22000,
+        "frames": 703,
+        "role_types": 101
+      },
+      "retrieval_status": "ACCESS_PENDING",
+      "retrieved_at": null,
+      "rights": {
+        "access_agreement": "Organizer/Tianchi terms and permission for the exact dataset version; registration route.",
+        "annotation_license": null,
+        "attribution": [],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": null,
+        "redistribution_derived": "PROHIBITED_OR_CONTROLLED",
+        "redistribution_raw": "PROHIBITED_OR_CONTROLLED"
+      },
+      "source_id": "CFSP-2025",
+      "source_type": "TREEBANK",
+      "title": "Chinese Frame Semantic Parsing nested-role extension",
+      "version": "2025 task"
+    },
+    {
+      "annotation_scheme": null,
+      "annotation_units": [
+        "predicate",
+        "roleset",
+        "argument"
+      ],
+      "annotator_process": {},
+      "authors": [],
+      "doi_or_catalog_id": "LDC2013T13",
+      "files": [],
+      "genres": [],
+      "known_limitations": [
+        "CTB 7.0 source dependency, roleset-specific labels. Historical CPB 1.0 frame preview does not supply 3.0 records."
+      ],
+      "language_profiles": [
+        "zh"
+      ],
+      "local_counts": {},
+      "official_url": "https://catalog.ldc.upenn.edu/LDC2013T13",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "coverage": "predicate, roleset, argument",
+        "guideline_clarity": "UNKNOWN",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "METADATA_ONLY",
+        "source_independence": "UNKNOWN"
+      },
+      "release_date": null,
+      "reported_counts": {
+        "framesets": 26467,
+        "noun_instances": 14525,
+        "verb_instances": 173206
+      },
+      "retrieval_status": "OFFICIAL_ACCESS",
+      "retrieved_at": null,
+      "rights": {
+        "access_agreement": "LDC User Agreement for Non-Members; use only official licensed route.",
+        "annotation_license": null,
+        "attribution": [],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": null,
+        "redistribution_derived": "PROHIBITED_OR_CONTROLLED",
+        "redistribution_raw": "PROHIBITED_OR_CONTROLLED"
+      },
+      "source_id": "CPB-3.0",
+      "source_type": "TREEBANK",
+      "title": "Chinese Proposition Bank 3.0",
+      "version": "3.0"
+    },
+    {
+      "annotation_scheme": null,
+      "annotation_units": [
+        "sentence graph",
+        "concept alignment",
+        "relation alignment",
+        "dependency"
+      ],
+      "annotator_process": {},
+      "authors": [],
+      "doi_or_catalog_id": "LDC2021T13",
+      "files": [],
+      "genres": [],
+      "known_limitations": [
+        "Aligned with CTB 8.0. Public catalog only; corpus requires LDC access."
+      ],
+      "language_profiles": [
+        "zh"
+      ],
+      "local_counts": {},
+      "official_url": "https://catalog.ldc.upenn.edu/LDC2021T13",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "coverage": "sentence graph, concept alignment, relation alignment, dependency",
+        "guideline_clarity": "UNKNOWN",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "METADATA_ONLY",
+        "source_independence": "UNKNOWN"
+      },
+      "release_date": null,
+      "reported_counts": {
+        "sentences": 20078
+      },
+      "retrieval_status": "OFFICIAL_ACCESS",
+      "retrieved_at": null,
+      "rights": {
+        "access_agreement": "LDC User Agreement for Non-Members; use only official licensed route.",
+        "annotation_license": null,
+        "attribution": [],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": null,
+        "redistribution_derived": "PROHIBITED_OR_CONTROLLED",
+        "redistribution_raw": "PROHIBITED_OR_CONTROLLED"
+      },
+      "source_id": "CAMR-2.0",
+      "source_type": "TREEBANK",
+      "title": "Chinese Abstract Meaning Representation 2.0",
+      "version": "2.0"
+    },
+    {
+      "annotation_scheme": null,
+      "annotation_units": [
+        "event/entity graph",
+        "coreference",
+        "modality",
+        "time/space",
+        "discourse"
+      ],
+      "annotator_process": {},
+      "authors": [],
+      "doi_or_catalog_id": null,
+      "files": [],
+      "genres": [],
+      "known_limitations": [
+        "README split numbers are provisional. No raw data acquired."
+      ],
+      "language_profiles": [
+        "zh"
+      ],
+      "local_counts": {},
+      "official_url": "https://github.com/gertrude95/Chinese-Parataxis-Graph-Parsing",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "coverage": "event/entity graph, coreference, modality, time/space, discourse",
+        "guideline_clarity": "UNKNOWN",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "METADATA_ONLY",
+        "source_independence": "UNKNOWN"
+      },
+      "release_date": null,
+      "reported_counts": {
+        "provisional_split_sizes": [
+          2000,
+          1000,
+          1000,
+          1000
+        ]
+      },
+      "retrieval_status": "ACCESS_PENDING",
+      "retrieved_at": null,
+      "rights": {
+        "access_agreement": "Organizer clarification required; no repository data license found.",
+        "annotation_license": null,
+        "attribution": [],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": null,
+        "redistribution_derived": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION",
+        "redistribution_raw": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION"
+      },
+      "source_id": "CPG-2024",
+      "source_type": "TREEBANK",
+      "title": "Chinese Parataxis Graph Parsing",
+      "version": "2024 task"
+    },
+    {
+      "annotation_scheme": null,
+      "annotation_units": [
+        "factivity",
+        "veridicality",
+        "pragmatics"
+      ],
+      "annotator_process": {
+        "annotation": "expert linguistic labeling reported"
+      },
+      "authors": [],
+      "doi_or_catalog_id": "2025.ccl-2.20",
+      "files": [],
+      "genres": [],
+      "known_limitations": [
+        "Tianchi hosting verified from overview. Exact dataset use terms pending; constructed and corpus examples must stay distinct."
+      ],
+      "language_profiles": [
+        "zh"
+      ],
+      "local_counts": {},
+      "official_url": "https://aclanthology.org/2025.ccl-2.20/",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "coverage": "factivity, veridicality, pragmatics",
+        "guideline_clarity": "UNKNOWN",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "METADATA_ONLY",
+        "source_independence": "UNKNOWN"
+      },
+      "release_date": null,
+      "reported_counts": {
+        "constructed": 845,
+        "expert_labeled_approx": 3000,
+        "selected_from_corpora": 2143
+      },
+      "retrieval_status": "ACCESS_PENDING",
+      "retrieved_at": null,
+      "rights": {
+        "access_agreement": "Organizer/Tianchi terms and permission for the exact dataset version; registration route.",
+        "annotation_license": null,
+        "attribution": [],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": null,
+        "redistribution_derived": "PROHIBITED_OR_CONTROLLED",
+        "redistribution_raw": "PROHIBITED_OR_CONTROLLED"
+      },
+      "source_id": "FIE-2025",
+      "source_type": "CORPUS",
+      "title": "Chinese Factivity Inference Evaluation",
+      "version": "2025 task"
+    },
+    {
+      "annotation_scheme": null,
+      "annotation_units": [
+        "dialogue",
+        "developmental speech"
+      ],
+      "annotator_process": {},
+      "authors": [],
+      "doi_or_catalog_id": null,
+      "files": [],
+      "genres": [],
+      "known_limitations": [
+        "FAQ and Ground Rules disagree on license version. No raw transcripts/media acquired or sent to teachers."
+      ],
+      "language_profiles": [
+        "zh-Hans-child-directed",
+        "yue-Hant-child-directed"
+      ],
+      "local_counts": {},
+      "official_url": "https://talkbank.org/childes/access/Chinese/",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "coverage": "dialogue, developmental speech",
+        "guideline_clarity": "UNKNOWN",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "METADATA_ONLY",
+        "source_independence": "UNKNOWN"
+      },
+      "release_date": null,
+      "reported_counts": {},
+      "retrieval_status": "REGISTRATION_REQUIRED",
+      "retrieved_at": null,
+      "rights": {
+        "access_agreement": "Free account and corpus-specific terms required; additional controls may apply to media.",
+        "annotation_license": null,
+        "attribution": [],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": "TalkBank FAQ CC BY-NC-SA 4.0; Ground Rules CC BY-NC-SA 3.0; verify corpus-specific precise terms",
+        "redistribution_derived": "PROHIBITED_OR_CONTROLLED",
+        "redistribution_raw": "PROHIBITED_OR_CONTROLLED"
+      },
+      "source_id": "CHILDES-ZH",
+      "source_type": "CORPUS",
+      "title": "CHILDES Chinese languages",
+      "version": "online corpus index"
+    },
+    {
+      "annotation_scheme": null,
+      "annotation_units": [
+        "dialogue",
+        "news grounding"
+      ],
+      "annotator_process": {},
+      "authors": [],
+      "doi_or_catalog_id": null,
+      "files": [],
+      "genres": [],
+      "known_limitations": [
+        "Official Tencent terms PDF available. Live project route returned DNS failure or Tencent Yuanbao HTML instead of dataset. Exact archive terms unavailable."
+      ],
+      "language_profiles": [
+        "zh"
+      ],
+      "local_counts": {},
+      "official_url": "https://ailab.tencent.com/ailab/nlp/dialogue/",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "coverage": "dialogue, news grounding",
+        "guideline_clarity": "UNKNOWN",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "METADATA_ONLY",
+        "source_independence": "UNKNOWN"
+      },
+      "release_date": null,
+      "reported_counts": {
+        "dialogs": 19919,
+        "grounding_documents_approx": 6500,
+        "utterances_approx": 400000
+      },
+      "retrieval_status": "ACCESS_PENDING",
+      "retrieved_at": null,
+      "rights": {
+        "access_agreement": "Limited personal non-commercial use; official Tencent bytes and archive terms required; no dataset/derivative redistribution.",
+        "annotation_license": "Same dataset terms",
+        "attribution": [
+          "Xiaoyang Wang, Chen Li, Jianqiao Zhao and Dong Yu (AAAI-21)"
+        ],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": "Tencent AI Lab NaturalConv Dataset Terms and Conditions",
+        "redistribution_derived": "PROHIBITED_OR_CONTROLLED",
+        "redistribution_raw": "PROHIBITED_OR_CONTROLLED"
+      },
+      "source_id": "NATURALCONV",
+      "source_type": "CORPUS",
+      "title": "NaturalConv",
+      "version": "Tencent release 2021"
+    },
+    {
+      "annotation_scheme": null,
+      "annotation_units": [
+        "dialogue",
+        "knowledge graph grounding"
+      ],
+      "annotator_process": {},
+      "authors": [],
+      "doi_or_catalog_id": null,
+      "files": [],
+      "genres": [],
+      "known_limitations": [
+        "Public Apache license and data directory listing verified; no separate data/KG terms found in the pinned tree. No conversion."
+      ],
+      "language_profiles": [
+        "zh"
+      ],
+      "local_counts": {},
+      "official_url": "https://github.com/thu-coai/KdConv",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "coverage": "dialogue, knowledge graph grounding",
+        "guideline_clarity": "UNKNOWN",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "METADATA_ONLY",
+        "source_independence": "UNKNOWN"
+      },
+      "release_date": null,
+      "reported_counts": {
+        "dialogs_approx": 4500,
+        "utterances_approx": 86000
+      },
+      "retrieval_status": "ACCESS_PENDING",
+      "retrieved_at": null,
+      "rights": {
+        "access_agreement": null,
+        "annotation_license": null,
+        "attribution": [],
+        "code_license": "Apache-2.0",
+        "model_license": null,
+        "raw_data_license": null,
+        "redistribution_derived": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION",
+        "redistribution_raw": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION"
+      },
+      "source_id": "KDCONV",
+      "source_type": "CORPUS",
+      "title": "KdConv",
+      "version": "653db76432de09a004ba708a68f8bbd5500e6bec"
+    },
+    {
+      "annotation_scheme": null,
+      "annotation_units": [
+        "error span",
+        "correction"
+      ],
+      "annotator_process": {},
+      "authors": [],
+      "doi_or_catalog_id": null,
+      "files": [],
+      "genres": [],
+      "known_limitations": [
+        "Policy limited to research/evaluation/public-benefit use; annotation conventions differ by year. No files ingested."
+      ],
+      "language_profiles": [
+        "zh-Hans-learner",
+        "zh-Hant-learner"
+      ],
+      "local_counts": {},
+      "official_url": "https://github.com/blcuicall/cged_datasets",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "coverage": "error span, correction",
+        "guideline_clarity": "UNKNOWN",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "METADATA_ONLY",
+        "source_independence": "UNKNOWN"
+      },
+      "release_date": null,
+      "reported_counts": {},
+      "retrieval_status": "NOT_USED",
+      "retrieved_at": null,
+      "rights": {
+        "access_agreement": "Use official release in unchanged form; no derivatives distributed.",
+        "annotation_license": "CC BY-NC-ND 4.0",
+        "attribution": [],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": "CC BY-NC-ND 4.0",
+        "redistribution_derived": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION",
+        "redistribution_raw": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION"
+      },
+      "source_id": "CGED",
+      "source_type": "CORPUS",
+      "title": "Chinese Grammatical Error Diagnosis",
+      "version": "multi-year official index"
+    },
+    {
+      "annotation_scheme": null,
+      "annotation_units": [
+        "speech",
+        "transcript"
+      ],
+      "annotator_process": {},
+      "authors": [],
+      "doi_or_catalog_id": "SLR123",
+      "files": [],
+      "genres": [],
+      "known_limitations": [
+        "Speech extension deferred. Source restrictions preclude releasing modified audio or transcript derivatives."
+      ],
+      "language_profiles": [
+        "zh-Mandarin-spoken"
+      ],
+      "local_counts": {},
+      "official_url": "https://www.openslr.org/123/",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "coverage": "speech, transcript",
+        "guideline_clarity": "UNKNOWN",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "METADATA_ONLY",
+        "source_independence": "UNKNOWN"
+      },
+      "release_date": null,
+      "reported_counts": {
+        "hours": 180,
+        "speakers": 663
+      },
+      "retrieval_status": "NOT_USED",
+      "retrieved_at": null,
+      "rights": {
+        "access_agreement": "Use official release in unchanged form; no derivatives distributed.",
+        "annotation_license": "CC BY-NC-ND 4.0",
+        "attribution": [],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": "CC BY-NC-ND 4.0",
+        "redistribution_derived": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION",
+        "redistribution_raw": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION"
+      },
+      "source_id": "MAGICDATA-RAMC",
+      "source_type": "CORPUS",
+      "title": "MAGICDATA Mandarin Chinese Conversational Speech Corpus",
+      "version": "SLR123"
+    },
+    {
+      "annotation_scheme": null,
+      "annotation_units": [
+        "discourse coreference",
+        "zero anaphora",
+        "discourse relation"
+      ],
+      "annotator_process": {},
+      "authors": [],
+      "doi_or_catalog_id": null,
+      "files": [],
+      "genres": [],
+      "known_limitations": [
+        "Official repository describes tasks but corpus release and access terms remain TBD. No files acquired."
+      ],
+      "language_profiles": [
+        "zh"
+      ],
+      "local_counts": {},
+      "official_url": "https://github.com/GoThereGit/Chinese-AMR",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "coverage": "discourse coreference, zero anaphora, discourse relation",
+        "guideline_clarity": "UNKNOWN",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "METADATA_ONLY",
+        "source_independence": "UNKNOWN"
+      },
+      "release_date": null,
+      "reported_counts": {},
+      "retrieval_status": "ACCESS_PENDING",
+      "retrieved_at": null,
+      "rights": {
+        "access_agreement": null,
+        "annotation_license": null,
+        "attribution": [],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": null,
+        "redistribution_derived": "PROHIBITED_OR_CONTROLLED",
+        "redistribution_raw": "PROHIBITED_OR_CONTROLLED"
+      },
+      "source_id": "CAMRP-2026",
+      "source_type": "TREEBANK",
+      "title": "Chinese AMR discourse-level evaluation",
+      "version": "2026 task"
+    },
+    {
+      "annotation_scheme": "CFN-1.0-FE",
+      "annotation_units": [
+        "token",
+        "frame",
+        "element"
+      ],
+      "annotator_process": {},
+      "authors": [],
+      "doi_or_catalog_id": null,
+      "files": [
+        {
+          "bytes": 21177,
+          "path": "cfn-public-contract/README.md",
+          "sha256": "215d194d4c61ae89dbbdd2323438ad5e98a91834152d99a808e87f0d313b6921",
+          "storage": "prior Foundation raw"
+        },
+        {
+          "bytes": 11523,
+          "path": "cfn-public-contract/dataset.py",
+          "sha256": "8469bff5319811929a0f5b5e7f8cc5e933b8f99944c63351082fa84cc459e01c",
+          "storage": "prior Foundation raw"
+        },
+        {
+          "bytes": 1326,
+          "path": "cfn-public-contract/evaluate_F1.py",
+          "sha256": "7f9c5cf01c8d48a33a1359f565e67531be177d65a2587c71d28e370137a56ea8",
+          "storage": "prior Foundation raw"
+        },
+        {
+          "bytes": 1356,
+          "path": "cfn-public-contract/evaluate_F1_rc.py",
+          "sha256": "9d188096ff8b335ff9a2215c75c33044d26c103e18c81d9f9847c75993700575",
+          "storage": "prior Foundation raw"
+        },
+        {
+          "bytes": 9811,
+          "path": "CFN-1.0-DOC-SAMPLES.jsonl",
+          "sha256": "e5e97fb1b596aa10d0cbd6b5f8b59d96a451bb05d1543bd0d0254c53dbe68171",
+          "storage": "prior Foundation normalized replay"
+        }
+      ],
+      "genres": [],
+      "known_limitations": [
+        "One official published example from NLP-Foundation-01. Original 2023-era example only; not CCFSP 2024/2025 data or blind gold."
+      ],
+      "language_profiles": [
+        "zh-Hans"
+      ],
+      "local_counts": {
+        "DOCUMENTATION_EXAMPLE": 1,
+        "NOT_ASSIGNED": 1,
+        "dependencies": 0,
+        "frozen_normalized_records": 2,
+        "tokens_total": 10,
+        "treebank_sentences": 1,
+        "unresolved_token_spans": 0,
+        "word_tokens": 10
+      },
+      "official_url": "https://github.com/SXUNLP/Chinese-Frame-Semantic-Parsing/tree/17c1a668e180c18a0be95ee331a292fd0ffd9899",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "coverage": "token, frame, element",
+        "guideline_clarity": "PUBLIC_FIELD_CONTRACT",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "FROZEN_NLP_FOUNDATION_01_cb84ff1b5bcf2a16b36fc1c6dfd556a31c8802ce",
+        "source_independence": "UNKNOWN",
+        "upstream_ref": "17c1a668e180c18a0be95ee331a292fd0ffd9899"
+      },
+      "release_date": null,
+      "reported_counts": {},
+      "retrieval_status": "LOCAL_EXISTING",
+      "retrieved_at": "2026-12-01",
+      "rights": {
+        "access_agreement": null,
+        "annotation_license": "CC BY-NC 4.0",
+        "attribution": [
+          "SXUNLP organizers"
+        ],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": "CC BY-NC 4.0 per official project documentation",
+        "redistribution_derived": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION",
+        "redistribution_raw": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION"
+      },
+      "source_id": "CFN-1.0-DOC-SAMPLES",
+      "source_type": "ANNOTATION_GUIDELINE",
+      "title": "Chinese Frame Semantics 1.0 documentation example",
+      "version": "1.0"
+    },
+    {
+      "annotation_scheme": null,
+      "annotation_units": [
+        "predicate frame",
+        "roleset"
+      ],
+      "annotator_process": {},
+      "authors": [],
+      "doi_or_catalog_id": null,
+      "files": [
+        {
+          "bytes": 724,
+          "path": "predicate/CPB-1.0-preview.xml",
+          "sha256": "357fcf15e3a2687a2a32723fe650b12b1488b411b18b87e4b5d56c0666020249",
+          "storage": "prior Foundation raw"
+        },
+        {
+          "bytes": 2625,
+          "path": "CPB-1.0-PREVIEW.jsonl",
+          "sha256": "225c3c388af9eaceb6ed2a619ba6d1cedb1fa4726868e8a74dc2c6c51d684a8c",
+          "storage": "prior Foundation normalized replay"
+        }
+      ],
+      "genres": [],
+      "known_limitations": [
+        "Historical NLP-IR local XML role-definition preview; separate source from CPB 3.0 and not counted as sentence data."
+      ],
+      "language_profiles": [
+        "zh"
+      ],
+      "local_counts": {
+        "frozen_normalized_records": 1
+      },
+      "official_url": "https://catalog.ldc.upenn.edu/LDC2005T23",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "coverage": "predicate frame, roleset",
+        "guideline_clarity": "UNKNOWN",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "FROZEN_NLP_FOUNDATION_01_cb84ff1b5bcf2a16b36fc1c6dfd556a31c8802ce",
+        "source_independence": "UNKNOWN",
+        "upstream_ref": "LDC2005T23:public-preview"
+      },
+      "release_date": null,
+      "reported_counts": {},
+      "retrieval_status": "LOCAL_EXISTING",
+      "retrieved_at": "2026-12-01",
+      "rights": {
+        "access_agreement": "LDC official preview; full corpus restricted.",
+        "annotation_license": null,
+        "attribution": [],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": null,
+        "redistribution_derived": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION",
+        "redistribution_raw": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION"
+      },
+      "source_id": "CPB-1.0-PREVIEW",
+      "source_type": "ANNOTATION_GUIDELINE",
+      "title": "Chinese Proposition Bank 1.0 preview",
+      "version": "1.0"
+    },
+    {
+      "annotation_scheme": null,
+      "annotation_units": [
+        "CCG derivation",
+        "predicate argument structure"
+      ],
+      "annotator_process": {},
+      "authors": [],
+      "doi_or_catalog_id": "LDC2005T13",
+      "files": [],
+      "genres": [],
+      "known_limitations": [
+        "P2 theory comparison. English automatic conversion from Penn Treebank 2, not Chinese evidence."
+      ],
+      "language_profiles": [
+        "en"
+      ],
+      "local_counts": {},
+      "official_url": "https://catalog.ldc.upenn.edu/LDC2005T13",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "coverage": "CCG derivation, predicate argument structure",
+        "guideline_clarity": "UNKNOWN",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "METADATA_ONLY",
+        "source_independence": "UNKNOWN"
+      },
+      "release_date": "2005-05-15",
+      "reported_counts": {
+        "sentences_approx": 49000
+      },
+      "retrieval_status": "NOT_USED",
+      "retrieved_at": null,
+      "rights": {
+        "access_agreement": "LDC User Agreement for Non-Members; use only official licensed route.",
+        "annotation_license": null,
+        "attribution": [],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": null,
+        "redistribution_derived": "PROHIBITED_OR_CONTROLLED",
+        "redistribution_raw": "PROHIBITED_OR_CONTROLLED"
+      },
+      "source_id": "CCGBANK-EN",
+      "source_type": "TREEBANK",
+      "title": "CCGbank English",
+      "version": "1.1"
+    },
+    {
+      "annotation_scheme": null,
+      "annotation_units": [
+        "discourse connective",
+        "argument structure"
+      ],
+      "annotator_process": {},
+      "authors": [],
+      "doi_or_catalog_id": "LDC2014T21",
+      "files": [],
+      "genres": [],
+      "known_limitations": [
+        "P2 newswire discourse extension based on CTB 8.0; not independent of that source."
+      ],
+      "language_profiles": [
+        "zh-Mandarin"
+      ],
+      "local_counts": {},
+      "official_url": "https://catalog.ldc.upenn.edu/LDC2014T21",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "coverage": "discourse connective, argument structure",
+        "guideline_clarity": "UNKNOWN",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "METADATA_ONLY",
+        "source_independence": "UNKNOWN"
+      },
+      "release_date": null,
+      "reported_counts": {},
+      "retrieval_status": "OFFICIAL_ACCESS",
+      "retrieved_at": null,
+      "rights": {
+        "access_agreement": "LDC User Agreement for Non-Members; use only official licensed route.",
+        "annotation_license": null,
+        "attribution": [],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": null,
+        "redistribution_derived": "PROHIBITED_OR_CONTROLLED",
+        "redistribution_raw": "PROHIBITED_OR_CONTROLLED"
+      },
+      "source_id": "CDTB-0.5",
+      "source_type": "TREEBANK",
+      "title": "Chinese Discourse Treebank",
+      "version": "0.5"
+    },
+    {
+      "annotation_scheme": null,
+      "annotation_units": [
+        "dependency"
+      ],
+      "annotator_process": {},
+      "authors": [],
+      "doi_or_catalog_id": null,
+      "files": [],
+      "genres": [],
+      "known_limitations": [
+        "P2 Classical Chinese track. Keep lzh separate from modern Mandarin and Classical text in SPS."
+      ],
+      "language_profiles": [
+        "lzh"
+      ],
+      "local_counts": {},
+      "official_url": "https://universaldependencies.org/treebanks/lzh_kyoto/",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "coverage": "dependency",
+        "guideline_clarity": "UNKNOWN",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "METADATA_ONLY",
+        "source_independence": "UNKNOWN"
+      },
+      "release_date": null,
+      "reported_counts": {},
+      "retrieval_status": "NOT_USED",
+      "retrieved_at": null,
+      "rights": {
+        "access_agreement": "Exact release and applicable treebank license to be rechecked at acquisition.",
+        "annotation_license": null,
+        "attribution": [],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": null,
+        "redistribution_derived": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION",
+        "redistribution_raw": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION"
+      },
+      "source_id": "UD-LZH-KYOTO",
+      "source_type": "TREEBANK",
+      "title": "UD Classical Chinese Kyoto",
+      "version": "UD r2.19 index"
+    },
+    {
+      "annotation_scheme": null,
+      "annotation_units": [
+        "constituency",
+        "POS",
+        "role",
+        "dependency"
+      ],
+      "annotator_process": {},
+      "authors": [],
+      "doi_or_catalog_id": null,
+      "files": [],
+      "genres": [],
+      "known_limitations": [
+        "P2 Taiwanese Mandarin distinct profile. Official converter paper supplies mapping evidence, not a license for corpus files."
+      ],
+      "language_profiles": [
+        "zh-Hant-TW"
+      ],
+      "local_counts": {},
+      "official_url": "https://aclanthology.org/2022.law-1.4/",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "coverage": "constituency, POS, role, dependency",
+        "guideline_clarity": "UNKNOWN",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "METADATA_ONLY",
+        "source_independence": "UNKNOWN"
+      },
+      "release_date": null,
+      "reported_counts": {},
+      "retrieval_status": "NOT_USED",
+      "retrieved_at": null,
+      "rights": {
+        "access_agreement": null,
+        "annotation_license": null,
+        "attribution": [],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": null,
+        "redistribution_derived": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION",
+        "redistribution_raw": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION"
+      },
+      "source_id": "SINICA-UD-CONVERSION",
+      "source_type": "PAPER",
+      "title": "Sinica Mandarin Treebank to UD",
+      "version": "2022"
+    },
+    {
+      "annotation_scheme": null,
+      "annotation_units": [
+        "dependency"
+      ],
+      "annotator_process": {},
+      "authors": [],
+      "doi_or_catalog_id": null,
+      "files": [],
+      "genres": [],
+      "known_limitations": [
+        "P2 regional-language route. Use a separate profile, never collapse into Mandarin."
+      ],
+      "language_profiles": [
+        "wuu"
+      ],
+      "local_counts": {},
+      "official_url": "https://universaldependencies.org/treebanks/wuu_shud/",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "coverage": "dependency",
+        "guideline_clarity": "UNKNOWN",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "METADATA_ONLY",
+        "source_independence": "UNKNOWN"
+      },
+      "release_date": null,
+      "reported_counts": {},
+      "retrieval_status": "NOT_USED",
+      "retrieved_at": null,
+      "rights": {
+        "access_agreement": "Exact release terms needed before ingestion.",
+        "annotation_license": null,
+        "attribution": [],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": null,
+        "redistribution_derived": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION",
+        "redistribution_raw": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION"
+      },
+      "source_id": "UD-WUU-SHUD",
+      "source_type": "TREEBANK",
+      "title": "UD Shanghainese ShUD",
+      "version": "UD r2.19 index"
+    },
+    {
+      "annotation_scheme": null,
+      "annotation_units": [
+        "character-level dependency"
+      ],
+      "annotator_process": {},
+      "authors": [],
+      "doi_or_catalog_id": null,
+      "files": [],
+      "genres": [],
+      "known_limitations": [
+        "P2 domain-specific route. Character-level annotations and patent register require separate comparisons."
+      ],
+      "language_profiles": [
+        "zh-Hans-patent"
+      ],
+      "local_counts": {},
+      "official_url": "https://universaldependencies.org/treebanks/zh_patentchar/",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "coverage": "character-level dependency",
+        "guideline_clarity": "UNKNOWN",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "METADATA_ONLY",
+        "source_independence": "UNKNOWN"
+      },
+      "release_date": null,
+      "reported_counts": {},
+      "retrieval_status": "NOT_USED",
+      "retrieved_at": null,
+      "rights": {
+        "access_agreement": "Exact release terms needed before ingestion.",
+        "annotation_license": null,
+        "attribution": [],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": null,
+        "redistribution_derived": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION",
+        "redistribution_raw": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION"
+      },
+      "source_id": "UD-ZH-PATENTCHAR",
+      "source_type": "TREEBANK",
+      "title": "UD Chinese PatentChar",
+      "version": "UD r2.19 index"
+    },
+    {
+      "annotation_scheme": "UD-v2",
+      "annotation_units": [
+        "token",
+        "POS",
+        "morphology",
+        "dependency"
+      ],
+      "annotator_process": {
+        "maintainer_description": "Simplified using OpenCC with manual corrections. Program-assigned lemmas have only partial review."
+      },
+      "authors": [
+        "Peng Qi and Koichi Yasuoka; UD Chinese GSD contributors"
+      ],
+      "doi_or_catalog_id": null,
+      "files": [
+        {
+          "bytes": 2524307,
+          "path": "UD-GSDSIMP/repository.zip",
+          "sha256": "fd65570687cb27e90c0c6e5036160794fd32195c8fbc4e6b90733224100c2272"
+        },
+        {
+          "bytes": 202,
+          "path": "UD-GSDSIMP/UD_Chinese-GSDSimp-9cec74a70258bd354327d40a8e9837d942d88f85/LICENSE.txt",
+          "sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79"
+        },
+        {
+          "bytes": 3105,
+          "path": "UD-GSDSIMP/UD_Chinese-GSDSimp-9cec74a70258bd354327d40a8e9837d942d88f85/README.md",
+          "sha256": "02287bdf80282151d8ca7ef3c3f7a3c3b98609f7266f145e3e3dd0a05693abd3"
+        },
+        {
+          "bytes": 5996,
+          "path": "UD-GSDSIMP/UD_Chinese-GSDSimp-9cec74a70258bd354327d40a8e9837d942d88f85/stats.xml",
+          "sha256": "f67d5eb3a8b43fca78a64a4f78d76ee7b3906b3a869fcba7ae77ade2c83c0f9e"
+        },
+        {
+          "bytes": 1195378,
+          "path": "UD-GSDSIMP/UD_Chinese-GSDSimp-9cec74a70258bd354327d40a8e9837d942d88f85/zh_gsdsimp-ud-dev.conllu",
+          "sha256": "bd494a95dc3ba35005141daf44f35f51b5bc3497c6921fc2af419313e01857b1"
+        },
+        {
+          "bytes": 1136615,
+          "path": "UD-GSDSIMP/UD_Chinese-GSDSimp-9cec74a70258bd354327d40a8e9837d942d88f85/zh_gsdsimp-ud-test.conllu",
+          "sha256": "5af5c5b74afb334f2d4f6e95e32764a22569c809726edaa2be59761616452f0b"
+        },
+        {
+          "bytes": 9321026,
+          "path": "UD-GSDSIMP/UD_Chinese-GSDSimp-9cec74a70258bd354327d40a8e9837d942d88f85/zh_gsdsimp-ud-train.conllu",
+          "sha256": "afa9d230acde5173c779d9a1b270a1da0c2174df47fbc74151c4c9958d113d02"
+        }
+      ],
+      "genres": [
+        "wiki"
+      ],
+      "known_limitations": [
+        "Simplified using OpenCC with manual corrections. Program-assigned lemmas have only partial review.",
+        "Treebank annotation license does not establish all underlying text rights."
+      ],
+      "language_profiles": [
+        "zh-Hans"
+      ],
+      "local_counts": {
+        "DEV": 500,
+        "FILE_ONLY": 4997,
+        "TEST": 500,
+        "TRAIN": 3997,
+        "dependencies": 123289,
+        "tokens_total": 123289,
+        "treebank_sentences": 4997,
+        "unresolved_token_spans": 0,
+        "word_tokens": 123289
+      },
+      "official_url": "https://universaldependencies.org/treebanks/zh_gsdsimp/",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "commit": "9cec74a70258bd354327d40a8e9837d942d88f85",
+        "coverage": "token, POS, morphology, dependency",
+        "guideline_clarity": "PUBLIC_UD_AND_TREEBANK_README",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "IMMUTABLE_OFFICIAL_GITHUB_ARCHIVE_SHA256_VERIFIED",
+        "source_independence": "DERIVED_GSD_TRADITIONAL"
+      },
+      "release_date": "2026-11-15",
+      "reported_counts": {
+        "sentences": 4997,
+        "word_tokens": 123289
+      },
+      "retrieval_status": "OPEN",
+      "retrieved_at": "2026-12-01",
+      "rights": {
+        "access_agreement": "Exact treebank LICENSE.txt; this release keeps original text and derivatives local.",
+        "annotation_license": "CC BY-SA 4.0",
+        "attribution": [
+          "Peng Qi and Koichi Yasuoka; UD Chinese GSD contributors"
+        ],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": null,
+        "redistribution_derived": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION",
+        "redistribution_raw": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION"
+      },
+      "source_id": "UD-GSDSIMP",
+      "source_type": "TREEBANK",
+      "title": "UD Chinese-GSDSimp r2.19",
+      "version": "r2.19"
+    },
+    {
+      "annotation_scheme": "UD-v2",
+      "annotation_units": [
+        "token",
+        "POS",
+        "morphology",
+        "dependency"
+      ],
+      "annotator_process": {
+        "maintainer_description": "Pedagogical examples, not learner production. Manual mSUD underlying the released UD conversion."
+      },
+      "authors": [
+        "UD Chinese-Beginner contributors and Chinese Grammar Wiki"
+      ],
+      "doi_or_catalog_id": null,
+      "files": [
+        {
+          "bytes": 825944,
+          "path": "UD-CHINESE-BEGINNER/repository.zip",
+          "sha256": "05ca0aca9bdb5c54d92a3938218ffbd9459e8b079815f22c65c1a5bc124e6ce5"
+        },
+        {
+          "bytes": 801,
+          "path": "UD-CHINESE-BEGINNER/UD_Chinese-Beginner-1897cec0077a0a8cd20beec73a456c6ee92f4722/LICENSE.txt",
+          "sha256": "8e52de6d28cf096aa72b129e798ff61b716813fba109f78bb4d8b81fcdb8cd4e"
+        },
+        {
+          "bytes": 3709,
+          "path": "UD-CHINESE-BEGINNER/UD_Chinese-Beginner-1897cec0077a0a8cd20beec73a456c6ee92f4722/README.md",
+          "sha256": "455d56f6d509c2ef12e5c1195ab021292c0fdffa7a704f9a3202006c25389dc2"
+        },
+        {
+          "bytes": 5205,
+          "path": "UD-CHINESE-BEGINNER/UD_Chinese-Beginner-1897cec0077a0a8cd20beec73a456c6ee92f4722/stats.xml",
+          "sha256": "d633886b35b486871e720cffa9dc30f42169a30594ef3a0e205ebbe924e39ef4"
+        },
+        {
+          "bytes": 2399413,
+          "path": "UD-CHINESE-BEGINNER/UD_Chinese-Beginner-1897cec0077a0a8cd20beec73a456c6ee92f4722/zh_beginner-ud-test.conllu",
+          "sha256": "cf867de93fd211bf9de4b3bf059ff2734ae7b4c364f2849468a0f2b8b11b7489"
+        }
+      ],
+      "genres": [
+        "grammar reference"
+      ],
+      "known_limitations": [
+        "Pedagogical examples, not learner production. Manual mSUD underlying the released UD conversion."
+      ],
+      "language_profiles": [
+        "zh-Hans-pedagogical"
+      ],
+      "local_counts": {
+        "NATIVE_CHAPTER_URI": 2295,
+        "TEST": 2295,
+        "dependencies": 19999,
+        "tokens_total": 19999,
+        "treebank_sentences": 2295,
+        "unresolved_token_spans": 0,
+        "word_tokens": 19999
+      },
+      "official_url": "https://universaldependencies.org/treebanks/zh_beginner/",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "commit": "1897cec0077a0a8cd20beec73a456c6ee92f4722",
+        "coverage": "token, POS, morphology, dependency",
+        "guideline_clarity": "PUBLIC_UD_AND_TREEBANK_README",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "IMMUTABLE_OFFICIAL_GITHUB_ARCHIVE_SHA256_VERIFIED",
+        "source_independence": "UNKNOWN"
+      },
+      "release_date": "2026-11-15",
+      "reported_counts": {
+        "manually_annotated_as_of_2023-10-12": 2295,
+        "prospective_sentences_approx": 4300
+      },
+      "retrieval_status": "OPEN",
+      "retrieved_at": "2026-12-01",
+      "rights": {
+        "access_agreement": "Exact treebank LICENSE.txt; this release keeps original text and derivatives local.",
+        "annotation_license": "CC BY-NC-SA 3.0",
+        "attribution": [
+          "UD Chinese-Beginner contributors and Chinese Grammar Wiki"
+        ],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": "CC BY-NC-SA 3.0",
+        "redistribution_derived": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION",
+        "redistribution_raw": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION"
+      },
+      "source_id": "UD-CHINESE-BEGINNER",
+      "source_type": "TREEBANK",
+      "title": "UD Chinese-Beginner r2.19",
+      "version": "r2.19"
+    },
+    {
+      "annotation_scheme": "UD-v2",
+      "annotation_units": [
+        "token",
+        "POS",
+        "morphology",
+        "dependency"
+      ],
+      "annotator_process": {
+        "maintainer_description": "Traditional Chinese paired with Cantonese-HK. Genre is mixed spoken register and subtitles."
+      },
+      "authors": [
+        "Herman H. M. Leung and Tak-sum Wong et al."
+      ],
+      "doi_or_catalog_id": null,
+      "files": [
+        {
+          "bytes": 166408,
+          "path": "UD-CHINESE-HK/repository.zip",
+          "sha256": "6d4ff8e2d9207323e0d79de2cecc018c5b7b3a9d8e81555d3d7db22c572c5f2e"
+        },
+        {
+          "bytes": 202,
+          "path": "UD-CHINESE-HK/UD_Chinese-HK-72dbb27668c13daa1fb456a14af823d445dc4c3a/LICENSE.txt",
+          "sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79"
+        },
+        {
+          "bytes": 5228,
+          "path": "UD-CHINESE-HK/UD_Chinese-HK-72dbb27668c13daa1fb456a14af823d445dc4c3a/README.md",
+          "sha256": "9cc01e2a1cdfc9baa9a7a34a8ce7ce68a7fc2a407c59ad7d2505064aee3c72b3"
+        },
+        {
+          "bytes": 4736,
+          "path": "UD-CHINESE-HK/UD_Chinese-HK-72dbb27668c13daa1fb456a14af823d445dc4c3a/stats.xml",
+          "sha256": "b2205e4f98724cb63a151aa4eb99494173a3dce10604100d7f6011b6d113d85a"
+        },
+        {
+          "bytes": 942232,
+          "path": "UD-CHINESE-HK/UD_Chinese-HK-72dbb27668c13daa1fb456a14af823d445dc4c3a/zh_hk-ud-test.conllu",
+          "sha256": "a71ff348dd1e45c2cd525ed537a78d6c4b6c5edc15a19641bedc0a8465de820e"
+        }
+      ],
+      "genres": [
+        "film subtitles and legislative proceedings"
+      ],
+      "known_limitations": [
+        "Traditional Chinese paired with Cantonese-HK. Genre is mixed spoken register and subtitles.",
+        "Treebank annotation license does not establish all underlying text rights."
+      ],
+      "language_profiles": [
+        "zh-Hant-HK"
+      ],
+      "local_counts": {
+        "DOCUMENTED_ORIGIN_RANGE": 1004,
+        "TEST": 1004,
+        "dependencies": 9874,
+        "tokens_total": 9874,
+        "treebank_sentences": 1004,
+        "unresolved_token_spans": 0,
+        "word_tokens": 9874
+      },
+      "official_url": "https://universaldependencies.org/treebanks/zh_hk/",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "commit": "72dbb27668c13daa1fb456a14af823d445dc4c3a",
+        "coverage": "token, POS, morphology, dependency",
+        "guideline_clarity": "PUBLIC_UD_AND_TREEBANK_README",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "IMMUTABLE_OFFICIAL_GITHUB_ARCHIVE_SHA256_VERIFIED",
+        "source_independence": "PARALLEL_HK"
+      },
+      "release_date": "2026-11-15",
+      "reported_counts": {},
+      "retrieval_status": "OPEN",
+      "retrieved_at": "2026-12-01",
+      "rights": {
+        "access_agreement": "Exact treebank LICENSE.txt; this release keeps original text and derivatives local.",
+        "annotation_license": "CC BY-SA 4.0",
+        "attribution": [
+          "Herman H. M. Leung and Tak-sum Wong et al."
+        ],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": null,
+        "redistribution_derived": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION",
+        "redistribution_raw": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION"
+      },
+      "source_id": "UD-CHINESE-HK",
+      "source_type": "TREEBANK",
+      "title": "UD Chinese-HK r2.19",
+      "version": "r2.19"
+    },
+    {
+      "annotation_scheme": "UD-v2",
+      "annotation_units": [
+        "token",
+        "POS",
+        "morphology",
+        "dependency"
+      ],
+      "annotator_process": {
+        "maintainer_description": "Cantonese paired with Chinese-HK. Programmatic lemmas are not uniformly manually checked."
+      },
+      "authors": [
+        "Tak-sum Wong and Herman H. M. Leung et al."
+      ],
+      "doi_or_catalog_id": null,
+      "files": [
+        {
+          "bytes": 126177,
+          "path": "UD-YUE-HK/repository.zip",
+          "sha256": "f44c0dd2c15b7931144369b33459f2d96503b80493574bb97bee88ab3b329100"
+        },
+        {
+          "bytes": 202,
+          "path": "UD-YUE-HK/UD_Cantonese-HK-2704e22cadefe2d16968685b8c7d727e312ee14b/LICENSE.txt",
+          "sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79"
+        },
+        {
+          "bytes": 5114,
+          "path": "UD-YUE-HK/UD_Cantonese-HK-2704e22cadefe2d16968685b8c7d727e312ee14b/README.md",
+          "sha256": "2067d1face9c636e49a5d3cdc36fd894dfb0cae0850e22decb829ce9b871e44c"
+        },
+        {
+          "bytes": 4726,
+          "path": "UD-YUE-HK/UD_Cantonese-HK-2704e22cadefe2d16968685b8c7d727e312ee14b/stats.xml",
+          "sha256": "74c6fb02b89e3604e648ae831b2c9121516aa0ab53a0d972ef8f771fcfd44047"
+        },
+        {
+          "bytes": 757406,
+          "path": "UD-YUE-HK/UD_Cantonese-HK-2704e22cadefe2d16968685b8c7d727e312ee14b/yue_hk-ud-test.conllu",
+          "sha256": "ffbd48ca7ff269ca162e285d6142a48ab90897f49c42ced838f9712c4bf4df2b"
+        }
+      ],
+      "genres": [
+        "film transcripts and legislative proceedings"
+      ],
+      "known_limitations": [
+        "Cantonese paired with Chinese-HK. Programmatic lemmas are not uniformly manually checked.",
+        "Treebank annotation license does not establish all underlying text rights."
+      ],
+      "language_profiles": [
+        "yue-Hant-HK"
+      ],
+      "local_counts": {
+        "DOCUMENTED_ORIGIN_RANGE": 1004,
+        "TEST": 1004,
+        "dependencies": 13918,
+        "tokens_total": 13918,
+        "treebank_sentences": 1004,
+        "unresolved_token_spans": 0,
+        "word_tokens": 13918
+      },
+      "official_url": "https://universaldependencies.org/treebanks/yue_hk/",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "commit": "2704e22cadefe2d16968685b8c7d727e312ee14b",
+        "coverage": "token, POS, morphology, dependency",
+        "guideline_clarity": "PUBLIC_UD_AND_TREEBANK_README",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "IMMUTABLE_OFFICIAL_GITHUB_ARCHIVE_SHA256_VERIFIED",
+        "source_independence": "PARALLEL_HK"
+      },
+      "release_date": "2026-11-15",
+      "reported_counts": {},
+      "retrieval_status": "OPEN",
+      "retrieved_at": "2026-12-01",
+      "rights": {
+        "access_agreement": "Exact treebank LICENSE.txt; this release keeps original text and derivatives local.",
+        "annotation_license": "CC BY-SA 4.0",
+        "attribution": [
+          "Tak-sum Wong and Herman H. M. Leung et al."
+        ],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": null,
+        "redistribution_derived": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION",
+        "redistribution_raw": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION"
+      },
+      "source_id": "UD-YUE-HK",
+      "source_type": "TREEBANK",
+      "title": "UD Cantonese-HK r2.19",
+      "version": "r2.19"
+    },
+    {
+      "annotation_scheme": "UD-v2",
+      "annotation_units": [
+        "token",
+        "POS",
+        "morphology",
+        "dependency"
+      ],
+      "annotator_process": {
+        "maintainer_description": "Learner Mandarin, not native-speaker gold. Only official root release CoNLL-U used; not-to-release files excluded."
+      },
+      "authors": [
+        "Keying Li, Herman Leung and John Lee"
+      ],
+      "doi_or_catalog_id": null,
+      "files": [
+        {
+          "bytes": 216048,
+          "path": "UD-CHINESE-CFL/repository.zip",
+          "sha256": "76b89e695f1c31e28d5f1a8ba9f7544c613310479e3df663b4098675218ae79a"
+        },
+        {
+          "bytes": 202,
+          "path": "UD-CHINESE-CFL/UD_Chinese-CFL-ad71b068e4581343dab897ef2d54abf102580897/LICENSE.txt",
+          "sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79"
+        },
+        {
+          "bytes": 7817,
+          "path": "UD-CHINESE-CFL/UD_Chinese-CFL-ad71b068e4581343dab897ef2d54abf102580897/README.md",
+          "sha256": "987630d654b7ec57e164518f5a1083ea9f3f490320d28ad23959d88b853c11af"
+        },
+        {
+          "bytes": 4500,
+          "path": "UD-CHINESE-CFL/UD_Chinese-CFL-ad71b068e4581343dab897ef2d54abf102580897/stats.xml",
+          "sha256": "9a7ee6423e054e309d5fb514ce132e482b1bf673ec1727c8e040275c7ad7299e"
+        },
+        {
+          "bytes": 651965,
+          "path": "UD-CHINESE-CFL/UD_Chinese-CFL-ad71b068e4581343dab897ef2d54abf102580897/zh_cfl-ud-test.conllu",
+          "sha256": "5eb666265585bc1cd1a04ea5ca2d94f2ddc6f00b782ae7dfe815e08504879923"
+        }
+      ],
+      "genres": [
+        "learner essays"
+      ],
+      "known_limitations": [
+        "Learner Mandarin, not native-speaker gold. Only official root release CoNLL-U used; not-to-release files excluded.",
+        "Treebank annotation license does not establish all underlying text rights."
+      ],
+      "language_profiles": [
+        "zh-Hans-learner"
+      ],
+      "local_counts": {
+        "SOURCE_ID_ESSAY_GROUP": 451,
+        "TEST": 451,
+        "dependencies": 7256,
+        "tokens_total": 7256,
+        "treebank_sentences": 451,
+        "unresolved_token_spans": 0,
+        "word_tokens": 7256
+      },
+      "official_url": "https://universaldependencies.org/treebanks/zh_cfl/",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "commit": "ad71b068e4581343dab897ef2d54abf102580897",
+        "coverage": "token, POS, morphology, dependency",
+        "guideline_clarity": "PUBLIC_UD_AND_TREEBANK_README",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "IMMUTABLE_OFFICIAL_GITHUB_ARCHIVE_SHA256_VERIFIED",
+        "source_independence": "UNKNOWN"
+      },
+      "release_date": "2026-11-15",
+      "reported_counts": {},
+      "retrieval_status": "OPEN",
+      "retrieved_at": "2026-12-01",
+      "rights": {
+        "access_agreement": "Exact treebank LICENSE.txt; this release keeps original text and derivatives local.",
+        "annotation_license": "CC BY-SA 4.0",
+        "attribution": [
+          "Keying Li, Herman Leung and John Lee"
+        ],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": null,
+        "redistribution_derived": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION",
+        "redistribution_raw": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION"
+      },
+      "source_id": "UD-CHINESE-CFL",
+      "source_type": "TREEBANK",
+      "title": "UD Chinese-CFL r2.19",
+      "version": "r2.19"
+    },
+    {
+      "annotation_scheme": "UD-v2",
+      "annotation_units": [
+        "token",
+        "POS",
+        "morphology",
+        "dependency"
+      ],
+      "annotator_process": {
+        "maintainer_description": "Simplified using OpenCC with manual corrections. Program-assigned lemmas have only partial review."
+      },
+      "authors": [
+        "Peng Qi and Koichi Yasuoka; UD Chinese GSD contributors"
+      ],
+      "doi_or_catalog_id": null,
+      "files": [
+        {
+          "bytes": 2524322,
+          "path": "ud-gsdsimp-r2.17/r2.17.zip",
+          "sha256": "e4bd48bfeed98dddbf57bcca22117c3f39d020a92e0e675ff8ff69e3e6d7bb8c",
+          "storage": "prior Foundation raw"
+        },
+        {
+          "bytes": 3105,
+          "path": "ud-gsdsimp-r2.17/README.md",
+          "sha256": "02287bdf80282151d8ca7ef3c3f7a3c3b98609f7266f145e3e3dd0a05693abd3",
+          "storage": "prior Foundation raw"
+        },
+        {
+          "bytes": 202,
+          "path": "ud-gsdsimp-r2.17/LICENSE.txt",
+          "sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79",
+          "storage": "prior Foundation raw"
+        },
+        {
+          "bytes": 5996,
+          "path": "ud-gsdsimp-r2.17/stats.xml",
+          "sha256": "6a24a6e322ee5a2d857f1c3cf0d96c6c91ba95d6df5a3a864bc1d078b4b389b5",
+          "storage": "prior Foundation raw"
+        },
+        {
+          "bytes": 9321012,
+          "path": "ud-gsdsimp-r2.17/zh_gsdsimp-ud-train.conllu",
+          "sha256": "956636fe612a1166e8b19e7413fee2e73d68231aca2f0455be2c616b947d629d",
+          "storage": "prior Foundation raw"
+        },
+        {
+          "bytes": 1195377,
+          "path": "ud-gsdsimp-r2.17/zh_gsdsimp-ud-dev.conllu",
+          "sha256": "d03f1eeb93b16071bfbbe6c76b971554be87c9a2307b3f3a820dd7c07f73fb63",
+          "storage": "prior Foundation raw"
+        },
+        {
+          "bytes": 1136613,
+          "path": "ud-gsdsimp-r2.17/zh_gsdsimp-ud-test.conllu",
+          "sha256": "3af8046a6f32477b4d5cf3dd06bbf38682a380fe77aade3f68de97e51ab94900",
+          "storage": "prior Foundation raw"
+        }
+      ],
+      "genres": [
+        "wiki"
+      ],
+      "known_limitations": [
+        "Simplified using OpenCC with manual corrections. Program-assigned lemmas have only partial review.",
+        "Treebank annotation license does not establish all underlying text rights."
+      ],
+      "language_profiles": [
+        "zh-Hans"
+      ],
+      "local_counts": {
+        "DEV": 500,
+        "FILE_ONLY": 4997,
+        "TEST": 500,
+        "TRAIN": 3997,
+        "dependencies": 123289,
+        "tokens_total": 123289,
+        "unresolved_token_spans": 0,
+        "word_tokens": 123289
+      },
+      "official_url": "https://universaldependencies.org/treebanks/zh_gsdsimp/",
+      "quality_profile": {
+        "adjudication": "UNKNOWN",
+        "agreement": "UNKNOWN",
+        "annotator_independence": "UNKNOWN",
+        "authority": "PUBLISHER_OR_MAINTAINER",
+        "commit": "7b61ed473f963e911788efdf1f478154bc1053e4",
+        "coverage": "token, POS, morphology, dependency",
+        "guideline_clarity": "PUBLIC_UD_AND_TREEBANK_README",
+        "provenance": "OFFICIAL_PRIMARY_METADATA",
+        "reproducibility": "FROZEN_FINGERPRINT_VERIFIED_EXCLUDED_FROM_NEW_CORPUS",
+        "source_independence": "DERIVED_GSD_TRADITIONAL"
+      },
+      "release_date": "2025-11-15",
+      "reported_counts": {
+        "sentences": 4997,
+        "word_tokens": 123289
+      },
+      "retrieval_status": "LOCAL_EXISTING",
+      "retrieved_at": null,
+      "rights": {
+        "access_agreement": "Exact treebank LICENSE.txt; this release keeps original text and derivatives local.",
+        "annotation_license": "CC BY-SA 4.0",
+        "attribution": [
+          "Peng Qi and Koichi Yasuoka; UD Chinese GSD contributors"
+        ],
+        "code_license": null,
+        "model_license": null,
+        "raw_data_license": null,
+        "redistribution_derived": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION",
+        "redistribution_raw": "NOT_APPROVED_FOR_PROJECT_REDISTRIBUTION"
+      },
+      "source_id": "UD-GSDSIMP-R2.17",
+      "source_type": "TREEBANK",
+      "title": "UD Chinese-GSDSimp r2.17",
+      "version": "r2.17"
+    }
+  ],
+  "version": "1.0.0"
+}

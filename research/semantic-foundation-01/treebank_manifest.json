@@ -1,0 +1,146 @@
+{
+  "alignment_diagnostics": {},
+  "canonical_offset_contract": "unicode_codepoint zero-based half-open; unavailable spans remain null",
+  "deduplication": {
+    "EXACT_TEXT": {
+      "affected_sentences": 0,
+      "cross_split_groups": 0,
+      "duplicate_groups": 73
+    },
+    "FOLDED_TEXT": {
+      "affected_sentences": 0,
+      "cross_split_groups": 0,
+      "duplicate_groups": 83
+    },
+    "NATIVE_PARALLEL_KEY": {
+      "affected_sentences": 0,
+      "cross_split_groups": 0,
+      "duplicate_groups": 1004
+    },
+    "SOURCE_DOCUMENT_GROUP": {
+      "affected_sentences": 0,
+      "cross_split_groups": 0,
+      "duplicate_groups": 294
+    },
+    "excluded_from_mixed_split_evaluation": 0
+  },
+  "frozen_adapter": {
+    "bytes": 8586,
+    "path": "syntax.py",
+    "sha256": "d12d86a1e3776e44cb194076beef0762cbc1525fdd60640aec9aa2c8b11a219d"
+  },
+  "historical_gsdsimp_r2.17_quarantined": 0,
+  "historical_release_diff": [
+    {
+      "byte_identical": false,
+      "path": "zh_gsdsimp-ud-dev.conllu",
+      "r2.17_sha256": "d03f1eeb93b16071bfbbe6c76b971554be87c9a2307b3f3a820dd7c07f73fb63",
+      "r2.19_sha256": "bd494a95dc3ba35005141daf44f35f51b5bc3497c6921fc2af419313e01857b1"
+    },
+    {
+      "byte_identical": false,
+      "path": "zh_gsdsimp-ud-test.conllu",
+      "r2.17_sha256": "3af8046a6f32477b4d5cf3dd06bbf38682a380fe77aade3f68de97e51ab94900",
+      "r2.19_sha256": "5af5c5b74afb334f2d4f6e95e32764a22569c809726edaa2be59761616452f0b"
+    },
+    {
+      "byte_identical": false,
+      "path": "zh_gsdsimp-ud-train.conllu",
+      "r2.17_sha256": "956636fe612a1166e8b19e7413fee2e73d68231aca2f0455be2c616b947d629d",
+      "r2.19_sha256": "afa9d230acde5173c779d9a1b270a1da0c2174df47fbc74151c4c9958d113d02"
+    }
+  ],
+  "language_profiles": {
+    "yue-Hant-HK": 1004,
+    "zh-Hans": 4998,
+    "zh-Hans-learner": 451,
+    "zh-Hans-pedagogical": 2295,
+    "zh-Hant-HK": 1004
+  },
+  "nonempty_view_sentences": {
+    "constructions": 2295,
+    "dependencies": 9751,
+    "frames": 1,
+    "mentions": 1,
+    "tokens": 9752
+  },
+  "private_files": [
+    {
+      "bytes": 257125387,
+      "path": "sentences.jsonl",
+      "sha256": "3389cf82f4718095478e6ba1c4083c296ad86e45b0664a8a96fb2e2143d9245d"
+    },
+    {
+      "bytes": 0,
+      "path": "quarantine.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "published_documentation_examples": 1,
+  "quarantined": 0,
+  "rights_boundary": "PRIVATE_LOCAL_ONLY",
+  "source_details": {
+    "CFN-1.0-DOC-SAMPLES": {
+      "DOCUMENTATION_EXAMPLE": 1,
+      "NOT_ASSIGNED": 1,
+      "dependencies": 0,
+      "tokens_total": 10,
+      "unresolved_token_spans": 0,
+      "word_tokens": 10
+    },
+    "UD-CHINESE-BEGINNER": {
+      "NATIVE_CHAPTER_URI": 2295,
+      "TEST": 2295,
+      "dependencies": 19999,
+      "tokens_total": 19999,
+      "unresolved_token_spans": 0,
+      "word_tokens": 19999
+    },
+    "UD-CHINESE-CFL": {
+      "SOURCE_ID_ESSAY_GROUP": 451,
+      "TEST": 451,
+      "dependencies": 7256,
+      "tokens_total": 7256,
+      "unresolved_token_spans": 0,
+      "word_tokens": 7256
+    },
+    "UD-CHINESE-HK": {
+      "DOCUMENTED_ORIGIN_RANGE": 1004,
+      "TEST": 1004,
+      "dependencies": 9874,
+      "tokens_total": 9874,
+      "unresolved_token_spans": 0,
+      "word_tokens": 9874
+    },
+    "UD-GSDSIMP": {
+      "DEV": 500,
+      "FILE_ONLY": 4997,
+      "TEST": 500,
+      "TRAIN": 3997,
+      "dependencies": 123289,
+      "tokens_total": 123289,
+      "unresolved_token_spans": 0,
+      "word_tokens": 123289
+    },
+    "UD-YUE-HK": {
+      "DOCUMENTED_ORIGIN_RANGE": 1004,
+      "TEST": 1004,
+      "dependencies": 13918,
+      "tokens_total": 13918,
+      "unresolved_token_spans": 0,
+      "word_tokens": 13918
+    }
+  },
+  "source_sentence_counts": {
+    "CFN-1.0-DOC-SAMPLES": 1,
+    "UD-CHINESE-BEGINNER": 2295,
+    "UD-CHINESE-CFL": 451,
+    "UD-CHINESE-HK": 1004,
+    "UD-GSDSIMP": 4997,
+    "UD-YUE-HK": 1004
+  },
+  "split_policy": "SOURCE_SPLITS_PRESERVED; NO_POOLED_TRAIN_TEST_SET; HK_PARALLEL_PROFILES_SEPARATE",
+  "total_treebank_sentences": 9752,
+  "validated_sentence_contract": 9752,
+  "version": "oa-treebank-1.0.0"
+}
