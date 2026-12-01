@@ -22875,6 +22875,13 @@
 - 任务 UNKNOWN。状态 UNKNOWN。证据 GIT_OBJECT。复核 UNKNOWN。
 - 原始证据 。Git 11fd81cac9701a19e99edf78f5ec18d810397b36。
 
+## 2026-12-01
+
+### W-EL01-20261201-EXPERIMENT · EL01 可执行学习单元教学效率
+
+- 负责人已授权，现已实施并送审。30 个 ELU，220 个开放留出场景。对照、假设边界和未见语言指标见公开报告。
+- 源码 25fbac1a716ab80699c84d19ca768d1bcb952c4a。见 [EL01 报告](evidence/EL01_REPORT.md)。
+
 ## UNKNOWN
 
 ### W-N-7178becf4da0224f80a4 · 活动面合法性与 raw/constrained 分开解码评分
