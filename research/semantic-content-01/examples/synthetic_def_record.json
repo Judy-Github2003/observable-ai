@@ -1,0 +1,37 @@
+{
+  "def_id": "OA:SYN:DEF:IDENTITY",
+  "version": "1.0.0",
+  "input_signature": [
+    {
+      "name": "value",
+      "type": "TypedValue"
+    }
+  ],
+  "output_signature": {
+    "type": "TypedValue"
+  },
+  "preconditions": [
+    "Input is a valid typed value."
+  ],
+  "postconditions": [
+    "Output is structurally equal to input."
+  ],
+  "implementation_ref": "examples/synthetic_def_record.json#illustration-only",
+  "failure_states": [
+    "TYPE_MISMATCH"
+  ],
+  "dependencies": [],
+  "evidence_ids": [
+    "OA:SYN:EVIDENCE:DEF:01"
+  ],
+  "tests": [
+    "synthetic-identity-positive",
+    "synthetic-identity-invalid-type"
+  ],
+  "deterministic": true,
+  "state_effects": [
+    "READ_ONLY"
+  ],
+  "versioning_policy": "immutable-versioned",
+  "note": "Schema illustration only; not a production Def and must not count toward the Def target."
+}

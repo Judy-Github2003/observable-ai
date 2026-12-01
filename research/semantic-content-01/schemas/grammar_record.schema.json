@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Observable AI substantive Grammar record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "grammar_id",
+    "version",
+    "language_profile",
+    "family",
+    "form",
+    "meaning",
+    "constraints",
+    "semantic_slots",
+    "def_refs",
+    "examples",
+    "counterexamples",
+    "source_lineage",
+    "content_origin",
+    "status"
+  ],
+  "properties": {
+    "grammar_id": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "language_profile": {
+      "type": "string"
+    },
+    "family": {
+      "type": "string"
+    },
+    "theory_views": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "form": {
+      "type": "object"
+    },
+    "meaning": {
+      "type": "object"
+    },
+    "constraints": {
+      "type": "object"
+    },
+    "semantic_slots": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "def_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "examples": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "counterexamples": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "variants": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "competing_analyses": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "source_lineage": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "content_origin": {
+      "enum": [
+        "SOURCE_NATIVE",
+        "SOURCE_NORMALIZED",
+        "TEACHER_CURATED",
+        "SYNTHETIC",
+        "PROJECT_NATIVE"
+      ]
+    },
+    "status": {
+      "enum": [
+        "CANDIDATE",
+        "TEACHER_CURATED",
+        "COMPILED",
+        "ACTIVE",
+        "QUARANTINED",
+        "REVOKED"
+      ]
+    },
+    "evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "release_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

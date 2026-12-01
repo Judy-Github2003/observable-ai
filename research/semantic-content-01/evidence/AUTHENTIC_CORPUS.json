@@ -1,0 +1,29 @@
+{
+  "authentic_exam_items": 66,
+  "authentic_exam_sha256": "5c765a7e4c24575bba030a8068ca368c6176075f8e1a650af7b29dbd72b50d42",
+  "corpus_sha256": "56185a854f5195f855efabc14a942526c7e94e4431444fc98feab05300bd3f48",
+  "gold_native_id_plan_sha256": "a9278a1e5cd5e184d53ca0799ecd2c95781749ccfb7ca47562c43e39709bd2ec",
+  "policy": "exact NFC and punctuation/space variants dedup globally; no authority across scripts",
+  "quality_controls": {
+    "documentation_examples_excluded": 1,
+    "empty_or_no_han": 8,
+    "exact_normalized_duplicates": 189,
+    "punctuation_only_duplicates": 386,
+    "tatoeba_input_rows": 89289
+  },
+  "scope": "LOCAL_PRIVATE corpus, no author field in the Tatoeba dump and no conversation boundaries",
+  "source_counts": {
+    "TATOEBA-CMN-LOCAL": 88831,
+    "UD-CHINESE-BEGINNER": 2291,
+    "UD-CHINESE-CFL": 451,
+    "UD-CHINESE-HK": 958,
+    "UD-GSDSIMP": 4997,
+    "UD-YUE-HK": 929
+  },
+  "tatoeba_rights_docs": [
+    "https://tatoeba.org/en/downloads",
+    "https://tatoeba.org/en/terms_of_use"
+  ],
+  "tatoeba_source_sha256": "262a48cacb7693f6e47a2c4c42f216a5c45dd28b9b62014b159628cc908e8fcc",
+  "unique_authentic_sentences": 98457
+}

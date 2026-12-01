@@ -1,0 +1,26 @@
+{
+  "batch_id": "BATCH-GRAM-0001",
+  "counts": {
+    "compiled": 201,
+    "inherited_contracts": 82,
+    "new_contracts": 119,
+    "new_contracts_selected_in_authored_positive": 119,
+    "rejected_or_unproven_authored_positives": 0,
+    "source_observational_syntax_candidates": 420,
+    "teacher_positive_and_contrast_with_explicit_semantic_contract": 119
+  },
+  "input_hashes": {
+    "grammar.py": "cd053b58a83f85045ff9eff5cd0c34c7d8ba0744c649c7043fbb45ced367be1c",
+    "sf01_release": "OA:SF01:ELU:bcae9913707e98e9718aa4cb26c41b9ff3edf8c39a59a54f3f8b1fcb922760c3"
+  },
+  "notes": "Compiled totals include inherited rules; native trace-positive authored controls are development evidence.",
+  "output_hashes": {
+    "aes_ledger": "11ef375457af520e04f6473e00c768d23d60e17679b0fdcc1ea2befa21cc793b",
+    "grammar_records": "9937ab9257a450388f1ff7556a26971d6046bdea776efe10825d5ee47df7b11e",
+    "native_positive_contrasts": "229bc9f2371fd94145fad985729bfe9edccd51d2e508552201ab97b0632f2614",
+    "prior_grammar_replay": "3d0415ab5dcc8b1056e09e2d30fe07d669ca6c5c57df20a680ac3710a1e70a69"
+  },
+  "source_io": "source-native witness records and projection catalogue are local only",
+  "student_release": "OA:SC01:RELEASE:f0311e9584ed6ab32b4ccef76ab7843dc51e9817a8afca9f825c65f7a47bc454",
+  "version": "1.0.0"
+}

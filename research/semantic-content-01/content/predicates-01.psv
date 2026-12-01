@@ -1,0 +1,51 @@
+# Codex teacher batch 0001. Lemma|sense key|event family|subject slot|object slot|third slot|Chinese sense contract
+颁发|issue-certificate|TRANSFER_OFFICIAL|issuer:person,organization|award:thing| |权威主体使证书或奖励正式生效并交付；普通交物不产生授予
+拨付|allocate-funds|TRANSFER_BUDGET|allocator:person,organization|funds:thing| |从预算中向指定用途分配款项；普通拿取不改变经费分配
+捐赠|donate|TRANSFER_DONATION|donor:person,organization|donation:thing| |自愿无偿转让对象；行为并非借用或用物交换
+退还|return-object|TRANSFER_RESTITUTION|returner:person,organization|property:thing| |将先前接收或占用的物品归还；与首次移交有别
+退回|reject-delivery|TRANSFER_REJECTION|sender:person,organization|returned:thing| |拒收或退件，令已提交对象沿原流程返回
+缴纳|pay-obligation|TRANSFER_OBLIGATION|payer:person,organization|payment:thing,abstract| |履行税、费等制度性支付义务
+支付|pay-amount|TRANSFER_PAYMENT|payer:person,organization|payment:thing,abstract| |为履行交易或债务转出款项；不必含付款完成后的交货
+收购|acquire-purchase|TRANSFER_ACQUISITION|acquirer:person,organization|acquired:thing,organization| |以购买取得商品或机构控制；区别于无偿接收
+截获|intercept|TRANSFER_INTERCEPTION|interceptor:person,organization|intercepted:thing,abstract| |在传递或运输抵达前夺取实物或信息
+扣押|impound|TRANSFER_CUSTODY|custodian:person,organization|detained:thing,person| |以权力将物或人置于暂时监管；权属本身不必改变
+继承|inherit|TRANSFER_SUCCESSION|heir:person,organization|estate:thing,abstract| |通过继受获得遗产或原有权利
+保管|safekeep|CUSTODY|custodian:person,organization|deposit:thing| |代为保全物件，仍可由他人拥有
+保存|preserve|PRESERVATION|keeper:person,organization|preserved:thing,abstract| |使物件或信息保持并能在以后取得
+转让|assign-rights|TRANSFER_TITLE|assignor:person,organization|right:thing,abstract| |把持有权或合同地位转给继受人，超出搬物动作
+挂在|hang-location|PLACEMENT_HANG|mover:person|theme:thing|location:location|使物品悬挂于支撑位置
+塞进|pack-into|PLACEMENT_INSERT|mover:person|theme:thing|location:location|借力把物塞入容器或狭小空间
+堆在|pile-location|PLACEMENT_PILE|mover:person|theme:thing|location:location|把多个物品在指定位置聚集堆叠
+装进|load-into|PLACEMENT_LOAD|mover:person|theme:thing|location:location|把东西放入箱、袋或其他容器，凸显容纳关系
+搬运|transport-load|MOTION_TRANSPORT|mover:person,organization|cargo:thing| |把物件移动到别处，此读法不承诺指定终点
+运送|transport-route|MOTION_DELIVERY|carrier:person,organization|cargo:thing,person| |利用运输路线送达物件或人员
+穿越|traverse|MOTION_TRAVERSAL|mover:person,thing|path:location| |移动贯穿指定空间或边界
+绕过|bypass|MOTION_BYPASS|mover:person,thing|obstacle:thing,location| |路线弯绕以避开障碍
+离席|leave-seat|MOTION_DEPARTURE|mover:person| | |从坐席离开或提前退出在场活动
+进入|enter-space|MOTION_ENTRY|mover:person,thing,organization|destination:location| |从外部跨入指定区域
+经过|pass-place|MOTION_PASS|mover:person,thing|path:location| |在路线中途越过指定地点，非到达
+抵达|arrive-at|MOTION_ARRIVAL|mover:person,thing|destination:location| |移动抵达目的位置，此读法带地点补足语
+泄漏|leak-material|CHANGE_LEAK|material:thing| | |物质从封闭或有边界空间漏出
+泄漏|disclose-secret|COMMUNICATION_LEAK|source:person,organization|information:abstract,thing| |未经授权使本应保密的内容被获知
+褪色|lose-color|CHANGE_COLOR|affected:thing| | |物品原有颜色变淡或消失
+融化|melt-intr|CHANGE_PHASE|material:thing| | |材料从固态变为液态
+蒸发|evaporate|CHANGE_VAPOR|material:thing| | |液体变为蒸气，主体是发生相变的材料
+倒塌|collapse|CHANGE_COLLAPSE|structure:thing| | |原支撑失效使建筑或物体垮倒
+爆裂|burst|CHANGE_BURST|affected:thing| | |材料、容器因压力突然裂开
+腐烂|rot|CHANGE_ROT|affected:thing| | |有机物受分解败坏
+冻结|freeze-finance|INSTITUTIONAL_BLOCK|authority:person,organization|asset:thing,abstract| |以制度权限限制提取或转移资金
+冻结|freeze-phase|CHANGE_FREEZE|material:thing| | |水或液体由液态凝固
+煮沸|boil-water|CHANGE_BOIL|cook:person|liquid:thing| |加热使液体达到沸腾
+熄灭|extinguish|CHANGE_EXTINGUISH|actor:person|flame:thing| |使火或亮光停止
+复苏|recover|CHANGE_RECOVERY|affected:person,organization,abstract| | |主体从低迷、抑制或无响应的状态恢复
+苏醒|wake|CHANGE_AWAKEN|experiencer:person| | |从昏迷或沉睡恢复意识
+退化|degenerate|CHANGE_DEGENERATION|affected:person,thing,abstract| | |结构或能力沿负向退变
+启动|start-device|CHANGE_ACTIVATION|actor:person,organization|device:thing,abstract| |使机器或程序从未运行状态进入运行
+诊断|diagnose|COGNITION_DIAGNOSIS|evaluator:person,organization|condition:person,thing,abstract| |根据征候确定疾病或故障类别
+辨认|recognize-identity|PERCEPTION_RECOGNITION|experiencer:person|recognized:thing,person,location| |凭感知或辨识证据确认对象身份
+怀念|miss-memory|EMOTION_REMEMBRANCE|experiencer:person|remembered:person,thing,location,abstract| |以情感回忆远离或过去的人物或时段
+欣赏|appreciate|EMOTION_APPRECIATION|experiencer:person|stimulus:person,thing,abstract| |以正向审美或评价态度感受对象
+察觉|notice|PERCEPTION_AWARENESS|experiencer:person|noticed:thing,abstract| |认知中发现此前不明显的变化或迹象
+察看|inspect-visually|PERCEPTION_INSPECTION|inspector:person|inspected:thing,person,location| |主动查看以掌握对象现状
+估算|estimate|COGNITION_ESTIMATION|estimator:person,organization|quantity:thing,abstract| |用近似方法给出量值
+核实|verify|COGNITION_VERIFICATION|verifier:person,organization|claim:thing,abstract| |通过调查证据确认信息真伪

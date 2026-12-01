@@ -1,0 +1,50 @@
+{
+  "annotation_statuses": {
+    "DEVELOPMENT": 4950,
+    "PROJECT_TEST": 70
+  },
+  "authentic_dialogues": 0,
+  "batch_dialogues": "BATCH-DIALOGUE-0001",
+  "batch_id": "BATCH-EXAMPLE-0002",
+  "contract_source_sha256": "1552a3716bfe2104a4e529901a7a07466bc46ed6a694b49284c93e6a56770537",
+  "contrastive_pairs": 1080,
+  "dialogue_modes": {
+    "CLARIFY_AGENT": 276,
+    "EPISODE_SEQUENCE": 276,
+    "REPAIR_FACT": 276,
+    "TOPIC_SHIFT": 276
+  },
+  "dialogue_probe": 40,
+  "distinct_contrast_taxonomy": [
+    "affirmation_vs_negation",
+    "assertion_vs_polar_question",
+    "changed_event_actor",
+    "changed_event_participant",
+    "completed_vs_absent_event",
+    "completed_vs_possible",
+    "negation_vs_possibility_of_negation",
+    "obligation_polarity_vs_lack_of_necessity",
+    "obligation_strength_and_polarity",
+    "polarity_under_modality",
+    "positive_vs_negative_deontic",
+    "possible_negation_vs_prohibition",
+    "possible_vs_necessary",
+    "required_vs_not_required",
+    "unmarked_vs_perfective"
+  ],
+  "evidence_id": "OA:SC01:TEACHER:semantic-lesson-contracts",
+  "independent_annotation": false,
+  "output_files_sha256": {
+    "annotations.jsonl": "b5943ab247581c18e881d80f66495606ed859062b4450c98bb30732611cc8690",
+    "authored_dialogue_probe.json": "6168db8545bfcb4e380457b6d89f0eb91d99c06643778b3d1b38c18661f90e17",
+    "contrast_pairs.jsonl": "cdd43100b8bc4604c25f449e000d71ada2155234433e22d4c2671660faea23d1",
+    "dialogues.jsonl": "11566fd6d9ed0c90395321531fe9a5c3a5ca69351bd530f5551cdf419a4b08f0"
+  },
+  "student_batch_activation_scope": "Material for instruction and testing; ability release owns rule and Class IDs.",
+  "synthetic_dialogue_turns": 3312,
+  "synthetic_dialogues": 1104,
+  "teacher_annotations_on_authentic_text": 0,
+  "teacher_curated_authored_annotation_records": 5020,
+  "transport": "local teaching generated from explicit Codex-authored contracts; 0 external teacher APIs",
+  "unique_contrast_surfaces": 792
+}

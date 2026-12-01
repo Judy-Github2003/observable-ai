@@ -1,0 +1,56 @@
+{
+  "dynamic_probe": "evidence/REAL_INPUT_RESULTS.json",
+  "files": {
+    "grammar.py": {
+      "imports": [
+        "collections",
+        "re",
+        "sfo"
+      ],
+      "sha256": "cd053b58a83f85045ff9eff5cd0c34c7d8ba0744c649c7043fbb45ced367be1c"
+    },
+    "lexical.py": {
+      "imports": [
+        "collections",
+        "hashlib",
+        "json",
+        "pathlib",
+        "sqlite3",
+        "weakref"
+      ],
+      "sha256": "5ed21ed2779099ed7c8d0e5be21928c7f4d33d5814007f004e67e9cdd0104877"
+    },
+    "predicates.py": {
+      "imports": [
+        "collections",
+        "copy",
+        "dataclasses",
+        "hashlib",
+        "pathlib",
+        "sfo"
+      ],
+      "sha256": "68bf3dfc486967ee3bba5b1520a9d3cd828ed66a5de276c6a4765f329bee8e51"
+    },
+    "runtime.py": {
+      "imports": [
+        "argparse",
+        "dataclasses",
+        "json",
+        "pathlib",
+        "sfo",
+        "sys",
+        "types"
+      ],
+      "sha256": "dfbddf3eacb8fa4a64041958523df4207d963fea430632d9eea2370ed14fee72"
+    },
+    "semantic_defs.py": {
+      "imports": [
+        "copy",
+        "datetime",
+        "sfo"
+      ],
+      "sha256": "87fe79cee39b8fb98a86fbddce2e5350f80c90b38840f954675af67d74673e31"
+    }
+  },
+  "forbidden_model_network_process_imports": 0
+}

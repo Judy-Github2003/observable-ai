@@ -1,0 +1,26 @@
+test_calendar_precision_invalid_date_and_scope (test_grammar.GrammarTests.test_calendar_precision_invalid_date_and_scope) ... ok
+test_deictic_role_is_indexical_not_guessed_referent (test_grammar.GrammarTests.test_deictic_role_is_indexical_not_guessed_referent) ... ok
+test_distinct_surfaces_do_not_manufacture_two_readings (test_grammar.GrammarTests.test_distinct_surfaces_do_not_manufacture_two_readings) ... ok
+test_negation_preserves_proposition_and_scope (test_grammar.GrammarTests.test_negation_preserves_proposition_and_scope) ... ok
+test_partial_reference_rigorous_location (test_grammar.GrammarTests.test_partial_reference_rigorous_location) ... ok
+test_phrase_identity_retains_modifying_phrase (test_grammar.GrammarTests.test_phrase_identity_retains_modifying_phrase) ... ok
+test_placement_aspect_does_not_compete_with_stative_sentence_particle (test_grammar.GrammarTests.test_placement_aspect_does_not_compete_with_stative_sentence_particle) ... ok
+test_real_class_contract_provenance (test_grammar.GrammarTests.test_real_class_contract_provenance) ... ok
+test_revoke_changes_only_matching_construction (test_grammar.GrammarTests.test_revoke_changes_only_matching_construction) ... ok
+test_role_constraints_in_real_chart (test_grammar.GrammarTests.test_role_constraints_in_real_chart) ... ok
+test_class_supplies_own_source_and_projected_span (test_lexical.LexicalTests.test_class_supplies_own_source_and_projected_span) ... ok
+test_directed_edges_do_not_synthesize_reverse_or_transport_meaning (test_lexical.LexicalTests.test_directed_edges_do_not_synthesize_reverse_or_transport_meaning) ... ok
+test_lookup_uses_distinct_real_classes_and_preserves_ambiguity (test_lexical.LexicalTests.test_lookup_uses_distinct_real_classes_and_preserves_ambiguity) ... ok
+test_unknown_id_never_generates_empty_class (test_lexical.LexicalTests.test_unknown_id_never_generates_empty_class) ... ok
+test_validation_refuses_unpinned_database_and_writes (test_lexical.LexicalTests.test_validation_refuses_unpinned_database_and_writes) ... ok
+test_coordination_constraints_validate_every_member (test_predicates.PredicateTests.test_coordination_constraints_validate_every_member) ... ok
+test_deleted_class_fails_and_restore_replays_without_changing_control (test_predicates.PredicateTests.test_deleted_class_fails_and_restore_replays_without_changing_control) ... ok
+test_every_contract_executes_true_typed_chart_positive_and_negative (test_predicates.PredicateTests.test_every_contract_executes_true_typed_chart_positive_and_negative) ... ok
+test_every_predicate_has_real_class_and_distinct_typed_identity (test_predicates.PredicateTests.test_every_predicate_has_real_class_and_distinct_typed_identity) ... ok
+test_polysemy_selects_distinct_role_contracts_from_full_lattice (test_predicates.PredicateTests.test_polysemy_selects_distinct_role_contracts_from_full_lattice) ... ok
+test_take_object_cannot_identify_payable_payer (test_predicates.PredicateTests.test_take_object_cannot_identify_payable_payer) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 1.138s
+
+OK
