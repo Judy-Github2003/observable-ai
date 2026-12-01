@@ -1,0 +1,44 @@
+{
+  "counts": {
+    "distinct_observed_patterns": 9894,
+    "distinct_source_native_observations": 117,
+    "eligible_minimum_distinct_sentences": 3,
+    "eligible_patterns": 4081,
+    "selected_distinct_native_arc_labels": 31,
+    "selected_families": 200,
+    "selected_minimum_distinct_sentences": 83,
+    "selected_shapes": {
+      "arc": 31,
+      "chain": 72,
+      "siblings": 97
+    },
+    "selected_source_syntax_candidates": 200,
+    "source_candidate_activations": 0,
+    "source_candidate_scope_or_role_claims": 0
+  },
+  "generation_input": {
+    "logical_path": "normalized-replay/UD-ZH-GSDSIMP.jsonl",
+    "sha256": "13213f2fe2d4340c7d45fbd7b77dafeb2748a874b6f71b0fc3743a995c460b95"
+  },
+  "generator_sha256": "bdcb7282eb203b95841265295fa16b068d095845bdcae1dfb39486a6a2181daf",
+  "private_outputs": {
+    "ud217_evidence_registry.json": "f5b9e340f9bc6ad229aabaec0576161cc8a5185ca8c2a6b7ed84c673a3c24da3",
+    "ud217_grammar_candidates.json": "0d13fa2409971b77cac9ab11193d010dedc8977fb846df4c2f60eff14346cf8c"
+  },
+  "public_scope": "Counts and code. No native sentence text or witness rows.",
+  "source": {
+    "frozen_converter_commit": "cb84ff1b5bcf2a16b36fc1c6dfd556a31c8802ce",
+    "id": "UD-GSDSIMP-R2.17",
+    "upstream_train_sha256": "956636fe612a1166e8b19e7413fee2e73d68231aca2f0455be2c616b947d629d",
+    "upstream_version": "2.17"
+  },
+  "training": {
+    "observed_splits": {
+      "dev": 500,
+      "test": 500,
+      "train": 3997
+    },
+    "unique_train_texts": 3997
+  },
+  "version": "oa-grammar-catalogue/1.0.0"
+}

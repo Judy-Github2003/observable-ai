@@ -1,0 +1,37 @@
+{
+  "evidence_id": "OA:SYN:EVIDENCE:001",
+  "evidence_kind": "SYNTHETIC",
+  "status": "SYNTHETIC",
+  "claim_id": "OA:SYN:CONSTRUCTION:BA-001",
+  "source_refs": [
+    {
+      "source_id": "SYNTHETIC",
+      "version": "1.0",
+      "record_id": "EXAMPLE-001",
+      "file_sha256": null,
+      "span": {
+        "start": 0,
+        "end": 8,
+        "unit": "unicode_codepoint",
+        "end_exclusive": true
+      }
+    }
+  ],
+  "independence": {
+    "reviewer_type": "none",
+    "correlation_risks": [
+      "constructed example; not independent evidence"
+    ]
+  },
+  "scope": {
+    "language_profile": "zh-Hans-Mandarin-Modern",
+    "domain": "synthetic schema demonstration",
+    "annotation_scheme": "SYNTHETIC_OA"
+  },
+  "created_by": "task-package-author",
+  "created_at": "2026-12-01",
+  "prompt_sha256": null,
+  "model_id": null,
+  "output_sha256": null,
+  "review_events": []
+}

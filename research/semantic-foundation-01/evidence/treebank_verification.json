@@ -1,0 +1,32 @@
+{
+  "executed_at": "2026-12-01",
+  "python_schema_validation": {
+    "engine": "jsonschema_rs 0.63.2",
+    "draft": "2020-12",
+    "registry_records": 32,
+    "unique_validated_treebank_rows": 9752,
+    "source_refs_verified": {
+      "UD-GSDSIMP": 4997,
+      "UD-CHINESE-BEGINNER": 2295,
+      "UD-CHINESE-HK": 1004,
+      "UD-YUE-HK": 1004,
+      "UD-CHINESE-CFL": 451,
+      "CFN-1.0-DOC-SAMPLES": 1
+    },
+    "status": "PASS"
+  },
+  "unit_tests": {
+    "tests": 6,
+    "status": "PASS",
+    "entrypoint": "python -B -m unittest discover -s tests -p test_treebank.py -v"
+  },
+  "clean_directory_conversion": {
+    "used_verified_private_raw_inputs": true,
+    "sentences_sha256_primary": "3389cf82f4718095478e6ba1c4083c296ad86e45b0664a8a96fb2e2143d9245d",
+    "sentences_sha256_replay": "3389cf82f4718095478e6ba1c4083c296ad86e45b0664a8a96fb2e2143d9245d",
+    "registry_sha256_primary": "0fa2d5b6e8368fcacbc9102786798cbc76d5cb925a674e4dd3076c615dc40366",
+    "registry_sha256_replay": "0fa2d5b6e8368fcacbc9102786798cbc76d5cb925a674e4dd3076c615dc40366",
+    "private_stdout_provenance_only": true,
+    "status": "PASS"
+  }
+}

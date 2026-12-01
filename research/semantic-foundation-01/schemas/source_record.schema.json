@@ -1,0 +1,249 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OA-AES source record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "source_id",
+    "title",
+    "source_type",
+    "official_url",
+    "version",
+    "language_profiles",
+    "annotation_units",
+    "rights",
+    "quality_profile",
+    "retrieval_status"
+  ],
+  "properties": {
+    "source_id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "source_type": {
+      "enum": [
+        "CORPUS",
+        "LEXICON",
+        "TREEBANK",
+        "ANNOTATION_GUIDELINE",
+        "PAPER",
+        "MODEL",
+        "TOOL",
+        "SYNTHETIC_GENERATOR"
+      ]
+    },
+    "authors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "organization": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "official_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "doi_or_catalog_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "version": {
+      "type": "string"
+    },
+    "release_date": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "retrieved_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "language_profiles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "genres": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "annotation_units": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "annotation_scheme": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reported_counts": {
+      "type": "object"
+    },
+    "local_counts": {
+      "type": "object"
+    },
+    "annotator_process": {
+      "type": "object"
+    },
+    "known_limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "rights": {
+      "type": "object",
+      "required": [
+        "code_license",
+        "raw_data_license",
+        "annotation_license",
+        "model_license",
+        "access_agreement",
+        "redistribution_raw",
+        "redistribution_derived"
+      ],
+      "properties": {
+        "code_license": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "raw_data_license": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "annotation_license": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "model_license": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "access_agreement": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "redistribution_raw": {
+          "type": "string"
+        },
+        "redistribution_derived": {
+          "type": "string"
+        },
+        "attribution": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "quality_profile": {
+      "type": "object",
+      "required": [
+        "provenance",
+        "authority",
+        "guideline_clarity",
+        "annotator_independence",
+        "agreement",
+        "adjudication",
+        "coverage",
+        "reproducibility",
+        "source_independence"
+      ],
+      "properties": {
+        "provenance": {
+          "type": "string"
+        },
+        "authority": {
+          "type": "string"
+        },
+        "guideline_clarity": {
+          "type": "string"
+        },
+        "annotator_independence": {
+          "type": "string"
+        },
+        "agreement": {
+          "type": "string"
+        },
+        "adjudication": {
+          "type": "string"
+        },
+        "coverage": {
+          "type": "string"
+        },
+        "reproducibility": {
+          "type": "string"
+        },
+        "source_independence": {
+          "type": "string"
+        }
+      }
+    },
+    "retrieval_status": {
+      "enum": [
+        "LOCAL_EXISTING",
+        "OPEN",
+        "OFFICIAL_ACCESS",
+        "REGISTRATION_REQUIRED",
+        "ACCESS_PENDING",
+        "BLOCKED",
+        "NOT_USED"
+      ]
+    },
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "sha256"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "bytes": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "TEACHING_UNIT_PROPOSALS.json": {
+    "records": 27,
+    "schema": "PASS",
+    "sha256": "95349fc392b58901ae9b0640361e59466a3334a6561438f5764fc38c075a327f"
+  },
+  "evidence_registry.json": {
+    "events": 197,
+    "evidence_record_schema": "PASS",
+    "head": "bc74fe6c2f67d6bb6e64e8aa90b7f46a8340e06926e2bab6810fdfa1835702f9",
+    "records": {
+      "STUDENT_EXECUTION": 82,
+      "SYNTHETIC": 87,
+      "TEACHER_CURATED": 28
+    },
+    "records_count": 197,
+    "registered_policy_sources": 1,
+    "replay": "PASS",
+    "sha256": "8dad1762410701d39085e171c20f05fd78e8841662ca8fa75a79d253b121d9a8",
+    "source_record_schema": "PASS"
+  },
+  "grammar_curated.json": {
+    "records": 87,
+    "schema": "PASS",
+    "sha256": "a05d2d05fe5eaa0cf080f3f63618f8f70cb866fd81dbd65755449bc51b9aeaa9"
+  },
+  "ud217_evidence_registry.json": {
+    "events": 317,
+    "evidence_record_schema": "PASS",
+    "head": "cd2de311cf7e24ec2c7dd4a7a96f0024113fca6574395a8b01599730e9f374a2",
+    "records": {
+      "DETERMINISTIC_DERIVATION": 200,
+      "SOURCE_ANNOTATION": 117
+    },
+    "records_count": 317,
+    "registered_policy_sources": 1,
+    "replay": "PASS",
+    "sha256": "f5b9e340f9bc6ad229aabaec0576161cc8a5185ca8c2a6b7ed84c673a3c24da3",
+    "source_record_schema": "PASS"
+  },
+  "ud217_grammar_candidates.json": {
+    "records": 200,
+    "schema": "PASS",
+    "sha256": "0d13fa2409971b77cac9ab11193d010dedc8977fb846df4c2f60eff14346cf8c"
+  }
+}

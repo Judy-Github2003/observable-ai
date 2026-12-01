@@ -1,0 +1,36 @@
+test_bad_source_hash_rejected_before_selection (test_aes.CatalogueTests.test_bad_source_hash_rejected_before_selection) ... ok
+test_uses_distinct_train_witnesses_and_preserves_arcs (test_aes.CatalogueTests.test_uses_distinct_train_witnesses_and_preserves_arcs) ... ok
+test_external_head_pin_detects_complete_snapshot_replacement (test_aes.EvidenceTests.test_external_head_pin_detects_complete_snapshot_replacement) ... ok
+test_gold_requires_pinned_native_annotator_and_scheme (test_aes.EvidenceTests.test_gold_requires_pinned_native_annotator_and_scheme) ... ok
+test_models_cannot_self_certify_or_double_count_shared_reviewer (test_aes.EvidenceTests.test_models_cannot_self_certify_or_double_count_shared_reviewer) ... ok
+test_project_correction_does_not_overwrite_source_and_replay_checks_tampering (test_aes.EvidenceTests.test_project_correction_does_not_overwrite_source_and_replay_checks_tampering) ... ok
+test_revoked_items_are_excluded_from_support (test_aes.EvidenceTests.test_revoked_items_are_excluded_from_support) ... ok
+test_shared_source_group_cannot_pass_multiple_source_support (test_aes.EvidenceTests.test_shared_source_group_cannot_pass_multiple_source_support) ... ok
+test_curated_pipeline_preserves_generation_and_release_boundary (test_aes.TeacherTests.test_curated_pipeline_preserves_generation_and_release_boundary) ... ok
+test_proposals_never_become_authority_or_automatic_release (test_aes.TeacherTests.test_proposals_never_become_authority_or_automatic_release) ... ok
+test_ambiguity_preserved_and_context_selects_licensed_sense (test_runtime.ExplicitSemanticsTest.test_ambiguity_preserved_and_context_selects_licensed_sense) ... ok
+test_conditional_and_ordered_scope_never_publish_referents (test_runtime.ExplicitSemanticsTest.test_conditional_and_ordered_scope_never_publish_referents) ... ok
+test_dialogue_clarification_and_correction_stay_in_dialogue (test_runtime.ExplicitSemanticsTest.test_dialogue_clarification_and_correction_stay_in_dialogue) ... ok
+test_ellipsis_requires_context_and_retains_previous_turn_pointer (test_runtime.ExplicitSemanticsTest.test_ellipsis_requires_context_and_retains_previous_turn_pointer) ... ok
+test_factivity_and_quotes_never_publish_referents (test_runtime.ExplicitSemanticsTest.test_factivity_and_quotes_never_publish_referents) ... ok
+test_goal_is_never_execution_authority (test_runtime.ExplicitSemanticsTest.test_goal_is_never_execution_authority) ... ok
+test_ili_does_not_commute_or_project_transitively (test_runtime.ExplicitSemanticsTest.test_ili_does_not_commute_or_project_transitively) ... ok
+test_lexical_source_filter_does_not_hide_default_ambiguity (test_runtime.ExplicitSemanticsTest.test_lexical_source_filter_does_not_hide_default_ambiguity) ... ok
+test_morphology_and_nested_relative_roles (test_runtime.ExplicitSemanticsTest.test_morphology_and_nested_relative_roles) ... ok
+test_native_digest_and_budget_fail_closed (test_runtime.ExplicitSemanticsTest.test_native_digest_and_budget_fail_closed) ... ok
+test_native_release_revocation_and_restoration_change_computation (test_runtime.ExplicitSemanticsTest.test_native_release_revocation_and_restoration_change_computation) ... ok
+test_sequence_local_context_and_ellipsis (test_runtime.ExplicitSemanticsTest.test_sequence_local_context_and_ellipsis) ... ok
+test_type_negative_is_derived_rejection (test_runtime.ExplicitSemanticsTest.test_type_negative_is_derived_rejection) ... ok
+test_voice_delinks_agent_from_surface_order (test_runtime.ExplicitSemanticsTest.test_voice_delinks_agent_from_surface_order) ... ok
+test_wh_and_polar_questions_do_not_commit (test_runtime.ExplicitSemanticsTest.test_wh_and_polar_questions_do_not_commit) ... ok
+test_exact_half_open_offsets_and_no_normalization (test_treebank.TreebankTests.test_exact_half_open_offsets_and_no_normalization) ... ok
+test_folded_collision_flags_both_without_editing_native_splits (test_treebank.TreebankTests.test_folded_collision_flags_both_without_editing_native_splits) ... ok
+test_invalid_head_quarantines_without_merging_sentences (test_treebank.TreebankTests.test_invalid_head_quarantines_without_merging_sentences) ... ok
+test_native_document_and_source_id_collision (test_treebank.TreebankTests.test_native_document_and_source_id_collision) ... ok
+test_pedagogical_construction_projects_only_native_span (test_treebank.TreebankTests.test_pedagogical_construction_projects_only_native_span) ... ok
+test_unalignable_mwt_children_and_empty_node (test_treebank.TreebankTests.test_unalignable_mwt_children_and_empty_node) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 0.237s
+
+OK
