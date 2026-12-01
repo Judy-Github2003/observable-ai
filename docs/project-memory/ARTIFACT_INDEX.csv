@@ -2,3 +2,4 @@ file,contents,format
 ARTIFACT_INDEX.csv.gz,全部公开文件元数据记录,gzip CSV
 UPLOAD_MANIFEST.csv,逐件原件发布状态,CSV
 evidence/EL01_ARTIFACT_DELTA.csv,EL01 原件与发布状态增量,CSV
+evidence/L2G01_ARTIFACT_DELTA.csv,L2G01 结果与发布状态增量,CSV

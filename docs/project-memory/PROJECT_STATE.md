@@ -6,3 +6,5 @@
 - 学生运行时外部模型调用为零。MiniCPM 只允许冻结后独立对照。较早 ACT-01 的不同范围由决策记录保留。
 - EL01 已返回可复验结果。Research Console 状态为 REVIEW。见 [EL01 报告](evidence/EL01_REPORT.md)。
 - 本批次以本地档案归档为工作内容，运行证据和正式验收的区别由状态矩阵保留。
+
+- L2G01 已返回实验结果，Research Console 为 REVIEW。见 [L2G01 报告](evidence/L2G01_REPORT.md)。

@@ -22882,6 +22882,11 @@
 - 负责人已授权，现已实施并送审。30 个 ELU，220 个开放留出场景。对照、假设边界和未见语言指标见公开报告。
 - 源码 25fbac1a716ab80699c84d19ca768d1bcb952c4a。见 [EL01 报告](evidence/EL01_REPORT.md)。
 
+### W-L2G01-20261201-EXPERIMENT · L2G01 显式语言投影
+
+- 30 条 EL01 旧失败的 Goal 替换对照及新场景三臂试验。首次正例 L0 0/40, L1 0/40, L2 0/40。
+- [公开脱敏报告](evidence/L2G01_REPORT.md)。源码 18c4879f72b700b25b27c47d2b437b5ef67ed130。
+
 ## UNKNOWN
 
 ### W-N-7178becf4da0224f80a4 · 活动面合法性与 raw/constrained 分开解码评分
