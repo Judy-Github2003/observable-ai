@@ -1,0 +1,48 @@
+{
+  "controls": {
+    "ARGUMENT_BINDING": {
+      "forward": "COMPOSED",
+      "reverse": "UNKNOWN",
+      "trace_sha256": "0e97b271302ea323f2d95107bb1014a5a1b5e61f8504b1ac114eb8dff878c19e"
+    },
+    "DISCOURSE_RELATION": {
+      "forward": "COMPOSED",
+      "reverse": "UNKNOWN",
+      "trace_sha256": "6070150709016370ffa7370ab8795989559187631873d84019515f62af32ad46"
+    },
+    "EVENT_ARGUMENT": {
+      "forward": "COMPOSED",
+      "reverse": "UNKNOWN",
+      "trace_sha256": "9d676602db804b14096db4737bb2f156e721f12ccaabf3c0bd0cb11a9de71b81"
+    },
+    "context_sense": {
+      "altered_context": "UNKNOWN",
+      "positive": "RESOLVED",
+      "trace_sha256": "ddd57210bdd0626827ec01ef121ff12ffdce71a53ca37671789d74feb3a5cd92"
+    },
+    "directed_relation": {
+      "forward": "MATCH",
+      "reverse": "QUARANTINED",
+      "trace_sha256": "ca7128305980941da01dda825b0b984efe3fb735a035bd717deaa7f92cecbcca"
+    },
+    "grammar_native_holdout": {
+      "different_heldout_chapters": 20,
+      "matched_heldout_native_structures": 20,
+      "reversed_controls_rejected": 20,
+      "trace_sha256": "2eea80404ae53425605346092d0880f31dd6f6f56fb7c3fbfab4d0aace3bb57c"
+    },
+    "natural_language_source_query": {
+      "existing": "RESOLVED",
+      "model_calls": 0,
+      "negative": "UNKNOWN",
+      "trace_sha256": "9622459f7eeacacbf49e83c7f9feef502608fad96246133b882e2598ccb8cf6e"
+    },
+    "predicate_frame": {
+      "foreign_namespace": "UNKNOWN",
+      "licensed": "MATCH",
+      "trace_sha256": "36cdf1a0f14ed8310c0a7b03e2c4ada488b313997ed9eece6f4b4b803eae2165"
+    }
+  },
+  "release_id": "OA:SC02:RELEASE:4b34cd72194a2168285a800b568613f6b1cc6a22493126f04e60e5e7ebb57b5c",
+  "runtime_model_dependencies": []
+}

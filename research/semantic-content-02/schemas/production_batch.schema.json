@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SEMANTIC-CONTENT-02 Production Batch",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "batch_id",
+    "category",
+    "input_hashes",
+    "output_hashes",
+    "record_count",
+    "unique_record_count",
+    "activated_count",
+    "source_counts",
+    "origin_counts",
+    "release_id",
+    "created_at"
+  ],
+  "properties": {
+    "batch_id": {
+      "type": "string"
+    },
+    "category": {
+      "enum": [
+        "LEXICAL",
+        "RELATION",
+        "PREDICATE",
+        "GRAMMAR",
+        "SENTENCE",
+        "EVENT_DISCOURSE",
+        "DIALOGUE"
+      ]
+    },
+    "input_hashes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "output_hashes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "record_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "unique_record_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "activated_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "source_counts": {
+      "type": "object"
+    },
+    "origin_counts": {
+      "type": "object"
+    },
+    "quarantined_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "rejected_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "release_id": {
+      "type": "string"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

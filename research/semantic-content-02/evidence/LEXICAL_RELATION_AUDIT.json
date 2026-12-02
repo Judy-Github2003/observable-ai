@@ -1,0 +1,37 @@
+{
+  "sampling": "first hashes ordered by stable record ID per resource and semantic type",
+  "counts": {
+    "HowNet sense vs native KDML": {
+      "actual": 1000,
+      "pass": 1000,
+      "failed": 0
+    },
+    "HowNet relation vs native taxonomy/role path": {
+      "actual": 1000,
+      "pass": 1000,
+      "failed": 0
+    },
+    "MiCLS context/labels vs train and reserved split": {
+      "actual": 1000,
+      "pass": 1000,
+      "failed": 0
+    },
+    "THUOCL term/domain vs original archive member": {
+      "actual": 1000,
+      "pass": 1000,
+      "failed": 0
+    },
+    "Tongjiazi endpoints vs original directional graph": {
+      "actual": 1000,
+      "pass": 1000,
+      "failed": 0
+    }
+  },
+  "totals": {
+    "actual": 5000,
+    "pass": 5000,
+    "failed": 0
+  },
+  "semantic_alias_ledger": null,
+  "inputs": "local source bytes, hash pins, no external service"
+}

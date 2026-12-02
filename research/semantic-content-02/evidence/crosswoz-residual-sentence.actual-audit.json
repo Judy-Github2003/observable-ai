@@ -1,0 +1,20 @@
+{
+  "unique_residual_sentence_frames": 26204,
+  "by_speaker_role": {
+    "sys": 5410,
+    "usr": 20794
+  },
+  "actual_dialogue_turns_excluded": 18155,
+  "actual_sealed_dialogue_rows": 55000,
+  "frozen_dialogue_receipt_sha256": "1e24b00d5efaa703331fbd435d43bf937be185945fb6432d762680cd3cb5efd7",
+  "duplicate_sentence_semantic_keys": 0,
+  "offsplit_candidate_count": 0,
+  "dialogue_turn_intersection": 0,
+  "risawoz_comparison_scope_sha256": "6a6612b64b85d8f9066299d40ace66e1be1ec30e63c5293c31cd182f801fe5f5",
+  "cross_source_filter": "Exclude any exact NFKC/punctuation/whitespace-fold match to qualified RiSAWOZ; official CrossWOZ validation/test folding excluded separately",
+  "source_file_sha256": "b81f6a0845011bb4593d21dd58e2d76af4dd5d52e300ecc68cb8dee17ccc3cf8",
+  "source_identity_audit_count": 240,
+  "source_identity_issues": 0,
+  "typed_ir_checked": 26204,
+  "elapsed_seconds": 18.573
+}

@@ -1,0 +1,305 @@
+{
+  "publication_checkpoints": [
+    {
+      "batch": "SC02-LEX-0001",
+      "active": 50000,
+      "validated_lexical_disambiguation": true,
+      "release": "OA:SC02:RELEASE:d17be11afd93b49da4e7962c796660bef81f2924c9deb6571123965974d15288"
+    },
+    {
+      "batch": "SC02-LEX-0002",
+      "active": 100000,
+      "runtime_sample_checks": 7,
+      "categories": {
+        "LEXICAL": 100000
+      },
+      "release": "OA:SC02:RELEASE:63499479433f4c530b96848c9f9e9338e03a835bf0b07506608d18d3d8603f87"
+    },
+    {
+      "batch": "SC02-LEX-0003",
+      "active": 150000,
+      "runtime_sample_checks": 7,
+      "categories": {
+        "LEXICAL": 150000
+      },
+      "release": "OA:SC02:RELEASE:41a22377d7401bc1d9491fdd49d939f1597fc2f32b515f487e5d77f1037f3ac1"
+    },
+    {
+      "batch": "SC02-LEX-0004",
+      "active": 200000,
+      "runtime_sample_checks": 7,
+      "categories": {
+        "LEXICAL": 200000
+      },
+      "release": "OA:SC02:RELEASE:5015eb66504384fd0744d580c57431d7e8871594140cb24d264535b16a5f084c"
+    },
+    {
+      "batch": "SC02-REL-0001",
+      "active": 250000,
+      "runtime_sample_checks": 7,
+      "categories": {
+        "LEXICAL": 200000,
+        "RELATION": 50000
+      },
+      "release": "OA:SC02:RELEASE:7844c8144ad0cb421dcde04b050d436986de292cb754eccba74fd2057b649438"
+    },
+    {
+      "batch": "SC02-REL-0002",
+      "active": 300000,
+      "runtime_sample_checks": 7,
+      "categories": {
+        "LEXICAL": 200000,
+        "RELATION": 100000
+      },
+      "release": "OA:SC02:RELEASE:0067ebe24c708cfd79a6bd8648c07d7d051872bab7ae2c4bc7986bcfbadad8af"
+    },
+    {
+      "batch": "SC02-REL-0003",
+      "active": 350000,
+      "runtime_sample_checks": 7,
+      "categories": {
+        "LEXICAL": 200000,
+        "RELATION": 150000
+      },
+      "release": "OA:SC02:RELEASE:fb444ba7b1939df2848de558fda86a368b9446e18c285748f48d81608c47074f"
+    },
+    {
+      "batch": "SC02-REL-0004",
+      "active": 400000,
+      "runtime_sample_checks": 7,
+      "categories": {
+        "LEXICAL": 200000,
+        "RELATION": 200000
+      },
+      "release": "OA:SC02:RELEASE:c2458fd373ab7e3ff88ff3ccaaf2fcd4e6067177a2c8e33486e242e6d5f100a7"
+    },
+    {
+      "batch": "SC02-PRED-0001",
+      "active": 450000,
+      "runtime_sample_checks": 7,
+      "categories": {
+        "LEXICAL": 200000,
+        "PREDICATE": 50000,
+        "RELATION": 200000
+      },
+      "release": "OA:SC02:RELEASE:c798daf6db6b7e1d18f4ca0acbfb73c05e3a1c8444724423f42ddc4d8ab5fd74"
+    },
+    {
+      "batch": "SC02-PRED-0002",
+      "active": 500000,
+      "runtime_sample_checks": 7,
+      "categories": {
+        "LEXICAL": 200000,
+        "PREDICATE": 100000,
+        "RELATION": 200000
+      },
+      "release": "OA:SC02:RELEASE:a74052dba662e27a58c4efd1c44fbc4b0fae5c837fb4c61b1b530fee96787fab"
+    },
+    {
+      "batch": "SC02-PRED-0003",
+      "active": 502131,
+      "runtime_sample_checks": 7,
+      "categories": {
+        "LEXICAL": 200000,
+        "PREDICATE": 102131,
+        "RELATION": 200000
+      },
+      "release": "OA:SC02:RELEASE:e57d319115f55be7d5e43e133f2ed08fd8bf9585f06bcb566d616b54bfd363ea"
+    },
+    {
+      "batch": "SC02-GRAM-0001",
+      "active": 552131,
+      "runtime_sample_checks": 7,
+      "categories": {
+        "GRAMMAR": 50000,
+        "LEXICAL": 200000,
+        "PREDICATE": 102131,
+        "RELATION": 200000
+      },
+      "release": "OA:SC02:RELEASE:094919fca43819aa55e06a0a85c6639e3243448c3c06a22e593639a24dcce868"
+    },
+    {
+      "batch": "SC02-GRAM-0002",
+      "active": 602131,
+      "runtime_sample_checks": 7,
+      "categories": {
+        "GRAMMAR": 100000,
+        "LEXICAL": 200000,
+        "PREDICATE": 102131,
+        "RELATION": 200000
+      },
+      "release": "OA:SC02:RELEASE:6d7dc6917824859d63bfab31495e6310daf4add54538f58479004bf328f44b54"
+    },
+    {
+      "batch": "SC02-GRAM-0003",
+      "active": 612131,
+      "runtime_sample_checks": 7,
+      "categories": {
+        "GRAMMAR": 110000,
+        "LEXICAL": 200000,
+        "PREDICATE": 102131,
+        "RELATION": 200000
+      },
+      "release": "OA:SC02:RELEASE:4fba7f04915cce9ce416402edba20e3ab749f118607e4ea2d7b5ced562a0ec5e"
+    },
+    {
+      "batch": "SC02-SENT-0001",
+      "active": 662131,
+      "runtime_sample_checks": 7,
+      "categories": {
+        "GRAMMAR": 110000,
+        "LEXICAL": 200000,
+        "PREDICATE": 102131,
+        "RELATION": 200000,
+        "SENTENCE": 50000
+      },
+      "release": "OA:SC02:RELEASE:78ff91112c610f7fe51bcbc6232886fb1ca674001fb792d4fdab5bcf5bebabef"
+    },
+    {
+      "batch": "SC02-SENT-0002",
+      "active": 681730,
+      "runtime_sample_checks": 7,
+      "categories": {
+        "GRAMMAR": 110000,
+        "LEXICAL": 200000,
+        "PREDICATE": 102131,
+        "RELATION": 200000,
+        "SENTENCE": 69599
+      },
+      "release": "OA:SC02:RELEASE:fe37d5be2505ff0ad45710d0bb68eced744332809fb29ff991e702e3b5f9339c"
+    },
+    {
+      "batch": "SC02-EVENT-0001",
+      "active": 731730,
+      "runtime_sample_checks": 7,
+      "categories": {
+        "EVENT_DISCOURSE": 50000,
+        "GRAMMAR": 110000,
+        "LEXICAL": 200000,
+        "PREDICATE": 102131,
+        "RELATION": 200000,
+        "SENTENCE": 69599
+      },
+      "release": "OA:SC02:RELEASE:49f7f5b81bdf593156513824c611304883c264003b8cd7710c79eb41e0b73396"
+    },
+    {
+      "batch": "SC02-EVENT-0002",
+      "active": 781730,
+      "runtime_sample_checks": 7,
+      "categories": {
+        "EVENT_DISCOURSE": 100000,
+        "GRAMMAR": 110000,
+        "LEXICAL": 200000,
+        "PREDICATE": 102131,
+        "RELATION": 200000,
+        "SENTENCE": 69599
+      },
+      "release": "OA:SC02:RELEASE:b9a74ae9bfa20b42c795688961a3bd73fe720d55fb2b28e6ba46418340a8540d"
+    },
+    {
+      "batch": "SC02-EVENT-0003",
+      "active": 831368,
+      "runtime_sample_checks": 7,
+      "categories": {
+        "EVENT_DISCOURSE": 149638,
+        "GRAMMAR": 110000,
+        "LEXICAL": 200000,
+        "PREDICATE": 102131,
+        "RELATION": 200000,
+        "SENTENCE": 69599
+      },
+      "release": "OA:SC02:RELEASE:4e814925e03de12182b37f22d53bec7ae259f626ae8a8cc6369e2d132fa0a989"
+    },
+    {
+      "batch": "SC02-DIALOGUE-0001",
+      "active": 881368,
+      "runtime_sample_checks": 7,
+      "categories": {
+        "DIALOGUE": 50000,
+        "EVENT_DISCOURSE": 149638,
+        "GRAMMAR": 110000,
+        "LEXICAL": 200000,
+        "PREDICATE": 102131,
+        "RELATION": 200000,
+        "SENTENCE": 69599
+      },
+      "release": "OA:SC02:RELEASE:6524367ab460e257729f30cb9281ddf3128a52d3bf9c72d4a4e78fcf640b7c3c"
+    },
+    {
+      "batch": "SC02-DIALOGUE-0002",
+      "active": 886368,
+      "runtime_sample_checks": 7,
+      "categories": {
+        "DIALOGUE": 55000,
+        "EVENT_DISCOURSE": 149638,
+        "GRAMMAR": 110000,
+        "LEXICAL": 200000,
+        "PREDICATE": 102131,
+        "RELATION": 200000,
+        "SENTENCE": 69599
+      },
+      "release": "OA:SC02:RELEASE:50e15f988bb3a873e20fd7842982a6b5d2bf6ba3b5de58a9b6d02bacd6d50521"
+    },
+    {
+      "batch": "SC02-SENT-0003",
+      "active": 936368,
+      "runtime_sample_checks": 7,
+      "categories": {
+        "DIALOGUE": 55000,
+        "EVENT_DISCOURSE": 149638,
+        "GRAMMAR": 110000,
+        "LEXICAL": 200000,
+        "PREDICATE": 102131,
+        "RELATION": 200000,
+        "SENTENCE": 119599
+      },
+      "release": "OA:SC02:RELEASE:4b7b9414dc95479cce01a21c595d783362d0d0d2409e712b145407defdd49f73"
+    },
+    {
+      "batch": "SC02-SENT-0004",
+      "active": 986368,
+      "runtime_sample_checks": 7,
+      "categories": {
+        "DIALOGUE": 55000,
+        "EVENT_DISCOURSE": 149638,
+        "GRAMMAR": 110000,
+        "LEXICAL": 200000,
+        "PREDICATE": 102131,
+        "RELATION": 200000,
+        "SENTENCE": 169599
+      },
+      "release": "OA:SC02:RELEASE:a6dcf04873f72eecb216caf5995c58bcebf5f9febb50e7538f393dcff113bb55"
+    },
+    {
+      "batch": "SC02-SENT-0005",
+      "active": 996769,
+      "runtime_sample_checks": 7,
+      "categories": {
+        "DIALOGUE": 55000,
+        "EVENT_DISCOURSE": 149638,
+        "GRAMMAR": 110000,
+        "LEXICAL": 200000,
+        "PREDICATE": 102131,
+        "RELATION": 200000,
+        "SENTENCE": 180000
+      },
+      "release": "OA:SC02:RELEASE:485b7b115fe96794be272a2dc89743ca15da2ac3e4223a423ebceba36064546e"
+    },
+    {
+      "batch": "SC02-LEX-0005",
+      "active": 1000000,
+      "runtime_sample_checks": 7,
+      "categories": {
+        "DIALOGUE": 55000,
+        "EVENT_DISCOURSE": 149638,
+        "GRAMMAR": 110000,
+        "LEXICAL": 203231,
+        "PREDICATE": 102131,
+        "RELATION": 200000,
+        "SENTENCE": 180000
+      },
+      "release": "OA:SC02:RELEASE:7c7b3cfd977428475f4d9e04a1dc60f39da22d08fb6d1c312b26cabb06b43fda"
+    }
+  ],
+  "active_at_freeze": 1000000
+}
