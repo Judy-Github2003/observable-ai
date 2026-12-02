@@ -1,0 +1,5 @@
+semantic decision: PREFERRED proof: UNKNOWN search_limited: True best: a terms: {'evidence_support': 0.0, 'explicit_assumptions': 0.0, 'legacy_prior': 1.6, 'lexical_specificity': 0.0, 'local_alignment': 0.0, 'scope_support': 0.0, 'shape': 1.5, 'type_support': 0.0, 'unknown_findings': 0.0}
+graded graph error: 0.1071428571428571
+soft constraint retains both: [({'recipient': '小李'}, 1.0), ({'recipient': '盒子'}, -0.4)]
+session: Answer(status='OBSERVED_CONSENSUS', values=(('box', 'classroom'),), support=((('h1', 'h2'), ('box', 'classroom'), (('t1', 'h1', ('demo:1',)), ('t2', 'h2', ('demo:2',)))),), search_limited=True, verified_world_write=False, external_action=False)
+after retract: (('box',),)
