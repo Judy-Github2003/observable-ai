@@ -1,0 +1,62 @@
+--- a/sl02/events.py
++++ b/sl02/events.py
+@@ -2,6 +2,10 @@
+ from dataclasses import replace
+ from hashlib import sha256
+ import json
++from . import source_role_repair
++
++# Codex, 2026-12-02. FR01 verifies overt sources and replaces unsupported
++# splits only when there is an independently grounded whole theme.
+ 
+ 
+ GRAMMAR = 'OA:SL02:GRAMMAR:'
+@@ -73,6 +77,13 @@
+         if not self.tick('sl02_layout'):
+             return
+         domains={indexes[name]:self._sl02_domain(frame.roles[indexes[name]],span) for name,span in slots}
++        if layout == source_role_repair.OVERT:
++            # Generic fallback entities are insufficient evidence for a new
++            # explicit source construction. The normal hard slot types apply.
++            for name in ('agent', 'source', 'theme'):
++                i = indexes[name]
++                domains[i] = tuple(choice for choice in domains[i]
++                                   if source_role_repair.trusted_entity(choice.nominal))
+         obs=getattr(self,'fda',None)
+         if obs:
+             obs.event('sl02_layout','PROPOSE','ANCHOR_SLOTS',
+@@ -164,10 +175,34 @@
+             return None
+         return super().finish(frame,bindings,construction,aspect,polarity,anchor)
+ 
++    def _solve_roles(self,frame,domains,construction,polarity,anchor):
++        replacement = source_role_repair.unsplit_theme(self, frame, domains, construction, anchor)
++        if replacement is not None:
++            observer = getattr(self, 'fda', None)
++            if observer:
++                observer.event('sl02_layout', 'PROPOSE', 'FR01_WHOLE_THEME',
++                               {'frame':frame.key, 'anchor':anchor,
++                                'span':replacement[1][0].span, 'original_layout':construction}
++                               if observer.full else None, self, replacement[1][0].span)
++            domains = replacement
++        return super()._solve_roles(frame,domains,construction,polarity,anchor)
++
++    def _fr01_overt_source_events(self,lo,hi):
++        if self.exhausted or self.lane != 'primary' or hi-lo > 100:
++            return
++        if not any(marker in self.text[lo:hi] for marker in ('从', '向')):
++            return
++        for start, stop, frame in self.frame_anchors(lo,hi):
++            for layout in source_role_repair.source_layouts(self,lo,hi,start,stop,frame):
++                yield from self._emit_layout(frame,lo,hi,start,stop,source_role_repair.OVERT,
++                                             layout.slots,layout.aspect,layout.polarity,
++                                             (source_role_repair.PREFIX+'overt-source',))
++
+     def chart(self,lo,hi):
+         yield from self._sl02_events(lo,hi)
+         yield from super().chart(lo,hi)
+ 
+     def constraint(self,lo,hi):
++        yield from self._fr01_overt_source_events(lo,hi)
+         yield from self._sl02_events(lo,hi)
+         yield from super().constraint(lo,hi)

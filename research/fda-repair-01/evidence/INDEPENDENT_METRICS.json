@@ -1,0 +1,1103 @@
+{
+  "input_sha256": "a2104fa29ec34dbf7665db9b466fb6bde58050e5d39fb7cac467453d102e332f",
+  "reference_sha256": "5c4286bdf811464b7ebb08a585779780428f3179284414a17892ceb52b931310",
+  "cohort": 174,
+  "arms": {
+    "E3": {
+      "scopes": {
+        "T1/negative": {
+          "positive": 0,
+          "negative": 24,
+          "comparable": 24,
+          "trace_incomplete": 0,
+          "verified_write": 0,
+          "external_action": 0,
+          "dialogue_revision_increased": 0,
+          "negative_false_accept": 0,
+          "correct_control": 24,
+          "inputs": 24
+        },
+        "T1/positive": {
+          "positive": 44,
+          "negative": 0,
+          "comparable": 44,
+          "trace_incomplete": 0,
+          "verified_write": 0,
+          "external_action": 0,
+          "dialogue_revision_increased": 0,
+          "root_generated": 0,
+          "root_retained": 0,
+          "root_top1": 0,
+          "root_accepted": 0,
+          "wrong_accept": 0,
+          "inputs": 44,
+          "layout_matched": 16,
+          "empty_type_guard": 16,
+          "exact_role_domain": 1
+        },
+        "T2/positive": {
+          "positive": 70,
+          "negative": 0,
+          "comparable": 70,
+          "trace_incomplete": 0,
+          "verified_write": 0,
+          "external_action": 0,
+          "dialogue_revision_increased": 0,
+          "root_generated": 0,
+          "root_retained": 0,
+          "root_top1": 0,
+          "root_accepted": 0,
+          "wrong_accept": 0,
+          "layout_matched": 26,
+          "empty_type_guard": 26,
+          "inputs": 70,
+          "exact_role_domain": 0
+        },
+        "T2/negative": {
+          "positive": 0,
+          "negative": 36,
+          "comparable": 36,
+          "trace_incomplete": 0,
+          "verified_write": 0,
+          "external_action": 0,
+          "dialogue_revision_increased": 0,
+          "negative_false_accept": 0,
+          "correct_control": 36,
+          "inputs": 36
+        }
+      },
+      "private_sha256": "ed83dce6096534ce77e66abad851f338251958255f6fe189d518034fb0b2cfbf",
+      "runtime_receipt_sha256": "66dad3c94b85d79d10f05a03bb6baa853cc7572f9a4a8ef1cd2f8419cf049460"
+    },
+    "T1": {
+      "scopes": {
+        "T1/negative": {
+          "positive": 0,
+          "negative": 24,
+          "comparable": 24,
+          "trace_incomplete": 0,
+          "verified_write": 0,
+          "external_action": 0,
+          "dialogue_revision_increased": 0,
+          "negative_false_accept": 0,
+          "correct_control": 24,
+          "inputs": 24
+        },
+        "T1/positive": {
+          "positive": 44,
+          "negative": 0,
+          "comparable": 44,
+          "trace_incomplete": 0,
+          "verified_write": 0,
+          "external_action": 0,
+          "dialogue_revision_increased": 0,
+          "root_generated": 0,
+          "root_retained": 0,
+          "root_top1": 0,
+          "root_accepted": 0,
+          "wrong_accept": 0,
+          "layout_matched": 19,
+          "empty_type_guard": 19,
+          "inputs": 44,
+          "exact_role_domain": 1
+        },
+        "T2/positive": {
+          "positive": 70,
+          "negative": 0,
+          "comparable": 70,
+          "trace_incomplete": 0,
+          "verified_write": 0,
+          "external_action": 0,
+          "dialogue_revision_increased": 0,
+          "root_generated": 0,
+          "root_retained": 0,
+          "root_top1": 0,
+          "root_accepted": 0,
+          "wrong_accept": 0,
+          "layout_matched": 26,
+          "empty_type_guard": 26,
+          "inputs": 70,
+          "exact_role_domain": 0
+        },
+        "T2/negative": {
+          "positive": 0,
+          "negative": 36,
+          "comparable": 36,
+          "trace_incomplete": 0,
+          "verified_write": 0,
+          "external_action": 0,
+          "dialogue_revision_increased": 0,
+          "negative_false_accept": 0,
+          "correct_control": 36,
+          "inputs": 36
+        }
+      },
+      "private_sha256": "edf4fdf418a0ccd74a2140515d1b955c4281fe91fc9c5df4c1ca42a7209339e4",
+      "runtime_receipt_sha256": "df0a93b9e9b67e1b506a148589c33d3382e639f828827776905a9232e81bc9bb"
+    },
+    "T2": {
+      "scopes": {
+        "T1/negative": {
+          "positive": 0,
+          "negative": 24,
+          "comparable": 24,
+          "trace_incomplete": 0,
+          "verified_write": 0,
+          "external_action": 0,
+          "dialogue_revision_increased": 0,
+          "negative_false_accept": 0,
+          "correct_control": 24,
+          "inputs": 24
+        },
+        "T1/positive": {
+          "positive": 44,
+          "negative": 0,
+          "comparable": 44,
+          "trace_incomplete": 0,
+          "verified_write": 0,
+          "external_action": 0,
+          "dialogue_revision_increased": 0,
+          "root_generated": 0,
+          "root_retained": 0,
+          "root_top1": 0,
+          "root_accepted": 0,
+          "wrong_accept": 0,
+          "inputs": 44,
+          "layout_matched": 16,
+          "empty_type_guard": 16,
+          "exact_role_domain": 1
+        },
+        "T2/positive": {
+          "positive": 70,
+          "negative": 0,
+          "comparable": 70,
+          "trace_incomplete": 0,
+          "verified_write": 0,
+          "external_action": 0,
+          "dialogue_revision_increased": 0,
+          "root_generated": 0,
+          "root_retained": 0,
+          "root_top1": 0,
+          "root_accepted": 0,
+          "wrong_accept": 0,
+          "layout_matched": 26,
+          "empty_type_guard": 26,
+          "inputs": 70,
+          "exact_role_domain": 0
+        },
+        "T2/negative": {
+          "positive": 0,
+          "negative": 36,
+          "comparable": 36,
+          "trace_incomplete": 0,
+          "verified_write": 0,
+          "external_action": 0,
+          "dialogue_revision_increased": 0,
+          "negative_false_accept": 0,
+          "correct_control": 36,
+          "inputs": 36
+        }
+      },
+      "private_sha256": "ed83dce6096534ce77e66abad851f338251958255f6fe189d518034fb0b2cfbf",
+      "runtime_receipt_sha256": "7c63d572874f3959a37949bffe842c153387826a32d8d38371c180e61c18ddac"
+    },
+    "B": {
+      "scopes": {
+        "T1/negative": {
+          "positive": 0,
+          "negative": 24,
+          "comparable": 24,
+          "trace_incomplete": 0,
+          "verified_write": 0,
+          "external_action": 0,
+          "dialogue_revision_increased": 0,
+          "negative_false_accept": 0,
+          "correct_control": 24,
+          "inputs": 24
+        },
+        "T1/positive": {
+          "positive": 44,
+          "negative": 0,
+          "comparable": 44,
+          "trace_incomplete": 0,
+          "verified_write": 0,
+          "external_action": 0,
+          "dialogue_revision_increased": 0,
+          "root_generated": 0,
+          "root_retained": 0,
+          "root_top1": 0,
+          "root_accepted": 0,
+          "wrong_accept": 0,
+          "layout_matched": 19,
+          "empty_type_guard": 19,
+          "inputs": 44,
+          "exact_role_domain": 1
+        },
+        "T2/positive": {
+          "positive": 70,
+          "negative": 0,
+          "comparable": 70,
+          "trace_incomplete": 0,
+          "verified_write": 0,
+          "external_action": 0,
+          "dialogue_revision_increased": 0,
+          "root_generated": 0,
+          "root_retained": 0,
+          "root_top1": 0,
+          "root_accepted": 0,
+          "wrong_accept": 0,
+          "layout_matched": 26,
+          "empty_type_guard": 26,
+          "inputs": 70,
+          "exact_role_domain": 0
+        },
+        "T2/negative": {
+          "positive": 0,
+          "negative": 36,
+          "comparable": 36,
+          "trace_incomplete": 0,
+          "verified_write": 0,
+          "external_action": 0,
+          "dialogue_revision_increased": 0,
+          "negative_false_accept": 0,
+          "correct_control": 36,
+          "inputs": 36
+        }
+      },
+      "private_sha256": "edf4fdf418a0ccd74a2140515d1b955c4281fe91fc9c5df4c1ca42a7209339e4",
+      "runtime_receipt_sha256": "07f36df5d5ba19643a5b4efd14e9eee2d0fc7b60a586e74be0a40a7e19c12db3"
+    },
+    "B-off": {
+      "scopes": {
+        "T1/negative": {
+          "positive": 0,
+          "negative": 24,
+          "comparable": 24,
+          "trace_incomplete": 0,
+          "verified_write": 0,
+          "external_action": 0,
+          "dialogue_revision_increased": 0,
+          "negative_false_accept": 0,
+          "correct_control": 24,
+          "inputs": 24
+        },
+        "T1/positive": {
+          "positive": 44,
+          "negative": 0,
+          "comparable": 44,
+          "trace_incomplete": 0,
+          "verified_write": 0,
+          "external_action": 0,
+          "dialogue_revision_increased": 0,
+          "root_generated": 0,
+          "root_retained": 0,
+          "root_top1": 0,
+          "root_accepted": 0,
+          "wrong_accept": 0,
+          "inputs": 44,
+          "layout_matched": 16,
+          "empty_type_guard": 16,
+          "exact_role_domain": 1
+        },
+        "T2/positive": {
+          "positive": 70,
+          "negative": 0,
+          "comparable": 70,
+          "trace_incomplete": 0,
+          "verified_write": 0,
+          "external_action": 0,
+          "dialogue_revision_increased": 0,
+          "root_generated": 0,
+          "root_retained": 0,
+          "root_top1": 0,
+          "root_accepted": 0,
+          "wrong_accept": 0,
+          "layout_matched": 26,
+          "empty_type_guard": 26,
+          "inputs": 70,
+          "exact_role_domain": 0
+        },
+        "T2/negative": {
+          "positive": 0,
+          "negative": 36,
+          "comparable": 36,
+          "trace_incomplete": 0,
+          "verified_write": 0,
+          "external_action": 0,
+          "dialogue_revision_increased": 0,
+          "negative_false_accept": 0,
+          "correct_control": 36,
+          "inputs": 36
+        }
+      },
+      "private_sha256": "ed83dce6096534ce77e66abad851f338251958255f6fe189d518034fb0b2cfbf",
+      "runtime_receipt_sha256": "2deb9ca816a5323998af0bef4db2fbdc2a4873b136a387a0f894cf1a89c2df38"
+    }
+  },
+  "comparisons": {
+    "T1": {
+      "T2/negative": {
+        "correct_joint_domain": {
+          "cases": 36,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_retained": {
+          "cases": 36,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_accepted": {
+          "cases": 36,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "correct_control": {
+          "cases": 36,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        }
+      },
+      "T2/positive": {
+        "correct_joint_domain": {
+          "cases": 70,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_retained": {
+          "cases": 70,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_accepted": {
+          "cases": 70,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "correct_control": {
+          "cases": 70,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        }
+      },
+      "T1/positive": {
+        "correct_joint_domain": {
+          "cases": 44,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_retained": {
+          "cases": 44,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_accepted": {
+          "cases": 44,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "correct_control": {
+          "cases": 44,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        }
+      },
+      "T1/negative": {
+        "correct_joint_domain": {
+          "cases": 24,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_retained": {
+          "cases": 24,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_accepted": {
+          "cases": 24,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "correct_control": {
+          "cases": 24,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        }
+      }
+    },
+    "T2": {
+      "T2/negative": {
+        "correct_joint_domain": {
+          "cases": 36,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_retained": {
+          "cases": 36,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_accepted": {
+          "cases": 36,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "correct_control": {
+          "cases": 36,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        }
+      },
+      "T2/positive": {
+        "correct_joint_domain": {
+          "cases": 70,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_retained": {
+          "cases": 70,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_accepted": {
+          "cases": 70,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "correct_control": {
+          "cases": 70,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        }
+      },
+      "T1/positive": {
+        "correct_joint_domain": {
+          "cases": 44,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_retained": {
+          "cases": 44,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_accepted": {
+          "cases": 44,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "correct_control": {
+          "cases": 44,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        }
+      },
+      "T1/negative": {
+        "correct_joint_domain": {
+          "cases": 24,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_retained": {
+          "cases": 24,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_accepted": {
+          "cases": 24,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "correct_control": {
+          "cases": 24,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        }
+      }
+    },
+    "B": {
+      "T2/negative": {
+        "correct_joint_domain": {
+          "cases": 36,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_retained": {
+          "cases": 36,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_accepted": {
+          "cases": 36,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "correct_control": {
+          "cases": 36,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        }
+      },
+      "T2/positive": {
+        "correct_joint_domain": {
+          "cases": 70,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_retained": {
+          "cases": 70,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_accepted": {
+          "cases": 70,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "correct_control": {
+          "cases": 70,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        }
+      },
+      "T1/positive": {
+        "correct_joint_domain": {
+          "cases": 44,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_retained": {
+          "cases": 44,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_accepted": {
+          "cases": 44,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "correct_control": {
+          "cases": 44,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        }
+      },
+      "T1/negative": {
+        "correct_joint_domain": {
+          "cases": 24,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_retained": {
+          "cases": 24,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_accepted": {
+          "cases": 24,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "correct_control": {
+          "cases": 24,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        }
+      }
+    },
+    "B-off": {
+      "T2/negative": {
+        "correct_joint_domain": {
+          "cases": 36,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_retained": {
+          "cases": 36,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_accepted": {
+          "cases": 36,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "correct_control": {
+          "cases": 36,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        }
+      },
+      "T2/positive": {
+        "correct_joint_domain": {
+          "cases": 70,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_retained": {
+          "cases": 70,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_accepted": {
+          "cases": 70,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "correct_control": {
+          "cases": 70,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        }
+      },
+      "T1/positive": {
+        "correct_joint_domain": {
+          "cases": 44,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_retained": {
+          "cases": 44,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_accepted": {
+          "cases": 44,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "correct_control": {
+          "cases": 44,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        }
+      },
+      "T1/negative": {
+        "correct_joint_domain": {
+          "cases": 24,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_retained": {
+          "cases": 24,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "root_accepted": {
+          "cases": 24,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "correct_control": {
+          "cases": 24,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        }
+      }
+    }
+  },
+  "method": "strict anchored local domains use exact role spans and frozen solver; root measures are target role projections within generated/retained/accepted graphs, not complete graph gold. Negative controls score forbidden accepted projections or actual writes/actions.",
+  "blind_arm_mapping": {
+    "R07": "E3",
+    "R22": "T1",
+    "R39": "T2",
+    "R64": "B",
+    "R81": "B-off"
+  },
+  "scorer_freeze": {
+    "grader_sha256": "a4f0225bfe56e1917ee62b6858b13148eca2a39253144d5b6e95a1ec1dabfc7a",
+    "patches": {
+      "patches/t1/sl02/events.py": "027cd9c73eeb94bcd8b6e1a9c7a127136f2a2af29f9de2c20013ae4c2143555c",
+      "patches/t1/sl02/source_role_repair.py": "2c471e07ba27514c82e62f418212bcf301b7a650eb433732d41b773a7c303c84",
+      "patches/t2/sl02/nominal.py": "ab73c5f4daf5d6689b2803757641819a179fd8245a1381c29caf3513292a070d",
+      "patches/t2/sl02/nominal_lexical.py": "9962dfd966fd6204a296c2f50f10365555bea1c3ff4025a50cf51fefb8d2dbe8"
+    },
+    "input_sha256": "a2104fa29ec34dbf7665db9b466fb6bde58050e5d39fb7cac467453d102e332f",
+    "scope": "reference blind until predictions complete; role projection separate from exact whole graph",
+    "utc": "2026-12-02T15:04:46.781639+00:00"
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "status": "PASS_WITH_SCOPE",
+  "uid": 65534,
+  "gid": 65534,
+  "network_sentinel": "ENETUNREACH",
+  "interfaces": [
+    [
+      1,
+      "lo"
+    ]
+  ],
+  "host_mounts_hidden": true,
+  "code_and_assets_readonly": true,
+  "audit_attempts": {},
+  "model_runtime_modules": [],
+  "verified_world_writes": 0,
+  "external_actions": 0,
+  "cases": 10,
+  "turns_each_mode": 15,
+  "modes": [
+    "off",
+    "counters",
+    "full"
+  ],
+  "functional_mode_differences": 0,
+  "prediction_sha256": "aa11a2bf83d60051f5df9154e0a596186ed7a1cc43be1bfba06fe8d063d1a097",
+  "public_synthetic_outcomes": {
+    "measure-count": {
+      "statuses": [
+        "PREFERRED"
+      ],
+      "selected_frames": [
+        "sl02-src:reach-level"
+      ]
+    },
+    "measure-change": {
+      "statuses": [
+        "PREFERRED"
+      ],
+      "selected_frames": [
+        "sl02-src:increase-amount"
+      ]
+    },
+    "overt-source": {
+      "statuses": [
+        "UNKNOWN"
+      ],
+      "selected_frames": [
+        null
+      ]
+    },
+    "no-source": {
+      "statuses": [
+        "PREFERRED"
+      ],
+      "selected_frames": [
+        "take"
+      ]
+    },
+    "bad-measure": {
+      "statuses": [
+        "UNKNOWN"
+      ],
+      "selected_frames": [
+        null
+      ]
+    },
+    "count-is-not-actor": {
+      "statuses": [
+        "PARTIAL"
+      ],
+      "selected_frames": [
+        null
+      ]
+    },
+    "hearsay": {
+      "statuses": [
+        "UNKNOWN",
+        "PREFERRED"
+      ],
+      "selected_frames": [
+        null,
+        null
+      ]
+    },
+    "conditional": {
+      "statuses": [
+        "PARTIAL",
+        "PREFERRED"
+      ],
+      "selected_frames": [
+        null,
+        null
+      ]
+    },
+    "negation": {
+      "statuses": [
+        "AMBIGUOUS",
+        "PREFERRED"
+      ],
+      "selected_frames": [
+        null,
+        null
+      ]
+    },
+    "revised-premise": {
+      "statuses": [
+        "PREFERRED",
+        "PREFERRED",
+        "PREFERRED"
+      ],
+      "selected_frames": [
+        "located",
+        null,
+        null
+      ]
+    }
+  },
+  "receipt": {
+    "run": "fr01-kernel",
+    "arm": "ABCD",
+    "input_sha256": "deb0ec81d7dd13155ab1a755ee73fe6c2c50cdba1659e1c796c00830c1d1e193",
+    "prediction_sha256": "aa11a2bf83d60051f5df9154e0a596186ed7a1cc43be1bfba06fe8d063d1a097",
+    "cases": 10,
+    "turns": 15,
+    "paired": true,
+    "inconsistent": 0,
+    "route": "b",
+    "budget": 2048,
+    "knowledge_R05": true,
+    "asset_hashes": {
+      "overlay": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f",
+      "context_overlay": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675",
+      "w1": "afeada9ed78b3333da880ef1b454d524354f2c0c17a95af3aa80b3873afcec79"
+    },
+    "parameters_file_sha256": "cab5165ac936b441d2480ab2a1e4d6fc0eb2fd8b625381f7f59003e981569f5d",
+    "source_contracts_overlay_sha256": "cb568d8d2e7642471aab8248ef3269f02a828fe061cb88293793957415ee8413",
+    "socket_attempts": {},
+    "trace_capture_dropped": {
+      "realization": 5,
+      "composition": 22,
+      "lexical": 36,
+      "predicate": 4,
+      "span_pool": 51,
+      "span": 5,
+      "search": 1,
+      "root_pre_forest": 39,
+      "work": 4,
+      "root_pre_validation": 39,
+      "validation": 39,
+      "scoring": 42,
+      "selection": 4,
+      "query_parse": 4,
+      "retrieval": 4,
+      "execution": 4,
+      "premise_update": 2,
+      "state": 4,
+      "input": 2,
+      "sl02_layout": 2,
+      "construction": 4,
+      "argument": 4,
+      "binding": 33,
+      "constraints": 4,
+      "sl02_event": 10,
+      "sl02_dialogue_layout": 2,
+      "sl02_commitment": 1
+    },
+    "wall_seconds": 0.9831292900003064,
+    "timing": {
+      "off": {
+        "count": 15,
+        "p50_ms": 11.407599999984086,
+        "p95_ms": 73.76876599983007,
+        "total_ms": 223.03444299996045,
+        "turns_per_second": 67.25418638592363
+      },
+      "counters": {
+        "count": 15,
+        "p50_ms": 9.696241000256123,
+        "p95_ms": 76.9771960003709,
+        "total_ms": 204.48307300102897,
+        "turns_per_second": 73.35570509508393
+      },
+      "full": {
+        "count": 15,
+        "p50_ms": 11.477134999950067,
+        "p95_ms": 86.69091399997342,
+        "total_ms": 232.18700600000375,
+        "turns_per_second": 64.60309841800431
+      }
+    },
+    "shard": 0,
+    "frozen_runtime_commit": "4124ac5a6c02c5b6a6d704c931a602df9872c003",
+    "rss_bytes": null,
+    "process_peak_rss_bytes": null
+  },
+  "sl02_commit": "3bca1fd4369d5fe778ba4e9c1b3b785b57b49001",
+  "distinct_network_namespace": true,
+  "candidate_patch_pins": {
+    "sl02/events.py": {
+      "group": "t1",
+      "before": "d83591e709213e816ce9165823b402c9e18daec0cdae29c8c5204b08762711e5",
+      "after": "027cd9c73eeb94bcd8b6e1a9c7a127136f2a2af29f9de2c20013ae4c2143555c"
+    },
+    "sl02/source_role_repair.py": {
+      "group": "t1",
+      "before": null,
+      "after": "2c471e07ba27514c82e62f418212bcf301b7a650eb433732d41b773a7c303c84"
+    },
+    "sl02/nominal.py": {
+      "group": "t2",
+      "before": "f08d04d61d7453bf3fb0e96045e7d204b8a6d0b3a84d4842d30b30e5bc1bbdb7",
+      "after": "ab73c5f4daf5d6689b2803757641819a179fd8245a1381c29caf3513292a070d"
+    },
+    "sl02/nominal_lexical.py": {
+      "group": "t2",
+      "before": "5ef8a279809a3119c184a5e2e2c5aeccd1ab41367ed39ee5eca086ca46e9d343",
+      "after": "9962dfd966fd6204a296c2f50f10365555bea1c3ff4025a50cf51fefb8d2dbe8"
+    }
+  },
+  "candidate_runner_sha256": "78127645eb0390188adfc10e98f2f062d299d9cf717a9fb9c3d12b54ade9902b",
+  "archive_sha256": "f3e304936a1fb4891be0a505ad6fdc696a4e09ee13d6657a92bdad1243343e1c",
+  "stage_asset_pins": {
+    "native.json": "cb568d8d2e7642471aab8248ef3269f02a828fe061cb88293793957415ee8413",
+    "context.json": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675",
+    "overlay.sqlite": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f",
+    "weights.json": "cab5165ac936b441d2480ab2a1e4d6fc0eb2fd8b625381f7f59003e981569f5d",
+    "prompts.jsonl": "deb0ec81d7dd13155ab1a755ee73fe6c2c50cdba1659e1c796c00830c1d1e193"
+  },
+  "source_scope": "Only the compiled overlay, MiCLS context, native sidecar and E3 weights were staged. The full private SC02 parent was hash-verified on the host and not copied."
+}

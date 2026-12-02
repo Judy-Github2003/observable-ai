@@ -1,0 +1,720 @@
+{
+  "input_sha256": "181992b735d7d0b0fa7a7fe8dcacad9c108d5fd79add4ab25a138dad824b5687",
+  "reference_sha256": "f198a272ed77140e29f349545ebf1ecc4a62fcc39d7cc517cbbbe3520f4f913d",
+  "n": 1050,
+  "historical_549_matched": 549,
+  "arms": {
+    "E3": {
+      "scopes": {
+        "native_fit": {
+          "comparable": 985,
+          "trace_incomplete": 0,
+          "reference_role_count": 985,
+          "unaligned_anchor_groups": 0,
+          "layout_matched": 863,
+          "empty_type_guard": 863,
+          "legacy_partial_objective": 10,
+          "verified_world_writes": 0,
+          "external_actions": 0,
+          "cases": 985,
+          "role_domain_observed": 39,
+          "exact_role_domain": 21,
+          "correct_joint_domain": 5,
+          "loss_computed": 5,
+          "nonzero_gradient": 1
+        },
+        "historical_exact_empty_549": {
+          "comparable": 549,
+          "trace_incomplete": 0,
+          "reference_role_count": 549,
+          "unaligned_anchor_groups": 0,
+          "layout_matched": 549,
+          "empty_type_guard": 549,
+          "legacy_partial_objective": 0,
+          "verified_world_writes": 0,
+          "external_actions": 0,
+          "cases": 549
+        },
+        "native_tune": {
+          "comparable": 65,
+          "trace_incomplete": 0,
+          "reference_role_count": 65,
+          "unaligned_anchor_groups": 0,
+          "layout_matched": 56,
+          "empty_type_guard": 55,
+          "legacy_partial_objective": 3,
+          "verified_world_writes": 0,
+          "external_actions": 0,
+          "cases": 65,
+          "role_domain_observed": 3,
+          "exact_role_domain": 3,
+          "correct_joint_domain": 1,
+          "loss_computed": 1,
+          "nonzero_gradient": 0
+        }
+      },
+      "strict_objective_counts": {
+        "NO_EXACT_ALL_ROLES": 102,
+        "OK": 7
+      },
+      "private_sha256": "83456bb9f691276fd169c674beec5e341843a4082d85fec95d8449150d87e9ad",
+      "replay_sha256": "57de50924fcdfabe537e5c92a4e19cabb0e5cf355b289706a93783001f3fcf7e"
+    },
+    "T1": {
+      "scopes": {
+        "native_fit": {
+          "comparable": 985,
+          "trace_incomplete": 0,
+          "reference_role_count": 985,
+          "unaligned_anchor_groups": 0,
+          "layout_matched": 863,
+          "empty_type_guard": 863,
+          "legacy_partial_objective": 10,
+          "verified_world_writes": 0,
+          "external_actions": 0,
+          "cases": 985,
+          "role_domain_observed": 39,
+          "exact_role_domain": 21,
+          "correct_joint_domain": 5,
+          "loss_computed": 5,
+          "nonzero_gradient": 1
+        },
+        "historical_exact_empty_549": {
+          "comparable": 549,
+          "trace_incomplete": 0,
+          "reference_role_count": 549,
+          "unaligned_anchor_groups": 0,
+          "layout_matched": 549,
+          "empty_type_guard": 549,
+          "legacy_partial_objective": 0,
+          "verified_world_writes": 0,
+          "external_actions": 0,
+          "cases": 549
+        },
+        "native_tune": {
+          "comparable": 65,
+          "trace_incomplete": 0,
+          "reference_role_count": 65,
+          "unaligned_anchor_groups": 0,
+          "layout_matched": 56,
+          "empty_type_guard": 55,
+          "legacy_partial_objective": 3,
+          "verified_world_writes": 0,
+          "external_actions": 0,
+          "cases": 65,
+          "role_domain_observed": 3,
+          "exact_role_domain": 3,
+          "correct_joint_domain": 1,
+          "loss_computed": 1,
+          "nonzero_gradient": 0
+        }
+      },
+      "strict_objective_counts": {
+        "NO_EXACT_ALL_ROLES": 102,
+        "OK": 7
+      },
+      "private_sha256": "83456bb9f691276fd169c674beec5e341843a4082d85fec95d8449150d87e9ad",
+      "replay_sha256": "51ca9562152b533c6d97dcba85fc789a048918c841216b3d0d100d0723c79daf"
+    },
+    "T2": {
+      "scopes": {
+        "native_fit": {
+          "comparable": 985,
+          "trace_incomplete": 0,
+          "reference_role_count": 985,
+          "unaligned_anchor_groups": 0,
+          "layout_matched": 863,
+          "empty_type_guard": 863,
+          "legacy_partial_objective": 10,
+          "verified_world_writes": 0,
+          "external_actions": 0,
+          "cases": 985,
+          "role_domain_observed": 39,
+          "exact_role_domain": 21,
+          "correct_joint_domain": 5,
+          "loss_computed": 5,
+          "nonzero_gradient": 1
+        },
+        "historical_exact_empty_549": {
+          "comparable": 549,
+          "trace_incomplete": 0,
+          "reference_role_count": 549,
+          "unaligned_anchor_groups": 0,
+          "layout_matched": 549,
+          "empty_type_guard": 549,
+          "legacy_partial_objective": 0,
+          "verified_world_writes": 0,
+          "external_actions": 0,
+          "cases": 549
+        },
+        "native_tune": {
+          "comparable": 65,
+          "trace_incomplete": 0,
+          "reference_role_count": 65,
+          "unaligned_anchor_groups": 0,
+          "layout_matched": 56,
+          "empty_type_guard": 55,
+          "legacy_partial_objective": 3,
+          "verified_world_writes": 0,
+          "external_actions": 0,
+          "cases": 65,
+          "role_domain_observed": 3,
+          "exact_role_domain": 3,
+          "correct_joint_domain": 1,
+          "loss_computed": 1,
+          "nonzero_gradient": 0
+        }
+      },
+      "strict_objective_counts": {
+        "NO_EXACT_ALL_ROLES": 102,
+        "OK": 7
+      },
+      "private_sha256": "409a3fe378c2d1c6abe89e8858929edfa07886cd9c596acaf6471226698f633e",
+      "replay_sha256": "6b2c606a3d035a1a69d0827f7523923effc56d1b8488030b40af12a1717b6faa"
+    },
+    "B": {
+      "scopes": {
+        "native_fit": {
+          "comparable": 985,
+          "trace_incomplete": 0,
+          "reference_role_count": 985,
+          "unaligned_anchor_groups": 0,
+          "layout_matched": 863,
+          "empty_type_guard": 863,
+          "legacy_partial_objective": 10,
+          "verified_world_writes": 0,
+          "external_actions": 0,
+          "cases": 985,
+          "role_domain_observed": 39,
+          "exact_role_domain": 21,
+          "correct_joint_domain": 5,
+          "loss_computed": 5,
+          "nonzero_gradient": 1
+        },
+        "historical_exact_empty_549": {
+          "comparable": 549,
+          "trace_incomplete": 0,
+          "reference_role_count": 549,
+          "unaligned_anchor_groups": 0,
+          "layout_matched": 549,
+          "empty_type_guard": 549,
+          "legacy_partial_objective": 0,
+          "verified_world_writes": 0,
+          "external_actions": 0,
+          "cases": 549
+        },
+        "native_tune": {
+          "comparable": 65,
+          "trace_incomplete": 0,
+          "reference_role_count": 65,
+          "unaligned_anchor_groups": 0,
+          "layout_matched": 56,
+          "empty_type_guard": 55,
+          "legacy_partial_objective": 3,
+          "verified_world_writes": 0,
+          "external_actions": 0,
+          "cases": 65,
+          "role_domain_observed": 3,
+          "exact_role_domain": 3,
+          "correct_joint_domain": 1,
+          "loss_computed": 1,
+          "nonzero_gradient": 0
+        }
+      },
+      "strict_objective_counts": {
+        "NO_EXACT_ALL_ROLES": 102,
+        "OK": 7
+      },
+      "private_sha256": "409a3fe378c2d1c6abe89e8858929edfa07886cd9c596acaf6471226698f633e",
+      "replay_sha256": "b5f3ebd8a5bec61a6f907ee194cc940b02d8f30bdcd7de9807c4a3461b208155"
+    },
+    "B-off": {
+      "scopes": {
+        "native_fit": {
+          "comparable": 985,
+          "trace_incomplete": 0,
+          "reference_role_count": 985,
+          "unaligned_anchor_groups": 0,
+          "layout_matched": 863,
+          "empty_type_guard": 863,
+          "legacy_partial_objective": 10,
+          "verified_world_writes": 0,
+          "external_actions": 0,
+          "cases": 985,
+          "role_domain_observed": 39,
+          "exact_role_domain": 21,
+          "correct_joint_domain": 5,
+          "loss_computed": 5,
+          "nonzero_gradient": 1
+        },
+        "historical_exact_empty_549": {
+          "comparable": 549,
+          "trace_incomplete": 0,
+          "reference_role_count": 549,
+          "unaligned_anchor_groups": 0,
+          "layout_matched": 549,
+          "empty_type_guard": 549,
+          "legacy_partial_objective": 0,
+          "verified_world_writes": 0,
+          "external_actions": 0,
+          "cases": 549
+        },
+        "native_tune": {
+          "comparable": 65,
+          "trace_incomplete": 0,
+          "reference_role_count": 65,
+          "unaligned_anchor_groups": 0,
+          "layout_matched": 56,
+          "empty_type_guard": 55,
+          "legacy_partial_objective": 3,
+          "verified_world_writes": 0,
+          "external_actions": 0,
+          "cases": 65,
+          "role_domain_observed": 3,
+          "exact_role_domain": 3,
+          "correct_joint_domain": 1,
+          "loss_computed": 1,
+          "nonzero_gradient": 0
+        }
+      },
+      "strict_objective_counts": {
+        "NO_EXACT_ALL_ROLES": 102,
+        "OK": 7
+      },
+      "private_sha256": "83456bb9f691276fd169c674beec5e341843a4082d85fec95d8449150d87e9ad",
+      "replay_sha256": "623814d20aaaa08d771b7ef40e7a247e165b80256a82d8b3bf7f42af665a31bd"
+    }
+  },
+  "comparisons": {
+    "T1": {
+      "native_tune": {
+        "correct_joint_domain": {
+          "cases": 65,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "nonzero_gradient": {
+          "cases": 65,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "legacy_partial_objective": {
+          "cases": 65,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        }
+      },
+      "native_fit": {
+        "correct_joint_domain": {
+          "cases": 985,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "nonzero_gradient": {
+          "cases": 985,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "legacy_partial_objective": {
+          "cases": 985,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        }
+      },
+      "historical_exact_empty_549": {
+        "correct_joint_domain": {
+          "cases": 549,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "nonzero_gradient": {
+          "cases": 549,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "legacy_partial_objective": {
+          "cases": 549,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        }
+      }
+    },
+    "T2": {
+      "native_tune": {
+        "correct_joint_domain": {
+          "cases": 65,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "nonzero_gradient": {
+          "cases": 65,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "legacy_partial_objective": {
+          "cases": 65,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        }
+      },
+      "native_fit": {
+        "correct_joint_domain": {
+          "cases": 985,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "nonzero_gradient": {
+          "cases": 985,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "legacy_partial_objective": {
+          "cases": 985,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        }
+      },
+      "historical_exact_empty_549": {
+        "correct_joint_domain": {
+          "cases": 549,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "nonzero_gradient": {
+          "cases": 549,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "legacy_partial_objective": {
+          "cases": 549,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        }
+      }
+    },
+    "B": {
+      "native_tune": {
+        "correct_joint_domain": {
+          "cases": 65,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "nonzero_gradient": {
+          "cases": 65,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "legacy_partial_objective": {
+          "cases": 65,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        }
+      },
+      "native_fit": {
+        "correct_joint_domain": {
+          "cases": 985,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "nonzero_gradient": {
+          "cases": 985,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "legacy_partial_objective": {
+          "cases": 985,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        }
+      },
+      "historical_exact_empty_549": {
+        "correct_joint_domain": {
+          "cases": 549,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "nonzero_gradient": {
+          "cases": 549,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "legacy_partial_objective": {
+          "cases": 549,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        }
+      }
+    },
+    "B-off": {
+      "native_tune": {
+        "correct_joint_domain": {
+          "cases": 65,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "nonzero_gradient": {
+          "cases": 65,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "legacy_partial_objective": {
+          "cases": 65,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        }
+      },
+      "native_fit": {
+        "correct_joint_domain": {
+          "cases": 985,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "nonzero_gradient": {
+          "cases": 985,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "legacy_partial_objective": {
+          "cases": 985,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        }
+      },
+      "historical_exact_empty_549": {
+        "correct_joint_domain": {
+          "cases": 549,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "nonzero_gradient": {
+          "cases": 549,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        },
+        "legacy_partial_objective": {
+          "cases": 549,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "paired_bootstrap_95_fraction": [
+            0.0,
+            0.0
+          ],
+          "paired_mcnemar_exact_p": 1.0
+        }
+      }
+    }
+  },
+  "metric": "exact all annotated roles and anchored spans; finite nonconflicting role forest with observed choices",
+  "legacy_compare": "frozen partial annotation objective preserved as a separate count"
+}
