@@ -10,6 +10,8 @@ from .decision import decide
 from .derive import derive
 from .validator import GraphValidator
 
+STAGES = ("proof", "forest", "csp", "recursive", "native")
+
 
 class ObservedAnalysis(Analysis):
     """Observe SCVC02's real memoized span operations without changing their meaning."""
@@ -51,20 +53,27 @@ class SolverEngine(Engine):
     """Opt-in engine. The frozen engine and production routing stay outside this class."""
     def __init__(self, *args, stage="proof", shadow=False, **kwargs):
         super().__init__(*args, **kwargs)
-        if stage != "proof":
+        if stage not in STAGES:
             raise ValueError("unsupported solver stage")
         self.stage = stage
         self.shadow = shadow
         self.validator = GraphValidator(self.frame_contract)
 
     def _forest(self):
-        return None
+        if self.stage == "proof" or "forest" in self.disabled:
+            return None
+        from .forest import PackedForest
+        return PackedForest(max_alternatives=512, max_nodes=4096)
 
     def _work(self, args, forest):
         return ObservedAnalysis(*args, forest=forest)
 
     def _capacity(self, beam, budget):
-        return beam
+        if self.stage == "proof" or "retention" in self.disabled:
+            return beam
+        # Bounded capacity responds to the requested work budget. Any omission
+        # at any span is reported before the final uniqueness decision.
+        return max(beam, min(96, budget // 16))
 
     def _ranked(self, works, normalized, text):
         paths = {}
@@ -86,7 +95,9 @@ class SolverEngine(Engine):
                          "construction": leader.construction, "complete": leader.complete,
                          "score": leader.score + int(len(routes) == 2), "uncertain": leader.uncertain,
                          "derivations": [{"route": row.route, "evidence": row.evidence,
-                                          "construction": row.construction} for row in family]})
+                                          "construction": row.construction, "complete": row.complete,
+                                          "uncertain": row.uncertain,
+                                          "premises": ()} for row in family]})
         return sorted(rows, key=lambda row: (-row["complete"], -row["score"], canonical(row["graph"])))
 
     def parse(self, text, route="joint", budget=2048, context=None, trace=False,
@@ -118,8 +129,7 @@ class SolverEngine(Engine):
         ]
         rows = self._ranked(works, normalized, surface)
         rows = self._retain_roots(rows, forest, works, surface)
-        assessments = [self.validator.validate(row["graph"], row["evidence"], text=surface,
-                                               construction=row["construction"]) for row in rows]
+        assessments = [self._validate(row, surface) for row in rows]
         incomplete = any(work.exhausted or work.pruning for work in works)
         incomplete = incomplete or (forest is not None and forest.truncated)
         covered = certify(surface, works, rows, not incomplete, context)
@@ -151,4 +161,22 @@ class SolverEngine(Engine):
                 "lexical_views": self.lexical_views(surface)}
 
     def _retain_roots(self, rows, forest, works, surface):
-        return rows
+        if forest is None:
+            return rows
+        span = (0, len(surface))
+        for row in rows:
+            for witness in row["derivations"]:
+                forest.add(row["graph"], route=witness["route"], span=span, construction=witness["construction"],
+                           evidence=witness["evidence"], score=row["score"], complete=witness["complete"],
+                           uncertain=witness["uncertain"], premises=witness["premises"])
+        for work in works:
+            for omission in work.pruning:
+                forest.note_omission(omission["reason"], route=work.route, span=omission["span"])
+        return forest.ranked(span)
+
+    def _validate(self, row, surface):
+        # Two routes must not turn incompatible evidence sets into a proof.
+        views = [self.validator.validate(row["graph"], witness["evidence"], text=surface,
+                                         construction=witness["construction"])
+                 for witness in row["derivations"]]
+        return min(views, key=lambda v: (not v.valid, not v.complete, len(v.issues)))
