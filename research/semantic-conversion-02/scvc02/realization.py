@@ -2,6 +2,7 @@
 
 from dataclasses import dataclass
 
+from .composition import open_slots, realizable_quantifier
 from .teacher import FRAMES_BY_KEY, FUNCTIONS, is_a
 
 
@@ -39,6 +40,7 @@ _PREFIX = {
     "prohibit": "不要", "progressive": "正在", "repeated_actual": "又",
     "repeated_projected": "再", "continuing": "仍然", "already": "已经",
     "imminent": "即将", "recent": "刚刚", "future": "将要",
+    "able": "能够", "permission": "可以",
 }
 _BINARY = {
     "cause": ("因为", "，所以"),
@@ -206,6 +208,21 @@ class _Renderer:
         frame = FRAMES_BY_KEY.get(predicate) if isinstance(predicate, str) else None
         roles = relative.get("roles")
         gap = relative.get("head_role")
+        if body := relative.get("scoped_body"):
+            openings = open_slots(body)
+            if len(openings) != 1 or openings[0].role != gap or openings[0].predicate != predicate:
+                raise _Unsupported("scoped_relative_gap_not_licensed")
+            pre = ""
+            for index in openings[0].path:
+                name = body.get("operator")
+                if name not in _PREFIX:
+                    raise _Unsupported("unsupported_relative_scope")
+                pre += _PREFIX[name]
+                body = body["args"][index]
+            if frame is None or frame.binding_issue({**body["roles"], gap: head}):
+                raise _Unsupported("scoped_relative_type_conflict")
+            self.note("relative-scoped-gap")
+            return self.event(body, depth + 1, pre, True, gap=gap)
         if frame is None or not isinstance(roles, dict) or not isinstance(gap, str):
             raise _Unsupported("relative_contract_unavailable")
         if gap in roles or gap not in {role.name for role in frame.roles[:2]}:
@@ -229,6 +246,22 @@ class _Renderer:
         issue = None if gap is not None else frame.binding_issue(roles)
         if issue:
             raise _Unsupported(issue)
+        if predicate in {"cause-action", "invite-to"} and gap is None:
+            recipient, content = roles["recipient"], roles["content"]
+            inner_prefix = ""
+            while content.get("kind") == "operator" and content.get("operator") in _PREFIX and len(content.get("args", ())) == 1:
+                inner_prefix += _PREFIX[content["operator"]]
+                content = content["args"][0]
+            content_roles = content.get("roles", {})
+            controllers = [role for role in ("agent", "experiencer") if content_roles.get(role) == recipient]
+            if content.get("kind") == "event" and len(controllers) == 1:
+                controller = controllers[0]
+                body = {**content, "roles": {role: value for role, value in content_roles.items()
+                                              if role != controller}}
+                self.note("pivotal-shared-controller")
+                return (self.render(roles["agent"], depth + 1, embedded=True) + prefix + frame.forms[0]
+                        + self.render(recipient, depth + 1, embedded=True)
+                        + self.event(body, depth + 1, inner_prefix, True, gap=controller))
         bound = [(role.name, roles[role.name]) for role in frame.roles if roles.get(role.name) is not None]
         words = [(role, self.render(value, depth + 1, embedded=True)) for role, value in bound]
         subject = "" if gap == frame.roles[0].name else words[0][1]
@@ -348,6 +381,15 @@ class _Renderer:
         args = node.get("args")
         if not isinstance(args, (tuple, list)) or not args:
             raise _Unsupported("operator_missing_arguments")
+        if operation in {"forall", "exists"}:
+            dequantified = realizable_quantifier(node)
+            if dequantified is None or dequantified is node:
+                raise _Unsupported("quantifier_scope_cannot_be_preserved")
+            self.note("quantifier-realization")
+            return self.render(dequantified, depth + 1, prefix=prefix, embedded=True)
+        if operation == "negation" and len(args) == 1 and args[0].get("operator") in {"forall", "exists"}:
+            self.note("negation-over-quantifier")
+            return prefix + "并不是" + self.render(args[0], depth + 1, embedded=True)
         if operation in _PREFIX and len(args) == 1:
             self.note("scope-" + operation)
             return self.render(args[0], depth + 1, prefix + _PREFIX[operation], embedded=True)

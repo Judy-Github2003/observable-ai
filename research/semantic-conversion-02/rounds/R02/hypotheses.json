@@ -1,0 +1,17 @@
+[
+  {
+    "id": "R02-H1",
+    "intervention": "typed complementary slots vs inherited untyped control",
+    "expected": "bound subject and preserved modal/quote scopes"
+  },
+  {
+    "id": "R02-H2",
+    "intervention": "source-types off/fixed/restore",
+    "expected": "typed native sense reaches selected raw graph, retain negatives"
+  },
+  {
+    "id": "R02-H3",
+    "intervention": "wide-scope negation vs quantified predicate",
+    "expected": "forall binding, not free question; retain explicit direction"
+  }
+]

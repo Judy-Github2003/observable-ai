@@ -7,8 +7,11 @@ import json
 import re
 from time import perf_counter
 
+from .composition import (content_index, control_subject, controlled_content, has_free_query,
+                          open_slots, prefix_scopes, quantified_graphs, suffix_scopes)
 from .inference import Deriver, Presentation
-from .teacher import FRAMES, LEXEMES, is_a
+from .source_lexical import contextual_weight
+from .teacher import FRAMES, LEXEMES, NEW_FRAMES, NEW_SENSES, is_a
 
 
 QUESTION = ("什么", "哪里", "哪儿", "谁", "多少")
@@ -23,6 +26,7 @@ PERSON = re.compile(r"(?:小[李王张赵刘陈林周孙吴郑何罗高]|[张王
 TITLE = re.compile(r"[张王李赵刘陈杨黄孙周吴郑何徐郭林高罗梁宋唐谢许](?:老师|医生|教授|同学|先生|女士|师傅)$")
 PROFILE = "mandarin"
 MAX_LENGTH = 192
+SPAN_TRANSLATION = str.maketrans(",?‘’「」", "，？“”“”")
 MODIFIER_FORMS = {"很", "特别", "非常", "最", "更", "比较", "太"}
 SEQUENCERS = ("已经", "正在", "仍然", "马上", "才", "就", "又", "也", "正", "在")
 ANIMATE = {"person", "human", "animal", "animate", "organization"}
@@ -111,10 +115,16 @@ class Engine:
         self.disabled = frozenset(disabled)
         self.lexicon = defaultdict(list)
         self.frames = defaultdict(list)
+        self.frames_by_key = {}
         if "teacher" not in self.disabled:
             for item in LEXEMES:
+                if "teacher-expansion" in self.disabled and item in NEW_SENSES:
+                    continue
                 self.lexicon[item.surface].append(item)
             for frame in FRAMES:
+                if "teacher-expansion" in self.disabled and frame in NEW_FRAMES:
+                    continue
+                self.frames_by_key[frame.key] = frame
                 for form in frame.forms:
                     self.frames[form].append(frame)
         self.max_lexeme = max((len(key) for key in self.lexicon), default=1)
@@ -146,6 +156,13 @@ class Engine:
         from .source_frames import infer_frames
         return infer_frames(self.sources, surface)
 
+    @lru_cache(maxsize=256)
+    def frame_contract(self, identity):
+        if identity in self.frames_by_key:
+            return self.frames_by_key[identity]
+        return next((frame for surface in sorted(self.frame_source_forms)
+                     for frame in self.source_frames(surface) if frame.key == identity), None)
+
     def lexical_views(self, text):
         selected = []
         for form in self._context_forms:
@@ -164,8 +181,8 @@ class Engine:
         if not 1 <= beam <= 256 or not 1 <= display <= 256:
             raise ValueError("beam and display must be between 1 and 256")
         started = perf_counter()
-        raw = text.strip()
-        text = re.sub(r"\s+", "", raw).translate(str.maketrans(",?‘’「」", "，？“”“”"))
+        offsets = tuple(i for i, char in enumerate(text) if not char.isspace())
+        text = "".join(text[i] for i in offsets).translate(SPAN_TRANSLATION)
         if len(text) > MAX_LENGTH:
             return {"status": "PARTIAL", "graph": None, "candidates": [], "bindings": {},
                     "trace": {"reason": "length_budget", "maximum": MAX_LENGTH}}
@@ -181,7 +198,7 @@ class Engine:
         for work in works:
             for option in work.clause(0, len(text)):
                 graph = option.graph
-                if interrogative or contains_variable(graph):
+                if interrogative or has_free_query(graph):
                     graph = operator("question", graph)
                 if text.startswith("请"):
                     graph = operator("imperative", graph)
@@ -217,6 +234,8 @@ class Engine:
                   "source_mode": self.source_mode}
         if diagnostic:
             detail["pre_display"] = ranked
+        if trace or diagnostic:
+            detail["normalized_to_input_offsets"] = offsets[:len(text)]
         return {"status": status, "graph": graph, "candidates": ranked[:display],
                 "bindings": graph.get("roles", {}) if graph else {}, "trace": detail,
                 "lexical_views": self.lexical_views(text)}
@@ -242,6 +261,7 @@ class Analysis:
         self.events = []
         self.candidate_counts = Counter()
         self.root_generations = []
+        self.source_lexical_batch = None
         # The cache is scoped to the single input and control arm.
         self.nominal = lru_cache(None)(self.nominal)
         self.clause = lru_cache(None)(self.clause)
@@ -267,6 +287,25 @@ class Analysis:
             report["root_before_beam"] = self.root_generations
         return report
 
+    def lookup_nominal(self, value):
+        teacher = tuple(self.engine.lexicon.get(value, ()))
+        if self.engine.sources is None or "source-competition" in self.engine.disabled:
+            source = () if teacher or len(value) > 8 else self.engine.source_lexemes(value)
+            return teacher, source
+        if len(value) > 8:
+            return teacher, ()
+        # Prefetch on short utterances and use the existing indexed single lookup
+        # on longer clauses to avoid materializing unrelated spans from documents.
+        if self.source_lexical_batch is None and len(self.text) <= 32:
+            surfaces = {self.text[i:j] for i in range(len(self.text))
+                        for j in range(i + 1, min(len(self.text), i + 8) + 1)
+                        if all(ch not in "，。？！；：“”" for ch in self.text[i:j])}
+            self.source_lexical_batch = self.engine.sources.lexemes_many(surfaces)
+            self.operations["lexical_batch_keys"] += len(surfaces)
+        source = (self.source_lexical_batch.get(value, ()) if self.source_lexical_batch is not None
+                  else self.engine.source_lexemes(value))
+        return teacher, source
+
     def nominal(self, lo, hi):
         if not self.tick("constituent" if self.route == "a" else "entity_domain"):
             return ()
@@ -286,20 +325,23 @@ class Analysis:
                     variants.append(Nominal(ref, 4 - index, ("T:recency-reference",)))
             else:
                 variants.append(Nominal(entity(value, "entity"), 0, ("T:unbound-reference",), False))
-        known = list(self.engine.lexicon.get(value, ()))
-        if not known and len(value) <= 8:
-            known.extend(self.engine.source_lexemes(value))
-        for item in known:
+        teacher, source = self.lookup_nominal(value)
+        for item in (*teacher, *source):
             if item.category in {"N", "NAME", "PRON", "NUM"} and not (item.category == "PRON" and variants):
                 name = item.value if isinstance(item.value, str) else value
                 graph = entity(name, item.semantic_type)
                 evidence = (*item.evidence, item.key)
                 certain = True
-                score = 5 if item.category == "NAME" else 4
-                if item not in self.engine.lexicon.get(value, ()):
+                score = 8 if item.category == "NAME" else 5 if teacher else 4
+                if item not in teacher:
                     graph["sense"] = item.key
                     certain = item.semantic_type not in {"entity", "unknown"}
-                    score = 4 if certain else 1
+                    score = 3 if certain and teacher else 4 if certain else 1
+                    if "source-types" not in self.engine.disabled:
+                        weight, refs = contextual_weight(item.value, self.text[max(0, lo - 10):lo],
+                                                        self.text[hi:hi + 10])
+                        score += weight
+                        evidence += refs
                     for context_key in ("left", "right"):
                         adjacent = self.text[:lo] if context_key == "left" else self.text[hi:]
                         for size in range(1, min(3, len(adjacent)) + 1):
@@ -327,6 +369,12 @@ class Analysis:
                     if noun.graph["kind"] == "entity":
                         variants.append(Nominal({**noun.graph, "determiner": left}, noun.score + 1,
                                                 (*noun.evidence, "T:deixis-quantifier"), noun.certain))
+            if len(left) > 1 and left[0] in "这那每" and left[1:] in CLASSIFIERS:
+                for noun in self.nominal(cut, hi):
+                    if noun.graph["kind"] == "entity":
+                        graph = {**noun.graph, "determiner": left[0], "classifier": left[1:]}
+                        variants.append(Nominal(graph, noun.score + 2,
+                                                (*noun.evidence, "T:deixis-classifier"), noun.certain))
             quant = next(((number(left[:-len(unit)]), unit) for unit in CLASSIFIERS
                           if left.endswith(unit) and number(left[:-len(unit)]) is not None), None)
             if quant is not None:
@@ -362,27 +410,30 @@ class Analysis:
                                                     noun.score + owner.score + 1,
                                                     (*noun.evidence, *owner.evidence, "T:genitive-association"),
                                                     noun.certain and owner.certain))
-            if right in {"公司", "集团", "大学", "学校", "银行", "法院", "工厂", "研究院", "委员会"} and len(left) >= 2:
-                if left.isalpha() and all(c not in left for c in "的把被没为给在于从和与"):
+            if right in {"公司", "集团", "大学", "学校", "银行", "法院", "工厂", "研究院", "委员会"} and 2 <= len(left) <= 5:
+                if left.isalpha() and all(c not in left for c in "的把被没为给在于从和与") and not self.frame_anchors(lo, cut):
                     variants.append(Nominal(entity(value, "organization"), 3,
                                             ("T:institutional-name-morphology",), False))
             if left.endswith("的") and len(left) > 2 and "relative" not in self.engine.disabled:
                 for clause in self.clause(lo, cut - 1):
-                    if clause.graph.get("kind") != "event" or not clause.graph.get("missing_roles"):
-                        continue
-                    missing = clause.graph["missing_roles"]
+                    missing = open_slots(clause.graph)
                     if len(missing) != 1:
                         continue
+                    gap = missing[0]
                     for noun in self.nominal(cut, hi):
                         if noun.graph.get("kind") != "entity":
                             continue
-                        contract = next((f for f in FRAMES if f.key == clause.graph["predicate"]), None)
-                        if not contract or not self.role_ok(next(r for r in contract.roles if r.name == missing[0]), noun):
+                        contract = self.engine.frame_contract(gap.predicate)
+                        if not contract or not self.role_ok(next(r for r in contract.roles if r.name == gap.role), noun):
                             continue
-                        relative = {"predicate": contract.key, "head_role": missing[0],
-                                    "roles": clause.graph["roles"], "aspect": clause.graph["aspect"]}
-                        if clause.graph.get("adverbial"):
-                            relative["adverbial"] = clause.graph["adverbial"]
+                        if gap.path:
+                            relative = {"predicate": contract.key, "head_role": gap.role,
+                                        "scoped_body": clause.graph}
+                        else:
+                            relative = {"predicate": contract.key, "head_role": gap.role,
+                                        "roles": clause.graph["roles"], "aspect": clause.graph["aspect"]}
+                            if clause.graph.get("adverbial"):
+                                relative["adverbial"] = clause.graph["adverbial"]
                         variants.append(Nominal({**noun.graph, "relative": relative}, noun.score + clause.score + 2,
                                                 (*noun.evidence, *clause.evidence, "T:relative",
                                                  *self.engine.source_support("construction", "relative")), noun.certain))
@@ -428,7 +479,7 @@ class Analysis:
             return None
         resolved = {frame.roles[i].name: n.graph for i, n in bindings.items()}
         missing = [role.name for role in frame.roles if not role.optional and role.name not in resolved]
-        if not resolved:
+        if not resolved and (frame.key not in {"rain", "snow"} or missing):
             return None
         certain = not missing and all(x.certain for x in bindings.values())
         cue = self.text[anchor[0]:anchor[1]]
@@ -454,12 +505,17 @@ class Analysis:
                     graph = {**graph, "adverbial": marker.split(":", 1)[1]}
             else:
                 graph = operator(marker, graph)
+        evidence += tuple("T:unary-scope:" + marker for marker in polarity)
         bonus = 2 if construction in HARD_ALTERNATIONS else int(construction in {"dative", "double-object"})
         score = sum(x.score for x in bindings.values()) + bonus + anchor[1] - anchor[0] - 2 * len(missing)
         self.note("bound", construction=construction, anchor=anchor, bindings=resolved, rule=frame.key, evidence=evidence)
         return Candidate(graph, score, tuple(evidence), construction, certain, self.route)
 
     def pre(self, lo, end):
+        if "typed-scope" not in self.engine.disabled:
+            widths = [(draft.boundary, draft.operators) for draft in suffix_scopes(self.text, lo, end)]
+            if widths:
+                return [(end, ()), *widths]
         spans = [(end, ())]
         boundary, operators = end, []
         # Rightmost scope markers are closest to the event. Keep a no-strip
@@ -571,6 +627,8 @@ class Analysis:
                         proposals = []
                         if left == lo:
                             prefixes = (dict(self.implicit()),)
+                            if frame.key in {"rain", "snow"}:
+                                prefixes = ({},)
                         else:
                             prefixes = tuple({0: n} for n in self.nominal(lo, left))
                         for prefix in prefixes:
@@ -676,6 +734,50 @@ class Analysis:
                                         (*left.evidence, *right.evidence, "T:scope:" + operation, *refs),
                                         operation, left.complete and right.complete, self.route)
 
+    def accepts_embedded(self, event, role, actor):
+        contract = self.engine.frame_contract(event["predicate"])
+        if contract is None:
+            return False
+        return any(slot.name == role and self.role_ok(slot, Nominal(actor, 0, ())) for slot in contract.roles)
+
+    def complements(self, lo, hi):
+        for start, end, frame in self.frame_anchors(lo, hi):
+            index = content_index(frame)
+            if index is None or not lo < start < end < hi:
+                continue
+            for left, polarity in self.pre(lo, start):
+                for actor in self.nominal(lo, left):
+                    if not self.role_ok(frame.roles[0], actor):
+                        continue
+                    if frame.key in {"cause-action", "invite-to"}:
+                        for divider in range(end + 1, hi):
+                            if not self.tick("pivotal_split"):
+                                return
+                            for recipient, body in product(self.nominal(end, divider), self.clause(divider, hi)):
+                                if not self.role_ok(frame.roles[1], recipient):
+                                    continue
+                                embedded = control_subject(body.graph, recipient.graph, self.accepts_embedded)
+                                if embedded is None:
+                                    continue
+                                value = Nominal(embedded, body.score, (*body.evidence, "T:pivotal-controller"),
+                                                recipient.certain)
+                                result = self.finish(frame, {0: actor, 1: recipient, index: value},
+                                                     "pivotal", None, polarity, (start, end))
+                                if result:
+                                    yield result
+                        continue
+                    for body in self.clause(end, hi):
+                        if body.graph["kind"] not in {"event", "operator"}:
+                            continue
+                        embedded = body.graph if body.complete else controlled_content(
+                            frame.key, actor.graph, body.graph, self.accepts_embedded)
+                        if embedded is None:
+                            continue
+                        value = Nominal(embedded, body.score, (*body.evidence, "T:typed-proposition-content"))
+                        result = self.finish(frame, {0: actor, index: value}, "complement", None, polarity, (start, end))
+                        if result:
+                            yield result
+
     def clause(self, lo, hi):
         if lo >= hi or not self.tick("constituent_span" if self.route == "a" else "graph_fragment"):
             return ()
@@ -689,7 +791,7 @@ class Analysis:
         scope = tuple(self.unquote(lo, hi))
         if not scope and "scope" not in self.engine.disabled:
             scope = tuple(self.paired(lo, hi))
-            for form in ("说", "表示", "告诉", "声称", "认为", "听说"):
+            for form in ("说", "表示", "告诉", "声称", "听说"):
                 for cut in self.top_pivots(lo + 1, hi, form):
                     boundary = cut + len(form)
                     if boundary >= hi:
@@ -700,27 +802,23 @@ class Analysis:
                                                 speaker.score + content.score + 2,
                                                 (*speaker.evidence, *content.evidence, "T:reported-content"),
                                                 "reported", speaker.certain and content.complete, self.route),)
-            for start, end, frame in self.frame_anchors(lo, hi):
-                if not lo < start < end < hi or not any(role.name == "content" for role in frame.roles):
-                    continue
-                if frame.key not in {"know", "guess", "believe", "want", "discover", "plan", "remember", "forget",
-                                    "decide", "worry", "forecast", "report-news"}:
-                    continue
-                content_index = next(i for i, r in enumerate(frame.roles) if r.name == "content")
-                for left, polarity in self.pre(lo, start):
-                    for actor, content in product(self.nominal(lo, left), self.clause(end, hi)):
-                        if not content.complete and content.graph.get("missing_roles", []) != ["agent"]:
-                            continue
-                        graph = content.graph
-                        if graph.get("missing_roles") == ["agent"]:
-                            graph = {k: v for k, v in graph.items() if k != "missing_roles"}
-                            graph["roles"] = {"agent": actor.graph, **graph["roles"]}
-                        content_node = Nominal(graph, content.score, (*content.evidence, "T:proposition-content"))
-                        candidate = self.finish(frame, {0: actor, content_index: content_node},
-                                                "complement", None, polarity, (start, end))
-                        if candidate:
-                            scope += (candidate,)
-            for prefix, wrapper in (("请", "imperative"), ("其实", "correction"), ("据说", "reported"), *MODALS, *((x, "negation") for x in NEGATION)):
+            if "typed-complements" not in self.engine.disabled:
+                scope += tuple(self.complements(lo, hi))
+            light_prefixes = (("请", "imperative"), ("其实", "correction"), ("据说", "reported"))
+            if "typed-scope" not in self.engine.disabled:
+                for draft in prefix_scopes(self.text, lo, hi):
+                    for c in self.clause(draft.boundary, hi):
+                        if not self.tick("unary_composition"):
+                            break
+                        graph = c.graph
+                        for name in reversed(draft.operators):
+                            graph = ({**graph, "adverbial": name.split(":", 1)[1]}
+                                     if name.startswith("adverb:") else operator(name, graph))
+                        scope += (Candidate(graph, c.score + 1, (*c.evidence, *draft.evidence),
+                                            "unary", c.complete, self.route),)
+            else:
+                light_prefixes += (*MODALS, *((x, "negation") for x in NEGATION))
+            for prefix, wrapper in light_prefixes:
                 if self.text.startswith(prefix, lo, hi):
                     scope += tuple(Candidate(operator(wrapper, c.graph) if wrapper != "imperative" else c.graph, c.score + 1,
                                              (*c.evidence, "T:prefix:" + wrapper), wrapper, c.complete, self.route)
@@ -730,6 +828,11 @@ class Analysis:
         if not options:
             for part in self.nominal(lo, hi):
                 options.append(Candidate(part.graph, part.score, part.evidence, "nominal", False, self.route))
+        if "quantifiers" not in self.engine.disabled:
+            options = [Candidate(graph, option.score,
+                                 option.evidence + (("T:typed-quantifier",) if graph is not option.graph else ()),
+                                 option.construction, option.complete, option.route)
+                       for option in options for graph in quantified_graphs(option.graph)]
         options.sort(key=lambda c: (-c.complete, -c.score, canonical(c.graph)))
         distinct = {}
         for option in options:

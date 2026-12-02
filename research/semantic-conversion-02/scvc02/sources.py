@@ -69,7 +69,7 @@ def _surface(text):
     return normalize("NFC", text.strip())
 
 
-def _how_net(surface, row):
+def _how_net(surface, row, *, extended_types=False):
     value = row["semantic_payload"]
     category = SENSE_POS.get(value["pos"])
     if category is None:
@@ -77,8 +77,16 @@ def _how_net(surface, row):
     roots = {branch[0]["name"] for branch in value["definition_tree"] if branch}
     root_types = {ROOT_TYPES.get(root) for root in roots}
     semantic_type = next(iter(root_types)) if len(root_types) == 1 and None not in root_types else BASE_TYPES[category]
+    features = None
+    evidence = tuple(row["evidence_ids"])
+    if extended_types:
+        from .source_lexical import hownet_projection
+        projected, features = hownet_projection(value, ROOT_TYPES)
+        if projected is not None:
+            semantic_type = projected
+            evidence += features.type_contracts
     return Lexeme(surface, row["record_id"], category, semantic_type,
-                  tuple(row["evidence_ids"]))
+                  evidence, features)
 
 
 class SourceContracts:
@@ -89,7 +97,7 @@ class SourceContracts:
     support for the source-scoped contract. They cannot license world writes.
     """
 
-    def __init__(self, path=None, disabled=(), overlay=None):
+    def __init__(self, path=None, disabled=(), overlay=None, *, context_overlay=None):
         if isinstance(path, (str, Path)):
             path = Path(path)
         if isinstance(overlay, (str, Path)):
@@ -104,11 +112,23 @@ class SourceContracts:
         self.disabled = frozenset(SOURCE_ALIAS.get(name.upper(), name.upper()) for name in disabled)
         self.parent = readonly(path)
         self.overlay = readonly(overlay)
+        self.extended_types = "SOURCE-TYPES" not in self.disabled
+        self._cow_types = {}
+        self._context_overlay = None
         if self.overlay is not None:
             version = self.overlay.execute("PRAGMA user_version").fetchone()[0]
             if version != 2:
                 self.close()
                 raise ValueError(f"unsupported source-overlay version {version}")
+            if self.extended_types and "COW-1.1" not in self.disabled:
+                from .source_lexical import cow_upward_index
+                self._cow_types = cow_upward_index(self.overlay)
+        if context_overlay is not None and "MICLS" not in self.disabled:
+            from .micls_context import SCHEME
+            self._context_overlay = json.loads(Path(context_overlay).read_bytes())
+            if self._context_overlay.get("scheme") != SCHEME:
+                self.close()
+                raise ValueError("unsupported MiCLS contextual feature overlay")
 
     def close(self):
         self._lexemes_cached.cache_clear()
@@ -131,15 +151,20 @@ class SourceContracts:
                 statement = (f"SELECT query,body FROM knowledge WHERE query IN ({placeholders}) "
                              "AND kind='LEXICAL_SENSE_CLASS' AND source='HOWNET-OPEN' ORDER BY query,id")
                 for query, body in self.parent.execute(statement, chunk):
-                    candidate = _how_net(query, json.loads(body))
+                    candidate = _how_net(query, json.loads(body), extended_types=self.extended_types)
                     if candidate is not None:
                         output[query].append(candidate)
             if self.overlay is not None and "COW-1.1" not in self.disabled:
                 statement = (f"SELECT form,identity,category,evidence FROM lexical WHERE form IN "
                              f"({placeholders}) ORDER BY form,identity")
                 for form, identity, category, evidence in self.overlay.execute(statement, chunk):
-                    output[form].append(Lexeme(form, identity, category, BASE_TYPES[category],
-                                               (evidence,)))
+                    proposed_type, features, refs = None, None, ()
+                    if category == "N" and self._cow_types:
+                        from .source_lexical import cow_projection
+                        proposed_type, features, refs = cow_projection(self._cow_types, identity)
+                    contract_refs = features.type_contracts if features is not None else ()
+                    output[form].append(Lexeme(form, identity, category, proposed_type or BASE_TYPES[category],
+                                               (evidence, *contract_refs, *refs), features))
         return output
 
     @lru_cache(maxsize=16384)
@@ -184,7 +209,7 @@ class SourceContracts:
 
     def contextual_senses(self, text, start, stop):
         """Use train-only nearby markers to disambiguate in MiCLS's own namespace."""
-        if self.overlay is None or "MICLS" in self.disabled:
+        if (self.overlay is None and self._context_overlay is None) or "MICLS" in self.disabled:
             return {"status": "UNKNOWN", "candidates": [], "reason": "source_inactive"}
         if not 0 <= start < stop <= len(text):
             raise ValueError("target offsets must denote a nonempty input span")
@@ -196,7 +221,7 @@ class SourceContracts:
         rows = self.overlay.execute(
             "SELECT key,pattern,examples,support FROM contract "
             "WHERE kind='micls_context' AND key>=? AND key<? AND source='MICLS' ORDER BY key,pattern",
-            (prefix, prefix + "\U0010ffff"))
+            (prefix, prefix + "\U0010ffff")) if self.overlay is not None else ()
         windows = {"left": text[max(0, start - 8):start], "right": text[stop:stop + 8]}
         choices = defaultdict(lambda: {"positive": set(), "negative": set(), "features": set()})
         for key, pattern, evidence, support in rows:
@@ -216,6 +241,21 @@ class SourceContracts:
              "eligible": bool(info["positive"] and not info["negative"])}
             for identity, info in sorted(choices.items())
         ]
+        if self._context_overlay is not None:
+            from .micls_context import feature_choices
+            derived, _ = feature_choices(self._context_overlay, text, start, stop)
+            merged = {value["sense"]: value for value in candidates}
+            for value in derived:
+                prior = merged.get(value["sense"])
+                if not prior:
+                    merged[value["sense"]] = value
+                elif not prior["counterevidence"]:
+                    merged[value["sense"]] = {**value,
+                        "support": sorted(set((*prior["support"], *value["support"]))),
+                        "features": sorted(set((*prior["features"], *value["features"]))),
+                        "eligible": prior["eligible"] or value["eligible"],
+                    }
+            candidates = list(merged.values())
         possible = [candidate for candidate in candidates if candidate["eligible"]]
         return {"namespace": "MiCLS candidate definition SHA-256",
                 "status": "RESOLVED" if len(possible) == 1 else "AMBIGUOUS" if possible else "UNKNOWN",
@@ -223,9 +263,10 @@ class SourceContracts:
 
     def context_forms(self):
         """Surface inventory for the bounded MiCLS contract index."""
-        if self.overlay is None or "MICLS" in self.disabled:
+        if "MICLS" in self.disabled:
             return frozenset()
         rows = self.overlay.execute(
             "SELECT DISTINCT substr(key,1,instr(key,'|')-1) FROM contract "
-            "WHERE kind='micls_context' AND source='MICLS'")
-        return frozenset(surface for (surface,) in rows if surface)
+            "WHERE kind='micls_context' AND source='MICLS'") if self.overlay is not None else ()
+        scope = self._context_overlay.get("by_form", {}) if self._context_overlay else ()
+        return frozenset(surface for (surface,) in rows if surface).union(scope)

@@ -1,4 +1,4 @@
-"""Executable Mandarin knowledge contracts. Codex, 2026-12-02 (SCV2).
+"""Executable Mandarin knowledge contracts. Codex, 2026-12-02 (SCVC02 continuation).
 
 The declared senses and frames are teacher-authored. Surface aliases stay linked
 to their contract; using an alias does not count as a separate authored sense.
@@ -30,10 +30,12 @@ TYPE_PARENTS = {
     "thing": ("entity",),
     "artifact": ("thing",),
     "plant": ("thing",),
+    "material": ("thing",),
     "food": ("thing",),
     "fruit": ("food", "plant"),
     "liquid": ("thing",),
     "drink": ("liquid", "food"),
+    "liquid-food": ("liquid", "food"),
     "container": ("artifact",),
     "tool": ("artifact",),
     "device": ("tool",),
@@ -472,6 +474,48 @@ LEXEMES = tuple(_lexical_contracts()) + tuple(
     for frame in FRAMES for form in frame.forms
 )
 
+# Distinct concrete readings share the surface with inherited institutional or generic
+# meanings. Admission still uses the role's type, for example a school as a venue.
+NEW_NOMINAL_GROUPS = (
+    ("venue", "学校 大学 医院 银行 厂区 车站 球场 课堂"),
+    ("food", "咸菜 馒头 稀饭 米饭 鱼肉 豆腐 饺子 煎饼 鸡蛋 土豆 番茄 萝卜 快餐"),
+    ("drink", "矿泉水 豆浆 米汤 咖啡 绿茶 红茶"),
+    ("material", "冰 薄冰 冰块 蜡 金属 砂砾 玻璃 泥土"),
+    ("document", "表格 收据 通知书 简报 电文 笔记 考卷 试卷 申请书 提案 操作手册 说明书"),
+    ("information", "资料 数据 谜语 线索 日程 信号 指示 答案 声音"),
+    ("container", "鱼缸 水壶 瓷碗 竹篮 保温杯 罐子 水盆 信封"),
+    ("financial", "按揭 信贷 存款 借款 补贴 补偿 保费"),
+    ("property", "湿度 压强 浓度 心情 密度 承重 距离 容量"),
+    ("work", "功课 试验 调查 演习 巡检 补作业 值班"),
+    ("room", "实验室 阅览室 接待室 储物间 走廊 门厅"),
+    ("artifact", "绳索 望远镜 圆规 墙壁 试管 手电 书包 背包 纸箱"),
+)
+_known_senses = {(item.surface, item.semantic_type) for item in LEXEMES}
+NEW_SENSES = tuple(_noun(word, typ, "scvc02-" + typ) for typ, words in NEW_NOMINAL_GROUPS
+                   for word in words.split() if (word, typ) not in _known_senses)
+NEW_FRAMES = (
+    _f("wash-finish", "洗完 洗好", AGENT, _r("theme", "thing")),
+    _f("dry", "晒干 晾干 烘干", _r("theme", "thing"), _r("cause", "animate", "thing", optional=True)),
+    _f("pour", "倒进 倒入 注入 倾倒", AGENT, _r("theme", "liquid", "thing"),
+       _r("destination", "location", "container", optional=True)),
+    _f("cool", "冷却 降温 变凉", _r("theme", "thing", "property")),
+    _f("melt", "融化 熔化 化开", _r("theme", "thing")),
+    _f("freeze-material", "结冰 冻结 凝固", _r("theme", "thing", "liquid")),
+    _f("rain", "下雨 降雨", _r("location", "location", optional=True)),
+    _f("snow", "下雪 降雪", _r("location", "location", optional=True)),
+    _f("approve-credit", "准许 批准 核准", _r("authority", "organization"), _r("theme", "financial")),
+    _f("recite", "背诵 诵读 背", AGENT, _r("theme", "information", "document")),
+    _f("hand-in", "上交 提交 递交", AGENT, _r("theme", "document", "work"),
+       _r("recipient", "social", optional=True)),
+    _f("verify", "核实 核验 查实", AGENT, _r("content", "information", "proposition", "document")),
+    _f("suspect", "怀疑 疑心", _r("experiencer", "person"), _r("content", "proposition", "information")),
+    _f("confirm-content", "确认 证实", _r("agent", "person", "organization"),
+       _r("content", "proposition", "information")),
+    _f("invite-to", "邀请 请", AGENT, _r("recipient", "person"), _r("content", "proposition")),
+    _f("cause-action", "让 使 促使", AGENT, _r("recipient", "animate", "organization"), _r("content", "proposition")),
+)
+LEXEMES = (*LEXEMES, *NEW_SENSES)
+FRAMES = (*FRAMES, *NEW_FRAMES)
 FRAMES_BY_KEY = {frame.key: frame for frame in FRAMES}
 
 
