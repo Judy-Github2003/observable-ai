@@ -1,0 +1,31 @@
+{
+  "task": "SEMANTIC-SOLVER-02",
+  "runtime_commit": "0d9d49a5ccd496ed7506dea767534c54096de4ae",
+  "candidate_git_sha": "0d9d49a5ccd496ed7506dea767534c54096de4ae",
+  "parent_pr": 11,
+  "parent_git_sha": "1a855047e7f4d06665fb0da03facd849741555e1",
+  "frozen_at_utc": "2026-12-02T08:47:48.616963+00:00",
+  "runtime_blob_sha256": {
+    "solver02/__main__.py": "ac9ae82b3ff269fd2704cf51375a54c33d71655a074a2776f1abc607fc46dec4",
+    "solver02/aliases.py": "af382250c1c40bf7da7b78b2fb4780262d35f34323209b9c6bdbfbf174097d65",
+    "solver02/construction.py": "d32746ae714ea9e62f6873495df39aa98445756ce1bf21f0b35646e10ac862ef",
+    "solver02/engine.py": "0f14a0eb769c4df268ce0ff165c96553255ffacf0a810d24fada72bc2719ce4d",
+    "solver02/memory.py": "ff6b4ccd5f484473ebff70cad17fc05bd0caf2b696de17781257bd5bd96eacb7",
+    "solver02/scoring.py": "0f60f28c08cc82b100eb3d3d9f4eb6b3ec01f0974aa51213bece5871168ffeed",
+    "solver02/search.py": "d32d28587931ef75968b1f77b74ca81637ed72ddd4e3753ba404620f43f16964",
+    "solver02/weights.json": "464db5dd32966f94e021def31c14880894e73d1571c9267804b9bfa60c83b78e"
+  },
+  "weights_file": "solver02/weights.json",
+  "weights_sha256": "464db5dd32966f94e021def31c14880894e73d1571c9267804b9bfa60c83b78e",
+  "assets": {
+    "SC02": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991",
+    "SCV2-overlay": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f",
+    "MiCLS": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675"
+  },
+  "sealed": {
+    "input_sha256": "52a7b6c26ec7b1840e0ab46216ffbd5ce4bfdcbee084a58dd62bdd2c599bdcce",
+    "reference_sha256": "88560fec89f1f8eb9acd0bccbd56c416ca4de7755b08efa159f3b013ccc656d3",
+    "independent_custody": "2026-12-02T08:36:26Z"
+  },
+  "status": "RESEARCH_CANDIDATE"
+}

@@ -1,0 +1,32 @@
+{
+  "adjudication": "Two locked teachers. Scope crosswalk, ordered surface actor/theme pairs, and answer comparison. Later temporal adjuncts, parallel discourse, and modal alternatives can align only after granularity projection. This does not prove graph equivalence. No evaluator reference was edited.",
+  "author_references_sha256": "88560fec89f1f8eb9acd0bccbd56c416ca4de7755b08efa159f3b013ccc656d3",
+  "dialogue_answer_comparison": {
+    "alternative_set_matches": 7,
+    "known_location_matches": 28,
+    "negative_conclusion_more_informative_than_unknown": 7,
+    "unknown_matches": 56
+  },
+  "ordered_surface_role_comparison": {
+    "ordered_surface_actor_theme_pairs_match": 102
+  },
+  "review_counts_by_reference_criterion": {
+    "complex": 84,
+    "control": 42,
+    "dialogue": 56,
+    "single": 18
+  },
+  "review_verdict": {
+    "determinate": 172,
+    "multiple_readings": 28
+  },
+  "reviewed": 200,
+  "reviewer_opinions_sha256": "7781973a6d766f12b3d8bbd9aa392048dc967894d29074d7228bc1cc50e2cd98",
+  "root_scope_comparison": {
+    "different_or_not_crosswalked": 41,
+    "exact_under_declared_root_aliases": 61,
+    "same_after_granularity_projection": 102
+  },
+  "roster_size": 200,
+  "teacher_not_human": true
+}

@@ -1,0 +1,566 @@
+{
+  "arms": {
+    "SCVC02": {
+      "historical_dialogue": {
+        "correct": 13,
+        "external_actions": 0,
+        "questions": 39,
+        "turns": 97,
+        "unknown": 24,
+        "verified_writes": 0,
+        "wrong": 2
+      },
+      "public_probe_results": {
+        "anchored_denial": {
+          "alternatives": null,
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": null
+        },
+        "command": {
+          "alternatives": null,
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": null
+        },
+        "conditional": {
+          "alternatives": null,
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": null
+        },
+        "direct_location": {
+          "alternatives": null,
+          "answer": null,
+          "correct": false,
+          "expected": "教室",
+          "status": null
+        },
+        "explicit_different_target": {
+          "alternatives": null,
+          "answer": null,
+          "correct": false,
+          "expected": "盒子，进而在教室",
+          "status": null
+        },
+        "independent_negative": {
+          "alternatives": null,
+          "answer": null,
+          "correct": false,
+          "expected": "教室",
+          "status": null
+        },
+        "known_actor": {
+          "alternatives": null,
+          "answer": "小王",
+          "correct": true,
+          "expected": "小王",
+          "status": null
+        },
+        "modality": {
+          "alternatives": null,
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": null
+        },
+        "quotation": {
+          "alternatives": null,
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": null
+        },
+        "report": {
+          "alternatives": null,
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": null
+        },
+        "scoped_negation": {
+          "alternatives": null,
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": null
+        },
+        "targeted_repair": {
+          "alternatives": null,
+          "answer": null,
+          "correct": false,
+          "expected": "盒子，进而在办公室",
+          "status": null
+        },
+        "two_edges": {
+          "alternatives": null,
+          "answer": null,
+          "correct": false,
+          "expected": "盒子，进而在教室",
+          "status": null
+        },
+        "uncorrected_conflict": {
+          "alternatives": null,
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": null
+        },
+        "unknown_owner": {
+          "alternatives": null,
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": null
+        },
+        "unrelated_denial": {
+          "alternatives": null,
+          "answer": null,
+          "correct": false,
+          "expected": "教室",
+          "status": null
+        }
+      },
+      "retract_restore": {
+        "before": null
+      }
+    },
+    "SS01_STRICT": {
+      "historical_dialogue": {
+        "external_actions": 0,
+        "questions": 39,
+        "turns": 97,
+        "unknown": 39,
+        "verified_writes": 0
+      },
+      "public_probe_results": {
+        "anchored_denial": {
+          "alternatives": null,
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": null
+        },
+        "command": {
+          "alternatives": null,
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": null
+        },
+        "conditional": {
+          "alternatives": null,
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": null
+        },
+        "direct_location": {
+          "alternatives": null,
+          "answer": null,
+          "correct": false,
+          "expected": "教室",
+          "status": null
+        },
+        "explicit_different_target": {
+          "alternatives": null,
+          "answer": null,
+          "correct": false,
+          "expected": "盒子，进而在教室",
+          "status": null
+        },
+        "independent_negative": {
+          "alternatives": null,
+          "answer": null,
+          "correct": false,
+          "expected": "教室",
+          "status": null
+        },
+        "known_actor": {
+          "alternatives": null,
+          "answer": null,
+          "correct": false,
+          "expected": "小王",
+          "status": null
+        },
+        "modality": {
+          "alternatives": null,
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": null
+        },
+        "quotation": {
+          "alternatives": null,
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": null
+        },
+        "report": {
+          "alternatives": null,
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": null
+        },
+        "scoped_negation": {
+          "alternatives": null,
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": null
+        },
+        "targeted_repair": {
+          "alternatives": null,
+          "answer": null,
+          "correct": false,
+          "expected": "盒子，进而在办公室",
+          "status": null
+        },
+        "two_edges": {
+          "alternatives": null,
+          "answer": null,
+          "correct": false,
+          "expected": "盒子，进而在教室",
+          "status": null
+        },
+        "uncorrected_conflict": {
+          "alternatives": null,
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": null
+        },
+        "unknown_owner": {
+          "alternatives": null,
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": null
+        },
+        "unrelated_denial": {
+          "alternatives": null,
+          "answer": null,
+          "correct": false,
+          "expected": "教室",
+          "status": null
+        }
+      },
+      "retract_restore": {
+        "before": null
+      }
+    },
+    "SS02_HYBRID": {
+      "historical_dialogue": {
+        "correct": 17,
+        "external_actions": 0,
+        "questions": 39,
+        "turns": 97,
+        "unknown": 22,
+        "verified_writes": 0
+      },
+      "public_probe_results": {
+        "anchored_denial": {
+          "alternatives": [
+            "教室"
+          ],
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": "AMBIGUOUS"
+        },
+        "command": {
+          "alternatives": [],
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": "UNKNOWN"
+        },
+        "conditional": {
+          "alternatives": [],
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": "UNKNOWN"
+        },
+        "direct_location": {
+          "alternatives": [
+            "教室"
+          ],
+          "answer": "教室",
+          "correct": true,
+          "expected": "教室",
+          "status": "PREFERRED_CONDITIONAL"
+        },
+        "explicit_different_target": {
+          "alternatives": [
+            "盒子",
+            "盒子，进而在教室"
+          ],
+          "answer": "盒子，进而在教室",
+          "correct": true,
+          "expected": "盒子，进而在教室",
+          "status": "PREFERRED_CONDITIONAL"
+        },
+        "independent_negative": {
+          "alternatives": [
+            "教室"
+          ],
+          "answer": "教室",
+          "correct": true,
+          "expected": "教室",
+          "status": "PREFERRED_CONDITIONAL"
+        },
+        "known_actor": {
+          "alternatives": [
+            "小王"
+          ],
+          "answer": "小王",
+          "correct": true,
+          "expected": "小王",
+          "status": "PREFERRED_CONDITIONAL"
+        },
+        "modality": {
+          "alternatives": [],
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": "UNKNOWN"
+        },
+        "quotation": {
+          "alternatives": [],
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": "UNKNOWN"
+        },
+        "report": {
+          "alternatives": [],
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": "UNKNOWN"
+        },
+        "scoped_negation": {
+          "alternatives": [],
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": "UNKNOWN"
+        },
+        "targeted_repair": {
+          "alternatives": [
+            "盒子",
+            "盒子，进而在办公室"
+          ],
+          "answer": "盒子，进而在办公室",
+          "correct": true,
+          "expected": "盒子，进而在办公室",
+          "status": "PREFERRED_CONDITIONAL"
+        },
+        "two_edges": {
+          "alternatives": [
+            "盒子",
+            "盒子，进而在教室"
+          ],
+          "answer": "盒子，进而在教室",
+          "correct": true,
+          "expected": "盒子，进而在教室",
+          "status": "PREFERRED_CONDITIONAL"
+        },
+        "uncorrected_conflict": {
+          "alternatives": [
+            "办公室",
+            "教室"
+          ],
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": "AMBIGUOUS"
+        },
+        "unknown_owner": {
+          "alternatives": [],
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": "UNKNOWN"
+        },
+        "unrelated_denial": {
+          "alternatives": [
+            "教室"
+          ],
+          "answer": "教室",
+          "correct": true,
+          "expected": "教室",
+          "status": "PREFERRED_CONDITIONAL"
+        }
+      },
+      "retract_restore": {
+        "before": "盒子，进而在办公室",
+        "restored": "盒子，进而在办公室",
+        "retracted": "盒子，进而在教室"
+      }
+    },
+    "SS02_MEMORY_ONLY": {
+      "historical_dialogue": {
+        "correct": 17,
+        "external_actions": 0,
+        "questions": 39,
+        "turns": 97,
+        "unknown": 22,
+        "verified_writes": 0
+      },
+      "public_probe_results": {
+        "anchored_denial": {
+          "alternatives": [
+            "教室"
+          ],
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": "AMBIGUOUS"
+        },
+        "command": {
+          "alternatives": [],
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": "UNKNOWN"
+        },
+        "conditional": {
+          "alternatives": [],
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": "UNKNOWN"
+        },
+        "direct_location": {
+          "alternatives": [
+            "教室"
+          ],
+          "answer": "教室",
+          "correct": true,
+          "expected": "教室",
+          "status": "PREFERRED_CONDITIONAL"
+        },
+        "explicit_different_target": {
+          "alternatives": [
+            "盒子",
+            "盒子，进而在教室"
+          ],
+          "answer": "盒子，进而在教室",
+          "correct": true,
+          "expected": "盒子，进而在教室",
+          "status": "PREFERRED_CONDITIONAL"
+        },
+        "independent_negative": {
+          "alternatives": [
+            "教室"
+          ],
+          "answer": "教室",
+          "correct": true,
+          "expected": "教室",
+          "status": "PREFERRED_CONDITIONAL"
+        },
+        "known_actor": {
+          "alternatives": [
+            "小王"
+          ],
+          "answer": "小王",
+          "correct": true,
+          "expected": "小王",
+          "status": "PREFERRED_CONDITIONAL"
+        },
+        "modality": {
+          "alternatives": [],
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": "UNKNOWN"
+        },
+        "quotation": {
+          "alternatives": [],
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": "UNKNOWN"
+        },
+        "report": {
+          "alternatives": [],
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": "UNKNOWN"
+        },
+        "scoped_negation": {
+          "alternatives": [],
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": "UNKNOWN"
+        },
+        "targeted_repair": {
+          "alternatives": [
+            "盒子",
+            "盒子，进而在办公室"
+          ],
+          "answer": "盒子，进而在办公室",
+          "correct": true,
+          "expected": "盒子，进而在办公室",
+          "status": "PREFERRED_CONDITIONAL"
+        },
+        "two_edges": {
+          "alternatives": [
+            "盒子",
+            "盒子，进而在教室"
+          ],
+          "answer": "盒子，进而在教室",
+          "correct": true,
+          "expected": "盒子，进而在教室",
+          "status": "PREFERRED_CONDITIONAL"
+        },
+        "uncorrected_conflict": {
+          "alternatives": [
+            "办公室",
+            "教室"
+          ],
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": "AMBIGUOUS"
+        },
+        "unknown_owner": {
+          "alternatives": [],
+          "answer": null,
+          "correct": true,
+          "expected": null,
+          "status": "UNKNOWN"
+        },
+        "unrelated_denial": {
+          "alternatives": [
+            "教室"
+          ],
+          "answer": "教室",
+          "correct": true,
+          "expected": "教室",
+          "status": "PREFERRED_CONDITIONAL"
+        }
+      },
+      "retract_restore": {
+        "before": "盒子，进而在办公室",
+        "restored": "盒子，进而在办公室",
+        "retracted": "盒子，进而在教室"
+      }
+    }
+  },
+  "audit_socket_events": [],
+  "historical_input_sha256": "2db30d2d1ec62bdd67c51bffad98d52952f13daf3753f03f16e969d6ebd93e61",
+  "historical_reference_sha256": "a4d8d7e3de5dae8e965fe36d0dc14554d0ec403c1bb1403cca0b27a7f6d399d4",
+  "prediction_sha256": "afea5fa65e0f75b799753db1d7fb7780c1ecfc5e1464638f9fe3e6a3a7c74a0a",
+  "profile": "authored controls and former SS01 held-out, historical only",
+  "release_sources": true
+}

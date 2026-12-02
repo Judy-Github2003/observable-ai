@@ -1,0 +1,38 @@
+{
+  "purpose": "aggregate diagnostic of the already recorded frozen answers (no new prediction run)",
+  "arms": {
+    "baseline": {
+      "answerable_query_phase": {
+        "NO_MEMORY_STATUS": 46,
+        "first_candidate_is_question": 0,
+        "nonnull_answer": 0
+      },
+      "incorrect_fixed_acceptance_breakdown": {
+        "strict_gold_in_retained": 7,
+        "nonmatching_order_child_or_role_projection": 14,
+        "strict_gold_absent_from_retained": 7
+      }
+    },
+    "strict": {
+      "answerable_query_phase": {
+        "NO_MEMORY_STATUS": 46,
+        "first_candidate_is_question": 0,
+        "nonnull_answer": 0
+      },
+      "incorrect_fixed_acceptance_breakdown": {}
+    },
+    "hybrid": {
+      "answerable_query_phase": {
+        "UNKNOWN": 46,
+        "first_candidate_is_question": 0,
+        "nonnull_answer": 0
+      },
+      "incorrect_fixed_acceptance_breakdown": {
+        "strict_gold_absent_from_retained": 43,
+        "nonmatching_order_child_or_role_projection": 49,
+        "strict_gold_in_retained": 9,
+        "nonmatching_root_operator_or_predicate": 3
+      }
+    }
+  }
+}
