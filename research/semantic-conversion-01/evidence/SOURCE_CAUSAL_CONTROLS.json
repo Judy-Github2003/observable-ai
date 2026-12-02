@@ -1,0 +1,461 @@
+{
+  "input_audit": {
+    "compiled_micls_surfaces": 15,
+    "distinct_teacher_texts": 11,
+    "sc02_exact_active_query_overlaps": 0,
+    "scope": "SC02 knowledge query index only; not a cross-corpus holdout audit"
+  },
+  "input_origin": "teacher-authored Chinese development controls",
+  "micls_context_controls": [
+    {
+      "ablated": "UNKNOWN",
+      "before": "RESOLVED",
+      "exact_restore": true,
+      "id": "agriculture_novel_expression",
+      "passes": true,
+      "restored": "RESOLVED",
+      "sentence_sha256": "d0b985a3029621a4411b3d27a726e10d208d5b90136b50b108be7a55d8d9d75e",
+      "source_witness_count": 2
+    },
+    {
+      "ablated": "UNKNOWN",
+      "before": "RESOLVED",
+      "exact_restore": true,
+      "id": "transit_novel_expression",
+      "passes": true,
+      "restored": "RESOLVED",
+      "sentence_sha256": "c1c7c603bf586f01a6b248e337803e1d4bafc56b67809c62e6750cf527622ab0",
+      "source_witness_count": 2
+    },
+    {
+      "ablated": "UNKNOWN",
+      "before": "UNKNOWN",
+      "exact_restore": true,
+      "id": "no_marker",
+      "passes": true,
+      "restored": "UNKNOWN",
+      "sentence_sha256": "56bff73df2a4c56f3fbf88d96fac3b3ff074a77881a2eee68ddc26cde614cc1f",
+      "source_witness_count": 0
+    },
+    {
+      "ablated": "UNKNOWN",
+      "before": "UNKNOWN",
+      "exact_restore": true,
+      "id": "opposite_direction",
+      "passes": true,
+      "restored": "UNKNOWN",
+      "sentence_sha256": "8bd4fdc8b8e058b58d7a5ac7ead866806ff3055a374f5c4450a9e645bc6717b8",
+      "source_witness_count": 0
+    }
+  ],
+  "official_holdout": false,
+  "passed": 14,
+  "results": [
+    {
+      "ablated": {
+        "candidate_graphs": 0,
+        "complete": false,
+        "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "selected_route_ids": [],
+        "semantic_head": null,
+        "source_witness_count": 0,
+        "status": "UNKNOWN"
+      },
+      "also_disabled": [],
+      "before": {
+        "candidate_graphs": 3,
+        "complete": true,
+        "graph_sha256": "426db01d1d354d4f84367c937d820cb1b48ff0f844aed34855e6f0f7cdb58bfc",
+        "selected_route_ids": [
+          "a",
+          "b"
+        ],
+        "semantic_head": "see",
+        "source_witness_count": 2,
+        "status": "RESOLVED"
+      },
+      "exact_restore": true,
+      "expected_semantic_result": true,
+      "hypothesis": "selection",
+      "id": "hownet_typed_transfer",
+      "passes": true,
+      "restored": {
+        "candidate_graphs": 3,
+        "complete": true,
+        "graph_sha256": "426db01d1d354d4f84367c937d820cb1b48ff0f844aed34855e6f0f7cdb58bfc",
+        "selected_route_ids": [
+          "a",
+          "b"
+        ],
+        "semantic_head": "see",
+        "source_witness_count": 2,
+        "status": "RESOLVED"
+      },
+      "selected_source": true,
+      "selected_source_off": false,
+      "semantic_graph_changed": true,
+      "sentence_sha256": "749f7545eb407d9315baa7e935c7105b48f8c01449239d85a6800c244f0dddf9",
+      "source": "HOWNET-OPEN"
+    },
+    {
+      "ablated": {
+        "candidate_graphs": 0,
+        "complete": false,
+        "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "selected_route_ids": [],
+        "semantic_head": null,
+        "source_witness_count": 0,
+        "status": "UNKNOWN"
+      },
+      "also_disabled": [
+        "HOWNET"
+      ],
+      "before": {
+        "candidate_graphs": 2,
+        "complete": false,
+        "graph_sha256": "2bf1f2409aff41365dbe72a86cb10367be29cf6feb7dc241316264cabaeca4f8",
+        "selected_route_ids": [
+          "a",
+          "b"
+        ],
+        "semantic_head": "see",
+        "source_witness_count": 2,
+        "status": "PARTIAL"
+      },
+      "exact_restore": true,
+      "expected_semantic_result": true,
+      "hypothesis": "partial_candidate",
+      "id": "cow_lexical_presence",
+      "passes": true,
+      "restored": {
+        "candidate_graphs": 2,
+        "complete": false,
+        "graph_sha256": "2bf1f2409aff41365dbe72a86cb10367be29cf6feb7dc241316264cabaeca4f8",
+        "selected_route_ids": [
+          "a",
+          "b"
+        ],
+        "semantic_head": "see",
+        "source_witness_count": 2,
+        "status": "PARTIAL"
+      },
+      "selected_source": true,
+      "selected_source_off": false,
+      "semantic_graph_changed": true,
+      "sentence_sha256": "9ae11f5647a279c8c1746e3e877ea5e4b6c711bd5249912d436a132414b7c424",
+      "source": "COW-1.1"
+    },
+    {
+      "ablated": {
+        "candidate_graphs": 3,
+        "complete": true,
+        "graph_sha256": "426db01d1d354d4f84367c937d820cb1b48ff0f844aed34855e6f0f7cdb58bfc",
+        "selected_route_ids": [
+          "a",
+          "b"
+        ],
+        "semantic_head": "see",
+        "source_witness_count": 0,
+        "status": "RESOLVED"
+      },
+      "also_disabled": [],
+      "before": {
+        "candidate_graphs": 3,
+        "complete": true,
+        "graph_sha256": "426db01d1d354d4f84367c937d820cb1b48ff0f844aed34855e6f0f7cdb58bfc",
+        "selected_route_ids": [
+          "a",
+          "b"
+        ],
+        "semantic_head": "see",
+        "source_witness_count": 2,
+        "status": "RESOLVED"
+      },
+      "exact_restore": true,
+      "expected_semantic_result": true,
+      "hypothesis": "corroboration",
+      "id": "as_srl_native_role_attestation",
+      "passes": true,
+      "restored": {
+        "candidate_graphs": 3,
+        "complete": true,
+        "graph_sha256": "426db01d1d354d4f84367c937d820cb1b48ff0f844aed34855e6f0f7cdb58bfc",
+        "selected_route_ids": [
+          "a",
+          "b"
+        ],
+        "semantic_head": "see",
+        "source_witness_count": 2,
+        "status": "RESOLVED"
+      },
+      "selected_source": true,
+      "selected_source_off": false,
+      "semantic_graph_changed": false,
+      "sentence_sha256": "749f7545eb407d9315baa7e935c7105b48f8c01449239d85a6800c244f0dddf9",
+      "source": "AS-SRL"
+    },
+    {
+      "ablated": {
+        "candidate_graphs": 1,
+        "complete": true,
+        "graph_sha256": "7c26161c1ba5b94d22bb22cc4faf0ac6c0d4d77967dce32da6fe56397f832c52",
+        "selected_route_ids": [
+          "a",
+          "b"
+        ],
+        "semantic_head": "freeze-assets",
+        "source_witness_count": 0,
+        "status": "RESOLVED"
+      },
+      "also_disabled": [],
+      "before": {
+        "candidate_graphs": 1,
+        "complete": true,
+        "graph_sha256": "7c26161c1ba5b94d22bb22cc4faf0ac6c0d4d77967dce32da6fe56397f832c52",
+        "selected_route_ids": [
+          "a",
+          "b"
+        ],
+        "semantic_head": "freeze-assets",
+        "source_witness_count": 2,
+        "status": "RESOLVED"
+      },
+      "exact_restore": true,
+      "expected_semantic_result": true,
+      "hypothesis": "corroboration",
+      "id": "ud_surface_alternation",
+      "passes": true,
+      "restored": {
+        "candidate_graphs": 1,
+        "complete": true,
+        "graph_sha256": "7c26161c1ba5b94d22bb22cc4faf0ac6c0d4d77967dce32da6fe56397f832c52",
+        "selected_route_ids": [
+          "a",
+          "b"
+        ],
+        "semantic_head": "freeze-assets",
+        "source_witness_count": 2,
+        "status": "RESOLVED"
+      },
+      "selected_source": true,
+      "selected_source_off": false,
+      "semantic_graph_changed": false,
+      "sentence_sha256": "e2a8518989b4f2de12cea5441483e6c87dc2c68bc2ed1f2134a5c633b1b59a35",
+      "source": "UD-CHINESE-GSD"
+    },
+    {
+      "ablated": {
+        "candidate_graphs": 1,
+        "complete": true,
+        "graph_sha256": "7c26161c1ba5b94d22bb22cc4faf0ac6c0d4d77967dce32da6fe56397f832c52",
+        "selected_route_ids": [
+          "a",
+          "b"
+        ],
+        "semantic_head": "freeze-assets",
+        "source_witness_count": 0,
+        "status": "RESOLVED"
+      },
+      "also_disabled": [],
+      "before": {
+        "candidate_graphs": 1,
+        "complete": true,
+        "graph_sha256": "7c26161c1ba5b94d22bb22cc4faf0ac6c0d4d77967dce32da6fe56397f832c52",
+        "selected_route_ids": [
+          "a",
+          "b"
+        ],
+        "semantic_head": "freeze-assets",
+        "source_witness_count": 2,
+        "status": "RESOLVED"
+      },
+      "exact_restore": true,
+      "expected_semantic_result": true,
+      "hypothesis": "corroboration",
+      "id": "docfee_financial_scope",
+      "passes": true,
+      "restored": {
+        "candidate_graphs": 1,
+        "complete": true,
+        "graph_sha256": "7c26161c1ba5b94d22bb22cc4faf0ac6c0d4d77967dce32da6fe56397f832c52",
+        "selected_route_ids": [
+          "a",
+          "b"
+        ],
+        "semantic_head": "freeze-assets",
+        "source_witness_count": 2,
+        "status": "RESOLVED"
+      },
+      "selected_source": true,
+      "selected_source_off": false,
+      "semantic_graph_changed": false,
+      "sentence_sha256": "e2a8518989b4f2de12cea5441483e6c87dc2c68bc2ed1f2134a5c633b1b59a35",
+      "source": "DOCFEE"
+    },
+    {
+      "ablated": {
+        "candidate_graphs": 12,
+        "complete": true,
+        "graph_sha256": "9b9f7701cd52cddd0da4030b4731a28fe84b7cf1f2e23b79040eb2a180768925",
+        "selected_route_ids": [
+          "a",
+          "b"
+        ],
+        "semantic_head": "conditional",
+        "source_witness_count": 0,
+        "status": "RESOLVED"
+      },
+      "also_disabled": [],
+      "before": {
+        "candidate_graphs": 12,
+        "complete": true,
+        "graph_sha256": "9b9f7701cd52cddd0da4030b4731a28fe84b7cf1f2e23b79040eb2a180768925",
+        "selected_route_ids": [
+          "a",
+          "b"
+        ],
+        "semantic_head": "conditional",
+        "source_witness_count": 2,
+        "status": "RESOLVED"
+      },
+      "exact_restore": true,
+      "expected_semantic_result": true,
+      "hypothesis": "corroboration",
+      "id": "gcdt_condition_scope",
+      "passes": true,
+      "restored": {
+        "candidate_graphs": 12,
+        "complete": true,
+        "graph_sha256": "9b9f7701cd52cddd0da4030b4731a28fe84b7cf1f2e23b79040eb2a180768925",
+        "selected_route_ids": [
+          "a",
+          "b"
+        ],
+        "semantic_head": "conditional",
+        "source_witness_count": 2,
+        "status": "RESOLVED"
+      },
+      "selected_source": true,
+      "selected_source_off": false,
+      "semantic_graph_changed": false,
+      "sentence_sha256": "d19b5f2f3091524cd71fea7ed1e2bf53351e830326ac6d874cde66c1761f778a",
+      "source": "GCDT"
+    },
+    {
+      "ablated": {
+        "candidate_graphs": 1,
+        "complete": true,
+        "graph_sha256": "774b9d1d7bb74b29117aa22e76bb3916c7975d206c044b9a902b8135d3048aa2",
+        "selected_route_ids": [
+          "a",
+          "b"
+        ],
+        "semantic_head": "ask-content",
+        "source_witness_count": 0,
+        "status": "RESOLVED"
+      },
+      "also_disabled": [],
+      "before": {
+        "candidate_graphs": 1,
+        "complete": true,
+        "graph_sha256": "774b9d1d7bb74b29117aa22e76bb3916c7975d206c044b9a902b8135d3048aa2",
+        "selected_route_ids": [
+          "a",
+          "b"
+        ],
+        "semantic_head": "ask-content",
+        "source_witness_count": 2,
+        "status": "RESOLVED"
+      },
+      "exact_restore": true,
+      "expected_semantic_result": true,
+      "hypothesis": "corroboration",
+      "id": "crosswoz_goal_domain",
+      "passes": true,
+      "restored": {
+        "candidate_graphs": 1,
+        "complete": true,
+        "graph_sha256": "774b9d1d7bb74b29117aa22e76bb3916c7975d206c044b9a902b8135d3048aa2",
+        "selected_route_ids": [
+          "a",
+          "b"
+        ],
+        "semantic_head": "ask-content",
+        "source_witness_count": 2,
+        "status": "RESOLVED"
+      },
+      "selected_source": true,
+      "selected_source_off": false,
+      "semantic_graph_changed": false,
+      "sentence_sha256": "8753a164462cceb6a4b60556027d7319c4ace970bbba90810b43ae049e5655aa",
+      "source": "CROSSWOZ"
+    },
+    {
+      "ablated": {
+        "candidate_graphs": 1,
+        "complete": true,
+        "graph_sha256": "774b9d1d7bb74b29117aa22e76bb3916c7975d206c044b9a902b8135d3048aa2",
+        "selected_route_ids": [
+          "a",
+          "b"
+        ],
+        "semantic_head": "ask-content",
+        "source_witness_count": 0,
+        "status": "RESOLVED"
+      },
+      "also_disabled": [],
+      "before": {
+        "candidate_graphs": 1,
+        "complete": true,
+        "graph_sha256": "774b9d1d7bb74b29117aa22e76bb3916c7975d206c044b9a902b8135d3048aa2",
+        "selected_route_ids": [
+          "a",
+          "b"
+        ],
+        "semantic_head": "ask-content",
+        "source_witness_count": 2,
+        "status": "RESOLVED"
+      },
+      "exact_restore": true,
+      "expected_semantic_result": true,
+      "hypothesis": "corroboration",
+      "id": "risawoz_goal_domain",
+      "passes": true,
+      "restored": {
+        "candidate_graphs": 1,
+        "complete": true,
+        "graph_sha256": "774b9d1d7bb74b29117aa22e76bb3916c7975d206c044b9a902b8135d3048aa2",
+        "selected_route_ids": [
+          "a",
+          "b"
+        ],
+        "semantic_head": "ask-content",
+        "source_witness_count": 2,
+        "status": "RESOLVED"
+      },
+      "selected_source": true,
+      "selected_source_off": false,
+      "semantic_graph_changed": false,
+      "sentence_sha256": "8753a164462cceb6a4b60556027d7319c4ace970bbba90810b43ae049e5655aa",
+      "source": "RISAWOZ-NLU"
+    }
+  ],
+  "route": "joint",
+  "scope_negative_controls": [
+    {
+      "id": "finance_non_scope",
+      "passes": true,
+      "sentence_sha256": "5304a0362055c83f959ba06df5cebb47b0320d4c560b0bdf5dfbefcaa0ec68ac",
+      "source": "DOCFEE",
+      "status": "UNKNOWN"
+    },
+    {
+      "id": "dialogue_non_scope",
+      "passes": true,
+      "sentence_sha256": "6eb219ff6fbfbe23b7b214072c709c8413716f4a1cfa857dbb5c9df856983505",
+      "source": "CROSSWOZ",
+      "status": "RESOLVED"
+    }
+  ],
+  "total": 14
+}

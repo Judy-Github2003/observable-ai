@@ -1,0 +1,57 @@
+{
+  "units_in_answers": 7000,
+  "reference_sha256": "7ae4025577764b7d14de9aae0eb98713acaf25d4cd23bb9b179922a19c1a52da",
+  "answers_sha256": "c6be6bc815e5291c6bc2dc70ccf465dbdae3b263df1d9ba617d01266fadd4961",
+  "groups": {
+    "complex_logic": {
+      "denominator": 1400,
+      "stage:role_or_operator_structure_absent": 663,
+      "selected_exact": 200,
+      "predicate_anchors_present": 1400,
+      "retained_graph_exists": 396,
+      "oracle_outer_shape_exact": 239,
+      "oracle_frame_multiset_exact": 323,
+      "stage:outer_structure_absent": 244,
+      "stage:retained_but_not_selected": 196,
+      "stage:selected_exact": 200,
+      "stage:predicate_configuration_absent": 97
+    },
+    "syntax_construction": {
+      "denominator": 400,
+      "stage:retained_but_not_selected": 79,
+      "selected_exact": 186,
+      "predicate_anchors_present": 400,
+      "retained_graph_exists": 265,
+      "oracle_outer_shape_exact": 252,
+      "oracle_frame_multiset_exact": 252,
+      "stage:role_or_operator_structure_absent": 123,
+      "stage:selected_exact": 186,
+      "stage:outer_structure_absent": 12
+    },
+    "dialogue_sessions": {
+      "denominator": 400,
+      "stage:selected_exact": 170,
+      "selected_exact": 170,
+      "predicate_anchors_present": 400,
+      "retained_graph_exists": 267,
+      "oracle_outer_shape_exact": 242,
+      "oracle_frame_multiset_exact": 242,
+      "stage:role_or_operator_structure_absent": 113,
+      "stage:retained_but_not_selected": 97,
+      "stage:outer_structure_absent": 20
+    },
+    "predicate_roles": {
+      "denominator": 934,
+      "stage:retained_but_not_selected": 190,
+      "selected_exact": 421,
+      "predicate_anchors_present": 934,
+      "retained_graph_exists": 611,
+      "oracle_outer_shape_exact": 558,
+      "oracle_frame_multiset_exact": 558,
+      "stage:selected_exact": 421,
+      "stage:outer_structure_absent": 37,
+      "stage:role_or_operator_structure_absent": 286
+    }
+  },
+  "scope": "retained top-12 reranking, evaluator only; no label-fed parser rerun"
+}

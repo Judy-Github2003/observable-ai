@@ -1,0 +1,20 @@
+{
+  "units_in_answers": 3000,
+  "reference_sha256": "17b55e9f59c7071e4cd9726a9ae9a1db035dd23c1cef1bc81db5289685538e2a",
+  "answers_sha256": "03f4276a69d9d35bbe46c240f862d1a3883984ff7008401fd103bf48a34b21b2",
+  "groups": {
+    "complex_logic": {
+      "denominator": 600,
+      "stage:role_or_operator_structure_absent": 156,
+      "selected_exact": 0,
+      "predicate_anchors_present": 600,
+      "retained_graph_exists": 21,
+      "oracle_outer_shape_exact": 5,
+      "oracle_frame_multiset_exact": 7,
+      "stage:outer_structure_absent": 406,
+      "stage:predicate_configuration_absent": 17,
+      "stage:retained_but_not_selected": 21
+    }
+  },
+  "scope": "retained top-12 reranking, evaluator only; no label-fed parser rerun"
+}

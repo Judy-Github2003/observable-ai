@@ -1,0 +1,139 @@
+{
+  "distinct_input_texts_examined": 42309,
+  "frozen_manifest_sha256": "4c4ee87f378d0d7326e5650443dcb58f9f8eb3358dfa1f8e7f4929008fe4b9d9",
+  "gold_read": false,
+  "parent_rows_by_source": {
+    "AS-SRL": 38887,
+    "CROSSWOZ": 78735,
+    "DOCFEE": 135471,
+    "GCDT": 14167,
+    "HKCANCOR": 3233,
+    "MICLS": 47456,
+    "RISAWOZ-NLU": 86666,
+    "UD-CHINESE-GSD": 1464,
+    "UD-CLASSICAL-CHINESE-KYOTO": 235450
+  },
+  "parent_scan": {
+    "complete_text_fields_scanned": 113677,
+    "folded_text_sha256_fields_scanned": 23735,
+    "parent_rows_scanned": 641529,
+    "raw_text_sha256_fields_scanned": 460553,
+    "sentence_query_fields_scanned": 156265
+  },
+  "policies": {
+    "financial_documents": "exact entire document or complete folded text, never a fragment",
+    "multi_turn": "skip matching turns; retain only if novel annotated turns remain",
+    "single_turn": "exclude if exact or punctuation/space/NFKC folded match"
+  },
+  "prior_sha256": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991",
+  "scope": "complete input, not independent semantic equivalence or substring matching",
+  "splits": {
+    "extended_dev": {
+      "counts": {
+        "matched_turns": 0,
+        "turns_checked": 7511,
+        "units_checked": 7511
+      },
+      "overlap_units_by_evidence_method": {},
+      "overlap_units_by_exam_group": {},
+      "overlap_units_by_payload_evidence_field": {},
+      "overlap_units_by_prior_source": {}
+    },
+    "extended_holdout": {
+      "counts": {
+        "matched_turns": 652,
+        "mixed_sessions_retained": 192,
+        "turns_checked": 14514,
+        "units_checked": 11372,
+        "units_with_exact_prior_overlap": 192,
+        "units_with_only_folded_prior_overlap": 0,
+        "units_with_prior_overlap": 192
+      },
+      "overlap_units_by_evidence_method": {
+        "exact_text": 40,
+        "folded_text": 49,
+        "raw_text_sha256": 192
+      },
+      "overlap_units_by_exam_group": {
+        "dialogue_sessions": 192
+      },
+      "overlap_units_by_payload_evidence_field": {
+        "DIALOGUE_ACT.utterance_sha256": 192,
+        "DIALOGUE_STATE_UPDATE.utterance_sha256": 124,
+        "SENTENCE_SEMANTIC_VIEW.exact_text_sha256": 40,
+        "SENTENCE_SEMANTIC_VIEW.query": 49
+      },
+      "overlap_units_by_prior_source": {
+        "CROSSWOZ": 192,
+        "RISAWOZ-NLU": 49
+      }
+    },
+    "main_dev": {
+      "counts": {
+        "excluded_units": 1,
+        "matched_turns": 1495,
+        "mixed_sessions_retained": 471,
+        "turns_checked": 15358,
+        "units_checked": 7000,
+        "units_with_exact_prior_overlap": 469,
+        "units_with_only_folded_prior_overlap": 3,
+        "units_with_prior_overlap": 472
+      },
+      "overlap_units_by_evidence_method": {
+        "exact_text": 95,
+        "folded_text": 128,
+        "raw_text_sha256": 469
+      },
+      "overlap_units_by_exam_group": {
+        "dialogue_sessions": 471,
+        "syntax_construction": 1
+      },
+      "overlap_units_by_payload_evidence_field": {
+        "DIALOGUE_ACT.utterance_sha256": 462,
+        "DIALOGUE_STATE_UPDATE.utterance_sha256": 304,
+        "DISCOURSE_EDU.text": 4,
+        "SENTENCE_SEMANTIC_VIEW.exact_text_sha256": 95,
+        "SENTENCE_SEMANTIC_VIEW.query": 126,
+        "WSD_CONTEXT_OBSERVATION.context": 1
+      },
+      "overlap_units_by_prior_source": {
+        "CROSSWOZ": 462,
+        "GCDT": 4,
+        "MICLS": 1,
+        "RISAWOZ-NLU": 126
+      }
+    },
+    "main_holdout": {
+      "counts": {
+        "matched_turns": 948,
+        "mixed_sessions_retained": 279,
+        "turns_checked": 7834,
+        "units_checked": 3000,
+        "units_with_exact_prior_overlap": 277,
+        "units_with_only_folded_prior_overlap": 2,
+        "units_with_prior_overlap": 279
+      },
+      "overlap_units_by_evidence_method": {
+        "exact_text": 65,
+        "folded_text": 90,
+        "raw_text_sha256": 277
+      },
+      "overlap_units_by_exam_group": {
+        "dialogue_sessions": 279
+      },
+      "overlap_units_by_payload_evidence_field": {
+        "DIALOGUE_ACT.utterance_sha256": 274,
+        "DIALOGUE_STATE_UPDATE.utterance_sha256": 185,
+        "DISCOURSE_EDU.text": 1,
+        "SENTENCE_SEMANTIC_VIEW.exact_text_sha256": 65,
+        "SENTENCE_SEMANTIC_VIEW.query": 90
+      },
+      "overlap_units_by_prior_source": {
+        "CROSSWOZ": 274,
+        "GCDT": 1,
+        "RISAWOZ-NLU": 90
+      }
+    }
+  },
+  "version": "SCV2-SC02-OVERLAP-RECHECK-1"
+}
