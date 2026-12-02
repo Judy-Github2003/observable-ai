@@ -1,11 +1,14 @@
 """Codex, 2026-12-02. SCVC02 proposal feeds, proof decisions and state entry point."""
+from collections import Counter
 from dataclasses import replace
+from functools import lru_cache
 from time import perf_counter
 
 from scvc02.composition import has_free_query
 from scvc02.engine import (Analysis, Engine, MAX_LENGTH, SPAN_TRANSLATION, canonical, operator)
 
 from .coverage import certify
+from .binding import DelayedBindings
 from .decision import decide
 from .derive import derive
 from .validator import GraphValidator
@@ -13,13 +16,15 @@ from .validator import GraphValidator
 STAGES = ("proof", "forest", "csp", "recursive", "native")
 
 
-class ObservedAnalysis(Analysis):
+class ObservedAnalysis(DelayedBindings, Analysis):
     """Observe SCVC02's real memoized span operations without changing their meaning."""
     def __init__(self, *args, forest=None, **kwargs):
         super().__init__(*args, **kwargs)
         self.forest = forest
         self.nominal_saturation = set()
         self.pruning = []
+        self.csp = Counter()
+        self.slot_domains = lru_cache(None)(self.slot_domains)
 
     def nominal(self, lo, hi):
         rows = super().nominal(lo, hi)
@@ -57,6 +62,7 @@ class SolverEngine(Engine):
             raise ValueError("unsupported solver stage")
         self.stage = stage
         self.shadow = shadow
+        self.use_csp = stage in {"csp", "recursive", "native"} and "csp" not in self.disabled
         self.validator = GraphValidator(self.frame_contract)
 
     def _forest(self):

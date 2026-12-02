@@ -66,8 +66,12 @@ class _Binder:
 
 
 def _known_type(node):
-    return {"event": "event", "operator": "proposition"}.get(
-        node.get("kind"), node.get("type"))
+    kind = node.get("kind")
+    if kind == "event":
+        return "event"
+    if kind == "operator":
+        return "proposition"
+    return node.get("type")
 
 
 def _type_meets(actual, allowed):
@@ -107,7 +111,7 @@ class GraphValidator:
         context.walk(graph, (), (), False, frozenset())
         if not context.evidence:
             context.issue("MISSING_GRAPH_EVIDENCE", ())
-        if isinstance(graph, dict) and graph.get("kind") in NOMINAL:
+        if isinstance(graph, dict) and graph.get("kind") in ("entity", "variable"):
             context.issue("FRAGMENT_ROOT", (), blocking=False)
         valid = not any(issue.blocking for issue in context.issues)
         return Validation(valid, valid and not context.issues, tuple(context.issues),
@@ -142,7 +146,9 @@ class _ValidationRun:
         matched = self.evidence.intersection(refs)
         basis = "candidate-wide" if matched else "structural"
         witness = self.witnesses.get(path)
-        if witness is not None:
+        if witness is not None and not isinstance(witness, dict):
+            self.issue("MALFORMED_LOCAL_WITNESS", path)
+        elif witness is not None:
             local = self.evidence_refs(witness.get("refs", ()), path)
             if not local or not local <= self.evidence:
                 self.issue("UNREGISTERED_LOCAL_EVIDENCE", path)
@@ -245,7 +251,40 @@ class _ValidationRun:
             self.issue("INCONSISTENT_OPEN_SLOTS", path)
         elif set(declared) - missing - ({relative_slot[0]} if relative_slot else set()):
             self.issue("UNRESOLVED_OPEN_SLOTS", path, blocking=False)
+        self.source_attachment(frame, roles, path)
         self.prove(path, "FRAME:" + frame.key, refs, reachable)
+
+    def source_attachment(self, frame, roles, path):
+        """Treat a bare string split as an unproven optional Source host.
+
+        The inherited generic SVO layout permits both objects to come from
+        neighboring characters without a source construction. Contiguity
+        alone supplies no independent syntactic evidence of separation.
+        """
+        if not self.text or not any(role.name == "source" and role.optional for role in frame.roles):
+            return
+        values = (roles.get("source"), roles.get("theme"))
+        if any(not isinstance(value, dict) or value.get("kind") != "entity"
+               or not isinstance(value.get("name"), str) or not value["name"]
+               or value.get("modifiers") or value.get("determiner") or value.get("quantity")
+               for value in values):
+            return
+        source, theme = (value["name"] for value in values)
+        # Do not infer a match when a verb form and adjacent source/theme pair
+        # occur in more than one possible context within the sentence.
+        offsets = set()
+        for form in frame.forms:
+            for order in (source + theme, theme + source):
+                for aspect in ("", "了", "过", "着"):
+                    phrase = form + aspect + order
+                    begin = self.text.find(phrase)
+                    while begin >= 0:
+                        offsets.add((begin, begin + len(phrase)))
+                        begin = self.text.find(phrase, begin + 1)
+        if len(offsets) == 1:
+            start, stop = next(iter(offsets))
+            self.issue("UNLICENSED_BARE_SOURCE_SPLIT", (*path, "roles", "source"),
+                       f"{start}:{stop}", blocking=False)
 
     def operator(self, node, path, binders, question, ancestors):
         operation = node.get("operator")
@@ -276,7 +315,8 @@ class _ValidationRun:
         children = []
         for index, (child, accepted) in enumerate(zip(args, shape)):
             child_path = (*path, "args", index)
-            if not isinstance(child, dict) or child.get("kind") not in accepted:
+            if (not isinstance(child, dict) or not isinstance(child.get("kind"), str)
+                    or child["kind"] not in accepted):
                 if (isinstance(child, dict) and child.get("kind") == "entity"
                         and accepted == PROPOSITION):
                     self.issue("OPEN_PROPOSITION_OPERAND", child_path, blocking=False)
@@ -409,7 +449,7 @@ class _ValidationRun:
                 return
             seen.add(id(node))
             operation, args = node.get("operator"), node.get("args", ())
-            if (operation not in UNARY_EVIDENCE or not isinstance(args, (list, tuple))
+            if (not isinstance(operation, str) or operation not in UNARY_EVIDENCE or not isinstance(args, (list, tuple))
                     or len(args) != 1 or not isinstance(args[0], dict)):
                 self.issue("INVALID_RELATIVE_SCOPE", current)
                 return
