@@ -1,0 +1,27 @@
+{
+  "status": "IN_PROGRESS",
+  "base": "63500be061efce227b4b7f6aa5f997c15fba73fe",
+  "public_dev_scope_n": 16,
+  "exact_by_route": {
+    "a": [
+      4,
+      16
+    ],
+    "b": [
+      4,
+      16
+    ],
+    "joint": [
+      4,
+      16
+    ]
+  },
+  "source_controls": {
+    "positive_n_each_route": 8,
+    "baseline": 0,
+    "proposal": 4,
+    "negatives_passed_each_route": 8
+  },
+  "unit_tests": 12,
+  "holdout": "NOT_ACCESSED"
+}
