@@ -28,7 +28,7 @@ def main():
     try:
         session = engine.session(args.route, args.budget)
         for text in args.text:
-            result = (session.turn(text, trace=args.trace) if args.mode == "strict" else
+            result = (session.turn(text, trace=args.trace) if args.mode in {"strict","hybrid","memory-only"} else
                       engine.parse(text, args.route, args.budget, trace=args.trace))
             print(dumps(result, ensure_ascii=False))
     finally:

@@ -41,6 +41,12 @@ class GradedEngine(SolverEngine):
             return super()._work(args, forest)
         return self.analysis_type(*args, forest=forest)
 
+    def session(self, route="joint", budget=2048):
+        if self.mode not in {"memory-only", "hybrid"} or "graded-memory" in self.disabled:
+            return super().session(route, budget)
+        from .memory import GradedSession
+        return GradedSession(self, route, budget)
+
     def _record_recovery(self, works, surface, budget, context, trace, diagnostic, beam, forest):
         if self.mode in RANK_ONLY:
             return super()._record_recovery(works, surface, budget, context, trace, diagnostic, beam, forest)
