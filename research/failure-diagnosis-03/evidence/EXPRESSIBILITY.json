@@ -1,0 +1,155 @@
+{
+  "status": "PASS_WITH_SCOPE",
+  "real_frame_accepts_contract": true,
+  "assets": {
+    "source": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991",
+    "overlay": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f",
+    "context_overlay": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675",
+    "w1": "afeada9ed78b3333da880ef1b454d524354f2c0c17a95af3aa80b3873afcec79",
+    "weights": "cab5165ac936b441d2480ab2a1e4d6fc0eb2fd8b625381f7f59003e981569f5d",
+    "source_overlay": "cb568d8d2e7642471aab8248ef3269f02a828fe061cb88293793957415ee8413"
+  },
+  "runtime": "3bca1fd4369d5fe778ba4e9c1b3b785b57b49001",
+  "samples": {
+    "typed_frame": {
+      "declared_domain_sha256": "ef9f738d0bebe52760e21fad5f43b6c28fd07fcb7965b238a2f993a0afa6b2d1",
+      "depth": 2,
+      "budget": 100,
+      "status": "WITNESS_FOUND_NOT_MINIMAL",
+      "target": [
+        "buy",
+        [
+          "a"
+        ],
+        [
+          "obj"
+        ]
+      ],
+      "witness_depth": 1,
+      "operations_attempted": 1,
+      "engine_exhausted": false,
+      "unique_expressions": 4,
+      "independent_e3_validation": {
+        "valid": true,
+        "complete": true,
+        "issues": []
+      }
+    },
+    "conditional": {
+      "declared_domain_sha256": "ef9f738d0bebe52760e21fad5f43b6c28fd07fcb7965b238a2f993a0afa6b2d1",
+      "depth": 2,
+      "budget": 100,
+      "status": "WITNESS_FOUND_NOT_MINIMAL",
+      "target": [
+        "conditional",
+        [
+          "buy",
+          [
+            "a"
+          ],
+          [
+            "obj"
+          ]
+        ],
+        [
+          "buy",
+          [
+            "b"
+          ],
+          [
+            "obj"
+          ]
+        ]
+      ],
+      "witness_depth": 2,
+      "operations_attempted": 4,
+      "engine_exhausted": false,
+      "unique_expressions": 7,
+      "independent_e3_validation": {
+        "valid": false,
+        "complete": false,
+        "issues": [
+          "MISSING_OPERATOR_EVIDENCE"
+        ]
+      }
+    },
+    "bounded": {
+      "declared_domain_sha256": "ab82c87c3a3ae1756992c801705048a8679301a6df928ea4664f79d50fc3f660",
+      "depth": 2,
+      "budget": 1,
+      "status": "NOT_FOUND_WITHIN_BOUND",
+      "operations_attempted": 1,
+      "unique_expressions": 4,
+      "engine_exhausted": false
+    },
+    "closed_missing_operator": {
+      "declared_domain_sha256": "ef9f738d0bebe52760e21fad5f43b6c28fd07fcb7965b238a2f993a0afa6b2d1",
+      "depth": 2,
+      "budget": 100,
+      "status": "UNEXPRESSIBLE_PROVEN_IN_DECLARED_DSL",
+      "operations_attempted": 6,
+      "unique_expressions": 9,
+      "engine_exhausted": true
+    },
+    "closed_wrong_role_types": {
+      "declared_domain_sha256": "ef9f738d0bebe52760e21fad5f43b6c28fd07fcb7965b238a2f993a0afa6b2d1",
+      "depth": 2,
+      "budget": 100,
+      "status": "UNEXPRESSIBLE_PROVEN_IN_DECLARED_DSL",
+      "operations_attempted": 6,
+      "unique_expressions": 9,
+      "engine_exhausted": true
+    },
+    "disputed": {
+      "declared_domain_sha256": "ef9f738d0bebe52760e21fad5f43b6c28fd07fcb7965b238a2f993a0afa6b2d1",
+      "depth": 2,
+      "budget": 100,
+      "status": "REFERENCE_NOT_COMPARABLE"
+    },
+    "undeclared": {
+      "declared_domain_sha256": "ef9f738d0bebe52760e21fad5f43b6c28fd07fcb7965b238a2f993a0afa6b2d1",
+      "depth": 2,
+      "budget": 100,
+      "status": "UNKNOWN_OPERATION_SPACE"
+    }
+  },
+  "registry_only_unavailability": [
+    {
+      "run_id": "closed-constructor-catalog",
+      "operation_id": "finite_declared_operator",
+      "status": "OPERATION_UNAVAILABLE",
+      "reason_code": "NOT_IN_OPERATION_REGISTRY",
+      "evidence_refs": [
+        "440e1fea631a5ae36184d35f813238cb9386cb1340de7d4b46e162c359e94b09"
+      ],
+      "subject_object_id": "f96a8b8a8a750b0396d1aa11cf2196f64c990391433bd2b83a786fff4e88df3b",
+      "declared_domain": {
+        "domain_id": "closed/depth2",
+        "declared": true,
+        "exhaustive": true,
+        "engine_exhausted": true,
+        "capture_complete": true,
+        "reference_comparable": true,
+        "dropped": 0,
+        "attempted": null,
+        "candidate_count": null,
+        "budget": 100,
+        "beam": null,
+        "cap": null,
+        "limit_reason": null,
+        "complete": true
+      },
+      "certainty": "PROVEN_IN_DECLARED_DOMAIN",
+      "selected": null,
+      "details": {
+        "closed_registry": [
+          "buy",
+          "conditional"
+        ]
+      },
+      "opportunity_id": "2c8a6faba73c0773e50da21a020a40cecc6961618e11bdd68b2977c5ea570189"
+    }
+  ],
+  "scope": "Two E3-backed constructors, three synthetic named constants, depth at most two. This is an independent finite structural generator, not a claim about Mandarin natural reachability.",
+  "socket_attempts": {}
+}

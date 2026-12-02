@@ -1,0 +1,156 @@
+{
+  "status": "PASS",
+  "uid": 65534,
+  "network_sentinel": "ENETUNREACH",
+  "sockets_and_subprocesses": {},
+  "model_modules": [],
+  "no_host_mounts": true,
+  "code_and_assets_readonly": true,
+  "verified_world_writes": 0,
+  "external_actions": 0,
+  "turns_across_four_modes": 88,
+  "receipt": {
+    "counts": {
+      "EXECUTED": 3598,
+      "PRUNED": 4,
+      "UNKNOWN": 134,
+      "OUT_OF_DECLARED_SCOPE": 32,
+      "NOT_ENUMERATED": 4,
+      "ELIGIBLE_NOT_SELECTED": 162,
+      "TRACE_INCOMPLETE": 34,
+      "cases": 16,
+      "turns": 22,
+      "PRECONDITION_REJECTED": 42
+    },
+    "stage_calls": {
+      "predicate_anchors": 169,
+      "span_candidates": 2782,
+      "layout_proposal": 61,
+      "role_binding": 68,
+      "event_candidate": 44,
+      "search_retention": 149,
+      "graph_validation": 140,
+      "ranking": 114,
+      "acceptance": 36,
+      "query_support": 15
+    },
+    "dropped": {
+      "root_before_beam": 10,
+      "work": 7,
+      "span": 3,
+      "root_pre_validation": 41,
+      "validation": 46,
+      "scoring": 72,
+      "selection": 8,
+      "lexical": 14,
+      "query_parse": 5,
+      "retrieval": 5,
+      "execution": 5,
+      "premise_update": 1,
+      "state": 5,
+      "realization": 5,
+      "input": 1,
+      "predicate": 1,
+      "sl02_layout": 1,
+      "construction": 2,
+      "argument": 2,
+      "binding": 14,
+      "constraints": 2,
+      "sl02_event": 4,
+      "span_pool": 6,
+      "root_pre_forest": 13
+    },
+    "modes": [
+      "off",
+      "counters",
+      "targeted",
+      "full"
+    ],
+    "runtime": "3bca1fd4369d5fe778ba4e9c1b3b785b57b49001",
+    "timing": {
+      "off": {
+        "n": 22,
+        "p50_ms": 31.953559999976733,
+        "p95_ms": 85.69497400003456,
+        "p99_ms": 121.48631999997406
+      },
+      "counters": {
+        "n": 22,
+        "p50_ms": 37.12153449998823,
+        "p95_ms": 86.49576099998058,
+        "p99_ms": 98.46284600001809
+      },
+      "targeted": {
+        "n": 22,
+        "p50_ms": 37.49396550000483,
+        "p95_ms": 112.90419800002383,
+        "p99_ms": 142.7434639999774
+      },
+      "full": {
+        "n": 22,
+        "p50_ms": 34.54163350002659,
+        "p95_ms": 106.186192999985,
+        "p99_ms": 126.95956800001795
+      }
+    },
+    "request_and_journal_ms_by_case": {
+      "off": {
+        "n": 16,
+        "p50_ms": 40.552585000028785,
+        "p95_ms": 167.59090200002902,
+        "p99_ms": 167.59090200002902
+      },
+      "counters": {
+        "n": 16,
+        "p50_ms": 47.79891450002083,
+        "p95_ms": 196.2903590000451,
+        "p99_ms": 196.2903590000451
+      },
+      "targeted": {
+        "n": 16,
+        "p50_ms": 85.54274249999594,
+        "p95_ms": 564.4646289999855,
+        "p99_ms": 564.4646289999855
+      },
+      "full": {
+        "n": 16,
+        "p50_ms": 84.57559149999838,
+        "p95_ms": 381.5258739999763,
+        "p99_ms": 381.5258739999763
+      }
+    },
+    "source_hashes": {
+      "overlay": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f",
+      "context_overlay": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675",
+      "w1": "afeada9ed78b3333da880ef1b454d524354f2c0c17a95af3aa80b3873afcec79",
+      "weights": "cab5165ac936b441d2480ab2a1e4d6fc0eb2fd8b625381f7f59003e981569f5d",
+      "source_overlay": "cb568d8d2e7642471aab8248ef3269f02a828fe061cb88293793957415ee8413"
+    },
+    "arm": "E3",
+    "policy": {
+      "budget": 2048,
+      "beam": 16,
+      "route": "b",
+      "cap": 180,
+      "warmup": 0
+    },
+    "socket_attempts": {},
+    "input_sha256": "8bc23f9e3492c3c5cd78357b430d4e20f910edf3bfe6f8597c262e942a1cf70c",
+    "prediction_sha256": "a985dbad616334d5f8ab88d49b5e4b4de9ec2660406a6977a1999273667a376c",
+    "ledger_sha256": "a1377444c1829ae92eb3a6fb695b264b593253ad1fccd866f2cd1a8a34b76c83",
+    "ledger_bytes": 652442,
+    "wall_seconds": 5.9479541589999485,
+    "rss_bytes": null,
+    "process_peak_rss_bytes": null
+  },
+  "tested_code_sha256": {
+    "fda3/__init__.py": "0ef127d0d7ca2780f66f79e5da3638d3c18d71b257ef9153f4941acfb911a00f",
+    "fda3/opportunities.py": "faf5bccd6a1fff2554640f7d5efc6eca388d3a22270d9bf5727dda79d0d3712a",
+    "fda3/execution.py": "f9cc33b63b3ce70316d9dd10859fe4932c905fda86640e589fca0ec9973d0ea3",
+    "tools/run_opportunities.py": "9d9da296ba4ed24a2bc9ad57b9c1a3f3fee40a4b59fdb53d600a1e401a11b97f",
+    "tools/offline_opportunities.py": "094a88531ff268fa7590a8537b25685de6d1f1e332fc52670d015f8e3e739b00"
+  },
+  "distinct_network_namespace": true,
+  "tar_sha256": "519626921f3251e20004c2c6cd1b47f43887006a0c7285cb744d5095739c0d1d",
+  "source_scope": "compiled overlay, MiCLS and native sidecar; full private parent only on host"
+}

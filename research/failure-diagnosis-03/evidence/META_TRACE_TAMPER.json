@@ -1,0 +1,150 @@
+{
+  "scope": "11 mutations on each of 3 fresh frozen E3 traces; actual synthetic generator yields for three further mutations",
+  "matrix": {
+    "delete_critical_event": {
+      "tested": 3,
+      "fda3_detected": 3,
+      "fda2_structural_reject": 0
+    },
+    "delete_provenance_edge": {
+      "tested": 3,
+      "fda3_detected": 3,
+      "fda2_structural_reject": 3
+    },
+    "merge_equal_content_occurrences": {
+      "tested": 3,
+      "fda3_detected": 3,
+      "fda2_structural_reject": 1
+    },
+    "rewrite_source_id": {
+      "tested": 3,
+      "fda3_detected": 3,
+      "fda2_structural_reject": 0
+    },
+    "candidate_truncation": {
+      "tested": 3,
+      "fda3_detected": 3,
+      "fda2_structural_reject": 0
+    },
+    "lower_declared_quota": {
+      "tested": 3,
+      "fda3_detected": 3,
+      "fda2_structural_reject": 0
+    },
+    "event_reordering": {
+      "tested": 3,
+      "fda3_detected": 3,
+      "fda2_structural_reject": 3
+    },
+    "duplicate_event_id": {
+      "tested": 3,
+      "fda3_detected": 3,
+      "fda2_structural_reject": 3
+    },
+    "modify_asset_hash": {
+      "tested": 3,
+      "fda3_detected": 3,
+      "fda2_structural_reject": 0
+    },
+    "remove_final_parent": {
+      "tested": 3,
+      "fda3_detected": 3,
+      "fda2_structural_reject": 0
+    },
+    "context_to_causal": {
+      "tested": 3,
+      "fda3_detected": 3,
+      "fda2_structural_reject": 0
+    },
+    "drop_real_fixture_generator_yield": {
+      "tested": 3,
+      "fda3_detected": 3,
+      "fda2_structural_reject": 0
+    }
+  },
+  "trace_fidelity_detection": {
+    "detected": 36,
+    "tested": 36
+  },
+  "edge_differences": {
+    "TP_edges": 147148,
+    "FP_edges": 9,
+    "FN_edges": 45
+  },
+  "mutated_payload_edge_precision": 0.999938840829862,
+  "mutated_payload_edge_recall": 0.9996942789398953,
+  "unknown_and_control": {
+    "unmodified_bounded_traces_flagged_as_incomplete": 3,
+    "unmodified_false_tamper_flags": 0,
+    "without_witness_marked_incomplete": 3,
+    "actual_lower_quota_fingerprint_equal": 3,
+    "actual_lower_quota_event_count_reduced": 3,
+    "actual_lower_quota_capture_reported_incomplete": 3
+  },
+  "capture_cost_and_mode_parity": {
+    "cases": 3,
+    "turns": 7,
+    "runtime": "3bca1fd4369d5fe778ba4e9c1b3b785b57b49001",
+    "modes": [
+      "off",
+      "counters",
+      "full",
+      "targeted"
+    ],
+    "mode_differences": 0,
+    "timing": {
+      "off": {
+        "count": 7,
+        "p50_ms": 16.08450000276207,
+        "p95_ms": 38.374299998395145,
+        "total_ms": 122.42719999994733,
+        "turns_per_second": 57.176836520013616
+      },
+      "counters": {
+        "count": 7,
+        "p50_ms": 16.7330000003858,
+        "p95_ms": 33.53100000094855,
+        "total_ms": 129.85960000150953,
+        "turns_per_second": 53.904370565738915
+      },
+      "full": {
+        "count": 7,
+        "p50_ms": 545.1746999970055,
+        "p95_ms": 733.4884000010788,
+        "total_ms": 3538.060500002757,
+        "turns_per_second": 1.978485105044005
+      },
+      "targeted": {
+        "count": 7,
+        "p50_ms": 465.8813999994891,
+        "p95_ms": 673.2394999999087,
+        "total_ms": 3285.3691000018443,
+        "turns_per_second": 2.1306586221913606
+      }
+    },
+    "rss_bytes": 68902912,
+    "process_peak_rss_bytes": 169123840,
+    "observer_errors": {},
+    "socket_attempts": {}
+  },
+  "source_pins": {
+    "runtime": "3bca1fd4369d5fe778ba4e9c1b3b785b57b49001",
+    "inputs_sha256": "38190afebad34d9dfccf36c84e69dbab5fd69a3549118532721851477b644ad2",
+    "source_hashes": {
+      "source": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991",
+      "overlay": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f",
+      "context_overlay": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675",
+      "w1": "afeada9ed78b3333da880ef1b454d524354f2c0c17a95af3aa80b3873afcec79",
+      "weights": "cab5165ac936b441d2480ab2a1e4d6fc0eb2fd8b625381f7f59003e981569f5d",
+      "source_overlay": "cb568d8d2e7642471aab8248ef3269f02a828fe061cb88293793957415ee8413"
+    },
+    "provenance_sha256": "dee263c8b0633a3e5c46c83bbf4ee1449342c5c08078c90393a124c7db3bd8e6"
+  },
+  "limits": [
+    "Witness is issued from already captured output before export mutation.",
+    "It cannot prove engine-wide exhaustiveness or detect mutations upstream of both channels.",
+    "The E3 cases begin with bounded capture; false tamper detection is counted separately from expected incompleteness.",
+    "Graph payload edge precision/recall measures injected deviations from the preserved pre-export graph, not correctness of every semantic edge."
+  ],
+  "private_mutation_index_sha256": "11f69abb4bee581e346ece7e40f39d67e2d0a1f3632535c0135e5862b0d04ff4"
+}

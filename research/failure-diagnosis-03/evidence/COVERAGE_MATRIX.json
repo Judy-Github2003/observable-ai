@@ -1,0 +1,15 @@
+{
+  "status": "PARTIAL",
+  "counts": {
+    "SCOPE-A/FDA02_INHERITED": 91,
+    "SCOPE-C/STATIC_ONLY": 13,
+    "SCOPE-B/FDA02_INHERITED": 2,
+    "SCOPE-A/FDA03_BOUNDED": 11,
+    "SCOPE-A/NO_FDA03_HOOK_WITNESS": 1,
+    "SCOPE-D/HISTORICAL_PROVENANCE_GAP": 1
+  },
+  "scopes": 119,
+  "registered_active_boundaries": 12,
+  "dynamic_observation_boundary": "FDA03 native hook evidence for selected implemented paths; inherited inventory and formal enumerations are separate.",
+  "reachability_claims": "Availability computed inside the pinned operation set; undiscovered critical universe remains open."
+}

@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "parent_archive_sha256": "4829007b8a3b9b6876eb5584ecaca756b7faecb27c576ff16aff2b53189ecbbd",
+  "parent_archive_members_verified": 93,
+  "parent_pr": {
+    "baseRefOid": "29045a17034cee7a6878996fe74e2bef7b2b650e",
+    "headRefName": "research/failure-diagnosis-02",
+    "headRefOid": "b8346d226b2fbdae769947da429ae306aecb8b39",
+    "isDraft": true,
+    "mergeCommit": null,
+    "state": "OPEN",
+    "url": "https://github.com/Judy-Github2003/observable-ai/pull/16"
+  },
+  "e3_commit": "3bca1fd4369d5fe778ba4e9c1b3b785b57b49001",
+  "verified_runtime_file_count": 36,
+  "checked_research_assets": {
+    "source": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991",
+    "overlay": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f",
+    "context_overlay": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675",
+    "w1": "afeada9ed78b3333da880ef1b454d524354f2c0c17a95af3aa80b3873afcec79",
+    "private_source_overlay": "cb568d8d2e7642471aab8248ef3269f02a828fe061cb88293793957415ee8413",
+    "weights": "cab5165ac936b441d2480ab2a1e4d6fc0eb2fd8b625381f7f59003e981569f5d",
+    "independent_inputs": "2d2619634f8b509e6caad3a11be9288864058481c9b2ee3ddee58404e8b4de83",
+    "independent_references": "941f71390d7afcfab7902dd888a24baf8b684af0def279083d43c2ff2ddd3f91"
+  },
+  "historical_custody_counts": {
+    "VERIFIED": 991
+  },
+  "history_index_sha256": "3299017ed2459d2054cc76154d37fb52b68d4f6d694c8b59d258f04bb7080686",
+  "other_module_pins": {
+    "formal_cli": {
+      "path_category": "../src/main/kotlin/logic/Main.kt",
+      "status": "READABLE",
+      "sha256": "08cfca252e29c09f673e269eb62bce3371769d3283f4e3174dab3f0ba2aff28d"
+    },
+    "formal_build": {
+      "path_category": "../build.gradle.kts",
+      "status": "READABLE",
+      "sha256": "413aeb8ef51bbe8183b23af9125c794b5e3f2eaaa37fe0c64e6aa849d73824f9"
+    },
+    "research_console": {
+      "path_category": "../tools/research-console/console_cli.py",
+      "status": "READABLE",
+      "sha256": "af7c631911df5de29369bcd9d13eb1a34623af64de5add3c3a6124433956432c"
+    },
+    "EM": {
+      "path_category": "executable-memory-01/worktree/experiments/executable-memory-01/prototype/store.py",
+      "status": "READABLE",
+      "sha256": "f2fd14d27e4a1afaf36f2ef3578353c8498a2db3fa5060ef36e13fa84a68eeb3"
+    },
+    "GE": {
+      "path_category": "grammar-engine-02/worktree/experiments/grammar-engine-02/student/engine_ge.py",
+      "status": "READABLE",
+      "sha256": "417550d755ae79d8bf895d40c96480d2bac2dabc36083976c45d1b87cc8281cc"
+    },
+    "ELU": {
+      "path_category": "executable-learning-01/worktree/experiments/executable-learning-01/elu/runtime.py",
+      "status": "READABLE",
+      "sha256": "b12afd14274a2e1a1c47b97b93707980fb8ce538132a20945254b50b55e9a708"
+    },
+    "SC02": {
+      "path_category": "semantic-content-02/worktree/research/semantic-content-02/sc02/store.py",
+      "status": "READABLE",
+      "sha256": "c308dd168c0e7ba30960b30198660c51c2f207d7c2d3996e59c6e95966e04b17"
+    }
+  },
+  "changed_outside_fda03": []
+}
