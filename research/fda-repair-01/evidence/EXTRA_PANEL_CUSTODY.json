@@ -1,0 +1,21 @@
+{
+  "native_test": {
+    "cases": 129,
+    "prompts_sha256": "34095b5fd5d0329898b7cd4241128ad0ceaba474145bff959ca5e1215f05caea",
+    "references_sha256": "e463d0ad2b63680cc0a515d4702b84d77c950ce7d67e57ae068b37e41aecd235",
+    "comparable_local_occurrences": 137
+  },
+  "history770": {
+    "cases": 770,
+    "prompts_sha256": "f2ec6eae2a37d67482b09381d5863694f68c30023266bcd2445fe5b8cf8405e4",
+    "references_sha256": "5916f5e929d50339d9bb5dcd1556fb726c8d0fc1b7b0835d3efd6b0d3ca26b63"
+  },
+  "dialogue309": {
+    "cases": 309,
+    "prompts_sha256": "7bba81bc0da3136fcd2540e1e218d0f79ed5091a1ec93701d78d43b0b61b1d80",
+    "references_sha256": "f8d4497e60a86e7647c97f10e3eba8e250af0c682159d0124a7a8f973febbba7",
+    "qa": 181,
+    "control": 128
+  },
+  "notes": "Official test preserved publisher split; projected occurrences and unique prompts separate. Historical exams have been exposed."
+}

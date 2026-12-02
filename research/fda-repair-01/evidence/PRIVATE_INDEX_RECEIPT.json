@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "files": 512,
+  "index_sha256": "65960b0d2306ba9c3d9f3b9b2faf4a16cf67a6022f918923c43cc562e7793b51",
+  "bytes": 73289156,
+  "categories": {
+    "dialogue309": 20,
+    "DIALOGUE309_FINAL.json": 1,
+    "DIALOGUE309_FINAL.private.jsonl": 1,
+    "extra": 7,
+    "history": 26,
+    "HISTORY650_FINAL.json": 1,
+    "HISTORY650_FINAL.private.jsonl": 1,
+    "HISTORY770_FINAL.json": 1,
+    "HISTORY770_FINAL.private.jsonl": 1,
+    "legacy39": 17,
+    "legacy770": 23,
+    "native": 105,
+    "official": 23,
+    "offline": 16,
+    "panels": 4,
+    "sealed": 51,
+    "t1": 64,
+    "t2": 150
+  },
+  "historical_frozen_files_verified": 317
+}
