@@ -1,0 +1,30 @@
+{
+  "basis": "Selected operation boundaries and source workflows; counts are not system coverage percentages.",
+  "status": "PARTIAL",
+  "inventory_rows": 105,
+  "inventory_by_stage_and_reachability": {
+    "B/reachable": 42,
+    "B/conditional": 16,
+    "C/reachable": 25,
+    "C/conditional": 5,
+    "A/conditional": 6,
+    "A/reachable": 2,
+    "D/conditional": 3,
+    "D/reachable": 4,
+    "R0/reachable": 1,
+    "R0/conditional": 1
+  },
+  "witnesses": {
+    "A": "KNOWLEDGE_CAUSAL.json; actual scoped native → SQLite row → executable source anchor and candidate",
+    "B": "semantic replay and B2/B3/B4; original input, normalization, scopes, ranking, rejection and final output",
+    "C": "DIALOGUE_FACTORIAL.json and cross-domain dry run; previous state, permission, supported result",
+    "D": "LEARNABILITY_FUNNEL.json and B7; external reference, role candidate, update, new input regeneration"
+  },
+  "critical_open_paths": [
+    "Legacy historical full corpus creation and version transactions have no replayable row-level lineage.",
+    "SQLite rows feeding each surviving candidate are attested only where native witness IDs join captured recipients.",
+    "Observer budgets and clipped values limit proof for individual candidate scopes. Python invocation edges are not data lineage.",
+    "Formal production Kotlin, archived EM/GE/ELU, and real action routes were inventoried where inspected and not dynamically instrumented.",
+    "Full training search topology and every original SL02 candidate-dependent update are not reconstructible as a differentiable graph."
+  ]
+}

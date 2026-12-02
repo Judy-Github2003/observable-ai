@@ -1,0 +1,261 @@
+{
+  "targeted_scope": "Exposed 770 strict scenarios. Runtime E3, full inherited assets, bounded targeted capture.",
+  "capture_note": "All values describe captured operations. A positional role projection does not prove reference alignment.",
+  "case_count": 770,
+  "cohorts_by_old_fda_frontier": {
+    "CORRECT_ACCEPTED": {
+      "case_count": 27,
+      "natural_replay_equal": 27,
+      "actual_event_from_finish_calls": 27,
+      "expected_events_with_matching_values_any_span": 27,
+      "all_expected_events_with_matching_values_any_span": 20,
+      "reference_events": 27,
+      "final_graph_dependency_reaches_actual_sql": 12,
+      "sl02_layout_calls": 4,
+      "layouts_with_expected_frame": 0,
+      "sl02_domain_calls": 4,
+      "empty_observed_sl02_domains": 4
+    },
+    "PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": {
+      "case_count": 583,
+      "natural_replay_equal": 583,
+      "actual_event_from_finish_calls": 22,
+      "expected_events_with_matching_values_any_span": 0,
+      "all_expected_events_with_matching_values_any_span": 0,
+      "reference_events": 583,
+      "final_graph_dependency_reaches_actual_sql": 0,
+      "sl02_layout_calls": 70,
+      "layouts_with_expected_frame": 19,
+      "sl02_domain_calls": 70,
+      "empty_observed_sl02_domains": 70
+    },
+    "LAYOUT_OBSERVED_NO_EXACT_OVERT_VALUE_ASSIGNMENT_OBSERVED": {
+      "case_count": 23,
+      "natural_replay_equal": 23,
+      "sl02_layout_calls": 17,
+      "layouts_with_expected_frame": 0,
+      "sl02_domain_calls": 17,
+      "empty_observed_sl02_domains": 17,
+      "actual_event_from_finish_calls": 21,
+      "expected_events_with_matching_values_any_span": 0,
+      "all_expected_events_with_matching_values_any_span": 0,
+      "reference_events": 23,
+      "final_graph_dependency_reaches_actual_sql": 14
+    },
+    "FIRST_CORRECT_NOT_ACCEPTED": {
+      "case_count": 10,
+      "natural_replay_equal": 10,
+      "actual_event_from_finish_calls": 10,
+      "expected_events_with_matching_values_any_span": 10,
+      "all_expected_events_with_matching_values_any_span": 10,
+      "reference_events": 10,
+      "final_graph_dependency_reaches_actual_sql": 1,
+      "sl02_layout_calls": 1,
+      "layouts_with_expected_frame": 0,
+      "sl02_domain_calls": 1,
+      "empty_observed_sl02_domains": 1
+    },
+    "SOME_EXPECTED_BINDINGS_OBSERVED_NO_CORRECT_ROOT": {
+      "case_count": 122,
+      "natural_replay_equal": 122,
+      "actual_event_from_finish_calls": 122,
+      "expected_events_with_matching_values_any_span": 121,
+      "all_expected_events_with_matching_values_any_span": 5,
+      "reference_events": 122,
+      "final_graph_dependency_reaches_actual_sql": 19,
+      "sl02_layout_calls": 42,
+      "layouts_with_expected_frame": 10,
+      "sl02_domain_calls": 42,
+      "empty_observed_sl02_domains": 36
+    },
+    "RANKING_MISS": {
+      "case_count": 5,
+      "natural_replay_equal": 5,
+      "actual_event_from_finish_calls": 5,
+      "expected_events_with_matching_values_any_span": 4,
+      "all_expected_events_with_matching_values_any_span": 2,
+      "reference_events": 5,
+      "final_graph_dependency_reaches_actual_sql": 2
+    }
+  },
+  "targeted_shard_receipts": [
+    {
+      "relative_private_folder": "private/fda770-targeted-0",
+      "cases": 97,
+      "trace_sha256": "4ad74279589f82d8e3d8ced88ac1e0126ec006497b64cb732cbd5d5b4b8c286f",
+      "output_sha256": "25cf7c2264d1ddcb48aa3868f4156c9c8a83c9e0fdb441fcd0ef024465692a00",
+      "bytes": 3577913
+    },
+    {
+      "relative_private_folder": "private/fda770-targeted-1",
+      "cases": 97,
+      "trace_sha256": "f3b5855d49a7fb206db6c3dd9b1b15ed7d706cd06a4e9fa7fb1627427b0e4f96",
+      "output_sha256": "224570a30f5fb5013b5be600f5c31c6c4a8506ee2107008fad37f95f19e239a7",
+      "bytes": 4060704
+    },
+    {
+      "relative_private_folder": "private/fda770-targeted-2",
+      "cases": 96,
+      "trace_sha256": "07786444515bc8013c3eecf8fdd1b7ada13afd43e40b33b38e7d7a4b80680012",
+      "output_sha256": "8dc304227cd691dbf06b77681536b910feb21f5f3dd16ac1525f81ac5c338506",
+      "bytes": 3577710
+    },
+    {
+      "relative_private_folder": "private/fda770-targeted-3",
+      "cases": 96,
+      "trace_sha256": "39f04ed11daba7b0f0a80216bace7b3c5f2b3b6e3f7bd2e758a96b773aa5f270",
+      "output_sha256": "297e1c368f3cdd18f0c9be15610cf79f95f7dde1095de585916b602d0fb7c8e6",
+      "bytes": 3991106
+    },
+    {
+      "relative_private_folder": "private/fda770-targeted-4",
+      "cases": 96,
+      "trace_sha256": "2a545286f111749f3991d529152928df5b265d6dfbf3731e215edd5b0e8c68c7",
+      "output_sha256": "8d4d41f98b974ebeb591a7badfeab72fe0c83667958972b036d9419585f4d774",
+      "bytes": 3703126
+    },
+    {
+      "relative_private_folder": "private/fda770-targeted-5",
+      "cases": 96,
+      "trace_sha256": "a42880a73f06ec6dc27423be5579c3eb82201ba5b91b08fc01b1b51bc458617c",
+      "output_sha256": "48d491908f0b0daa7fb686448e49a11e7a65cd8e39910531212e827d13fbad0e",
+      "bytes": 3965521
+    },
+    {
+      "relative_private_folder": "private/fda770-targeted-6",
+      "cases": 96,
+      "trace_sha256": "11cd70b3d52823a1957c77fe2a844bdac53a4e11afeaefff4eacaae9b6dbda15",
+      "output_sha256": "5bf1c2b382713e2bbec21061ca268e703aa49f2215a075426c8918524eb3562d",
+      "bytes": 3602925
+    },
+    {
+      "relative_private_folder": "private/fda770-targeted-7",
+      "cases": 96,
+      "trace_sha256": "2f1dc9326613fd957e9403dd59374200a4f005e742923bc5dc11dfab0ede60ca",
+      "output_sha256": "51bfdbb161f4a0c3779de8bdb432fd8f4647c658d19c7f5aa58c88800a4370ef",
+      "bytes": 3757026
+    }
+  ],
+  "historical_e0_labels_private_sha256": "5a2862a5251e283ba5cd307ed4dde08770e1ae685e6f2080943dc5997878e5d8",
+  "reference_sha256": "1a457a1be23d6cf320fd91e7021d1a4e973978f89c72d41af782cbe01a3f5e2a",
+  "private_index_sha256": "3276a14ada4281ddc4e0e42e46b17aa63e5364ba7a5ad6565e1c77a8c9796b0e",
+  "light_mode_equivalence": {
+    "case_count": 1242,
+    "turn_count": 1834,
+    "differences": 0,
+    "paired_shard_receipts": {
+      "fda1242-lightpair-0": {
+        "cases": 311,
+        "turns": 457,
+        "mode_differences": 0,
+        "modes": [
+          "off",
+          "counters"
+        ],
+        "timing": {
+          "off": {
+            "count": 457,
+            "p50_ms": 7.344800000282703,
+            "p95_ms": 21.200800001679454,
+            "total_ms": 4798.506500002986,
+            "turns_per_second": 95.23796622964157
+          },
+          "counters": {
+            "count": 457,
+            "p50_ms": 7.678499998291954,
+            "p95_ms": 23.039599996991456,
+            "total_ms": 4940.216600032727,
+            "turns_per_second": 92.50606542170085
+          }
+        },
+        "inputs_sha256": "bdffa2e1d01d8cd203c2e0605c57fd10e75a190029ae58708a2f05f68bfeabe1",
+        "predictions_sha256": "d1dd34a365b1c4aee599e872f696b446699dcac5b42aa50af501b6964874def1",
+        "provenance_sha256": "ba3f54dcf72c6250cd34c05ed5a8c3efebd92ce2e44ff32e388f11764cd78567"
+      },
+      "fda1242-lightpair-1": {
+        "cases": 311,
+        "turns": 466,
+        "mode_differences": 0,
+        "modes": [
+          "off",
+          "counters"
+        ],
+        "timing": {
+          "off": {
+            "count": 466,
+            "p50_ms": 7.294050001291907,
+            "p95_ms": 26.157500000408618,
+            "total_ms": 4741.106799941917,
+            "turns_per_second": 98.28928553259102
+          },
+          "counters": {
+            "count": 466,
+            "p50_ms": 7.883450000008452,
+            "p95_ms": 28.483800000685733,
+            "total_ms": 4925.217299976794,
+            "turns_per_second": 94.61511474878391
+          }
+        },
+        "inputs_sha256": "bdffa2e1d01d8cd203c2e0605c57fd10e75a190029ae58708a2f05f68bfeabe1",
+        "predictions_sha256": "09544008832e8a535986e08ce67df346236ecb28d076e09f8f575b621a6bc571",
+        "provenance_sha256": "4ab90dec7e74bc25724bf412b668128602d6f390b030bfc92a62449f10ae88d0"
+      },
+      "fda1242-lightpair-2": {
+        "cases": 310,
+        "turns": 458,
+        "mode_differences": 0,
+        "modes": [
+          "off",
+          "counters"
+        ],
+        "timing": {
+          "off": {
+            "count": 458,
+            "p50_ms": 6.97905000015453,
+            "p95_ms": 25.432100002944935,
+            "total_ms": 4465.344200070831,
+            "turns_per_second": 102.56768111912515
+          },
+          "counters": {
+            "count": 458,
+            "p50_ms": 7.794699999067234,
+            "p95_ms": 30.846999998175306,
+            "total_ms": 5042.6889000264055,
+            "turns_per_second": 90.8245598885947
+          }
+        },
+        "inputs_sha256": "bdffa2e1d01d8cd203c2e0605c57fd10e75a190029ae58708a2f05f68bfeabe1",
+        "predictions_sha256": "19e3792eb1c70f73d0e05cc3f7a26e4eabd70b9cb76382dd85242a41ca215e72",
+        "provenance_sha256": "576af50a4141bf894f266be2d81235373f6a29137a4bf9ddbf72e13f1c3fdac6"
+      },
+      "fda1242-lightpair-3": {
+        "cases": 310,
+        "turns": 453,
+        "mode_differences": 0,
+        "modes": [
+          "off",
+          "counters"
+        ],
+        "timing": {
+          "off": {
+            "count": 453,
+            "p50_ms": 7.48119999843766,
+            "p95_ms": 27.02059999865014,
+            "total_ms": 4554.722100012441,
+            "turns_per_second": 99.45722045232192
+          },
+          "counters": {
+            "count": 453,
+            "p50_ms": 8.048799998505274,
+            "p95_ms": 25.652399999671616,
+            "total_ms": 4801.705199966818,
+            "turns_per_second": 94.34148518803912
+          }
+        },
+        "inputs_sha256": "bdffa2e1d01d8cd203c2e0605c57fd10e75a190029ae58708a2f05f68bfeabe1",
+        "predictions_sha256": "523ac59f91772ed1e6d67a7ac76b581ff2fac7e6bb8aa82b2b40d8f7fdc450f0",
+        "provenance_sha256": "b85b2a8938d48e4cc3a1b2d99c25f3e80cdf1a735a48b9b8a7ebdc1beaba6baf"
+      }
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "final_status": "PARTIAL",
+  "console_lifecycle": "REVIEW after recorded finish",
+  "gates": [
+    {
+      "id": "G0",
+      "status": "PASS",
+      "evidence": [
+        "BASELINE_RECEIPT.json",
+        "POST_RUN_INTEGRITY.json"
+      ]
+    },
+    {
+      "id": "G1",
+      "status": "PARTIAL",
+      "evidence": [
+        "PATH_INVENTORY.csv",
+        "COVERAGE_MATRIX.json"
+      ],
+      "gaps": [
+        "legacy source production",
+        "per-candidate cache and SQL provenance",
+        "formal and archived alternative routes"
+      ]
+    },
+    {
+      "id": "G2",
+      "status": "PASS_WITH_SCOPE",
+      "evidence": [
+        "TEST_RESULTS.txt",
+        "CROSS_DOMAIN_TRACES.jsonl"
+      ],
+      "scope": "Declared schema fields, graph edge/identity/integrity checks and explicit loss of observability."
+    },
+    {
+      "id": "G3",
+      "status": "PASS_WITH_SCOPE",
+      "evidence": [
+        "MODE_EQUIVALENCE.json"
+      ],
+      "scope": "FDA full light cohort and four-mode subpanels. Wider semantic routes untested."
+    },
+    {
+      "id": "G4",
+      "status": "PARTIAL",
+      "evidence": [
+        "CAUSAL_RECEIPTS.jsonl",
+        "CROSS_DOMAIN.json"
+      ],
+      "gaps": [
+        "some historical composition inputs lack licensed exact span/scope conditions",
+        "B1 single attested path, not full sources"
+      ]
+    },
+    {
+      "id": "G5",
+      "status": "PARTIAL",
+      "evidence": [
+        "CAPABILITY_MATRIX.csv",
+        "LEARNABILITY_FUNNEL.json",
+        "REFERENCE_DIFFICULTY.json"
+      ],
+      "gaps": [
+        "separate grader and stratified probes; no independent native reference census across domains",
+        "finite teacher-forcing transfer remains unproven"
+      ]
+    },
+    {
+      "id": "G6",
+      "status": "PASS_WITH_SCOPE",
+      "evidence": [
+        "OFFLINE_RUNTIME.json",
+        "SYNC_RECEIPT.md",
+        "ZIP verification sidecar"
+      ],
+      "scope": "Kernel exercise runs certified staged assets. The full Windows parent was audited separately."
+    }
+  ]
+}

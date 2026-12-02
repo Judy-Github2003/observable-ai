@@ -1,0 +1,38 @@
+{
+  "cases": 122,
+  "counts": {
+    "both_exact_children_observed": 0,
+    "one_or_more_children_missing": 92,
+    "child/PREDICATE_ANCHOR_NOT_UNIQUE": 67,
+    "child/VALID_TYPED_CHILD": 93,
+    "attempts": 390,
+    "CAUSAL_LOCAL": 35,
+    "blocked/CHILD_PRECONDITION_UNAVAILABLE": 53,
+    "HYPOTHESIS": 4,
+    "NO_TARGET_RESCUE": 4,
+    "blocked/AMBIGUOUS_MATCHING_SCOPE_PROPOSALS": 18,
+    "blocked/NO_SCOPE_PROPOSAL": 12,
+    "child/UNSUPPORTED_CHILD_OPERATOR": 24
+  },
+  "exact_by_cell": {
+    "baseline": 0,
+    "children_only": 35,
+    "connection_only": 0,
+    "treatment": 35,
+    "sham": 0,
+    "restore": 0,
+    "negative": 0,
+    "negative_overlap_or_marker": 0,
+    "negative_unattested_scope": 0,
+    "negative_role_swap": 0
+  },
+  "scope": "Only uniqueness of actual root proposal, overt role alignment and child validity are certified. No direct final graph injection. Conditional on local candidate oracle, without global adoption.",
+  "source_pins": {
+    "FDA_scope": "5a2862a5251e283ba5cd307ed4dde08770e1ae685e6f2080943dc5997878e5d8",
+    "inputs": "bdffa2e1d01d8cd203c2e0605c57fd10e75a190029ae58708a2f05f68bfeabe1",
+    "references": "1a457a1be23d6cf320fd91e7021d1a4e973978f89c72d41af782cbe01a3f5e2a"
+  },
+  "seconds": 7.16867479999928,
+  "socket_attempts": {},
+  "private_sha256": "0ec218f94085e4bf8b14b136360105d98484a61b013bdf6e4dd7013bf6aa74f5"
+}

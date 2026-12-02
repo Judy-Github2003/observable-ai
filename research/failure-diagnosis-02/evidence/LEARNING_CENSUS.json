@@ -1,0 +1,149 @@
+{
+  "task": "FDA-02",
+  "kind": "rewitnessed historical SL02 E3 training capture",
+  "cases": 5054,
+  "input_catalog_directory": "build/semantic-learning-02/private/corpus-expanded/",
+  "capture_directory": "build/semantic-learning-02/private/training/r3/",
+  "evaluation_case_file": "build/semantic-learning-02/private/training/epoch4.private-cases.jsonl",
+  "baseline_runtime": "3bca1fd4369d5fe778ba4e9c1b3b785b57b49001",
+  "archive_weights_sha256": "cab5165ac936b441d2480ab2a1e4d6fc0eb2fd8b625381f7f59003e981569f5d",
+  "capture_receipts": {
+    "shard-0.jsonl.gz": {
+      "sha256": "8a07ea8f28aa204dc1ded0bef76700361abe9b686887ebed8f677c867e6b0339",
+      "cases": 632,
+      "checkpoint_sha256": "ad84d82fc4cf1ed5415893e01a1f043d592a31d2f3c616b02d2845b131fab50c"
+    },
+    "shard-1.jsonl.gz": {
+      "sha256": "3278264b0864d2834047882e319d30e5f2f30d79847aa952aeb733a69921a746",
+      "cases": 632,
+      "checkpoint_sha256": "ad84d82fc4cf1ed5415893e01a1f043d592a31d2f3c616b02d2845b131fab50c"
+    },
+    "shard-2.jsonl.gz": {
+      "sha256": "dc9a7d6c05d20741b29452b0e1f18cf6e18c8f83adfc7978a2f959a2b24e7898",
+      "cases": 632,
+      "checkpoint_sha256": "ad84d82fc4cf1ed5415893e01a1f043d592a31d2f3c616b02d2845b131fab50c"
+    },
+    "shard-3.jsonl.gz": {
+      "sha256": "e852cfff56e3dd9579d48714c58eb4123029a01ae4d5bae6689bb312479285af",
+      "cases": 632,
+      "checkpoint_sha256": "ad84d82fc4cf1ed5415893e01a1f043d592a31d2f3c616b02d2845b131fab50c"
+    },
+    "shard-4.jsonl.gz": {
+      "sha256": "c514dd00afa62e1c7ae9dfbb5d76771f1e25a49051c93b810958826f4ce136d5",
+      "cases": 632,
+      "checkpoint_sha256": "ad84d82fc4cf1ed5415893e01a1f043d592a31d2f3c616b02d2845b131fab50c"
+    },
+    "shard-5.jsonl.gz": {
+      "sha256": "f5db043fdfaabd2262564b1e6a39e752c18b6590eb2b8882c9620299d33d7c72",
+      "cases": 632,
+      "checkpoint_sha256": "ad84d82fc4cf1ed5415893e01a1f043d592a31d2f3c616b02d2845b131fab50c"
+    },
+    "shard-6.jsonl.gz": {
+      "sha256": "78eb65ba4e110b86ccd760f20a63c9904fa8b9b79b75524d250cb72a1402bc7a",
+      "cases": 631,
+      "checkpoint_sha256": "ad84d82fc4cf1ed5415893e01a1f043d592a31d2f3c616b02d2845b131fab50c"
+    },
+    "shard-7.jsonl.gz": {
+      "sha256": "baa3b1e3d0fc4371d41ba0a763001117edecce113ba90db0f54ce79e964682b9",
+      "cases": 631,
+      "checkpoint_sha256": "ad84d82fc4cf1ed5415893e01a1f043d592a31d2f3c616b02d2845b131fab50c"
+    }
+  },
+  "row_source_sha256": {
+    "input": "f02f81f005ca81594ebc824d65dda895c7c6a81cf041428a4ac2d5154fdb6ba9",
+    "labels": "d8a86d3278d1a81077b235f63100009e2e8529ba0619a9a1dc95726de2a2ba8b",
+    "epoch_case": "206b917832f604723a1148a54ca92069e96b327e42acfe3fe801a8846e1b0431"
+  },
+  "private_index_sha256": "b80b491d05facb8e97cc94cc9cfd2734bc2f77840c43d90d1f23917fe117e59b",
+  "by_origin_split": {
+    "prior_dev/fit": {
+      "cases": 2935,
+      "case_with_partial_role_labels": 0,
+      "case_with_graph_reference": 2935,
+      "case_with_missing_target_role_domain": 1898,
+      "case_with_local_role_domain_OK": 2555,
+      "capture_omitted_events": 0,
+      "missing_role_but_other_role_domain_OK": 1518,
+      "missing_role_but_event_domain_OK": 726,
+      "missing_role_but_root_domain_OK": 802,
+      "missing_role_other_supervision_unobserved": 380,
+      "cases/events/OK": 1216,
+      "cases/root/OK": 1766,
+      "cases/roles/OK": 2555,
+      "cases/roles/NO_REFERENCE_ASSIGNMENT": 1898,
+      "cases/events/NO_GOLD_IN_DOMAIN": 153,
+      "cases/root/NO_GOLD_IN_DOMAIN": 1056
+    },
+    "prior_dev/tune": {
+      "cases": 401,
+      "case_with_partial_role_labels": 0,
+      "case_with_graph_reference": 401,
+      "case_with_missing_target_role_domain": 282,
+      "case_with_local_role_domain_OK": 396,
+      "capture_omitted_events": 0,
+      "missing_role_but_other_role_domain_OK": 277,
+      "missing_role_but_event_domain_OK": 154,
+      "missing_role_but_root_domain_OK": 119,
+      "missing_role_other_supervision_unobserved": 5,
+      "cases/events/OK": 252,
+      "cases/root/OK": 233,
+      "cases/roles/OK": 396,
+      "cases/roles/NO_REFERENCE_ASSIGNMENT": 282,
+      "cases/root/NO_GOLD_IN_DOMAIN": 168
+    },
+    "prior_dev/calibration": {
+      "cases": 668,
+      "case_with_partial_role_labels": 0,
+      "case_with_graph_reference": 668,
+      "case_with_missing_target_role_domain": 427,
+      "case_with_local_role_domain_OK": 579,
+      "capture_omitted_events": 0,
+      "missing_role_but_other_role_domain_OK": 362,
+      "missing_role_but_event_domain_OK": 155,
+      "missing_role_but_root_domain_OK": 124,
+      "missing_role_other_supervision_unobserved": 65,
+      "cases/events/OK": 215,
+      "cases/roles/OK": 579,
+      "cases/roles/NO_REFERENCE_ASSIGNMENT": 427,
+      "cases/root/OK": 304,
+      "cases/root/NO_GOLD_IN_DOMAIN": 220,
+      "case_no_recorded_objective": 24
+    },
+    "native_fit/fit": {
+      "cases": 985,
+      "case_with_partial_role_labels": 985,
+      "case_with_graph_reference": 0,
+      "case_with_missing_target_role_domain": 32,
+      "case_with_local_role_domain_OK": 10,
+      "capture_omitted_events": 0,
+      "missing_role_but_other_role_domain_OK": 4,
+      "missing_role_but_event_domain_OK": 0,
+      "missing_role_but_root_domain_OK": 0,
+      "missing_role_other_supervision_unobserved": 28,
+      "case_no_recorded_objective": 947,
+      "cases/roles/NO_REFERENCE_ASSIGNMENT": 32,
+      "cases/roles/OK": 10
+    },
+    "native_tune/tune": {
+      "cases": 65,
+      "case_with_partial_role_labels": 65,
+      "case_with_graph_reference": 0,
+      "case_with_missing_target_role_domain": 1,
+      "case_with_local_role_domain_OK": 3,
+      "capture_omitted_events": 0,
+      "missing_role_but_other_role_domain_OK": 1,
+      "missing_role_but_event_domain_OK": 0,
+      "missing_role_but_root_domain_OK": 0,
+      "missing_role_other_supervision_unobserved": 0,
+      "case_no_recorded_objective": 62,
+      "cases/roles/OK": 3,
+      "cases/roles/NO_REFERENCE_ASSIGNMENT": 1
+    }
+  },
+  "scope": [
+    "Prior actual E3 exposures joined exactly. Distinct row IDs and verified reference and replay SHAs.",
+    "OK proves a certified positive assignment or domain, not a nonzero gradient.",
+    "Absent objective in the capture is not a proof of no learning.",
+    "The B6 intervention and regeneration results are a different, newly executed receipt."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "task": "FDA-02",
+  "state": "PARTIAL",
+  "baseline": "29045a17034cee7a6878996fe74e2bef7b2b650e",
+  "rounds": [
+    {
+      "round": "R0",
+      "status": "PASS",
+      "result": "Task and nested ZIP manifests verified, frozen code rehashed, 369 inherited tests rerun.",
+      "evidence": "BASELINE_RECEIPT.json"
+    },
+    {
+      "round": "R1",
+      "status": "PASS",
+      "result": "Provenance DAG, occurrence/version/ref checks, bounded scopes, replay and causal controls. First schema check accepted cross-domain traces but rejected structured scope definition on actual E3 trace. Schema now explicitly validates either textual or structured declarations.",
+      "evidence": "CROSS_DOMAIN.json"
+    },
+    {
+      "round": "R2",
+      "status": "PARTIAL",
+      "result": "Four real chain witnesses. Legacy release creation and general SQL to final missing.",
+      "evidence": "COVERAGE_MATRIX.json"
+    },
+    {
+      "round": "R3",
+      "status": "PARTIAL",
+      "result": "B1–B7 real interventions or scoped evaluator probes. B3 83 blocked alignment cases.",
+      "evidence": "CAUSAL_RECEIPTS.jsonl"
+    },
+    {
+      "round": "R4",
+      "status": "PARTIAL",
+      "result": "640 paired diagnostic items and finite local training. Same-example gradients recovered, no transfer observed after isolated update.",
+      "evidence": "LEARNABILITY_FUNNEL.json"
+    },
+    {
+      "round": "R5",
+      "status": "PARTIAL",
+      "result": "Publication and ZIP are separately attested in sync and clean extraction sidecars.",
+      "evidence": "GATES.json"
+    }
+  ]
+}

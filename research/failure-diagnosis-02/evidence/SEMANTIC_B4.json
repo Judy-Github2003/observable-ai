@@ -1,0 +1,872 @@
+{
+  "scope": "Historic targeted panel. Frozen B route. Single-turn exact beam/budget treatment. Fixed-list score oracle runs only in grader.",
+  "status": "OBSERVED_WITH_GRADING_ORACLE",
+  "cases": 7,
+  "by_arm": {
+    "base": {
+      "graph_N": 7,
+      "generated_unknown": 0,
+      "correct_generated": 2,
+      "correct_retained": 2,
+      "correct_top1": 1,
+      "correct_accepted": 0,
+      "wrong_accepted": 5,
+      "accepted": 5,
+      "stage/missing_observed_correct_root": 5,
+      "verified_world_writes": 0,
+      "external_actions": 0,
+      "stage/retained_misranked": 1,
+      "stage/first_not_accepted": 1
+    },
+    "budget": {
+      "graph_N": 7,
+      "generated_unknown": 0,
+      "correct_generated": 2,
+      "correct_retained": 2,
+      "correct_top1": 1,
+      "correct_accepted": 0,
+      "wrong_accepted": 5,
+      "accepted": 5,
+      "stage/missing_observed_correct_root": 5,
+      "verified_world_writes": 0,
+      "external_actions": 0,
+      "stage/retained_misranked": 1,
+      "stage/first_not_accepted": 1
+    },
+    "beam": {
+      "graph_N": 7,
+      "generated_unknown": 0,
+      "correct_generated": 2,
+      "correct_retained": 2,
+      "correct_top1": 1,
+      "correct_accepted": 0,
+      "wrong_accepted": 5,
+      "accepted": 5,
+      "stage/missing_observed_correct_root": 5,
+      "verified_world_writes": 0,
+      "external_actions": 0,
+      "stage/retained_misranked": 1,
+      "stage/first_not_accepted": 1
+    },
+    "joint": {
+      "graph_N": 7,
+      "generated_unknown": 0,
+      "correct_generated": 2,
+      "correct_retained": 2,
+      "correct_top1": 1,
+      "correct_accepted": 0,
+      "wrong_accepted": 5,
+      "accepted": 5,
+      "stage/missing_observed_correct_root": 5,
+      "verified_world_writes": 0,
+      "external_actions": 0,
+      "stage/retained_misranked": 1,
+      "stage/first_not_accepted": 1
+    },
+    "sham": {
+      "graph_N": 7,
+      "generated_unknown": 0,
+      "correct_generated": 2,
+      "correct_retained": 2,
+      "correct_top1": 1,
+      "correct_accepted": 0,
+      "wrong_accepted": 5,
+      "accepted": 5,
+      "stage/missing_observed_correct_root": 5,
+      "verified_world_writes": 0,
+      "external_actions": 0,
+      "stage/retained_misranked": 1,
+      "stage/first_not_accepted": 1
+    },
+    "restore": {
+      "graph_N": 7,
+      "generated_unknown": 0,
+      "correct_generated": 2,
+      "correct_retained": 2,
+      "correct_top1": 1,
+      "correct_accepted": 0,
+      "wrong_accepted": 5,
+      "accepted": 5,
+      "stage/missing_observed_correct_root": 5,
+      "verified_world_writes": 0,
+      "external_actions": 0,
+      "stage/retained_misranked": 1,
+      "stage/first_not_accepted": 1
+    }
+  },
+  "individual_anonymous": [
+    {
+      "scores": {
+        "base": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "budget": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "beam": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "joint": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "sham": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "restore": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        }
+      },
+      "natural_result_equal": {
+        "budget": true,
+        "beam": true,
+        "joint": true,
+        "sham": true,
+        "restore": true
+      },
+      "decision_counterfactual": {
+        "status": "OBSERVED_FIXED_CANDIDATES",
+        "retained_complete_inputs": 2,
+        "best_margin": 3.2003408912168942,
+        "threshold_margin": 0.025,
+        "threshold_score": 2.0,
+        "natural_status": "PREFERRED",
+        "natural_accepted": true,
+        "correct_preserved_ranks": [],
+        "restore": true,
+        "sham": true,
+        "reason": "NO_CORRECT_CANDIDATE_IN_CAPTURED_FIXED_CHOOSER_INPUT"
+      }
+    },
+    {
+      "scores": {
+        "base": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "budget": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "beam": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "joint": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "sham": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "restore": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        }
+      },
+      "natural_result_equal": {
+        "budget": true,
+        "beam": true,
+        "joint": true,
+        "sham": true,
+        "restore": true
+      },
+      "decision_counterfactual": {
+        "status": "OBSERVED_FIXED_CANDIDATES",
+        "retained_complete_inputs": 2,
+        "best_margin": 2.936984343118082,
+        "threshold_margin": 0.025,
+        "threshold_score": 2.0,
+        "natural_status": "PREFERRED",
+        "natural_accepted": true,
+        "correct_preserved_ranks": [],
+        "restore": true,
+        "sham": true,
+        "reason": "NO_CORRECT_CANDIDATE_IN_CAPTURED_FIXED_CHOOSER_INPUT"
+      }
+    },
+    {
+      "scores": {
+        "base": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 1,
+          "correct_retained": 1,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 0,
+          "accepted": 0,
+          "stage/retained_misranked": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "budget": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 1,
+          "correct_retained": 1,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 0,
+          "accepted": 0,
+          "stage/retained_misranked": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "beam": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 1,
+          "correct_retained": 1,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 0,
+          "accepted": 0,
+          "stage/retained_misranked": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "joint": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 1,
+          "correct_retained": 1,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 0,
+          "accepted": 0,
+          "stage/retained_misranked": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "sham": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 1,
+          "correct_retained": 1,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 0,
+          "accepted": 0,
+          "stage/retained_misranked": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "restore": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 1,
+          "correct_retained": 1,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 0,
+          "accepted": 0,
+          "stage/retained_misranked": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        }
+      },
+      "natural_result_equal": {
+        "budget": true,
+        "beam": false,
+        "joint": false,
+        "sham": true,
+        "restore": true
+      },
+      "decision_counterfactual": {
+        "status": "OBSERVED_FIXED_CANDIDATES",
+        "retained_complete_inputs": 24,
+        "best_margin": 0.0,
+        "threshold_margin": 0.025,
+        "threshold_score": 2.0,
+        "natural_status": "AMBIGUOUS",
+        "natural_accepted": false,
+        "correct_preserved_ranks": [
+          16
+        ],
+        "restore": true,
+        "sham": true,
+        "correct_reorder_only": {
+          "status": "AMBIGUOUS",
+          "accepted": false,
+          "score_change": 0.0,
+          "correct_adoption": false
+        },
+        "correct_score_promotion": {
+          "status": "PREFERRED",
+          "accepted": true,
+          "score_change": 1.585550144506119,
+          "correct_adoption": true
+        },
+        "wrong_score_promotion": {
+          "status": "PREFERRED",
+          "accepted": true,
+          "score_change": 0.97764663224686,
+          "correct_adoption": false
+        }
+      }
+    },
+    {
+      "scores": {
+        "base": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "budget": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "beam": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "joint": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "sham": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "restore": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        }
+      },
+      "natural_result_equal": {
+        "budget": true,
+        "beam": false,
+        "joint": false,
+        "sham": true,
+        "restore": true
+      },
+      "decision_counterfactual": {
+        "status": "OBSERVED_FIXED_CANDIDATES",
+        "retained_complete_inputs": 24,
+        "best_margin": 0.20549228119965646,
+        "threshold_margin": 0.025,
+        "threshold_score": 2.0,
+        "natural_status": "PREFERRED",
+        "natural_accepted": true,
+        "correct_preserved_ranks": [],
+        "restore": true,
+        "sham": true,
+        "reason": "NO_CORRECT_CANDIDATE_IN_CAPTURED_FIXED_CHOOSER_INPUT"
+      }
+    },
+    {
+      "scores": {
+        "base": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "budget": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "beam": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "joint": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "sham": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "restore": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        }
+      },
+      "natural_result_equal": {
+        "budget": true,
+        "beam": true,
+        "joint": true,
+        "sham": true,
+        "restore": true
+      },
+      "decision_counterfactual": {
+        "status": "OBSERVED_FIXED_CANDIDATES",
+        "retained_complete_inputs": 1,
+        "best_margin": null,
+        "threshold_margin": 0.025,
+        "threshold_score": 2.0,
+        "natural_status": "PREFERRED",
+        "natural_accepted": true,
+        "correct_preserved_ranks": [],
+        "restore": true,
+        "sham": true,
+        "reason": "NO_CORRECT_CANDIDATE_IN_CAPTURED_FIXED_CHOOSER_INPUT"
+      }
+    },
+    {
+      "scores": {
+        "base": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "budget": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "beam": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "joint": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "sham": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "restore": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 0,
+          "correct_retained": 0,
+          "correct_top1": 0,
+          "correct_accepted": 0,
+          "wrong_accepted": 1,
+          "accepted": 1,
+          "stage/missing_observed_correct_root": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        }
+      },
+      "natural_result_equal": {
+        "budget": true,
+        "beam": true,
+        "joint": true,
+        "sham": true,
+        "restore": true
+      },
+      "decision_counterfactual": {
+        "status": "OBSERVED_FIXED_CANDIDATES",
+        "retained_complete_inputs": 13,
+        "best_margin": 0.08182798130028957,
+        "threshold_margin": 0.025,
+        "threshold_score": 2.0,
+        "natural_status": "PREFERRED",
+        "natural_accepted": true,
+        "correct_preserved_ranks": [],
+        "restore": true,
+        "sham": true,
+        "reason": "NO_CORRECT_CANDIDATE_IN_CAPTURED_FIXED_CHOOSER_INPUT"
+      }
+    },
+    {
+      "scores": {
+        "base": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 1,
+          "correct_retained": 1,
+          "correct_top1": 1,
+          "correct_accepted": 0,
+          "wrong_accepted": 0,
+          "accepted": 0,
+          "stage/first_not_accepted": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "budget": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 1,
+          "correct_retained": 1,
+          "correct_top1": 1,
+          "correct_accepted": 0,
+          "wrong_accepted": 0,
+          "accepted": 0,
+          "stage/first_not_accepted": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "beam": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 1,
+          "correct_retained": 1,
+          "correct_top1": 1,
+          "correct_accepted": 0,
+          "wrong_accepted": 0,
+          "accepted": 0,
+          "stage/first_not_accepted": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "joint": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 1,
+          "correct_retained": 1,
+          "correct_top1": 1,
+          "correct_accepted": 0,
+          "wrong_accepted": 0,
+          "accepted": 0,
+          "stage/first_not_accepted": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "sham": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 1,
+          "correct_retained": 1,
+          "correct_top1": 1,
+          "correct_accepted": 0,
+          "wrong_accepted": 0,
+          "accepted": 0,
+          "stage/first_not_accepted": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        },
+        "restore": {
+          "graph_N": 1,
+          "generated_unknown": 0,
+          "correct_generated": 1,
+          "correct_retained": 1,
+          "correct_top1": 1,
+          "correct_accepted": 0,
+          "wrong_accepted": 0,
+          "accepted": 0,
+          "stage/first_not_accepted": 1,
+          "verified_world_writes": 0,
+          "external_actions": 0
+        }
+      },
+      "natural_result_equal": {
+        "budget": true,
+        "beam": true,
+        "joint": true,
+        "sham": true,
+        "restore": true
+      },
+      "decision_counterfactual": {
+        "status": "OBSERVED_FIXED_CANDIDATES",
+        "retained_complete_inputs": 5,
+        "best_margin": 0.0,
+        "threshold_margin": 0.025,
+        "threshold_score": 2.0,
+        "natural_status": "AMBIGUOUS",
+        "natural_accepted": false,
+        "correct_preserved_ranks": [
+          0
+        ],
+        "restore": true,
+        "sham": true,
+        "correct_reorder_only": {
+          "status": "AMBIGUOUS",
+          "accepted": false,
+          "score_change": 0.0,
+          "correct_adoption": false
+        },
+        "correct_score_promotion": {
+          "status": "PREFERRED",
+          "accepted": true,
+          "score_change": 0.025000000999999994,
+          "correct_adoption": true
+        },
+        "wrong_score_promotion": {
+          "status": "PREFERRED",
+          "accepted": true,
+          "score_change": 0.025000000999999994,
+          "correct_adoption": false
+        }
+      }
+    }
+  ],
+  "restore_equal": 7,
+  "sham_equal": 7,
+  "receipt_sha256": {
+    "base": "0415c3f69ed4319855d3ec0d81c286a19675b2e46bd316a48d48d489533c9b1b",
+    "budget": "f84783078250d433e824d3030a92a438bf1bde30b87da8e64bf9c0f9d7c183eb",
+    "beam": "1d9fcea42dcbd8e46a344fddf12cba0b095513a0dc3f80dc1b17261f80cfb089",
+    "joint": "e87e6b0dbb43db3e9e2c4f6a6c3c073510fdf6ffece9db5f78b1ba8b9a81b8a9",
+    "sham": "587e8cc58578a35775d388349a1e12eedb8841b672fa4019d14f4799b3d9a095",
+    "restore": "e490680e2e884579d1dbfb5e8056c801eaeee1e5c3d368d4e1974b1a4ef048ee"
+  },
+  "prediction_sha256": {
+    "base": "58201a99b62b48c8b88cbf0cd27e88ca27c06322b8c28fb7068ce0e9bc0ef892",
+    "budget": "58201a99b62b48c8b88cbf0cd27e88ca27c06322b8c28fb7068ce0e9bc0ef892",
+    "beam": "94b20158e588e0704b225f16f916ccb5d4eba54ee0d9c81121805ef841a72827",
+    "joint": "252c3f7304a16278cc8edc77c067ebb2076aac1088d46f5fab2ee26d9b10ca89",
+    "sham": "2eb3931047b7fdbaa1753f066827162957eacbbe7d798a01d8bd02ff4553938e",
+    "restore": "07a8516f8c20eb1fa01e3fb6f6b7d5795685c1c3f1d6d5841523f1023d071d3f"
+  },
+  "private_case_index_sha256": "86aded2dceb7dea8a68f70e07ee1a1ea4aa41eeef08d70965fbe11030c1a83f1",
+  "references_sha256": "941f71390d7afcfab7902dd888a24baf8b684af0def279083d43c2ff2ddd3f91",
+  "limits": "Oracle promotion changes decision input; does not demonstrate naturally recoverable scores. Missing roots in bounded search do not establish missing knowledge."
+}
