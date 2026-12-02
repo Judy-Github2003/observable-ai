@@ -1,0 +1,2216 @@
+{
+  "scope": "hand-authored development contrasts; no member text from native source or heldout",
+  "distinct_cases": 16,
+  "active_prior_exact_matches": 0,
+  "restore_exact": true,
+  "trials": [
+    {
+      "slot": "initial",
+      "source_mode": "proposal",
+      "positive_status": {
+        "RESOLVED": 8,
+        "AMBIGUOUS": 2,
+        "UNKNOWN": 6
+      },
+      "contrast_status": {
+        "UNKNOWN": 16
+      },
+      "raw_attempts": [
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:emerge",
+          "kind": "positive",
+          "input_sha256": "dc236360b14a802cbe30b8126a0e77d2d624d6c211b150924097ad5f01419687",
+          "status": "RESOLVED",
+          "predicate": "emerge",
+          "graph_sha256": "08615bb246b534224a720727f6b949a15860b7bc334e4cb3ff05d65a0dc7c887",
+          "chosen_roles": {
+            "location": "room",
+            "theme": "information"
+          },
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:032b1e4ac8d2a7102d78db342b454e87",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:0710243a27919206e6a670a1bfb845eb",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:2f14dcdb311ae6a2fec60d79db11ddff",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:3b1625cf262b818ff8bf4ab84901988a",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:7f1d75325fa46a7e75f2d3e956ec9e6f",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:ba2ed40ef6a2d940e2e0f22b0211826a",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:d4aab1f0d983a398b22364e67b634674",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:dcdab42fc93508971004ae2017474f07",
+            "OA:SCVC02:MAP:AS-SRL:emerge"
+          ],
+          "alternatives": 1
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:emerge",
+          "kind": "contrast",
+          "input_sha256": "2fb4418c990a4ce84f136dfd37f0f86207313a7da32a0c0770287745e636f916",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:bring-to",
+          "kind": "positive",
+          "input_sha256": "160ddc381efc36e781bfca00b791107893ea1d585ae5f219dd29c30418e3dc2e",
+          "status": "RESOLVED",
+          "predicate": "bring-to",
+          "graph_sha256": "63a8f87d07bf85919de98d338a92cfa98470650d5f67b0b5c9652c60b72b3c2e",
+          "chosen_roles": {
+            "agent": "person",
+            "recipient": "person",
+            "theme": "information"
+          },
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:612db6d956b996491a0db5905554f563",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:76ed84521bb851f6409e33f59e542138",
+            "OA:SCVC02:MAP:AS-SRL:bring-to"
+          ],
+          "alternatives": 1
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:bring-to",
+          "kind": "contrast",
+          "input_sha256": "4e69971d818f30cc1021c14ab0b6ae253ba37da0c679b8aef3199190cbae3423",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:provide",
+          "kind": "positive",
+          "input_sha256": "5828ea319fa4f657b598edddc02511281dda6ac5eb68609961bbc26a845bc6e2",
+          "status": "AMBIGUOUS",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              5,
+              7
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 3
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:provide",
+          "kind": "contrast",
+          "input_sha256": "718bf4ea855525c302c81064b8395c3034dbfb8b0240b23566dca54c812975f9",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              4,
+              6
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:worry",
+          "kind": "positive",
+          "input_sha256": "f469ed535bffee68c5dba0edaeb04ae6c389742e5e1636f567ee2e10e1cabacb",
+          "status": "RESOLVED",
+          "predicate": "worry",
+          "graph_sha256": "383215cb22a2929fff639eb791cd2dda6512ebb17de4184f56cb406c7de5bc9c",
+          "chosen_roles": {
+            "experiencer": "person",
+            "content": "event"
+          },
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:425b3faf4cffea954cda87b56b0b9dc3",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:613970016270a39572d0ce5e3aa37160",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:993a09917ffb15147259c3bc997f2846",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:cd82b358b1230d0af69fc8ce62cb9703",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:d40f7c206ebaab9a5d7ab15e67ef6199",
+            "OA:SCVC02:MAP:AS-SRL:worry"
+          ],
+          "alternatives": 1
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:worry",
+          "kind": "contrast",
+          "input_sha256": "b1513a9d416530a8a4a4d3e7f6e41c6db309273363a7e7ba91b13d02a9e85e1f",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:forecast",
+          "kind": "positive",
+          "input_sha256": "cf873a654a4c29034aa200072af151200f4d1e95d03d29c1ac87741a03843e7d",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:forecast",
+          "kind": "contrast",
+          "input_sha256": "208ec2a36e93df7bbafe995f1dd81cdcb6ed1a6ef5888a15f5ef5482f3738827",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:report-news",
+          "kind": "positive",
+          "input_sha256": "94bb7189e9092a11aa3cc66b420ec84fd591a0095487a646ae0be7b5472194c0",
+          "status": "RESOLVED",
+          "predicate": "report-news",
+          "graph_sha256": "029dcfae8e2143f88f6bb5f45cca6ca54fc2113b11e0bb8bd960faa2dbffa501",
+          "chosen_roles": {
+            "speaker": "person",
+            "content": "event"
+          },
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:12bf629bfb6da05adcce131e1d7a29af",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:9589cb3b3c053f8c011e9747f3b599f2",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:96458055815f65c25566431534e2b9f2",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:993a09917ffb15147259c3bc997f2846",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:b9bebb7d5852501d19fa30c49f69013a",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:c1e5984401b88423712bf06c32c808df",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:cd82b358b1230d0af69fc8ce62cb9703",
+            "OA:SCVC02:MAP:AS-SRL:report-news"
+          ],
+          "alternatives": 1
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:report-news",
+          "kind": "contrast",
+          "input_sha256": "345b239a4e939e8795274db3f1a9a58e60ee880be0b27df342b61753492aa400",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:deny-content",
+          "kind": "positive",
+          "input_sha256": "d5ae264c6be431588c3cb23630f9cbc25be00bdea8f9cd5cb43c26952e24e367",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:deny-content",
+          "kind": "contrast",
+          "input_sha256": "6028e98729a89a9fee7d889b28ad6fd4e94bd6f02c1aa1f15eafd6b6e464a577",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              1,
+              3
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:acknowledge-content",
+          "kind": "positive",
+          "input_sha256": "22a4cd2187446b4b64b60ac553fa9ff87f28ed108a6936b02ecb5daa4c330839",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:acknowledge-content",
+          "kind": "contrast",
+          "input_sha256": "e4513b2758baeb5b4d7b8cd907c896eb5ea081f96380ae743c0857f2cff171ef",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:emerge",
+          "kind": "positive",
+          "input_sha256": "dc236360b14a802cbe30b8126a0e77d2d624d6c211b150924097ad5f01419687",
+          "status": "RESOLVED",
+          "predicate": "emerge",
+          "graph_sha256": "08615bb246b534224a720727f6b949a15860b7bc334e4cb3ff05d65a0dc7c887",
+          "chosen_roles": {
+            "location": "room",
+            "theme": "information"
+          },
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:032b1e4ac8d2a7102d78db342b454e87",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:0710243a27919206e6a670a1bfb845eb",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:2f14dcdb311ae6a2fec60d79db11ddff",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:3b1625cf262b818ff8bf4ab84901988a",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:7f1d75325fa46a7e75f2d3e956ec9e6f",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:ba2ed40ef6a2d940e2e0f22b0211826a",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:d4aab1f0d983a398b22364e67b634674",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:dcdab42fc93508971004ae2017474f07",
+            "OA:SCVC02:MAP:AS-SRL:emerge"
+          ],
+          "alternatives": 1
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:emerge",
+          "kind": "contrast",
+          "input_sha256": "2fb4418c990a4ce84f136dfd37f0f86207313a7da32a0c0770287745e636f916",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:bring-to",
+          "kind": "positive",
+          "input_sha256": "160ddc381efc36e781bfca00b791107893ea1d585ae5f219dd29c30418e3dc2e",
+          "status": "RESOLVED",
+          "predicate": "bring-to",
+          "graph_sha256": "63a8f87d07bf85919de98d338a92cfa98470650d5f67b0b5c9652c60b72b3c2e",
+          "chosen_roles": {
+            "agent": "person",
+            "recipient": "person",
+            "theme": "information"
+          },
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:612db6d956b996491a0db5905554f563",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:76ed84521bb851f6409e33f59e542138",
+            "OA:SCVC02:MAP:AS-SRL:bring-to"
+          ],
+          "alternatives": 1
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:bring-to",
+          "kind": "contrast",
+          "input_sha256": "4e69971d818f30cc1021c14ab0b6ae253ba37da0c679b8aef3199190cbae3423",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:provide",
+          "kind": "positive",
+          "input_sha256": "5828ea319fa4f657b598edddc02511281dda6ac5eb68609961bbc26a845bc6e2",
+          "status": "AMBIGUOUS",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              5,
+              7
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 3
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:provide",
+          "kind": "contrast",
+          "input_sha256": "718bf4ea855525c302c81064b8395c3034dbfb8b0240b23566dca54c812975f9",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              4,
+              6
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:worry",
+          "kind": "positive",
+          "input_sha256": "f469ed535bffee68c5dba0edaeb04ae6c389742e5e1636f567ee2e10e1cabacb",
+          "status": "RESOLVED",
+          "predicate": "worry",
+          "graph_sha256": "383215cb22a2929fff639eb791cd2dda6512ebb17de4184f56cb406c7de5bc9c",
+          "chosen_roles": {
+            "experiencer": "person",
+            "content": "event"
+          },
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:425b3faf4cffea954cda87b56b0b9dc3",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:613970016270a39572d0ce5e3aa37160",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:993a09917ffb15147259c3bc997f2846",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:cd82b358b1230d0af69fc8ce62cb9703",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:d40f7c206ebaab9a5d7ab15e67ef6199",
+            "OA:SCVC02:MAP:AS-SRL:worry"
+          ],
+          "alternatives": 1
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:worry",
+          "kind": "contrast",
+          "input_sha256": "b1513a9d416530a8a4a4d3e7f6e41c6db309273363a7e7ba91b13d02a9e85e1f",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:forecast",
+          "kind": "positive",
+          "input_sha256": "cf873a654a4c29034aa200072af151200f4d1e95d03d29c1ac87741a03843e7d",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:forecast",
+          "kind": "contrast",
+          "input_sha256": "208ec2a36e93df7bbafe995f1dd81cdcb6ed1a6ef5888a15f5ef5482f3738827",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:report-news",
+          "kind": "positive",
+          "input_sha256": "94bb7189e9092a11aa3cc66b420ec84fd591a0095487a646ae0be7b5472194c0",
+          "status": "RESOLVED",
+          "predicate": "report-news",
+          "graph_sha256": "029dcfae8e2143f88f6bb5f45cca6ca54fc2113b11e0bb8bd960faa2dbffa501",
+          "chosen_roles": {
+            "speaker": "person",
+            "content": "event"
+          },
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:12bf629bfb6da05adcce131e1d7a29af",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:9589cb3b3c053f8c011e9747f3b599f2",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:96458055815f65c25566431534e2b9f2",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:993a09917ffb15147259c3bc997f2846",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:b9bebb7d5852501d19fa30c49f69013a",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:c1e5984401b88423712bf06c32c808df",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:cd82b358b1230d0af69fc8ce62cb9703",
+            "OA:SCVC02:MAP:AS-SRL:report-news"
+          ],
+          "alternatives": 1
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:report-news",
+          "kind": "contrast",
+          "input_sha256": "345b239a4e939e8795274db3f1a9a58e60ee880be0b27df342b61753492aa400",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:deny-content",
+          "kind": "positive",
+          "input_sha256": "d5ae264c6be431588c3cb23630f9cbc25be00bdea8f9cd5cb43c26952e24e367",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:deny-content",
+          "kind": "contrast",
+          "input_sha256": "6028e98729a89a9fee7d889b28ad6fd4e94bd6f02c1aa1f15eafd6b6e464a577",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              1,
+              3
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:acknowledge-content",
+          "kind": "positive",
+          "input_sha256": "22a4cd2187446b4b64b60ac553fa9ff87f28ed108a6936b02ecb5daa4c330839",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:acknowledge-content",
+          "kind": "contrast",
+          "input_sha256": "e4513b2758baeb5b4d7b8cd907c896eb5ea081f96380ae743c0857f2cff171ef",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        }
+      ]
+    },
+    {
+      "slot": "support_only",
+      "source_mode": "support",
+      "positive_status": {
+        "UNKNOWN": 16
+      },
+      "contrast_status": {
+        "UNKNOWN": 16
+      },
+      "raw_attempts": [
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:emerge",
+          "kind": "positive",
+          "input_sha256": "dc236360b14a802cbe30b8126a0e77d2d624d6c211b150924097ad5f01419687",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:emerge",
+          "kind": "contrast",
+          "input_sha256": "2fb4418c990a4ce84f136dfd37f0f86207313a7da32a0c0770287745e636f916",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:bring-to",
+          "kind": "positive",
+          "input_sha256": "160ddc381efc36e781bfca00b791107893ea1d585ae5f219dd29c30418e3dc2e",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:bring-to",
+          "kind": "contrast",
+          "input_sha256": "4e69971d818f30cc1021c14ab0b6ae253ba37da0c679b8aef3199190cbae3423",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:provide",
+          "kind": "positive",
+          "input_sha256": "5828ea319fa4f657b598edddc02511281dda6ac5eb68609961bbc26a845bc6e2",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:provide",
+          "kind": "contrast",
+          "input_sha256": "718bf4ea855525c302c81064b8395c3034dbfb8b0240b23566dca54c812975f9",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:worry",
+          "kind": "positive",
+          "input_sha256": "f469ed535bffee68c5dba0edaeb04ae6c389742e5e1636f567ee2e10e1cabacb",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:worry",
+          "kind": "contrast",
+          "input_sha256": "b1513a9d416530a8a4a4d3e7f6e41c6db309273363a7e7ba91b13d02a9e85e1f",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:forecast",
+          "kind": "positive",
+          "input_sha256": "cf873a654a4c29034aa200072af151200f4d1e95d03d29c1ac87741a03843e7d",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:forecast",
+          "kind": "contrast",
+          "input_sha256": "208ec2a36e93df7bbafe995f1dd81cdcb6ed1a6ef5888a15f5ef5482f3738827",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:report-news",
+          "kind": "positive",
+          "input_sha256": "94bb7189e9092a11aa3cc66b420ec84fd591a0095487a646ae0be7b5472194c0",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:report-news",
+          "kind": "contrast",
+          "input_sha256": "345b239a4e939e8795274db3f1a9a58e60ee880be0b27df342b61753492aa400",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:deny-content",
+          "kind": "positive",
+          "input_sha256": "d5ae264c6be431588c3cb23630f9cbc25be00bdea8f9cd5cb43c26952e24e367",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:deny-content",
+          "kind": "contrast",
+          "input_sha256": "6028e98729a89a9fee7d889b28ad6fd4e94bd6f02c1aa1f15eafd6b6e464a577",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:acknowledge-content",
+          "kind": "positive",
+          "input_sha256": "22a4cd2187446b4b64b60ac553fa9ff87f28ed108a6936b02ecb5daa4c330839",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:acknowledge-content",
+          "kind": "contrast",
+          "input_sha256": "e4513b2758baeb5b4d7b8cd907c896eb5ea081f96380ae743c0857f2cff171ef",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:emerge",
+          "kind": "positive",
+          "input_sha256": "dc236360b14a802cbe30b8126a0e77d2d624d6c211b150924097ad5f01419687",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:emerge",
+          "kind": "contrast",
+          "input_sha256": "2fb4418c990a4ce84f136dfd37f0f86207313a7da32a0c0770287745e636f916",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:bring-to",
+          "kind": "positive",
+          "input_sha256": "160ddc381efc36e781bfca00b791107893ea1d585ae5f219dd29c30418e3dc2e",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:bring-to",
+          "kind": "contrast",
+          "input_sha256": "4e69971d818f30cc1021c14ab0b6ae253ba37da0c679b8aef3199190cbae3423",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:provide",
+          "kind": "positive",
+          "input_sha256": "5828ea319fa4f657b598edddc02511281dda6ac5eb68609961bbc26a845bc6e2",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:provide",
+          "kind": "contrast",
+          "input_sha256": "718bf4ea855525c302c81064b8395c3034dbfb8b0240b23566dca54c812975f9",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:worry",
+          "kind": "positive",
+          "input_sha256": "f469ed535bffee68c5dba0edaeb04ae6c389742e5e1636f567ee2e10e1cabacb",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:worry",
+          "kind": "contrast",
+          "input_sha256": "b1513a9d416530a8a4a4d3e7f6e41c6db309273363a7e7ba91b13d02a9e85e1f",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:forecast",
+          "kind": "positive",
+          "input_sha256": "cf873a654a4c29034aa200072af151200f4d1e95d03d29c1ac87741a03843e7d",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:forecast",
+          "kind": "contrast",
+          "input_sha256": "208ec2a36e93df7bbafe995f1dd81cdcb6ed1a6ef5888a15f5ef5482f3738827",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:report-news",
+          "kind": "positive",
+          "input_sha256": "94bb7189e9092a11aa3cc66b420ec84fd591a0095487a646ae0be7b5472194c0",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:report-news",
+          "kind": "contrast",
+          "input_sha256": "345b239a4e939e8795274db3f1a9a58e60ee880be0b27df342b61753492aa400",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:deny-content",
+          "kind": "positive",
+          "input_sha256": "d5ae264c6be431588c3cb23630f9cbc25be00bdea8f9cd5cb43c26952e24e367",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:deny-content",
+          "kind": "contrast",
+          "input_sha256": "6028e98729a89a9fee7d889b28ad6fd4e94bd6f02c1aa1f15eafd6b6e464a577",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:acknowledge-content",
+          "kind": "positive",
+          "input_sha256": "22a4cd2187446b4b64b60ac553fa9ff87f28ed108a6936b02ecb5daa4c330839",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:acknowledge-content",
+          "kind": "contrast",
+          "input_sha256": "e4513b2758baeb5b4d7b8cd907c896eb5ea081f96380ae743c0857f2cff171ef",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        }
+      ]
+    },
+    {
+      "slot": "ablated",
+      "source_mode": "off",
+      "positive_status": {
+        "UNKNOWN": 16
+      },
+      "contrast_status": {
+        "UNKNOWN": 16
+      },
+      "raw_attempts": [
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:emerge",
+          "kind": "positive",
+          "input_sha256": "dc236360b14a802cbe30b8126a0e77d2d624d6c211b150924097ad5f01419687",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:emerge",
+          "kind": "contrast",
+          "input_sha256": "2fb4418c990a4ce84f136dfd37f0f86207313a7da32a0c0770287745e636f916",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:bring-to",
+          "kind": "positive",
+          "input_sha256": "160ddc381efc36e781bfca00b791107893ea1d585ae5f219dd29c30418e3dc2e",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:bring-to",
+          "kind": "contrast",
+          "input_sha256": "4e69971d818f30cc1021c14ab0b6ae253ba37da0c679b8aef3199190cbae3423",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:provide",
+          "kind": "positive",
+          "input_sha256": "5828ea319fa4f657b598edddc02511281dda6ac5eb68609961bbc26a845bc6e2",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:provide",
+          "kind": "contrast",
+          "input_sha256": "718bf4ea855525c302c81064b8395c3034dbfb8b0240b23566dca54c812975f9",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:worry",
+          "kind": "positive",
+          "input_sha256": "f469ed535bffee68c5dba0edaeb04ae6c389742e5e1636f567ee2e10e1cabacb",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:worry",
+          "kind": "contrast",
+          "input_sha256": "b1513a9d416530a8a4a4d3e7f6e41c6db309273363a7e7ba91b13d02a9e85e1f",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:forecast",
+          "kind": "positive",
+          "input_sha256": "cf873a654a4c29034aa200072af151200f4d1e95d03d29c1ac87741a03843e7d",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:forecast",
+          "kind": "contrast",
+          "input_sha256": "208ec2a36e93df7bbafe995f1dd81cdcb6ed1a6ef5888a15f5ef5482f3738827",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:report-news",
+          "kind": "positive",
+          "input_sha256": "94bb7189e9092a11aa3cc66b420ec84fd591a0095487a646ae0be7b5472194c0",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:report-news",
+          "kind": "contrast",
+          "input_sha256": "345b239a4e939e8795274db3f1a9a58e60ee880be0b27df342b61753492aa400",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:deny-content",
+          "kind": "positive",
+          "input_sha256": "d5ae264c6be431588c3cb23630f9cbc25be00bdea8f9cd5cb43c26952e24e367",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:deny-content",
+          "kind": "contrast",
+          "input_sha256": "6028e98729a89a9fee7d889b28ad6fd4e94bd6f02c1aa1f15eafd6b6e464a577",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:acknowledge-content",
+          "kind": "positive",
+          "input_sha256": "22a4cd2187446b4b64b60ac553fa9ff87f28ed108a6936b02ecb5daa4c330839",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:acknowledge-content",
+          "kind": "contrast",
+          "input_sha256": "e4513b2758baeb5b4d7b8cd907c896eb5ea081f96380ae743c0857f2cff171ef",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:emerge",
+          "kind": "positive",
+          "input_sha256": "dc236360b14a802cbe30b8126a0e77d2d624d6c211b150924097ad5f01419687",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:emerge",
+          "kind": "contrast",
+          "input_sha256": "2fb4418c990a4ce84f136dfd37f0f86207313a7da32a0c0770287745e636f916",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:bring-to",
+          "kind": "positive",
+          "input_sha256": "160ddc381efc36e781bfca00b791107893ea1d585ae5f219dd29c30418e3dc2e",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:bring-to",
+          "kind": "contrast",
+          "input_sha256": "4e69971d818f30cc1021c14ab0b6ae253ba37da0c679b8aef3199190cbae3423",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:provide",
+          "kind": "positive",
+          "input_sha256": "5828ea319fa4f657b598edddc02511281dda6ac5eb68609961bbc26a845bc6e2",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:provide",
+          "kind": "contrast",
+          "input_sha256": "718bf4ea855525c302c81064b8395c3034dbfb8b0240b23566dca54c812975f9",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:worry",
+          "kind": "positive",
+          "input_sha256": "f469ed535bffee68c5dba0edaeb04ae6c389742e5e1636f567ee2e10e1cabacb",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:worry",
+          "kind": "contrast",
+          "input_sha256": "b1513a9d416530a8a4a4d3e7f6e41c6db309273363a7e7ba91b13d02a9e85e1f",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:forecast",
+          "kind": "positive",
+          "input_sha256": "cf873a654a4c29034aa200072af151200f4d1e95d03d29c1ac87741a03843e7d",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:forecast",
+          "kind": "contrast",
+          "input_sha256": "208ec2a36e93df7bbafe995f1dd81cdcb6ed1a6ef5888a15f5ef5482f3738827",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:report-news",
+          "kind": "positive",
+          "input_sha256": "94bb7189e9092a11aa3cc66b420ec84fd591a0095487a646ae0be7b5472194c0",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:report-news",
+          "kind": "contrast",
+          "input_sha256": "345b239a4e939e8795274db3f1a9a58e60ee880be0b27df342b61753492aa400",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:deny-content",
+          "kind": "positive",
+          "input_sha256": "d5ae264c6be431588c3cb23630f9cbc25be00bdea8f9cd5cb43c26952e24e367",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:deny-content",
+          "kind": "contrast",
+          "input_sha256": "6028e98729a89a9fee7d889b28ad6fd4e94bd6f02c1aa1f15eafd6b6e464a577",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:acknowledge-content",
+          "kind": "positive",
+          "input_sha256": "22a4cd2187446b4b64b60ac553fa9ff87f28ed108a6936b02ecb5daa4c330839",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:acknowledge-content",
+          "kind": "contrast",
+          "input_sha256": "e4513b2758baeb5b4d7b8cd907c896eb5ea081f96380ae743c0857f2cff171ef",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        }
+      ]
+    },
+    {
+      "slot": "restored",
+      "source_mode": "proposal",
+      "positive_status": {
+        "RESOLVED": 8,
+        "AMBIGUOUS": 2,
+        "UNKNOWN": 6
+      },
+      "contrast_status": {
+        "UNKNOWN": 16
+      },
+      "raw_attempts": [
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:emerge",
+          "kind": "positive",
+          "input_sha256": "dc236360b14a802cbe30b8126a0e77d2d624d6c211b150924097ad5f01419687",
+          "status": "RESOLVED",
+          "predicate": "emerge",
+          "graph_sha256": "08615bb246b534224a720727f6b949a15860b7bc334e4cb3ff05d65a0dc7c887",
+          "chosen_roles": {
+            "location": "room",
+            "theme": "information"
+          },
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:032b1e4ac8d2a7102d78db342b454e87",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:0710243a27919206e6a670a1bfb845eb",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:2f14dcdb311ae6a2fec60d79db11ddff",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:3b1625cf262b818ff8bf4ab84901988a",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:7f1d75325fa46a7e75f2d3e956ec9e6f",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:ba2ed40ef6a2d940e2e0f22b0211826a",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:d4aab1f0d983a398b22364e67b634674",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:dcdab42fc93508971004ae2017474f07",
+            "OA:SCVC02:MAP:AS-SRL:emerge"
+          ],
+          "alternatives": 1
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:emerge",
+          "kind": "contrast",
+          "input_sha256": "2fb4418c990a4ce84f136dfd37f0f86207313a7da32a0c0770287745e636f916",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:bring-to",
+          "kind": "positive",
+          "input_sha256": "160ddc381efc36e781bfca00b791107893ea1d585ae5f219dd29c30418e3dc2e",
+          "status": "RESOLVED",
+          "predicate": "bring-to",
+          "graph_sha256": "63a8f87d07bf85919de98d338a92cfa98470650d5f67b0b5c9652c60b72b3c2e",
+          "chosen_roles": {
+            "agent": "person",
+            "recipient": "person",
+            "theme": "information"
+          },
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:612db6d956b996491a0db5905554f563",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:76ed84521bb851f6409e33f59e542138",
+            "OA:SCVC02:MAP:AS-SRL:bring-to"
+          ],
+          "alternatives": 1
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:bring-to",
+          "kind": "contrast",
+          "input_sha256": "4e69971d818f30cc1021c14ab0b6ae253ba37da0c679b8aef3199190cbae3423",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:provide",
+          "kind": "positive",
+          "input_sha256": "5828ea319fa4f657b598edddc02511281dda6ac5eb68609961bbc26a845bc6e2",
+          "status": "AMBIGUOUS",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              5,
+              7
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 3
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:provide",
+          "kind": "contrast",
+          "input_sha256": "718bf4ea855525c302c81064b8395c3034dbfb8b0240b23566dca54c812975f9",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              4,
+              6
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:worry",
+          "kind": "positive",
+          "input_sha256": "f469ed535bffee68c5dba0edaeb04ae6c389742e5e1636f567ee2e10e1cabacb",
+          "status": "RESOLVED",
+          "predicate": "worry",
+          "graph_sha256": "383215cb22a2929fff639eb791cd2dda6512ebb17de4184f56cb406c7de5bc9c",
+          "chosen_roles": {
+            "experiencer": "person",
+            "content": "event"
+          },
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:425b3faf4cffea954cda87b56b0b9dc3",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:613970016270a39572d0ce5e3aa37160",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:993a09917ffb15147259c3bc997f2846",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:cd82b358b1230d0af69fc8ce62cb9703",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:d40f7c206ebaab9a5d7ab15e67ef6199",
+            "OA:SCVC02:MAP:AS-SRL:worry"
+          ],
+          "alternatives": 1
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:worry",
+          "kind": "contrast",
+          "input_sha256": "b1513a9d416530a8a4a4d3e7f6e41c6db309273363a7e7ba91b13d02a9e85e1f",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:forecast",
+          "kind": "positive",
+          "input_sha256": "cf873a654a4c29034aa200072af151200f4d1e95d03d29c1ac87741a03843e7d",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:forecast",
+          "kind": "contrast",
+          "input_sha256": "208ec2a36e93df7bbafe995f1dd81cdcb6ed1a6ef5888a15f5ef5482f3738827",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:report-news",
+          "kind": "positive",
+          "input_sha256": "94bb7189e9092a11aa3cc66b420ec84fd591a0095487a646ae0be7b5472194c0",
+          "status": "RESOLVED",
+          "predicate": "report-news",
+          "graph_sha256": "029dcfae8e2143f88f6bb5f45cca6ca54fc2113b11e0bb8bd960faa2dbffa501",
+          "chosen_roles": {
+            "speaker": "person",
+            "content": "event"
+          },
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:12bf629bfb6da05adcce131e1d7a29af",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:9589cb3b3c053f8c011e9747f3b599f2",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:96458055815f65c25566431534e2b9f2",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:993a09917ffb15147259c3bc997f2846",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:b9bebb7d5852501d19fa30c49f69013a",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:c1e5984401b88423712bf06c32c808df",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:cd82b358b1230d0af69fc8ce62cb9703",
+            "OA:SCVC02:MAP:AS-SRL:report-news"
+          ],
+          "alternatives": 1
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:report-news",
+          "kind": "contrast",
+          "input_sha256": "345b239a4e939e8795274db3f1a9a58e60ee880be0b27df342b61753492aa400",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:deny-content",
+          "kind": "positive",
+          "input_sha256": "d5ae264c6be431588c3cb23630f9cbc25be00bdea8f9cd5cb43c26952e24e367",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:deny-content",
+          "kind": "contrast",
+          "input_sha256": "6028e98729a89a9fee7d889b28ad6fd4e94bd6f02c1aa1f15eafd6b6e464a577",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              1,
+              3
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:acknowledge-content",
+          "kind": "positive",
+          "input_sha256": "22a4cd2187446b4b64b60ac553fa9ff87f28ed108a6936b02ecb5daa4c330839",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "a",
+          "contract": "OA:SCVC02:MAP:AS-SRL:acknowledge-content",
+          "kind": "contrast",
+          "input_sha256": "e4513b2758baeb5b4d7b8cd907c896eb5ea081f96380ae743c0857f2cff171ef",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:emerge",
+          "kind": "positive",
+          "input_sha256": "dc236360b14a802cbe30b8126a0e77d2d624d6c211b150924097ad5f01419687",
+          "status": "RESOLVED",
+          "predicate": "emerge",
+          "graph_sha256": "08615bb246b534224a720727f6b949a15860b7bc334e4cb3ff05d65a0dc7c887",
+          "chosen_roles": {
+            "location": "room",
+            "theme": "information"
+          },
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:032b1e4ac8d2a7102d78db342b454e87",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:0710243a27919206e6a670a1bfb845eb",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:2f14dcdb311ae6a2fec60d79db11ddff",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:3b1625cf262b818ff8bf4ab84901988a",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:7f1d75325fa46a7e75f2d3e956ec9e6f",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:ba2ed40ef6a2d940e2e0f22b0211826a",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:d4aab1f0d983a398b22364e67b634674",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:dcdab42fc93508971004ae2017474f07",
+            "OA:SCVC02:MAP:AS-SRL:emerge"
+          ],
+          "alternatives": 1
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:emerge",
+          "kind": "contrast",
+          "input_sha256": "2fb4418c990a4ce84f136dfd37f0f86207313a7da32a0c0770287745e636f916",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:bring-to",
+          "kind": "positive",
+          "input_sha256": "160ddc381efc36e781bfca00b791107893ea1d585ae5f219dd29c30418e3dc2e",
+          "status": "RESOLVED",
+          "predicate": "bring-to",
+          "graph_sha256": "63a8f87d07bf85919de98d338a92cfa98470650d5f67b0b5c9652c60b72b3c2e",
+          "chosen_roles": {
+            "agent": "person",
+            "recipient": "person",
+            "theme": "information"
+          },
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:612db6d956b996491a0db5905554f563",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:76ed84521bb851f6409e33f59e542138",
+            "OA:SCVC02:MAP:AS-SRL:bring-to"
+          ],
+          "alternatives": 1
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:bring-to",
+          "kind": "contrast",
+          "input_sha256": "4e69971d818f30cc1021c14ab0b6ae253ba37da0c679b8aef3199190cbae3423",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:provide",
+          "kind": "positive",
+          "input_sha256": "5828ea319fa4f657b598edddc02511281dda6ac5eb68609961bbc26a845bc6e2",
+          "status": "AMBIGUOUS",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              5,
+              7
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 3
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:provide",
+          "kind": "contrast",
+          "input_sha256": "718bf4ea855525c302c81064b8395c3034dbfb8b0240b23566dca54c812975f9",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              4,
+              6
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:worry",
+          "kind": "positive",
+          "input_sha256": "f469ed535bffee68c5dba0edaeb04ae6c389742e5e1636f567ee2e10e1cabacb",
+          "status": "RESOLVED",
+          "predicate": "worry",
+          "graph_sha256": "383215cb22a2929fff639eb791cd2dda6512ebb17de4184f56cb406c7de5bc9c",
+          "chosen_roles": {
+            "experiencer": "person",
+            "content": "event"
+          },
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:425b3faf4cffea954cda87b56b0b9dc3",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:613970016270a39572d0ce5e3aa37160",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:993a09917ffb15147259c3bc997f2846",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:cd82b358b1230d0af69fc8ce62cb9703",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:d40f7c206ebaab9a5d7ab15e67ef6199",
+            "OA:SCVC02:MAP:AS-SRL:worry"
+          ],
+          "alternatives": 1
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:worry",
+          "kind": "contrast",
+          "input_sha256": "b1513a9d416530a8a4a4d3e7f6e41c6db309273363a7e7ba91b13d02a9e85e1f",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:forecast",
+          "kind": "positive",
+          "input_sha256": "cf873a654a4c29034aa200072af151200f4d1e95d03d29c1ac87741a03843e7d",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:forecast",
+          "kind": "contrast",
+          "input_sha256": "208ec2a36e93df7bbafe995f1dd81cdcb6ed1a6ef5888a15f5ef5482f3738827",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:report-news",
+          "kind": "positive",
+          "input_sha256": "94bb7189e9092a11aa3cc66b420ec84fd591a0095487a646ae0be7b5472194c0",
+          "status": "RESOLVED",
+          "predicate": "report-news",
+          "graph_sha256": "029dcfae8e2143f88f6bb5f45cca6ca54fc2113b11e0bb8bd960faa2dbffa501",
+          "chosen_roles": {
+            "speaker": "person",
+            "content": "event"
+          },
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:12bf629bfb6da05adcce131e1d7a29af",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:9589cb3b3c053f8c011e9747f3b599f2",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:96458055815f65c25566431534e2b9f2",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:993a09917ffb15147259c3bc997f2846",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:b9bebb7d5852501d19fa30c49f69013a",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:c1e5984401b88423712bf06c32c808df",
+            "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:cd82b358b1230d0af69fc8ce62cb9703",
+            "OA:SCVC02:MAP:AS-SRL:report-news"
+          ],
+          "alternatives": 1
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:report-news",
+          "kind": "contrast",
+          "input_sha256": "345b239a4e939e8795274db3f1a9a58e60ee880be0b27df342b61753492aa400",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:deny-content",
+          "kind": "positive",
+          "input_sha256": "d5ae264c6be431588c3cb23630f9cbc25be00bdea8f9cd5cb43c26952e24e367",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:deny-content",
+          "kind": "contrast",
+          "input_sha256": "6028e98729a89a9fee7d889b28ad6fd4e94bd6f02c1aa1f15eafd6b6e464a577",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              1,
+              3
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:acknowledge-content",
+          "kind": "positive",
+          "input_sha256": "22a4cd2187446b4b64b60ac553fa9ff87f28ed108a6936b02ecb5daa4c330839",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        },
+        {
+          "route": "b",
+          "contract": "OA:SCVC02:MAP:AS-SRL:acknowledge-content",
+          "kind": "contrast",
+          "input_sha256": "e4513b2758baeb5b4d7b8cd907c896eb5ea081f96380ae743c0857f2cff171ef",
+          "status": "UNKNOWN",
+          "predicate": null,
+          "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "chosen_roles": {},
+          "proposed_anchor_spans": [
+            [
+              2,
+              4
+            ]
+          ],
+          "chosen_source_lineage": [],
+          "alternatives": 0
+        }
+      ]
+    }
+  ]
+}

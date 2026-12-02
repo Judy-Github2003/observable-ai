@@ -1,0 +1,20 @@
+{
+  "teacher_lexemes": 92,
+  "teacher_frames": 16,
+  "unary_scope_contracts": 22,
+  "source_typed_upward_cow": 108,
+  "optional_micls_contexts": 322,
+  "modified": [
+    "engine",
+    "composition",
+    "realization",
+    "teacher",
+    "sources",
+    "source_lexical",
+    "micls_context"
+  ],
+  "not_done": [
+    "optional MiCLS runtime default",
+    "independent sealed benchmark"
+  ]
+}

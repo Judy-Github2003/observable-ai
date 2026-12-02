@@ -1,0 +1,17 @@
+{
+  "data_custody": "local overlay; no source examples, definition strings, or held-out labels",
+  "feature_classes": 18,
+  "output_bytes": 101489,
+  "parent_sha256": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991",
+  "runtime": "explicit feature matches and source-local digest ranking",
+  "seconds": 6.297749400000157,
+  "sha256": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675",
+  "stats": {
+    "compiled_contracts": 322,
+    "contrastive_contexts_used": 5556,
+    "excluded_no_positive_contrast": 40394,
+    "excluded_span": 1506,
+    "target_forms": 295,
+    "train_observations": 47456
+  }
+}

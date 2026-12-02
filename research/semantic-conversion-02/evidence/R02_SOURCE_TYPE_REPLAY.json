@@ -1,0 +1,1374 @@
+{
+  "scope": "authored development comparisons only, mutually isolated native sources",
+  "distinct_cases": 12,
+  "prior_exact_matches": 0,
+  "restore_exact": true,
+  "causal_source_raw_resolutions": {
+    "HOWNET": 6,
+    "COW": 6
+  },
+  "projected_cow_synsets": {
+    "active:HOWNET": 0,
+    "active:COW": 108,
+    "ablated:HOWNET": 0,
+    "ablated:COW": 0,
+    "restored:HOWNET": 0,
+    "restored:COW": 108
+  },
+  "trials": {
+    "active": [
+      {
+        "source": "HOWNET",
+        "route": "a",
+        "kind": "positive",
+        "expected_positive_predicate": "drink",
+        "text_sha256": "f37422cdaec14c4b988ddc17a8368fd5753d4ac724582e167c02f143bd2ef593",
+        "status": "RESOLVED",
+        "predicate": "drink",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "liquid-food",
+            "source_sense": "OA:SC02:LEXICAL_SENSE_CLASS:HOWNET-OPEN:c999152991a9b0899e4bcc8355366203"
+          }
+        },
+        "matched_type_contracts": [
+          "OA:SCVC02:TYPE:HOWNET:role:food|食品/modifier/StateLiquid|液态",
+          "OA:SCVC02:TYPE:HOWNET:root:food|食品"
+        ],
+        "graph_sha256": "3face3f61679d09f32896fee1aa25bfbe17737a91c7256c5cdbf65a4f4d25125"
+      },
+      {
+        "source": "HOWNET",
+        "route": "a",
+        "kind": "contrast",
+        "expected_positive_predicate": "drink",
+        "text_sha256": "362321bafb4674be53ebc0e622fe4915610bb745e1cf7ca7d5be1af2f28d5c9a",
+        "status": "UNKNOWN",
+        "predicate": null,
+        "roles": {},
+        "matched_type_contracts": [],
+        "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "source": "HOWNET",
+        "route": "b",
+        "kind": "positive",
+        "expected_positive_predicate": "drink",
+        "text_sha256": "f37422cdaec14c4b988ddc17a8368fd5753d4ac724582e167c02f143bd2ef593",
+        "status": "RESOLVED",
+        "predicate": "drink",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "liquid-food",
+            "source_sense": "OA:SC02:LEXICAL_SENSE_CLASS:HOWNET-OPEN:c999152991a9b0899e4bcc8355366203"
+          }
+        },
+        "matched_type_contracts": [
+          "OA:SCVC02:TYPE:HOWNET:role:food|食品/modifier/StateLiquid|液态",
+          "OA:SCVC02:TYPE:HOWNET:root:food|食品"
+        ],
+        "graph_sha256": "3face3f61679d09f32896fee1aa25bfbe17737a91c7256c5cdbf65a4f4d25125"
+      },
+      {
+        "source": "HOWNET",
+        "route": "b",
+        "kind": "contrast",
+        "expected_positive_predicate": "drink",
+        "text_sha256": "362321bafb4674be53ebc0e622fe4915610bb745e1cf7ca7d5be1af2f28d5c9a",
+        "status": "UNKNOWN",
+        "predicate": null,
+        "roles": {},
+        "matched_type_contracts": [],
+        "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "source": "HOWNET",
+        "route": "a",
+        "kind": "positive",
+        "expected_positive_predicate": "eat",
+        "text_sha256": "d4dd6e79cd9f0546cfbf1b34ed8db4c78257a8a3fc28c93422e055d1b0b6761f",
+        "status": "RESOLVED",
+        "predicate": "eat",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "food",
+            "source_sense": "OA:SC02:LEXICAL_SENSE_CLASS:HOWNET-OPEN:1c6d268e3850dfcad462d618a80faa7a"
+          }
+        },
+        "matched_type_contracts": [
+          "OA:SCVC02:TYPE:HOWNET:root:food|食品"
+        ],
+        "graph_sha256": "6ede24ecbb027cd73eaee1a8094b496afd5696cc4da5ee8d052a5887e93a1e2f"
+      },
+      {
+        "source": "HOWNET",
+        "route": "a",
+        "kind": "contrast",
+        "expected_positive_predicate": "eat",
+        "text_sha256": "2c6437b1daaa4f19b666b723eeeca83d231a165d3dd29a8c39d6d53e641f7eac",
+        "status": "UNKNOWN",
+        "predicate": null,
+        "roles": {},
+        "matched_type_contracts": [],
+        "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "source": "HOWNET",
+        "route": "b",
+        "kind": "positive",
+        "expected_positive_predicate": "eat",
+        "text_sha256": "d4dd6e79cd9f0546cfbf1b34ed8db4c78257a8a3fc28c93422e055d1b0b6761f",
+        "status": "RESOLVED",
+        "predicate": "eat",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "food",
+            "source_sense": "OA:SC02:LEXICAL_SENSE_CLASS:HOWNET-OPEN:1c6d268e3850dfcad462d618a80faa7a"
+          }
+        },
+        "matched_type_contracts": [
+          "OA:SCVC02:TYPE:HOWNET:root:food|食品"
+        ],
+        "graph_sha256": "6ede24ecbb027cd73eaee1a8094b496afd5696cc4da5ee8d052a5887e93a1e2f"
+      },
+      {
+        "source": "HOWNET",
+        "route": "b",
+        "kind": "contrast",
+        "expected_positive_predicate": "eat",
+        "text_sha256": "2c6437b1daaa4f19b666b723eeeca83d231a165d3dd29a8c39d6d53e641f7eac",
+        "status": "UNKNOWN",
+        "predicate": null,
+        "roles": {},
+        "matched_type_contracts": [],
+        "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "source": "HOWNET",
+        "route": "a",
+        "kind": "positive",
+        "expected_positive_predicate": "see",
+        "text_sha256": "d6b360c04e030f2ff176b36d9e4d375bddb4415fdafefb45219f12074a8382e3",
+        "status": "RESOLVED",
+        "predicate": "see",
+        "roles": {
+          "experiencer": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "vehicle",
+            "source_sense": "OA:SC02:LEXICAL_SENSE_CLASS:HOWNET-OPEN:c72e4b369855570e42c9658903f3e8d9"
+          }
+        },
+        "matched_type_contracts": [
+          "OA:SCVC02:TYPE:HOWNET:root:LandVehicle|车"
+        ],
+        "graph_sha256": "1c1774037ba5b0f5fd6591e6400e9a97e61e1459512e593b6a08c54efecfb6b1"
+      },
+      {
+        "source": "HOWNET",
+        "route": "a",
+        "kind": "contrast",
+        "expected_positive_predicate": "see",
+        "text_sha256": "e50002dbe366bd37b9a44ec4c43e6285e6c60730d9a749ae0e070374df987764",
+        "status": "UNKNOWN",
+        "predicate": null,
+        "roles": {},
+        "matched_type_contracts": [],
+        "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "source": "HOWNET",
+        "route": "b",
+        "kind": "positive",
+        "expected_positive_predicate": "see",
+        "text_sha256": "d6b360c04e030f2ff176b36d9e4d375bddb4415fdafefb45219f12074a8382e3",
+        "status": "RESOLVED",
+        "predicate": "see",
+        "roles": {
+          "experiencer": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "vehicle",
+            "source_sense": "OA:SC02:LEXICAL_SENSE_CLASS:HOWNET-OPEN:c72e4b369855570e42c9658903f3e8d9"
+          }
+        },
+        "matched_type_contracts": [
+          "OA:SCVC02:TYPE:HOWNET:root:LandVehicle|车"
+        ],
+        "graph_sha256": "1c1774037ba5b0f5fd6591e6400e9a97e61e1459512e593b6a08c54efecfb6b1"
+      },
+      {
+        "source": "HOWNET",
+        "route": "b",
+        "kind": "contrast",
+        "expected_positive_predicate": "see",
+        "text_sha256": "e50002dbe366bd37b9a44ec4c43e6285e6c60730d9a749ae0e070374df987764",
+        "status": "UNKNOWN",
+        "predicate": null,
+        "roles": {},
+        "matched_type_contracts": [],
+        "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "source": "COW",
+        "route": "a",
+        "kind": "positive",
+        "expected_positive_predicate": "eat",
+        "text_sha256": "32947413ac802097759f10d180e87e10bbff2a785a326b99dd19c38b4ecf9572",
+        "status": "RESOLVED",
+        "predicate": "eat",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "food",
+            "source_sense": "OA:SCV2:SENSE:COW-1.1:cow-80002010-n-w84637"
+          }
+        },
+        "matched_type_contracts": [
+          "OA:SCVC02:TYPE:COW:cow-07557434-n"
+        ],
+        "graph_sha256": "fb503871d46bd3ac40b395960bd9e18212cd90fb1493a544064596eeee9743f0"
+      },
+      {
+        "source": "COW",
+        "route": "a",
+        "kind": "contrast",
+        "expected_positive_predicate": "eat",
+        "text_sha256": "148e2ba00071ad31514e57655c4469ee4e105a4d7757d9a0c1b685936f55f857",
+        "status": "UNKNOWN",
+        "predicate": null,
+        "roles": {},
+        "matched_type_contracts": [],
+        "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "source": "COW",
+        "route": "b",
+        "kind": "positive",
+        "expected_positive_predicate": "eat",
+        "text_sha256": "32947413ac802097759f10d180e87e10bbff2a785a326b99dd19c38b4ecf9572",
+        "status": "RESOLVED",
+        "predicate": "eat",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "food",
+            "source_sense": "OA:SCV2:SENSE:COW-1.1:cow-80002010-n-w84637"
+          }
+        },
+        "matched_type_contracts": [
+          "OA:SCVC02:TYPE:COW:cow-07557434-n"
+        ],
+        "graph_sha256": "fb503871d46bd3ac40b395960bd9e18212cd90fb1493a544064596eeee9743f0"
+      },
+      {
+        "source": "COW",
+        "route": "b",
+        "kind": "contrast",
+        "expected_positive_predicate": "eat",
+        "text_sha256": "148e2ba00071ad31514e57655c4469ee4e105a4d7757d9a0c1b685936f55f857",
+        "status": "UNKNOWN",
+        "predicate": null,
+        "roles": {},
+        "matched_type_contracts": [],
+        "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "source": "COW",
+        "route": "a",
+        "kind": "positive",
+        "expected_positive_predicate": "drink",
+        "text_sha256": "858bb1fe301dee146980bf00b03de90e3c5b0a94d02b051ba67d4ed24c99e6b6",
+        "status": "RESOLVED",
+        "predicate": "drink",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "drink",
+            "source_sense": "OA:SCV2:SENSE:COW-1.1:cow-80002078-n-w84763"
+          }
+        },
+        "matched_type_contracts": [
+          "OA:SCVC02:TYPE:COW:cow-07884567-n"
+        ],
+        "graph_sha256": "7f527955eeef5985b4b59b7553c535ace67cac3966dda5d96edf3ec9155dbc4b"
+      },
+      {
+        "source": "COW",
+        "route": "a",
+        "kind": "contrast",
+        "expected_positive_predicate": "drink",
+        "text_sha256": "c9190797312cd84e71857ef95bd411e1115785bd7c29b254fb284cb221f00696",
+        "status": "UNKNOWN",
+        "predicate": null,
+        "roles": {},
+        "matched_type_contracts": [],
+        "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "source": "COW",
+        "route": "b",
+        "kind": "positive",
+        "expected_positive_predicate": "drink",
+        "text_sha256": "858bb1fe301dee146980bf00b03de90e3c5b0a94d02b051ba67d4ed24c99e6b6",
+        "status": "RESOLVED",
+        "predicate": "drink",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "drink",
+            "source_sense": "OA:SCV2:SENSE:COW-1.1:cow-80002078-n-w84763"
+          }
+        },
+        "matched_type_contracts": [
+          "OA:SCVC02:TYPE:COW:cow-07884567-n"
+        ],
+        "graph_sha256": "7f527955eeef5985b4b59b7553c535ace67cac3966dda5d96edf3ec9155dbc4b"
+      },
+      {
+        "source": "COW",
+        "route": "b",
+        "kind": "contrast",
+        "expected_positive_predicate": "drink",
+        "text_sha256": "c9190797312cd84e71857ef95bd411e1115785bd7c29b254fb284cb221f00696",
+        "status": "UNKNOWN",
+        "predicate": null,
+        "roles": {},
+        "matched_type_contracts": [],
+        "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "source": "COW",
+        "route": "a",
+        "kind": "positive",
+        "expected_positive_predicate": "see",
+        "text_sha256": "5065c15b12d8196cefc2a1d4688fb3c7d2ab5dae8572ca64f73feba55ae3c166",
+        "status": "RESOLVED",
+        "predicate": "see",
+        "roles": {
+          "experiencer": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "vehicle",
+            "source_sense": "OA:SCV2:SENSE:COW-1.1:cow-80001571-n-w83922"
+          }
+        },
+        "matched_type_contracts": [
+          "OA:SCVC02:TYPE:COW:cow-02834778-n"
+        ],
+        "graph_sha256": "2655a6c5372ac0ad0de9b5516b93927361e0566be10064cb4d13e130e94d9475"
+      },
+      {
+        "source": "COW",
+        "route": "a",
+        "kind": "contrast",
+        "expected_positive_predicate": "see",
+        "text_sha256": "4753309e50eb71b7ed8a8b1bd4f2486dd3081eb9125c191fdb213684210b5e2c",
+        "status": "PARTIAL",
+        "predicate": "eat",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "entity",
+            "source_sense": "OA:SCV2:SENSE:COW-1.1:cow-80001572-n-w83922"
+          }
+        },
+        "matched_type_contracts": [],
+        "graph_sha256": "cb7ba7fba7bd3ec4583f4fd248d265c50368cade68015b24ae6248ab4ed26245"
+      },
+      {
+        "source": "COW",
+        "route": "b",
+        "kind": "positive",
+        "expected_positive_predicate": "see",
+        "text_sha256": "5065c15b12d8196cefc2a1d4688fb3c7d2ab5dae8572ca64f73feba55ae3c166",
+        "status": "RESOLVED",
+        "predicate": "see",
+        "roles": {
+          "experiencer": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "vehicle",
+            "source_sense": "OA:SCV2:SENSE:COW-1.1:cow-80001571-n-w83922"
+          }
+        },
+        "matched_type_contracts": [
+          "OA:SCVC02:TYPE:COW:cow-02834778-n"
+        ],
+        "graph_sha256": "2655a6c5372ac0ad0de9b5516b93927361e0566be10064cb4d13e130e94d9475"
+      },
+      {
+        "source": "COW",
+        "route": "b",
+        "kind": "contrast",
+        "expected_positive_predicate": "see",
+        "text_sha256": "4753309e50eb71b7ed8a8b1bd4f2486dd3081eb9125c191fdb213684210b5e2c",
+        "status": "PARTIAL",
+        "predicate": "eat",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "entity",
+            "source_sense": "OA:SCV2:SENSE:COW-1.1:cow-80001572-n-w83922"
+          }
+        },
+        "matched_type_contracts": [],
+        "graph_sha256": "cb7ba7fba7bd3ec4583f4fd248d265c50368cade68015b24ae6248ab4ed26245"
+      }
+    ],
+    "ablated": [
+      {
+        "source": "HOWNET",
+        "route": "a",
+        "kind": "positive",
+        "expected_positive_predicate": "drink",
+        "text_sha256": "f37422cdaec14c4b988ddc17a8368fd5753d4ac724582e167c02f143bd2ef593",
+        "status": "PARTIAL",
+        "predicate": "drink",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "entity",
+            "source_sense": "OA:SC02:LEXICAL_SENSE_CLASS:HOWNET-OPEN:c999152991a9b0899e4bcc8355366203"
+          }
+        },
+        "matched_type_contracts": [],
+        "graph_sha256": "8b58eea8b269029965f35972e40aac9c4a0bf7fc90df6e48cffc412d7e28da84"
+      },
+      {
+        "source": "HOWNET",
+        "route": "a",
+        "kind": "contrast",
+        "expected_positive_predicate": "drink",
+        "text_sha256": "362321bafb4674be53ebc0e622fe4915610bb745e1cf7ca7d5be1af2f28d5c9a",
+        "status": "PARTIAL",
+        "predicate": "repair",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "entity",
+            "source_sense": "OA:SC02:LEXICAL_SENSE_CLASS:HOWNET-OPEN:c999152991a9b0899e4bcc8355366203"
+          }
+        },
+        "matched_type_contracts": [],
+        "graph_sha256": "7910496f7b8b9f889d44b2534252bee5325d45dedfdac123db291a760542ea82"
+      },
+      {
+        "source": "HOWNET",
+        "route": "b",
+        "kind": "positive",
+        "expected_positive_predicate": "drink",
+        "text_sha256": "f37422cdaec14c4b988ddc17a8368fd5753d4ac724582e167c02f143bd2ef593",
+        "status": "PARTIAL",
+        "predicate": "drink",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "entity",
+            "source_sense": "OA:SC02:LEXICAL_SENSE_CLASS:HOWNET-OPEN:c999152991a9b0899e4bcc8355366203"
+          }
+        },
+        "matched_type_contracts": [],
+        "graph_sha256": "8b58eea8b269029965f35972e40aac9c4a0bf7fc90df6e48cffc412d7e28da84"
+      },
+      {
+        "source": "HOWNET",
+        "route": "b",
+        "kind": "contrast",
+        "expected_positive_predicate": "drink",
+        "text_sha256": "362321bafb4674be53ebc0e622fe4915610bb745e1cf7ca7d5be1af2f28d5c9a",
+        "status": "PARTIAL",
+        "predicate": "repair",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "entity",
+            "source_sense": "OA:SC02:LEXICAL_SENSE_CLASS:HOWNET-OPEN:c999152991a9b0899e4bcc8355366203"
+          }
+        },
+        "matched_type_contracts": [],
+        "graph_sha256": "7910496f7b8b9f889d44b2534252bee5325d45dedfdac123db291a760542ea82"
+      },
+      {
+        "source": "HOWNET",
+        "route": "a",
+        "kind": "positive",
+        "expected_positive_predicate": "eat",
+        "text_sha256": "d4dd6e79cd9f0546cfbf1b34ed8db4c78257a8a3fc28c93422e055d1b0b6761f",
+        "status": "PARTIAL",
+        "predicate": "eat",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "entity",
+            "source_sense": "OA:SC02:LEXICAL_SENSE_CLASS:HOWNET-OPEN:1c6d268e3850dfcad462d618a80faa7a"
+          }
+        },
+        "matched_type_contracts": [],
+        "graph_sha256": "0f30e3b7fe79bc3a5e95aa17ba9a12f2c7e7bfa4073e1654c29f28755ac75de3"
+      },
+      {
+        "source": "HOWNET",
+        "route": "a",
+        "kind": "contrast",
+        "expected_positive_predicate": "eat",
+        "text_sha256": "2c6437b1daaa4f19b666b723eeeca83d231a165d3dd29a8c39d6d53e641f7eac",
+        "status": "PARTIAL",
+        "predicate": "drink",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "entity",
+            "source_sense": "OA:SC02:LEXICAL_SENSE_CLASS:HOWNET-OPEN:1c6d268e3850dfcad462d618a80faa7a"
+          }
+        },
+        "matched_type_contracts": [],
+        "graph_sha256": "90695b6158431ee7040a93ce1536eb507c8c3a94b70700e57a046f6597ea2baf"
+      },
+      {
+        "source": "HOWNET",
+        "route": "b",
+        "kind": "positive",
+        "expected_positive_predicate": "eat",
+        "text_sha256": "d4dd6e79cd9f0546cfbf1b34ed8db4c78257a8a3fc28c93422e055d1b0b6761f",
+        "status": "PARTIAL",
+        "predicate": "eat",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "entity",
+            "source_sense": "OA:SC02:LEXICAL_SENSE_CLASS:HOWNET-OPEN:1c6d268e3850dfcad462d618a80faa7a"
+          }
+        },
+        "matched_type_contracts": [],
+        "graph_sha256": "0f30e3b7fe79bc3a5e95aa17ba9a12f2c7e7bfa4073e1654c29f28755ac75de3"
+      },
+      {
+        "source": "HOWNET",
+        "route": "b",
+        "kind": "contrast",
+        "expected_positive_predicate": "eat",
+        "text_sha256": "2c6437b1daaa4f19b666b723eeeca83d231a165d3dd29a8c39d6d53e641f7eac",
+        "status": "PARTIAL",
+        "predicate": "drink",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "entity",
+            "source_sense": "OA:SC02:LEXICAL_SENSE_CLASS:HOWNET-OPEN:1c6d268e3850dfcad462d618a80faa7a"
+          }
+        },
+        "matched_type_contracts": [],
+        "graph_sha256": "90695b6158431ee7040a93ce1536eb507c8c3a94b70700e57a046f6597ea2baf"
+      },
+      {
+        "source": "HOWNET",
+        "route": "a",
+        "kind": "positive",
+        "expected_positive_predicate": "see",
+        "text_sha256": "d6b360c04e030f2ff176b36d9e4d375bddb4415fdafefb45219f12074a8382e3",
+        "status": "PARTIAL",
+        "predicate": "see",
+        "roles": {
+          "experiencer": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "entity",
+            "source_sense": "OA:SC02:LEXICAL_SENSE_CLASS:HOWNET-OPEN:c72e4b369855570e42c9658903f3e8d9"
+          }
+        },
+        "matched_type_contracts": [],
+        "graph_sha256": "570e521c0f2d12be1e17b2716e364fc2d9942fbc7ae024f1095daa2e43c09ccd"
+      },
+      {
+        "source": "HOWNET",
+        "route": "a",
+        "kind": "contrast",
+        "expected_positive_predicate": "see",
+        "text_sha256": "e50002dbe366bd37b9a44ec4c43e6285e6c60730d9a749ae0e070374df987764",
+        "status": "PARTIAL",
+        "predicate": "drink",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "entity",
+            "source_sense": "OA:SC02:LEXICAL_SENSE_CLASS:HOWNET-OPEN:c72e4b369855570e42c9658903f3e8d9"
+          }
+        },
+        "matched_type_contracts": [],
+        "graph_sha256": "c58a9b04b5ae0408ab04dad798c24255a0f5b4371aeaf07b8aeb1218cd67789a"
+      },
+      {
+        "source": "HOWNET",
+        "route": "b",
+        "kind": "positive",
+        "expected_positive_predicate": "see",
+        "text_sha256": "d6b360c04e030f2ff176b36d9e4d375bddb4415fdafefb45219f12074a8382e3",
+        "status": "PARTIAL",
+        "predicate": "see",
+        "roles": {
+          "experiencer": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "entity",
+            "source_sense": "OA:SC02:LEXICAL_SENSE_CLASS:HOWNET-OPEN:c72e4b369855570e42c9658903f3e8d9"
+          }
+        },
+        "matched_type_contracts": [],
+        "graph_sha256": "570e521c0f2d12be1e17b2716e364fc2d9942fbc7ae024f1095daa2e43c09ccd"
+      },
+      {
+        "source": "HOWNET",
+        "route": "b",
+        "kind": "contrast",
+        "expected_positive_predicate": "see",
+        "text_sha256": "e50002dbe366bd37b9a44ec4c43e6285e6c60730d9a749ae0e070374df987764",
+        "status": "PARTIAL",
+        "predicate": "drink",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "entity",
+            "source_sense": "OA:SC02:LEXICAL_SENSE_CLASS:HOWNET-OPEN:c72e4b369855570e42c9658903f3e8d9"
+          }
+        },
+        "matched_type_contracts": [],
+        "graph_sha256": "c58a9b04b5ae0408ab04dad798c24255a0f5b4371aeaf07b8aeb1218cd67789a"
+      },
+      {
+        "source": "COW",
+        "route": "a",
+        "kind": "positive",
+        "expected_positive_predicate": "eat",
+        "text_sha256": "32947413ac802097759f10d180e87e10bbff2a785a326b99dd19c38b4ecf9572",
+        "status": "PARTIAL",
+        "predicate": "eat",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "entity",
+            "source_sense": "OA:SCV2:SENSE:COW-1.1:cow-80002010-n-w84637"
+          }
+        },
+        "matched_type_contracts": [],
+        "graph_sha256": "5fdd302d2a1a2da1518322c654ef33ac54941a4c06c66751731e2040c769abe6"
+      },
+      {
+        "source": "COW",
+        "route": "a",
+        "kind": "contrast",
+        "expected_positive_predicate": "eat",
+        "text_sha256": "148e2ba00071ad31514e57655c4469ee4e105a4d7757d9a0c1b685936f55f857",
+        "status": "PARTIAL",
+        "predicate": "drive",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "entity",
+            "source_sense": "OA:SCV2:SENSE:COW-1.1:cow-80002010-n-w84637"
+          }
+        },
+        "matched_type_contracts": [],
+        "graph_sha256": "0cb67fb7a6514c2e417b8bab31ef75f3f7db10a3a19a91af6d03eabbdc135b55"
+      },
+      {
+        "source": "COW",
+        "route": "b",
+        "kind": "positive",
+        "expected_positive_predicate": "eat",
+        "text_sha256": "32947413ac802097759f10d180e87e10bbff2a785a326b99dd19c38b4ecf9572",
+        "status": "PARTIAL",
+        "predicate": "eat",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "entity",
+            "source_sense": "OA:SCV2:SENSE:COW-1.1:cow-80002010-n-w84637"
+          }
+        },
+        "matched_type_contracts": [],
+        "graph_sha256": "5fdd302d2a1a2da1518322c654ef33ac54941a4c06c66751731e2040c769abe6"
+      },
+      {
+        "source": "COW",
+        "route": "b",
+        "kind": "contrast",
+        "expected_positive_predicate": "eat",
+        "text_sha256": "148e2ba00071ad31514e57655c4469ee4e105a4d7757d9a0c1b685936f55f857",
+        "status": "PARTIAL",
+        "predicate": "drive",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "entity",
+            "source_sense": "OA:SCV2:SENSE:COW-1.1:cow-80002010-n-w84637"
+          }
+        },
+        "matched_type_contracts": [],
+        "graph_sha256": "0cb67fb7a6514c2e417b8bab31ef75f3f7db10a3a19a91af6d03eabbdc135b55"
+      },
+      {
+        "source": "COW",
+        "route": "a",
+        "kind": "positive",
+        "expected_positive_predicate": "drink",
+        "text_sha256": "858bb1fe301dee146980bf00b03de90e3c5b0a94d02b051ba67d4ed24c99e6b6",
+        "status": "PARTIAL",
+        "predicate": "drink",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "entity",
+            "source_sense": "OA:SCV2:SENSE:COW-1.1:cow-80002078-n-w84763"
+          }
+        },
+        "matched_type_contracts": [],
+        "graph_sha256": "9fc8c0cf0584eafd117b50ca670c0c877bfb0d068ceb644899d537630f9330dc"
+      },
+      {
+        "source": "COW",
+        "route": "a",
+        "kind": "contrast",
+        "expected_positive_predicate": "drink",
+        "text_sha256": "c9190797312cd84e71857ef95bd411e1115785bd7c29b254fb284cb221f00696",
+        "status": "PARTIAL",
+        "predicate": "drive",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "entity",
+            "source_sense": "OA:SCV2:SENSE:COW-1.1:cow-80002078-n-w84763"
+          }
+        },
+        "matched_type_contracts": [],
+        "graph_sha256": "e9dfc9a2abc3ed0a47bfb52606e2b94c334fa8fc5e932bae84a985a339565287"
+      },
+      {
+        "source": "COW",
+        "route": "b",
+        "kind": "positive",
+        "expected_positive_predicate": "drink",
+        "text_sha256": "858bb1fe301dee146980bf00b03de90e3c5b0a94d02b051ba67d4ed24c99e6b6",
+        "status": "PARTIAL",
+        "predicate": "drink",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "entity",
+            "source_sense": "OA:SCV2:SENSE:COW-1.1:cow-80002078-n-w84763"
+          }
+        },
+        "matched_type_contracts": [],
+        "graph_sha256": "9fc8c0cf0584eafd117b50ca670c0c877bfb0d068ceb644899d537630f9330dc"
+      },
+      {
+        "source": "COW",
+        "route": "b",
+        "kind": "contrast",
+        "expected_positive_predicate": "drink",
+        "text_sha256": "c9190797312cd84e71857ef95bd411e1115785bd7c29b254fb284cb221f00696",
+        "status": "PARTIAL",
+        "predicate": "drive",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "entity",
+            "source_sense": "OA:SCV2:SENSE:COW-1.1:cow-80002078-n-w84763"
+          }
+        },
+        "matched_type_contracts": [],
+        "graph_sha256": "e9dfc9a2abc3ed0a47bfb52606e2b94c334fa8fc5e932bae84a985a339565287"
+      },
+      {
+        "source": "COW",
+        "route": "a",
+        "kind": "positive",
+        "expected_positive_predicate": "see",
+        "text_sha256": "5065c15b12d8196cefc2a1d4688fb3c7d2ab5dae8572ca64f73feba55ae3c166",
+        "status": "AMBIGUOUS",
+        "predicate": null,
+        "roles": {},
+        "matched_type_contracts": [],
+        "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "source": "COW",
+        "route": "a",
+        "kind": "contrast",
+        "expected_positive_predicate": "see",
+        "text_sha256": "4753309e50eb71b7ed8a8b1bd4f2486dd3081eb9125c191fdb213684210b5e2c",
+        "status": "AMBIGUOUS",
+        "predicate": null,
+        "roles": {},
+        "matched_type_contracts": [],
+        "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "source": "COW",
+        "route": "b",
+        "kind": "positive",
+        "expected_positive_predicate": "see",
+        "text_sha256": "5065c15b12d8196cefc2a1d4688fb3c7d2ab5dae8572ca64f73feba55ae3c166",
+        "status": "AMBIGUOUS",
+        "predicate": null,
+        "roles": {},
+        "matched_type_contracts": [],
+        "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "source": "COW",
+        "route": "b",
+        "kind": "contrast",
+        "expected_positive_predicate": "see",
+        "text_sha256": "4753309e50eb71b7ed8a8b1bd4f2486dd3081eb9125c191fdb213684210b5e2c",
+        "status": "AMBIGUOUS",
+        "predicate": null,
+        "roles": {},
+        "matched_type_contracts": [],
+        "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      }
+    ],
+    "restored": [
+      {
+        "source": "HOWNET",
+        "route": "a",
+        "kind": "positive",
+        "expected_positive_predicate": "drink",
+        "text_sha256": "f37422cdaec14c4b988ddc17a8368fd5753d4ac724582e167c02f143bd2ef593",
+        "status": "RESOLVED",
+        "predicate": "drink",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "liquid-food",
+            "source_sense": "OA:SC02:LEXICAL_SENSE_CLASS:HOWNET-OPEN:c999152991a9b0899e4bcc8355366203"
+          }
+        },
+        "matched_type_contracts": [
+          "OA:SCVC02:TYPE:HOWNET:role:food|食品/modifier/StateLiquid|液态",
+          "OA:SCVC02:TYPE:HOWNET:root:food|食品"
+        ],
+        "graph_sha256": "3face3f61679d09f32896fee1aa25bfbe17737a91c7256c5cdbf65a4f4d25125"
+      },
+      {
+        "source": "HOWNET",
+        "route": "a",
+        "kind": "contrast",
+        "expected_positive_predicate": "drink",
+        "text_sha256": "362321bafb4674be53ebc0e622fe4915610bb745e1cf7ca7d5be1af2f28d5c9a",
+        "status": "UNKNOWN",
+        "predicate": null,
+        "roles": {},
+        "matched_type_contracts": [],
+        "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "source": "HOWNET",
+        "route": "b",
+        "kind": "positive",
+        "expected_positive_predicate": "drink",
+        "text_sha256": "f37422cdaec14c4b988ddc17a8368fd5753d4ac724582e167c02f143bd2ef593",
+        "status": "RESOLVED",
+        "predicate": "drink",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "liquid-food",
+            "source_sense": "OA:SC02:LEXICAL_SENSE_CLASS:HOWNET-OPEN:c999152991a9b0899e4bcc8355366203"
+          }
+        },
+        "matched_type_contracts": [
+          "OA:SCVC02:TYPE:HOWNET:role:food|食品/modifier/StateLiquid|液态",
+          "OA:SCVC02:TYPE:HOWNET:root:food|食品"
+        ],
+        "graph_sha256": "3face3f61679d09f32896fee1aa25bfbe17737a91c7256c5cdbf65a4f4d25125"
+      },
+      {
+        "source": "HOWNET",
+        "route": "b",
+        "kind": "contrast",
+        "expected_positive_predicate": "drink",
+        "text_sha256": "362321bafb4674be53ebc0e622fe4915610bb745e1cf7ca7d5be1af2f28d5c9a",
+        "status": "UNKNOWN",
+        "predicate": null,
+        "roles": {},
+        "matched_type_contracts": [],
+        "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "source": "HOWNET",
+        "route": "a",
+        "kind": "positive",
+        "expected_positive_predicate": "eat",
+        "text_sha256": "d4dd6e79cd9f0546cfbf1b34ed8db4c78257a8a3fc28c93422e055d1b0b6761f",
+        "status": "RESOLVED",
+        "predicate": "eat",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "food",
+            "source_sense": "OA:SC02:LEXICAL_SENSE_CLASS:HOWNET-OPEN:1c6d268e3850dfcad462d618a80faa7a"
+          }
+        },
+        "matched_type_contracts": [
+          "OA:SCVC02:TYPE:HOWNET:root:food|食品"
+        ],
+        "graph_sha256": "6ede24ecbb027cd73eaee1a8094b496afd5696cc4da5ee8d052a5887e93a1e2f"
+      },
+      {
+        "source": "HOWNET",
+        "route": "a",
+        "kind": "contrast",
+        "expected_positive_predicate": "eat",
+        "text_sha256": "2c6437b1daaa4f19b666b723eeeca83d231a165d3dd29a8c39d6d53e641f7eac",
+        "status": "UNKNOWN",
+        "predicate": null,
+        "roles": {},
+        "matched_type_contracts": [],
+        "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "source": "HOWNET",
+        "route": "b",
+        "kind": "positive",
+        "expected_positive_predicate": "eat",
+        "text_sha256": "d4dd6e79cd9f0546cfbf1b34ed8db4c78257a8a3fc28c93422e055d1b0b6761f",
+        "status": "RESOLVED",
+        "predicate": "eat",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "food",
+            "source_sense": "OA:SC02:LEXICAL_SENSE_CLASS:HOWNET-OPEN:1c6d268e3850dfcad462d618a80faa7a"
+          }
+        },
+        "matched_type_contracts": [
+          "OA:SCVC02:TYPE:HOWNET:root:food|食品"
+        ],
+        "graph_sha256": "6ede24ecbb027cd73eaee1a8094b496afd5696cc4da5ee8d052a5887e93a1e2f"
+      },
+      {
+        "source": "HOWNET",
+        "route": "b",
+        "kind": "contrast",
+        "expected_positive_predicate": "eat",
+        "text_sha256": "2c6437b1daaa4f19b666b723eeeca83d231a165d3dd29a8c39d6d53e641f7eac",
+        "status": "UNKNOWN",
+        "predicate": null,
+        "roles": {},
+        "matched_type_contracts": [],
+        "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "source": "HOWNET",
+        "route": "a",
+        "kind": "positive",
+        "expected_positive_predicate": "see",
+        "text_sha256": "d6b360c04e030f2ff176b36d9e4d375bddb4415fdafefb45219f12074a8382e3",
+        "status": "RESOLVED",
+        "predicate": "see",
+        "roles": {
+          "experiencer": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "vehicle",
+            "source_sense": "OA:SC02:LEXICAL_SENSE_CLASS:HOWNET-OPEN:c72e4b369855570e42c9658903f3e8d9"
+          }
+        },
+        "matched_type_contracts": [
+          "OA:SCVC02:TYPE:HOWNET:root:LandVehicle|车"
+        ],
+        "graph_sha256": "1c1774037ba5b0f5fd6591e6400e9a97e61e1459512e593b6a08c54efecfb6b1"
+      },
+      {
+        "source": "HOWNET",
+        "route": "a",
+        "kind": "contrast",
+        "expected_positive_predicate": "see",
+        "text_sha256": "e50002dbe366bd37b9a44ec4c43e6285e6c60730d9a749ae0e070374df987764",
+        "status": "UNKNOWN",
+        "predicate": null,
+        "roles": {},
+        "matched_type_contracts": [],
+        "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "source": "HOWNET",
+        "route": "b",
+        "kind": "positive",
+        "expected_positive_predicate": "see",
+        "text_sha256": "d6b360c04e030f2ff176b36d9e4d375bddb4415fdafefb45219f12074a8382e3",
+        "status": "RESOLVED",
+        "predicate": "see",
+        "roles": {
+          "experiencer": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "vehicle",
+            "source_sense": "OA:SC02:LEXICAL_SENSE_CLASS:HOWNET-OPEN:c72e4b369855570e42c9658903f3e8d9"
+          }
+        },
+        "matched_type_contracts": [
+          "OA:SCVC02:TYPE:HOWNET:root:LandVehicle|车"
+        ],
+        "graph_sha256": "1c1774037ba5b0f5fd6591e6400e9a97e61e1459512e593b6a08c54efecfb6b1"
+      },
+      {
+        "source": "HOWNET",
+        "route": "b",
+        "kind": "contrast",
+        "expected_positive_predicate": "see",
+        "text_sha256": "e50002dbe366bd37b9a44ec4c43e6285e6c60730d9a749ae0e070374df987764",
+        "status": "UNKNOWN",
+        "predicate": null,
+        "roles": {},
+        "matched_type_contracts": [],
+        "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "source": "COW",
+        "route": "a",
+        "kind": "positive",
+        "expected_positive_predicate": "eat",
+        "text_sha256": "32947413ac802097759f10d180e87e10bbff2a785a326b99dd19c38b4ecf9572",
+        "status": "RESOLVED",
+        "predicate": "eat",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "food",
+            "source_sense": "OA:SCV2:SENSE:COW-1.1:cow-80002010-n-w84637"
+          }
+        },
+        "matched_type_contracts": [
+          "OA:SCVC02:TYPE:COW:cow-07557434-n"
+        ],
+        "graph_sha256": "fb503871d46bd3ac40b395960bd9e18212cd90fb1493a544064596eeee9743f0"
+      },
+      {
+        "source": "COW",
+        "route": "a",
+        "kind": "contrast",
+        "expected_positive_predicate": "eat",
+        "text_sha256": "148e2ba00071ad31514e57655c4469ee4e105a4d7757d9a0c1b685936f55f857",
+        "status": "UNKNOWN",
+        "predicate": null,
+        "roles": {},
+        "matched_type_contracts": [],
+        "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "source": "COW",
+        "route": "b",
+        "kind": "positive",
+        "expected_positive_predicate": "eat",
+        "text_sha256": "32947413ac802097759f10d180e87e10bbff2a785a326b99dd19c38b4ecf9572",
+        "status": "RESOLVED",
+        "predicate": "eat",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "food",
+            "source_sense": "OA:SCV2:SENSE:COW-1.1:cow-80002010-n-w84637"
+          }
+        },
+        "matched_type_contracts": [
+          "OA:SCVC02:TYPE:COW:cow-07557434-n"
+        ],
+        "graph_sha256": "fb503871d46bd3ac40b395960bd9e18212cd90fb1493a544064596eeee9743f0"
+      },
+      {
+        "source": "COW",
+        "route": "b",
+        "kind": "contrast",
+        "expected_positive_predicate": "eat",
+        "text_sha256": "148e2ba00071ad31514e57655c4469ee4e105a4d7757d9a0c1b685936f55f857",
+        "status": "UNKNOWN",
+        "predicate": null,
+        "roles": {},
+        "matched_type_contracts": [],
+        "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "source": "COW",
+        "route": "a",
+        "kind": "positive",
+        "expected_positive_predicate": "drink",
+        "text_sha256": "858bb1fe301dee146980bf00b03de90e3c5b0a94d02b051ba67d4ed24c99e6b6",
+        "status": "RESOLVED",
+        "predicate": "drink",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "drink",
+            "source_sense": "OA:SCV2:SENSE:COW-1.1:cow-80002078-n-w84763"
+          }
+        },
+        "matched_type_contracts": [
+          "OA:SCVC02:TYPE:COW:cow-07884567-n"
+        ],
+        "graph_sha256": "7f527955eeef5985b4b59b7553c535ace67cac3966dda5d96edf3ec9155dbc4b"
+      },
+      {
+        "source": "COW",
+        "route": "a",
+        "kind": "contrast",
+        "expected_positive_predicate": "drink",
+        "text_sha256": "c9190797312cd84e71857ef95bd411e1115785bd7c29b254fb284cb221f00696",
+        "status": "UNKNOWN",
+        "predicate": null,
+        "roles": {},
+        "matched_type_contracts": [],
+        "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "source": "COW",
+        "route": "b",
+        "kind": "positive",
+        "expected_positive_predicate": "drink",
+        "text_sha256": "858bb1fe301dee146980bf00b03de90e3c5b0a94d02b051ba67d4ed24c99e6b6",
+        "status": "RESOLVED",
+        "predicate": "drink",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "drink",
+            "source_sense": "OA:SCV2:SENSE:COW-1.1:cow-80002078-n-w84763"
+          }
+        },
+        "matched_type_contracts": [
+          "OA:SCVC02:TYPE:COW:cow-07884567-n"
+        ],
+        "graph_sha256": "7f527955eeef5985b4b59b7553c535ace67cac3966dda5d96edf3ec9155dbc4b"
+      },
+      {
+        "source": "COW",
+        "route": "b",
+        "kind": "contrast",
+        "expected_positive_predicate": "drink",
+        "text_sha256": "c9190797312cd84e71857ef95bd411e1115785bd7c29b254fb284cb221f00696",
+        "status": "UNKNOWN",
+        "predicate": null,
+        "roles": {},
+        "matched_type_contracts": [],
+        "graph_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "source": "COW",
+        "route": "a",
+        "kind": "positive",
+        "expected_positive_predicate": "see",
+        "text_sha256": "5065c15b12d8196cefc2a1d4688fb3c7d2ab5dae8572ca64f73feba55ae3c166",
+        "status": "RESOLVED",
+        "predicate": "see",
+        "roles": {
+          "experiencer": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "vehicle",
+            "source_sense": "OA:SCV2:SENSE:COW-1.1:cow-80001571-n-w83922"
+          }
+        },
+        "matched_type_contracts": [
+          "OA:SCVC02:TYPE:COW:cow-02834778-n"
+        ],
+        "graph_sha256": "2655a6c5372ac0ad0de9b5516b93927361e0566be10064cb4d13e130e94d9475"
+      },
+      {
+        "source": "COW",
+        "route": "a",
+        "kind": "contrast",
+        "expected_positive_predicate": "see",
+        "text_sha256": "4753309e50eb71b7ed8a8b1bd4f2486dd3081eb9125c191fdb213684210b5e2c",
+        "status": "PARTIAL",
+        "predicate": "eat",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "entity",
+            "source_sense": "OA:SCV2:SENSE:COW-1.1:cow-80001572-n-w83922"
+          }
+        },
+        "matched_type_contracts": [],
+        "graph_sha256": "cb7ba7fba7bd3ec4583f4fd248d265c50368cade68015b24ae6248ab4ed26245"
+      },
+      {
+        "source": "COW",
+        "route": "b",
+        "kind": "positive",
+        "expected_positive_predicate": "see",
+        "text_sha256": "5065c15b12d8196cefc2a1d4688fb3c7d2ab5dae8572ca64f73feba55ae3c166",
+        "status": "RESOLVED",
+        "predicate": "see",
+        "roles": {
+          "experiencer": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "vehicle",
+            "source_sense": "OA:SCV2:SENSE:COW-1.1:cow-80001571-n-w83922"
+          }
+        },
+        "matched_type_contracts": [
+          "OA:SCVC02:TYPE:COW:cow-02834778-n"
+        ],
+        "graph_sha256": "2655a6c5372ac0ad0de9b5516b93927361e0566be10064cb4d13e130e94d9475"
+      },
+      {
+        "source": "COW",
+        "route": "b",
+        "kind": "contrast",
+        "expected_positive_predicate": "see",
+        "text_sha256": "4753309e50eb71b7ed8a8b1bd4f2486dd3081eb9125c191fdb213684210b5e2c",
+        "status": "PARTIAL",
+        "predicate": "eat",
+        "roles": {
+          "agent": {
+            "type": "person",
+            "source_sense": null
+          },
+          "theme": {
+            "type": "entity",
+            "source_sense": "OA:SCV2:SENSE:COW-1.1:cow-80001572-n-w83922"
+          }
+        },
+        "matched_type_contracts": [],
+        "graph_sha256": "cb7ba7fba7bd3ec4583f4fd248d265c50368cade68015b24ae6248ab4ed26245"
+      }
+    ]
+  }
+}

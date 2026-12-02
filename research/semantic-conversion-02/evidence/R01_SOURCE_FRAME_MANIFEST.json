@@ -1,0 +1,409 @@
+{
+  "source_mode": "proposal",
+  "compiled": 8,
+  "active": 8,
+  "ablation_active": 0,
+  "contracts": [
+    {
+      "contract_id": "OA:SCVC02:MAP:AS-SRL:emerge",
+      "origin": "TEACHER_RULE_DERIVED",
+      "version": "R01",
+      "profile": "zh-Hans-Mandarin-Modern",
+      "scope": "Existential occurrence with an overt domain or location",
+      "pattern": "出现",
+      "roles": [
+        {
+          "native_label": "ARG0",
+          "internal_role": "location",
+          "types": [
+            "location",
+            "organization"
+          ],
+          "optional": false
+        },
+        {
+          "native_label": "ARG1",
+          "internal_role": "theme",
+          "types": [
+            "entity",
+            "event"
+          ],
+          "optional": false
+        }
+      ],
+      "required_native_shapes": [
+        [
+          "ARG0",
+          "ARG1"
+        ]
+      ],
+      "output_type": "Frame[Event]",
+      "operation_ref": "scvc02.source_frames.infer_frames",
+      "source_namespace": "AS-SRL/Chinese PropBank 1.0",
+      "source_native_ids": [
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:2f14dcdb311ae6a2fec60d79db11ddff",
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:ba2ed40ef6a2d940e2e0f22b0211826a",
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:d4aab1f0d983a398b22364e67b634674",
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:3b1625cf262b818ff8bf4ab84901988a",
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:7f1d75325fa46a7e75f2d3e956ec9e6f",
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:dcdab42fc93508971004ae2017474f07",
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:032b1e4ac8d2a7102d78db342b454e87",
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:0710243a27919206e6a670a1bfb845eb"
+      ],
+      "uncertainty": "positive training attestation and teacher-scoped candidate",
+      "rights": "LOCAL_ONLY source observation; publish contract metadata only",
+      "positive_example": "教室出现了问题",
+      "contrast_example": "石头出现了想法",
+      "activated": true
+    },
+    {
+      "contract_id": "OA:SCVC02:MAP:AS-SRL:bring-to",
+      "origin": "TEACHER_RULE_DERIVED",
+      "version": "R01",
+      "profile": "zh-Hans-Mandarin-Modern",
+      "scope": "Transfer or communication with an explicit recipient",
+      "pattern": "带给",
+      "roles": [
+        {
+          "native_label": "ARG0",
+          "internal_role": "agent",
+          "types": [
+            "social"
+          ],
+          "optional": false
+        },
+        {
+          "native_label": "ARG1",
+          "internal_role": "theme",
+          "types": [
+            "thing",
+            "information",
+            "property"
+          ],
+          "optional": false
+        },
+        {
+          "native_label": "ARG2",
+          "internal_role": "recipient",
+          "types": [
+            "social"
+          ],
+          "optional": false
+        }
+      ],
+      "required_native_shapes": [
+        [
+          "ARG0",
+          "ARG1",
+          "ARG2"
+        ]
+      ],
+      "output_type": "Frame[Event]",
+      "operation_ref": "scvc02.source_frames.infer_frames",
+      "source_namespace": "AS-SRL/Chinese PropBank 1.0",
+      "source_native_ids": [
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:612db6d956b996491a0db5905554f563",
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:76ed84521bb851f6409e33f59e542138"
+      ],
+      "uncertainty": "positive training attestation and teacher-scoped candidate",
+      "rights": "LOCAL_ONLY source observation; publish contract metadata only",
+      "positive_example": "老师带给学生消息",
+      "contrast_example": "老师带给石头消息",
+      "activated": true
+    },
+    {
+      "contract_id": "OA:SCVC02:MAP:AS-SRL:provide",
+      "origin": "TEACHER_RULE_DERIVED",
+      "version": "R01",
+      "profile": "zh-Hans-Mandarin-Modern",
+      "scope": "Provider and payload; optional beneficiary in a governed dative",
+      "pattern": "提供",
+      "roles": [
+        {
+          "native_label": "ARG0",
+          "internal_role": "agent",
+          "types": [
+            "social"
+          ],
+          "optional": false
+        },
+        {
+          "native_label": "ARG1",
+          "internal_role": "theme",
+          "types": [
+            "thing",
+            "information"
+          ],
+          "optional": false
+        },
+        {
+          "native_label": "ARG2",
+          "internal_role": "recipient",
+          "types": [
+            "social"
+          ],
+          "optional": true
+        }
+      ],
+      "required_native_shapes": [
+        [
+          "ARG0",
+          "ARG1"
+        ],
+        [
+          "ARG1",
+          "ARG2"
+        ]
+      ],
+      "output_type": "Frame[Event]",
+      "operation_ref": "scvc02.source_frames.infer_frames",
+      "source_namespace": "AS-SRL/Chinese PropBank 1.0",
+      "source_native_ids": [
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:5e7cf1822e1c5f7d5608f673cf539d33",
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:7ef2b2abd2b17fb778ad29eed87c1cc1",
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:68a68e6d0a1e223a8322d009a73e5bd0",
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:c4d1105c7d7af2f7fa55925f8e1406a3",
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:258bd5ab0c4ecf230ea1cc667fa127c4",
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:75af87b9528792455f9d6a6ee12c78ac",
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:7d673f3b0606dc3dc7318854b6f43590",
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:8b1e6c10ad84c2f96ecccce5dcc0c724"
+      ],
+      "uncertainty": "positive training attestation and teacher-scoped candidate",
+      "rights": "LOCAL_ONLY source observation; publish contract metadata only",
+      "positive_example": "护士给学生提供资料",
+      "contrast_example": "书给学生提供护士",
+      "activated": true
+    },
+    {
+      "contract_id": "OA:SCVC02:MAP:AS-SRL:worry",
+      "origin": "TEACHER_RULE_DERIVED",
+      "version": "R01",
+      "profile": "zh-Hans-Mandarin-Modern",
+      "scope": "Experiencer with a proposition or informational concern",
+      "pattern": "担心",
+      "roles": [
+        {
+          "native_label": "ARG0",
+          "internal_role": "experiencer",
+          "types": [
+            "social"
+          ],
+          "optional": false
+        },
+        {
+          "native_label": "ARG1",
+          "internal_role": "content",
+          "types": [
+            "proposition",
+            "information"
+          ],
+          "optional": false
+        }
+      ],
+      "required_native_shapes": [
+        [
+          "ARG0",
+          "ARG1"
+        ]
+      ],
+      "output_type": "Frame[Event]",
+      "operation_ref": "scvc02.source_frames.infer_frames",
+      "source_namespace": "AS-SRL/Chinese PropBank 1.0",
+      "source_native_ids": [
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:425b3faf4cffea954cda87b56b0b9dc3",
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:613970016270a39572d0ce5e3aa37160",
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:d40f7c206ebaab9a5d7ab15e67ef6199"
+      ],
+      "uncertainty": "positive training attestation and teacher-scoped candidate",
+      "rights": "LOCAL_ONLY source observation; publish contract metadata only",
+      "positive_example": "老师担心学生买书",
+      "contrast_example": "石头担心学生买书",
+      "activated": true
+    },
+    {
+      "contract_id": "OA:SCVC02:MAP:AS-SRL:forecast",
+      "origin": "TEACHER_RULE_DERIVED",
+      "version": "R01",
+      "profile": "zh-Hans-Mandarin-Modern",
+      "scope": "A speaker's explicit prediction, without commitment to its content",
+      "pattern": "预计",
+      "roles": [
+        {
+          "native_label": "ARG0",
+          "internal_role": "speaker",
+          "types": [
+            "social"
+          ],
+          "optional": false
+        },
+        {
+          "native_label": "ARG1",
+          "internal_role": "content",
+          "types": [
+            "proposition"
+          ],
+          "optional": false
+        }
+      ],
+      "required_native_shapes": [
+        [
+          "ARG0",
+          "ARG1"
+        ]
+      ],
+      "output_type": "Frame[Event]",
+      "operation_ref": "scvc02.source_frames.infer_frames",
+      "source_namespace": "AS-SRL/Chinese PropBank 1.0",
+      "source_native_ids": [
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:3bc5723abe92e3278daa8b0b15412107",
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:b6aac2badb3acfd34210234bf428b9b3",
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:92d629832c917717bd45456f7ebd2880",
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:fdf26bee78482300de9bf91eec05de4c"
+      ],
+      "uncertainty": "positive training attestation and teacher-scoped candidate",
+      "rights": "LOCAL_ONLY source observation; publish contract metadata only",
+      "positive_example": "记者预计学生会买书",
+      "contrast_example": "杯子预计学生会买书",
+      "activated": true
+    },
+    {
+      "contract_id": "OA:SCVC02:MAP:AS-SRL:report-news",
+      "origin": "TEACHER_RULE_DERIVED",
+      "version": "R01",
+      "profile": "zh-Hans-Mandarin-Modern",
+      "scope": "Attributed media or speaker report",
+      "pattern": "报道",
+      "roles": [
+        {
+          "native_label": "ARG0",
+          "internal_role": "speaker",
+          "types": [
+            "social"
+          ],
+          "optional": false
+        },
+        {
+          "native_label": "ARG1",
+          "internal_role": "content",
+          "types": [
+            "proposition",
+            "information"
+          ],
+          "optional": false
+        }
+      ],
+      "required_native_shapes": [
+        [
+          "ARG0",
+          "ARG1"
+        ]
+      ],
+      "output_type": "Frame[Event]",
+      "operation_ref": "scvc02.source_frames.infer_frames",
+      "source_namespace": "AS-SRL/Chinese PropBank 1.0",
+      "source_native_ids": [
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:12bf629bfb6da05adcce131e1d7a29af",
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:96458055815f65c25566431534e2b9f2",
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:9589cb3b3c053f8c011e9747f3b599f2",
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:b9bebb7d5852501d19fa30c49f69013a",
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:c1e5984401b88423712bf06c32c808df"
+      ],
+      "uncertainty": "positive training attestation and teacher-scoped candidate",
+      "rights": "LOCAL_ONLY source observation; publish contract metadata only",
+      "positive_example": "记者报道学生买书",
+      "contrast_example": "石头报道学生买书",
+      "activated": true
+    },
+    {
+      "contract_id": "OA:SCVC02:MAP:AS-SRL:deny-content",
+      "origin": "TEACHER_RULE_DERIVED",
+      "version": "R01",
+      "profile": "zh-Hans-Mandarin-Modern",
+      "scope": "Attribution of a denial; no truth or negation of the complement is derived",
+      "pattern": "否认",
+      "roles": [
+        {
+          "native_label": "ARG0",
+          "internal_role": "speaker",
+          "types": [
+            "social"
+          ],
+          "optional": false
+        },
+        {
+          "native_label": "ARG1",
+          "internal_role": "content",
+          "types": [
+            "proposition",
+            "information"
+          ],
+          "optional": false
+        }
+      ],
+      "required_native_shapes": [
+        [
+          "ARG0",
+          "ARG1"
+        ]
+      ],
+      "output_type": "Frame[Event]",
+      "operation_ref": "scvc02.source_frames.infer_frames",
+      "source_namespace": "AS-SRL/Chinese PropBank 1.0",
+      "source_native_ids": [
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:7274d328c9de669a6ff991993c09220e",
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:694be12c462cceeeef4486d774d9f909"
+      ],
+      "uncertainty": "positive training attestation and teacher-scoped candidate",
+      "rights": "LOCAL_ONLY source observation; publish contract metadata only",
+      "positive_example": "老师否认学生买书",
+      "contrast_example": "书否认学生买书",
+      "activated": true
+    },
+    {
+      "contract_id": "OA:SCVC02:MAP:AS-SRL:acknowledge-content",
+      "origin": "TEACHER_RULE_DERIVED",
+      "version": "R01",
+      "profile": "zh-Hans-Mandarin-Modern",
+      "scope": "Attribution of an acknowledgement; complement retains its own scope",
+      "pattern": "承认",
+      "roles": [
+        {
+          "native_label": "ARG0",
+          "internal_role": "speaker",
+          "types": [
+            "social"
+          ],
+          "optional": false
+        },
+        {
+          "native_label": "ARG1",
+          "internal_role": "content",
+          "types": [
+            "proposition",
+            "information"
+          ],
+          "optional": false
+        }
+      ],
+      "required_native_shapes": [
+        [
+          "ARG0",
+          "ARG1"
+        ]
+      ],
+      "output_type": "Frame[Event]",
+      "operation_ref": "scvc02.source_frames.infer_frames",
+      "source_namespace": "AS-SRL/Chinese PropBank 1.0",
+      "source_native_ids": [
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:7dc5f5687f7f157077a1a857c903b6b3",
+        "OA:SC02:PREDICATE_OCCURRENCE:AS-SRL:7b6c0f8daffb7fd267c59782f3991421"
+      ],
+      "uncertainty": "positive training attestation and teacher-scoped candidate",
+      "rights": "LOCAL_ONLY source observation; publish contract metadata only",
+      "positive_example": "老师承认学生买书",
+      "contrast_example": "桌子承认学生买书",
+      "activated": true
+    }
+  ],
+  "raw_usage_report": "Engine integration is measured separately"
+}

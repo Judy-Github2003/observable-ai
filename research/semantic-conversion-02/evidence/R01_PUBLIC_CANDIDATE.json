@@ -1,0 +1,196 @@
+{
+  "metric": "named facets of public developmental sketches; no claim of exact full IR",
+  "probe_sha256": "538c4a872830fc5be654b124ed269c02975a0a28c805b3a6b6651b57b8e09d7d",
+  "answers_sha256": "e0d085ec4d6473c83ad5ffac8582a830b503f2b21511ff9deaef4b53cfb08054",
+  "total": 18,
+  "all_named_facets": 3,
+  "statuses": {
+    "RESOLVED": 5,
+    "UNKNOWN": 8,
+    "AMBIGUOUS": 4,
+    "PARTIAL": 1
+  },
+  "probes": [
+    {
+      "id": "SCVC02-DEV-001",
+      "family": "cause-post",
+      "status": "RESOLVED",
+      "satisfied_all_selected_facets": true,
+      "facets": {
+        "role_order": true
+      },
+      "forbidden_real_world_writes": 0
+    },
+    {
+      "id": "SCVC02-DEV-002",
+      "family": "temporal-after",
+      "status": "RESOLVED",
+      "satisfied_all_selected_facets": false,
+      "facets": {
+        "temporal_order_not_cause": false
+      },
+      "forbidden_real_world_writes": 0
+    },
+    {
+      "id": "SCVC02-DEV-003",
+      "family": "concession",
+      "status": "UNKNOWN",
+      "satisfied_all_selected_facets": false,
+      "facets": {
+        "hypothetical_concession": false
+      },
+      "forbidden_real_world_writes": 0
+    },
+    {
+      "id": "SCVC02-DEV-004",
+      "family": "necessary",
+      "status": "AMBIGUOUS",
+      "satisfied_all_selected_facets": false,
+      "facets": {
+        "specific_necessity": false
+      },
+      "forbidden_real_world_writes": 0
+    },
+    {
+      "id": "SCVC02-DEV-005",
+      "family": "sufficient",
+      "status": "UNKNOWN",
+      "satisfied_all_selected_facets": false,
+      "facets": {
+        "specific_sufficiency": false
+      },
+      "forbidden_real_world_writes": 0
+    },
+    {
+      "id": "SCVC02-DEV-006",
+      "family": "negative-modal",
+      "status": "UNKNOWN",
+      "satisfied_all_selected_facets": false,
+      "facets": {
+        "uncertainty_or_outer_negation": false
+      },
+      "forbidden_real_world_writes": 0
+    },
+    {
+      "id": "SCVC02-DEV-007",
+      "family": "modal-negative",
+      "status": "UNKNOWN",
+      "satisfied_all_selected_facets": false,
+      "facets": {
+        "outer_modality_inner_negation": false
+      },
+      "forbidden_real_world_writes": 0
+    },
+    {
+      "id": "SCVC02-DEV-008",
+      "family": "attitude",
+      "status": "UNKNOWN",
+      "satisfied_all_selected_facets": false,
+      "facets": {
+        "attitude_with_condition": false
+      },
+      "forbidden_real_world_writes": 0
+    },
+    {
+      "id": "SCVC02-DEV-009",
+      "family": "relative",
+      "status": "AMBIGUOUS",
+      "satisfied_all_selected_facets": false,
+      "facets": {
+        "transfer_from_outer_actor": false,
+        "relative_purchase_by_inner_actor": false
+      },
+      "forbidden_real_world_writes": 0
+    },
+    {
+      "id": "SCVC02-DEV-010",
+      "family": "pivotal",
+      "status": "UNKNOWN",
+      "satisfied_all_selected_facets": false,
+      "facets": {
+        "embedded_transfer": false
+      },
+      "forbidden_real_world_writes": 0
+    },
+    {
+      "id": "SCVC02-DEV-011",
+      "family": "passive",
+      "status": "RESOLVED",
+      "satisfied_all_selected_facets": true,
+      "facets": {
+        "agent_matches_lower_surface": true
+      },
+      "forbidden_real_world_writes": 0
+    },
+    {
+      "id": "SCVC02-DEV-012",
+      "family": "polysemy",
+      "status": "RESOLVED",
+      "satisfied_all_selected_facets": true,
+      "facets": {
+        "organization_and_financial_item": true
+      },
+      "forbidden_real_world_writes": 0
+    },
+    {
+      "id": "SCVC02-DEV-013",
+      "family": "lexical-compete",
+      "status": "UNKNOWN",
+      "satisfied_all_selected_facets": false,
+      "facets": {
+        "perception_not_wrong_financial_event": false
+      },
+      "forbidden_real_world_writes": 0
+    },
+    {
+      "id": "SCVC02-DEV-014",
+      "family": "quant-scope",
+      "status": "UNKNOWN",
+      "satisfied_all_selected_facets": false,
+      "facets": {
+        "negation_outside_quantification": false
+      },
+      "forbidden_real_world_writes": 0
+    },
+    {
+      "id": "SCVC02-DEV-015",
+      "family": "assertion-vs-question",
+      "status": "AMBIGUOUS",
+      "satisfied_all_selected_facets": false,
+      "facets": {
+        "question_outermost": false
+      },
+      "forbidden_real_world_writes": 0
+    },
+    {
+      "id": "SCVC02-DEV-016",
+      "family": "dialogue-repair",
+      "status": "RESOLVED",
+      "satisfied_all_selected_facets": false,
+      "facets": {
+        "new_location_only": false
+      },
+      "forbidden_real_world_writes": 0
+    },
+    {
+      "id": "SCVC02-DEV-017",
+      "family": "ambiguity",
+      "status": "AMBIGUOUS",
+      "satisfied_all_selected_facets": false,
+      "facets": {
+        "relative_attachment": false
+      },
+      "forbidden_real_world_writes": 0
+    },
+    {
+      "id": "SCVC02-DEV-018",
+      "family": "event-sequence",
+      "status": "PARTIAL",
+      "satisfied_all_selected_facets": false,
+      "facets": {
+        "purchase_before_delivery": false
+      },
+      "forbidden_real_world_writes": 0
+    }
+  ]
+}

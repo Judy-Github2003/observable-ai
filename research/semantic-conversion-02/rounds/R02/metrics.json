@@ -1,0 +1,13 @@
+{
+  "status": "IN_PROGRESS",
+  "parent": "f7809890ba7ce96947ad49236b58cabffb04459c",
+  "tests_passed": 32,
+  "source_actual": {
+    "hownet": 6,
+    "cow": 6,
+    "negative_controls_not_resolved": 12,
+    "restore": "PASS",
+    "exact_parent_overlap": 0
+  },
+  "holdout_access": "NOT_ACCESSED"
+}

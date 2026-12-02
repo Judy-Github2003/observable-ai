@@ -1,0 +1,110 @@
+{
+  "version": "SCVC02-CUSTODY-1",
+  "access": "inherited assessment questions scanned for overlap; new labels evaluator-only",
+  "normalization": "NFKC_CASE_PUNCT_SPACE + Windows LCMapStringEx SIMPLIFIED_CHINESE",
+  "excluded_by_reason": {
+    "UD-HK": {
+      "admitted": 945,
+      "active_sc02": 23,
+      "old_inputs_or_public_probes": 3,
+      "same_turn_sequence": 33
+    },
+    "UD-CFL": {
+      "admitted": 449,
+      "active_sc02": 2
+    },
+    "UD-BEGINNER": {
+      "admitted": 2286,
+      "same_turn_sequence": 5,
+      "active_sc02": 4
+    },
+    "TEACHER-EVALUATOR-ONLY": {
+      "admitted": 460
+    }
+  },
+  "source_pins": {
+    "UD-HK": {
+      "raw_split": "official test",
+      "input_sha256": "a71ff348dd1e45c2cd525ed537a78d6c4b6c5edc15a19641bedc0a8465de820e",
+      "source_rows": 1004,
+      "local_path": "C:\\自研逻辑模型\\build\\semantic-foundation-01\\private\\raw\\UD-CHINESE-HK\\UD_Chinese-HK-72dbb27668c13daa1fb456a14af823d445dc4c3a\\zh_hk-ud-test.conllu",
+      "upstream": "https://universaldependencies.org/treebanks/zh_hk/index.html",
+      "license": "CC BY-SA 4.0",
+      "origin": "NATIVE_MANDARIN",
+      "reference_level": "UD tokens/UPOS/heads/relations"
+    },
+    "UD-CFL": {
+      "raw_split": "official test",
+      "input_sha256": "5eb666265585bc1cd1a04ea5ca2d94f2ddc6f00b782ae7dfe815e08504879923",
+      "source_rows": 451,
+      "local_path": "C:\\自研逻辑模型\\build\\semantic-foundation-01\\private\\raw\\UD-CHINESE-CFL\\UD_Chinese-CFL-ad71b068e4581343dab897ef2d54abf102580897\\zh_cfl-ud-test.conllu",
+      "upstream": "https://universaldependencies.org/treebanks/zh_cfl/index.html",
+      "license": "CC BY-SA 4.0",
+      "origin": "HUMAN_LEARNER_MANDARIN",
+      "reference_level": "UD tokens/UPOS/heads/relations"
+    },
+    "UD-BEGINNER": {
+      "raw_split": "official test",
+      "input_sha256": "cf867de93fd211bf9de4b3bf059ff2734ae7b4c364f2849468a0f2b8b11b7489",
+      "source_rows": 2295,
+      "local_path": "C:\\自研逻辑模型\\build\\semantic-foundation-01\\private\\raw\\UD-CHINESE-BEGINNER\\UD_Chinese-Beginner-1897cec0077a0a8cd20beec73a456c6ee92f4722\\zh_beginner-ud-test.conllu",
+      "upstream": "https://universaldependencies.org/treebanks/zh_beginner/index.html",
+      "license": "CC BY-NC-SA 3.0",
+      "origin": "SOURCE_PEDAGOGICAL_EXAMPLES",
+      "reference_level": "UD tokens/UPOS/heads/relations"
+    }
+  },
+  "old_input_sha256": {
+    "main_dev": "95373fceb3bc7f7e6c8d46dcb1cd4641c5b29d3771af27fb2964caffc62b3d79",
+    "main_holdout": "396e0fde6396604706974f094acc6d9a547fd48cb6b95a754924bc1c65ec2b16",
+    "extended_dev": "8166f556686d6d6b551788f037859ce449d66d26bf9f9610c53febd32ec451d9",
+    "extended_holdout": "609ce7c36de7f77516039e76b2dd8035cbed73285cb48c177a74a5b538d5bb00"
+  },
+  "public_dev_probes_sha256": "538c4a872830fc5be654b124ed269c02975a0a28c805b3a6b6651b57b8e09d7d",
+  "active_sc02_rows_scanned": 335020,
+  "active_sc02_matched_normalized": 18,
+  "old_normalized_turn_keys": 41560,
+  "near_duplicate_check": "old pinned questions only, character 4-gram Jaccard >=0.83, len>=10",
+  "known_scope_gap": "No whole-session native target added; HK transcripts scored as individual UD sentences.",
+  "primary_profiles": "HK Mandarin speech, CFL learner essays, Beginner curated grammar examples separately.",
+  "teacher_controls_sha256": "2f47d3b31ddca77710d72c05492e3b88d5eed514aee9c09a0764ef0611b89521",
+  "private_folder": "C:\\自研逻辑模型\\build\\semantic-conversion-02\\private\\evaluation\\custody",
+  "new_dev": {
+    "units": 1507,
+    "turns": 1507,
+    "by_source": {
+      "UD-CFL": 449,
+      "UD-BEGINNER": 1058
+    },
+    "by_origin": {
+      "HUMAN_LEARNER_MANDARIN": 449,
+      "SOURCE_PEDAGOGICAL_EXAMPLES": 1058
+    },
+    "reference_levels": {
+      "ud": 1507
+    },
+    "input_sha256": "32da0af2fc921de1134b0cf61a3147f012da385f53754929f99cb7ec34ce8532",
+    "reference_sha256": "e354b778e641bb628769ec27d843ceba6ccf97d7f92b0eff795e8dadabb233ec"
+  },
+  "sealed": {
+    "units": 2633,
+    "turns": 2713,
+    "by_source": {
+      "UD-HK": 945,
+      "UD-BEGINNER": 1228,
+      "TEACHER-EVALUATOR-ONLY": 460
+    },
+    "by_origin": {
+      "NATIVE_MANDARIN": 945,
+      "SOURCE_PEDAGOGICAL_EXAMPLES": 1228,
+      "SYNTHETIC_EVALUATOR": 460
+    },
+    "reference_levels": {
+      "ud": 2173,
+      "composed_graph": 420,
+      "reference_dialogue": 40
+    },
+    "input_sha256": "7fd671e48b14334360d6805b8d8867df938c2e2de57dd3a2a748400d245bc79e",
+    "reference_sha256": "3f9e26b72911f258a9e302b6bfef6fa9bccf49c0b6a5568ac36adac518de9299"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "teacher_new_or_revised": [
+    "recipient-only ellipsis",
+    "typed local sharing",
+    "explicit repair",
+    "bounded document",
+    "existential expression"
+  ],
+  "ud": {
+    "families": 1,
+    "glyphs": 2,
+    "train_occurrences": 101
+  },
+  "optional_contexts": 322,
+  "rollback": "eager lexical prefetch default disabled"
+}

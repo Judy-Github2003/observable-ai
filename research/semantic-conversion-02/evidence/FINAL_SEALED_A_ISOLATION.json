@@ -1,0 +1,264 @@
+{
+  "operating_system": {
+    "uid": 65534,
+    "gid": 65534,
+    "source_probes": [
+      {
+        "path_sha256": "c8de20eeaaa998fed1a36fc1418d74794c7a97a8dd5b7c0a74295a7777540120",
+        "status": "ENOENT"
+      },
+      {
+        "path_sha256": "f83320a2c015bd229dd07101a85036bed38b9ec7a3f3388ca7f6e05bbaaadb5f",
+        "status": "ENOENT"
+      },
+      {
+        "path_sha256": "3e66882c5f92e710235078cc9cba7720718e307eae6ba7114792acb1678774d9",
+        "status": "ENOENT"
+      },
+      {
+        "path_sha256": "b755b34a2de9912bee889bb00ed499a9ca8624a7cee4dae6bcc674679ba6c5c1",
+        "status": "ENOENT"
+      },
+      {
+        "path_sha256": "e18f1ec362d2ba9876ea80d478808f3b2c7d0ecd080cd17741d3bf265c8a985a",
+        "status": "ENOENT"
+      }
+    ],
+    "network_route_probe": "ENETUNREACH",
+    "host_mounts_present": false
+  },
+  "audit": {
+    "open_events:/state": 5,
+    "open_events:/app": 61,
+    "open_events:/usr/lib/python3.11": 18,
+    "open_events:/out": 4,
+    "open_events:/inputs": 4
+  },
+  "results": [
+    {
+      "engine": "baseline",
+      "route": "a",
+      "budget": 2048,
+      "beam": 16,
+      "display": 12,
+      "diagnostic": false,
+      "requested_disabled": [],
+      "items": 2632,
+      "turns": 2712,
+      "statuses": {
+        "UNKNOWN": 2486,
+        "PARTIAL": 119,
+        "AMBIGUOUS": 61,
+        "RESOLVED": 46
+      },
+      "seconds": 1.928,
+      "expression_errors": {},
+      "input_sha256": "00f8777905c223a6eacdd6b5ddfa8e67ea42f24bcc46fa6896b81463a27b58c1",
+      "answers_sha256": "a6fd32826100cc5ae00aa39306fce16fe35afe8a46dd81ddd6936b737e3fc12f",
+      "runtime_files_sha256": {
+        "__init__.py": "9425393547ae909dbc6b35af9f391d114c11ef1ef892c9b8bb76d0169b4d7560",
+        "__main__.py": "c5d20452383e92377041bb194f6c7fb5260d3e256dab97aa00fb610038d88815",
+        "engine.py": "d0f04bf91d4f5360e852da811d7f5cdd008ab6a9f3207f321a8afba1cc0c4fae",
+        "inference.py": "27f5d6ba7a924707f2e5265dded2c288fa3b661d08fd99dba42dec9ef8ede29c",
+        "realization.py": "ac5ae3da3638eed650e559b1f7363da1ac5b303ac7f994cb82fecf114dace831",
+        "sources.py": "4c23e3538cd4f1dc66520a64c113631cb5a03a7dc856e68fc4d8213cb4ea6e4f",
+        "teacher.py": "c909623ed434bcd168a59520488fc29a8626ea2aec82d9a85f305ea7c2168836"
+      },
+      "source_overlay_sha256": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f",
+      "context_overlay_sha256": null,
+      "source_mode": null,
+      "python_socket_audit": {
+        "scope": "process audit hook (this command does not assert OS isolation)",
+        "denied_events": {}
+      }
+    },
+    {
+      "engine": "candidate",
+      "route": "a",
+      "budget": 2048,
+      "beam": 16,
+      "display": 12,
+      "diagnostic": true,
+      "requested_disabled": [],
+      "items": 2632,
+      "turns": 2712,
+      "statuses": {
+        "UNKNOWN": 2148,
+        "AMBIGUOUS": 278,
+        "PARTIAL": 231,
+        "RESOLVED": 55
+      },
+      "seconds": 7.608,
+      "expression_errors": {},
+      "input_sha256": "00f8777905c223a6eacdd6b5ddfa8e67ea42f24bcc46fa6896b81463a27b58c1",
+      "answers_sha256": "a869ea66b0627c51186c46f0daf28c8ce3bc2d40f8f8ecdcc2174ae38cafcdb9",
+      "runtime_files_sha256": {
+        "__init__.py": "9425393547ae909dbc6b35af9f391d114c11ef1ef892c9b8bb76d0169b4d7560",
+        "__main__.py": "ab1a0dbad0377e850824b66b35b63cdcca17f70971ca563bb8995d43f9a5e5b8",
+        "composition.py": "6c304d07717f3db9264fe6a8b6050ade43c2582759db608cba22beca3f47a35a",
+        "discourse.py": "53d9966706a0f8ead927b6af7ebbcd1f382de02b4c13160f1a60a5a3990b8e89",
+        "engine.py": "6fc250c20170c32e77edadd6bb81a34ee57c5f4fa68f8f0933cad8799bbf0d8a",
+        "inference.py": "04738c65c1a83d8e62c1c3cfa965be9b0d8c0ba95097c0bd895231daa66e6dc2",
+        "micls_context.py": "46a311135c2a1602a811fa4902cfe0120acc553ad567bb6f65a41119a6805190",
+        "realization.py": "af6b64a7ad86ac54aa91e83e85cb520b1f32b4a422923eb8b67c80e4f871b22c",
+        "scope.py": "d1790d8ffe0d17eb9601de1c77c61c68470ca4a4556ea782c26909c47aa35f60",
+        "source_frames.py": "f611172ac5e4bb67ffa098fb4931e18b719b673a2787abed6f2d7ff64598d3ad",
+        "source_layouts.py": "0af868cc46a3c40efc8d700419e3364cef4bf7aa98da56a2e6f3adb2c7dcb258",
+        "source_lexical.py": "5b50e4e05011f9efdd79ca649401283208ebc1521b917ac9f45f0cd3417b759d",
+        "sources.py": "ce1411e43a994962b47373508d681225a38b0b045b1530320d4651a2d0027aee",
+        "teacher.py": "ad7c5ab2ace755a75e114c86bfe02efb8bda5cae90aef977ba3413557eb3e4e5"
+      },
+      "source_overlay_sha256": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f",
+      "context_overlay_sha256": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675",
+      "source_mode": null,
+      "python_socket_audit": {
+        "scope": "process audit hook (this command does not assert OS isolation)",
+        "denied_events": {}
+      }
+    }
+  ],
+  "staged_gold": 0,
+  "raw_source_files": 0,
+  "named_model_calls": 0,
+  "namespace_separated": true,
+  "static_runtime_imports": {
+    "baseline": {
+      "__init__.py": [],
+      "__main__.py": [
+        "argparse",
+        "json",
+        "sys"
+      ],
+      "engine.py": [
+        "collections",
+        "dataclasses",
+        "functools",
+        "itertools",
+        "json",
+        "re",
+        "time"
+      ],
+      "inference.py": [
+        "dataclasses"
+      ],
+      "realization.py": [
+        "dataclasses"
+      ],
+      "sources.py": [
+        "collections",
+        "functools",
+        "json",
+        "pathlib",
+        "sqlite3",
+        "unicodedata"
+      ],
+      "teacher.py": [
+        "dataclasses",
+        "functools"
+      ]
+    },
+    "candidate": {
+      "__init__.py": [],
+      "__main__.py": [
+        "argparse",
+        "json",
+        "sys"
+      ],
+      "composition.py": [
+        "collections",
+        "dataclasses",
+        "itertools"
+      ],
+      "discourse.py": [
+        "bisect",
+        "collections",
+        "dataclasses",
+        "json"
+      ],
+      "engine.py": [
+        "collections",
+        "dataclasses",
+        "functools",
+        "itertools",
+        "json",
+        "re",
+        "time"
+      ],
+      "inference.py": [
+        "dataclasses"
+      ],
+      "micls_context.py": [
+        "collections",
+        "hashlib",
+        "json"
+      ],
+      "realization.py": [
+        "dataclasses"
+      ],
+      "scope.py": [
+        "collections",
+        "dataclasses"
+      ],
+      "source_frames.py": [
+        "dataclasses",
+        "unicodedata"
+      ],
+      "source_layouts.py": [
+        "collections",
+        "dataclasses",
+        "hashlib"
+      ],
+      "source_lexical.py": [
+        "collections",
+        "dataclasses",
+        "json",
+        "re"
+      ],
+      "sources.py": [
+        "collections",
+        "functools",
+        "json",
+        "pathlib",
+        "sqlite3",
+        "unicodedata"
+      ],
+      "teacher.py": [
+        "dataclasses",
+        "functools"
+      ]
+    }
+  },
+  "staged_file_sha256": {
+    "app/isolated_student.py": "57fcb1ce78a205353a8f321c1871303db173558ba914db76b6343a97684525f7",
+    "app/legacy/benchmark/run.py": "70c8bcde123c48d925b6d265e0e6af4798f76d57a99cc698538db58f710253a1",
+    "app/legacy/scv2/__init__.py": "9425393547ae909dbc6b35af9f391d114c11ef1ef892c9b8bb76d0169b4d7560",
+    "app/legacy/scv2/__main__.py": "c5d20452383e92377041bb194f6c7fb5260d3e256dab97aa00fb610038d88815",
+    "app/legacy/scv2/engine.py": "d0f04bf91d4f5360e852da811d7f5cdd008ab6a9f3207f321a8afba1cc0c4fae",
+    "app/legacy/scv2/inference.py": "27f5d6ba7a924707f2e5265dded2c288fa3b661d08fd99dba42dec9ef8ede29c",
+    "app/legacy/scv2/realization.py": "ac5ae3da3638eed650e559b1f7363da1ac5b303ac7f994cb82fecf114dace831",
+    "app/legacy/scv2/sources.py": "4c23e3538cd4f1dc66520a64c113631cb5a03a7dc856e68fc4d8213cb4ea6e4f",
+    "app/legacy/scv2/teacher.py": "c909623ed434bcd168a59520488fc29a8626ea2aec82d9a85f305ea7c2168836",
+    "app/nlpk_isolation.py": "3aac5bc0b9d51d7114673bfd817f3f1d700bf2105edc5de3d64a68ca65376afe",
+    "app/run_candidate.py": "5cf07d58d3d66403197eafc59f5178421c6b798e676491953511dd08b8eae238",
+    "app/scvc02/__init__.py": "9425393547ae909dbc6b35af9f391d114c11ef1ef892c9b8bb76d0169b4d7560",
+    "app/scvc02/__main__.py": "ab1a0dbad0377e850824b66b35b63cdcca17f70971ca563bb8995d43f9a5e5b8",
+    "app/scvc02/composition.py": "6c304d07717f3db9264fe6a8b6050ade43c2582759db608cba22beca3f47a35a",
+    "app/scvc02/discourse.py": "53d9966706a0f8ead927b6af7ebbcd1f382de02b4c13160f1a60a5a3990b8e89",
+    "app/scvc02/engine.py": "6fc250c20170c32e77edadd6bb81a34ee57c5f4fa68f8f0933cad8799bbf0d8a",
+    "app/scvc02/inference.py": "04738c65c1a83d8e62c1c3cfa965be9b0d8c0ba95097c0bd895231daa66e6dc2",
+    "app/scvc02/micls_context.py": "46a311135c2a1602a811fa4902cfe0120acc553ad567bb6f65a41119a6805190",
+    "app/scvc02/realization.py": "af6b64a7ad86ac54aa91e83e85cb520b1f32b4a422923eb8b67c80e4f871b22c",
+    "app/scvc02/scope.py": "d1790d8ffe0d17eb9601de1c77c61c68470ca4a4556ea782c26909c47aa35f60",
+    "app/scvc02/source_frames.py": "f611172ac5e4bb67ffa098fb4931e18b719b673a2787abed6f2d7ff64598d3ad",
+    "app/scvc02/source_layouts.py": "0af868cc46a3c40efc8d700419e3364cef4bf7aa98da56a2e6f3adb2c7dcb258",
+    "app/scvc02/source_lexical.py": "5b50e4e05011f9efdd79ca649401283208ebc1521b917ac9f45f0cd3417b759d",
+    "app/scvc02/sources.py": "ce1411e43a994962b47373508d681225a38b0b045b1530320d4651a2d0027aee",
+    "app/scvc02/teacher.py": "ad7c5ab2ace755a75e114c86bfe02efb8bda5cae90aef977ba3413557eb3e4e5",
+    "inputs/intervention.json": "8b93c74c30bb7f1087a154128aa4521210de238ef41ff7b8db7b386b4c189f6c",
+    "inputs/probe_paths.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "inputs/questions.json": "00f8777905c223a6eacdd6b5ddfa8e67ea42f24bcc46fa6896b81463a27b58c1",
+    "state/compiled_context.json": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675",
+    "state/release.sqlite": "1551c22c3f600f638276ee0cea72aa111f645a6cb2c5dc37019d8113e16b6a87",
+    "state/source_contracts.sqlite": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "contract": "OA:SCVC02:CONSTRUCTION:UD:GSD-jiang-disposal",
+  "source": "UD-CHINESE-GSD",
+  "source_split": "train",
+  "sha256": "e49c17c615b3492073825a5c2abcd68b5087d58686db0f314553ba103d3c65e9",
+  "sentences": 3997,
+  "patient_shape_documents": 96,
+  "patient_shape_tokens_by_UPOS": {
+    "NOUN": 71,
+    "PRON": 12,
+    "PART": 13,
+    "PROPN": 5
+  },
+  "patient_shape_tokens": 101,
+  "future_adverb_to_verb_tokens": 40,
+  "case_without_patient_governor_shape": 1,
+  "interpretation": "typed teacher alternation; native dependency labels alone do not entail role meaning",
+  "teacher_scope": "overt marked theme/patient, explicit qualified transitive frame; both glyph variants",
+  "licensed_variants": [
+    {
+      "marker": "将",
+      "evidence": [
+        "OA:SCVC02:CONSTRUCTION:UD:GSD-jiang-disposal",
+        "OA:SCV2:EVIDENCE:UD-CHINESE-GSD:e49c17c615b3492073825a5c2abcd68b5087d58686db0f314553ba103d3c65e9:16",
+        "OA:SCV2:EVIDENCE:UD-CHINESE-GSD:e49c17c615b3492073825a5c2abcd68b5087d58686db0f314553ba103d3c65e9:19",
+        "OA:SCV2:EVIDENCE:UD-CHINESE-GSD:e49c17c615b3492073825a5c2abcd68b5087d58686db0f314553ba103d3c65e9:26",
+        "OA:SCV2:EVIDENCE:UD-CHINESE-GSD:e49c17c615b3492073825a5c2abcd68b5087d58686db0f314553ba103d3c65e9:27"
+      ]
+    },
+    {
+      "marker": "將",
+      "evidence": [
+        "OA:SCVC02:CONSTRUCTION:UD:GSD-jiang-disposal",
+        "OA:SCV2:EVIDENCE:UD-CHINESE-GSD:e49c17c615b3492073825a5c2abcd68b5087d58686db0f314553ba103d3c65e9:16",
+        "OA:SCV2:EVIDENCE:UD-CHINESE-GSD:e49c17c615b3492073825a5c2abcd68b5087d58686db0f314553ba103d3c65e9:19",
+        "OA:SCV2:EVIDENCE:UD-CHINESE-GSD:e49c17c615b3492073825a5c2abcd68b5087d58686db0f314553ba103d3c65e9:26",
+        "OA:SCV2:EVIDENCE:UD-CHINESE-GSD:e49c17c615b3492073825a5c2abcd68b5087d58686db0f314553ba103d3c65e9:27"
+      ]
+    }
+  ],
+  "support_only_variants": 0,
+  "source_off_variants": 0
+}
