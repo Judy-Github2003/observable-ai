@@ -1,0 +1,1506 @@
+{
+  "schema": "fda.sl02.a.span-audit.v1",
+  "scope": "FDA-identified 68 training instances with known spans, only candidate-domain probes",
+  "fixed_runtime": "4124ac5a6c02c5b6a6d704c931a602df9872c003",
+  "asset_hashes": {
+    "source": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991",
+    "overlay": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f",
+    "context_overlay": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675"
+  },
+  "checkpoint_sha256": "afeada9ed78b3333da880ef1b454d524354f2c0c17a95af3aa80b3873afcec79",
+  "observed_socket_attempts": {},
+  "aggregate": {
+    "stock": {
+      "roles": 138,
+      "nonempty_role_spans": 37,
+      "explicit_typed_role_spans": 5,
+      "surface_exact_and_typed": 4,
+      "occurrences": 68,
+      "all_slots_nonempty": 2,
+      "all_slots_certain_typed": 0,
+      "candidate_calls": 255,
+      "typed_support_from_HOWNET": 5,
+      "authored_positive_shapes": 8,
+      "authored_positive_hits": 0,
+      "authored_negative_shapes": 4,
+      "authored_negative_hits": 0,
+      "scope_sample_wall_p50_ms": 2.110049999828334,
+      "scope_sample_wall_p95_ms": 28.858199999376666
+    },
+    "A": {
+      "roles": 138,
+      "nonempty_role_spans": 54,
+      "explicit_typed_role_spans": 32,
+      "surface_exact_and_typed": 16,
+      "occurrences": 68,
+      "all_slots_nonempty": 8,
+      "all_slots_certain_typed": 4,
+      "candidate_calls": 515,
+      "observed_packed_nodes": 54,
+      "shape_plan_cache_hits": 0,
+      "omitted_witness_edges": 0,
+      "typed_support_from_HOWNET": 15,
+      "typed_support_from_COW": 2,
+      "authored_positive_shapes": 8,
+      "authored_positive_hits": 8,
+      "authored_negative_shapes": 4,
+      "authored_negative_hits": 0,
+      "scope_sample_wall_p50_ms": 9.473700001763063,
+      "scope_sample_wall_p95_ms": 53.69319999954314
+    },
+    "A_without_COW": {
+      "roles": 138,
+      "nonempty_role_spans": 51,
+      "explicit_typed_role_spans": 32,
+      "surface_exact_and_typed": 16,
+      "occurrences": 68,
+      "all_slots_nonempty": 8,
+      "all_slots_certain_typed": 4,
+      "candidate_calls": 508,
+      "observed_packed_nodes": 54,
+      "shape_plan_cache_hits": 0,
+      "omitted_witness_edges": 0,
+      "typed_support_from_HOWNET": 15,
+      "authored_positive_shapes": 8,
+      "authored_positive_hits": 7,
+      "authored_negative_shapes": 4,
+      "authored_negative_hits": 0,
+      "scope_sample_wall_p50_ms": 7.710749998295796,
+      "scope_sample_wall_p95_ms": 52.41380000006757
+    },
+    "A_without_HowNet": {
+      "roles": 138,
+      "nonempty_role_spans": 47,
+      "explicit_typed_role_spans": 28,
+      "surface_exact_and_typed": 15,
+      "occurrences": 68,
+      "all_slots_nonempty": 7,
+      "all_slots_certain_typed": 4,
+      "candidate_calls": 480,
+      "observed_packed_nodes": 24,
+      "shape_plan_cache_hits": 0,
+      "omitted_witness_edges": 0,
+      "typed_support_from_COW": 2,
+      "authored_positive_shapes": 8,
+      "authored_positive_hits": 7,
+      "authored_negative_shapes": 4,
+      "authored_negative_hits": 0,
+      "scope_sample_wall_p50_ms": 2.3587999985466013,
+      "scope_sample_wall_p95_ms": 9.259299997211201
+    },
+    "A_source_restore": {
+      "roles": 138,
+      "nonempty_role_spans": 54,
+      "explicit_typed_role_spans": 32,
+      "surface_exact_and_typed": 16,
+      "occurrences": 68,
+      "all_slots_nonempty": 8,
+      "all_slots_certain_typed": 4,
+      "candidate_calls": 515,
+      "observed_packed_nodes": 54,
+      "shape_plan_cache_hits": 0,
+      "omitted_witness_edges": 0,
+      "typed_support_from_HOWNET": 15,
+      "typed_support_from_COW": 2,
+      "authored_positive_shapes": 8,
+      "authored_positive_hits": 8,
+      "authored_negative_shapes": 4,
+      "authored_negative_hits": 0,
+      "scope_sample_wall_p50_ms": 5.350449999241391,
+      "scope_sample_wall_p95_ms": 22.887899998750072
+    }
+  },
+  "authored_shapes": {
+    "stock": {
+      "classifier": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      },
+      "genitive": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      },
+      "layered-structure": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      },
+      "institution": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      },
+      "coordinate": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      },
+      "relative-time": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      },
+      "hownet-head": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      },
+      "cow-head": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      },
+      "unlicensed-classifier": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      },
+      "unlicensed-functional": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      },
+      "unsupported-proper-sequence": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      },
+      "incompatible-coordination": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      }
+    },
+    "A": {
+      "classifier": {
+        "match": true,
+        "sources": [
+          "COW"
+        ],
+        "certain": true
+      },
+      "genitive": {
+        "match": true,
+        "sources": [
+          "COW",
+          "HOWNET"
+        ],
+        "certain": true
+      },
+      "layered-structure": {
+        "match": true,
+        "sources": [
+          "HOWNET"
+        ],
+        "certain": true
+      },
+      "institution": {
+        "match": true,
+        "sources": [],
+        "certain": true
+      },
+      "coordinate": {
+        "match": true,
+        "sources": [],
+        "certain": false
+      },
+      "relative-time": {
+        "match": true,
+        "sources": [
+          "HOWNET"
+        ],
+        "certain": true
+      },
+      "hownet-head": {
+        "match": true,
+        "sources": [
+          "HOWNET"
+        ],
+        "certain": true
+      },
+      "cow-head": {
+        "match": true,
+        "sources": [
+          "COW",
+          "HOWNET"
+        ],
+        "certain": true
+      },
+      "unlicensed-classifier": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      },
+      "unlicensed-functional": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      },
+      "unsupported-proper-sequence": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      },
+      "incompatible-coordination": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      }
+    },
+    "A_without_COW": {
+      "classifier": {
+        "match": true,
+        "sources": [],
+        "certain": true
+      },
+      "genitive": {
+        "match": true,
+        "sources": [
+          "HOWNET"
+        ],
+        "certain": true
+      },
+      "layered-structure": {
+        "match": true,
+        "sources": [
+          "HOWNET"
+        ],
+        "certain": true
+      },
+      "institution": {
+        "match": true,
+        "sources": [],
+        "certain": true
+      },
+      "coordinate": {
+        "match": true,
+        "sources": [],
+        "certain": false
+      },
+      "relative-time": {
+        "match": true,
+        "sources": [
+          "HOWNET"
+        ],
+        "certain": true
+      },
+      "hownet-head": {
+        "match": true,
+        "sources": [
+          "HOWNET"
+        ],
+        "certain": true
+      },
+      "cow-head": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      },
+      "unlicensed-classifier": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      },
+      "unlicensed-functional": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      },
+      "unsupported-proper-sequence": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      },
+      "incompatible-coordination": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      }
+    },
+    "A_without_HowNet": {
+      "classifier": {
+        "match": true,
+        "sources": [
+          "COW"
+        ],
+        "certain": true
+      },
+      "genitive": {
+        "match": true,
+        "sources": [
+          "COW"
+        ],
+        "certain": true
+      },
+      "layered-structure": {
+        "match": true,
+        "sources": [],
+        "certain": true
+      },
+      "institution": {
+        "match": true,
+        "sources": [],
+        "certain": true
+      },
+      "coordinate": {
+        "match": true,
+        "sources": [],
+        "certain": false
+      },
+      "relative-time": {
+        "match": true,
+        "sources": [],
+        "certain": true
+      },
+      "hownet-head": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      },
+      "cow-head": {
+        "match": true,
+        "sources": [
+          "COW"
+        ],
+        "certain": true
+      },
+      "unlicensed-classifier": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      },
+      "unlicensed-functional": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      },
+      "unsupported-proper-sequence": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      },
+      "incompatible-coordination": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      }
+    },
+    "A_source_restore": {
+      "classifier": {
+        "match": true,
+        "sources": [
+          "COW"
+        ],
+        "certain": true
+      },
+      "genitive": {
+        "match": true,
+        "sources": [
+          "COW",
+          "HOWNET"
+        ],
+        "certain": true
+      },
+      "layered-structure": {
+        "match": true,
+        "sources": [
+          "HOWNET"
+        ],
+        "certain": true
+      },
+      "institution": {
+        "match": true,
+        "sources": [],
+        "certain": true
+      },
+      "coordinate": {
+        "match": true,
+        "sources": [],
+        "certain": false
+      },
+      "relative-time": {
+        "match": true,
+        "sources": [
+          "HOWNET"
+        ],
+        "certain": true
+      },
+      "hownet-head": {
+        "match": true,
+        "sources": [
+          "HOWNET"
+        ],
+        "certain": true
+      },
+      "cow-head": {
+        "match": true,
+        "sources": [
+          "COW",
+          "HOWNET"
+        ],
+        "certain": true
+      },
+      "unlicensed-classifier": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      },
+      "unlicensed-functional": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      },
+      "unsupported-proper-sequence": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      },
+      "incompatible-coordination": {
+        "match": false,
+        "sources": [],
+        "certain": false
+      }
+    }
+  },
+  "installed_lexical_scope": {
+    "stock": {
+      "teacher_nominal_senses_present": 0,
+      "declared_seed_records": 30,
+      "declared_extended_senses": 358
+    },
+    "A": {
+      "teacher_nominal_senses_present": 361,
+      "declared_seed_records": 30,
+      "declared_extended_senses": 358
+    },
+    "A_without_COW": {
+      "teacher_nominal_senses_present": 361,
+      "declared_seed_records": 30,
+      "declared_extended_senses": 358
+    },
+    "A_without_HowNet": {
+      "teacher_nominal_senses_present": 361,
+      "declared_seed_records": 30,
+      "declared_extended_senses": 358
+    },
+    "A_source_restore": {
+      "teacher_nominal_senses_present": 361,
+      "declared_seed_records": 30,
+      "declared_extended_senses": 358
+    }
+  },
+  "full_parse_authored": {
+    "stock": {
+      "a": {
+        "hownet-head": {
+          "target_retained": false,
+          "complete_target_candidates": 0,
+          "status": "UNKNOWN",
+          "used": 358,
+          "target_source_evidence": [],
+          "trace_hints": []
+        },
+        "cow-head": {
+          "target_retained": false,
+          "complete_target_candidates": 0,
+          "status": "PREFERRED",
+          "used": 570,
+          "target_source_evidence": [],
+          "trace_hints": []
+        },
+        "determiner-modifier": {
+          "target_retained": false,
+          "complete_target_candidates": 0,
+          "status": "UNKNOWN",
+          "used": 499,
+          "target_source_evidence": [],
+          "trace_hints": []
+        },
+        "long-quantity": {
+          "target_retained": false,
+          "complete_target_candidates": 0,
+          "status": "UNKNOWN",
+          "used": 460,
+          "target_source_evidence": [],
+          "trace_hints": []
+        }
+      },
+      "b": {
+        "hownet-head": {
+          "target_retained": false,
+          "complete_target_candidates": 0,
+          "status": "UNKNOWN",
+          "used": 117,
+          "target_source_evidence": [],
+          "trace_hints": []
+        },
+        "cow-head": {
+          "target_retained": false,
+          "complete_target_candidates": 0,
+          "status": "PREFERRED",
+          "used": 189,
+          "target_source_evidence": [],
+          "trace_hints": []
+        },
+        "determiner-modifier": {
+          "target_retained": false,
+          "complete_target_candidates": 0,
+          "status": "UNKNOWN",
+          "used": 225,
+          "target_source_evidence": [],
+          "trace_hints": []
+        },
+        "long-quantity": {
+          "target_retained": false,
+          "complete_target_candidates": 0,
+          "status": "UNKNOWN",
+          "used": 157,
+          "target_source_evidence": [],
+          "trace_hints": []
+        }
+      },
+      "joint": {
+        "hownet-head": {
+          "target_retained": false,
+          "complete_target_candidates": 0,
+          "status": "UNKNOWN",
+          "used": 475,
+          "target_source_evidence": [],
+          "trace_hints": []
+        },
+        "cow-head": {
+          "target_retained": false,
+          "complete_target_candidates": 0,
+          "status": "PREFERRED",
+          "used": 759,
+          "target_source_evidence": [],
+          "trace_hints": []
+        },
+        "determiner-modifier": {
+          "target_retained": false,
+          "complete_target_candidates": 0,
+          "status": "UNKNOWN",
+          "used": 724,
+          "target_source_evidence": [],
+          "trace_hints": []
+        },
+        "long-quantity": {
+          "target_retained": false,
+          "complete_target_candidates": 0,
+          "status": "UNKNOWN",
+          "used": 617,
+          "target_source_evidence": [],
+          "trace_hints": []
+        }
+      }
+    },
+    "A": {
+      "a": {
+        "hownet-head": {
+          "target_retained": true,
+          "complete_target_candidates": 5,
+          "status": "PREFERRED",
+          "used": 367,
+          "target_source_evidence": [
+            "COW",
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 1,
+              "lane_steps": 3
+            }
+          ]
+        },
+        "cow-head": {
+          "target_retained": true,
+          "complete_target_candidates": 4,
+          "status": "PREFERRED",
+          "used": 587,
+          "target_source_evidence": [
+            "COW",
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 1,
+              "lane_steps": 8
+            }
+          ]
+        },
+        "determiner-modifier": {
+          "target_retained": true,
+          "complete_target_candidates": 20,
+          "status": "PREFERRED",
+          "used": 564,
+          "target_source_evidence": [
+            "COW",
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 2,
+              "lane_steps": 5
+            }
+          ]
+        },
+        "long-quantity": {
+          "target_retained": true,
+          "complete_target_candidates": 5,
+          "status": "PREFERRED",
+          "used": 478,
+          "target_source_evidence": [
+            "COW",
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 2,
+              "lane_steps": 8
+            }
+          ]
+        }
+      },
+      "b": {
+        "hownet-head": {
+          "target_retained": true,
+          "complete_target_candidates": 5,
+          "status": "PREFERRED",
+          "used": 104,
+          "target_source_evidence": [
+            "COW",
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 1,
+              "lane_steps": 3
+            }
+          ]
+        },
+        "cow-head": {
+          "target_retained": true,
+          "complete_target_candidates": 4,
+          "status": "PREFERRED",
+          "used": 214,
+          "target_source_evidence": [
+            "COW",
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 1,
+              "lane_steps": 8
+            }
+          ]
+        },
+        "determiner-modifier": {
+          "target_retained": true,
+          "complete_target_candidates": 20,
+          "status": "PREFERRED",
+          "used": 294,
+          "target_source_evidence": [
+            "COW",
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 2,
+              "lane_steps": 5
+            }
+          ]
+        },
+        "long-quantity": {
+          "target_retained": true,
+          "complete_target_candidates": 5,
+          "status": "PREFERRED",
+          "used": 137,
+          "target_source_evidence": [
+            "COW",
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 2,
+              "lane_steps": 8
+            }
+          ]
+        }
+      },
+      "joint": {
+        "hownet-head": {
+          "target_retained": true,
+          "complete_target_candidates": 5,
+          "status": "PREFERRED",
+          "used": 471,
+          "target_source_evidence": [
+            "COW",
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 11,
+              "packed_nodes": 1,
+              "lane_steps": 3
+            },
+            {
+              "plan_hits": 11,
+              "packed_nodes": 1,
+              "lane_steps": 3
+            }
+          ]
+        },
+        "cow-head": {
+          "target_retained": true,
+          "complete_target_candidates": 4,
+          "status": "PREFERRED",
+          "used": 801,
+          "target_source_evidence": [
+            "COW",
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 19,
+              "packed_nodes": 1,
+              "lane_steps": 8
+            },
+            {
+              "plan_hits": 19,
+              "packed_nodes": 1,
+              "lane_steps": 8
+            }
+          ]
+        },
+        "determiner-modifier": {
+          "target_retained": true,
+          "complete_target_candidates": 21,
+          "status": "PREFERRED",
+          "used": 858,
+          "target_source_evidence": [
+            "COW",
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 43,
+              "packed_nodes": 2,
+              "lane_steps": 5
+            },
+            {
+              "plan_hits": 43,
+              "packed_nodes": 2,
+              "lane_steps": 5
+            }
+          ]
+        },
+        "long-quantity": {
+          "target_retained": true,
+          "complete_target_candidates": 5,
+          "status": "PREFERRED",
+          "used": 615,
+          "target_source_evidence": [
+            "COW",
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 25,
+              "packed_nodes": 2,
+              "lane_steps": 8
+            },
+            {
+              "plan_hits": 25,
+              "packed_nodes": 2,
+              "lane_steps": 8
+            }
+          ]
+        }
+      }
+    },
+    "A_without_COW": {
+      "a": {
+        "hownet-head": {
+          "target_retained": true,
+          "complete_target_candidates": 2,
+          "status": "PREFERRED",
+          "used": 259,
+          "target_source_evidence": [
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 1,
+              "lane_steps": 3
+            }
+          ]
+        },
+        "cow-head": {
+          "target_retained": false,
+          "complete_target_candidates": 0,
+          "status": "PREFERRED",
+          "used": 410,
+          "target_source_evidence": [],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 0,
+              "lane_steps": 7
+            }
+          ]
+        },
+        "determiner-modifier": {
+          "target_retained": true,
+          "complete_target_candidates": 20,
+          "status": "PREFERRED",
+          "used": 484,
+          "target_source_evidence": [
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 2,
+              "lane_steps": 5
+            }
+          ]
+        },
+        "long-quantity": {
+          "target_retained": true,
+          "complete_target_candidates": 2,
+          "status": "PREFERRED",
+          "used": 248,
+          "target_source_evidence": [
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 2,
+              "lane_steps": 8
+            }
+          ]
+        }
+      },
+      "b": {
+        "hownet-head": {
+          "target_retained": true,
+          "complete_target_candidates": 2,
+          "status": "PREFERRED",
+          "used": 98,
+          "target_source_evidence": [
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 1,
+              "lane_steps": 3
+            }
+          ]
+        },
+        "cow-head": {
+          "target_retained": false,
+          "complete_target_candidates": 0,
+          "status": "PREFERRED",
+          "used": 157,
+          "target_source_evidence": [],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 0,
+              "lane_steps": 7
+            }
+          ]
+        },
+        "determiner-modifier": {
+          "target_retained": true,
+          "complete_target_candidates": 16,
+          "status": "PREFERRED",
+          "used": 214,
+          "target_source_evidence": [
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 2,
+              "lane_steps": 5
+            }
+          ]
+        },
+        "long-quantity": {
+          "target_retained": true,
+          "complete_target_candidates": 2,
+          "status": "PREFERRED",
+          "used": 131,
+          "target_source_evidence": [
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 2,
+              "lane_steps": 8
+            }
+          ]
+        }
+      },
+      "joint": {
+        "hownet-head": {
+          "target_retained": true,
+          "complete_target_candidates": 2,
+          "status": "PREFERRED",
+          "used": 357,
+          "target_source_evidence": [
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 11,
+              "packed_nodes": 1,
+              "lane_steps": 3
+            },
+            {
+              "plan_hits": 11,
+              "packed_nodes": 1,
+              "lane_steps": 3
+            }
+          ]
+        },
+        "cow-head": {
+          "target_retained": false,
+          "complete_target_candidates": 0,
+          "status": "PREFERRED",
+          "used": 567,
+          "target_source_evidence": [],
+          "trace_hints": [
+            {
+              "plan_hits": 19,
+              "packed_nodes": 0,
+              "lane_steps": 7
+            },
+            {
+              "plan_hits": 19,
+              "packed_nodes": 0,
+              "lane_steps": 7
+            }
+          ]
+        },
+        "determiner-modifier": {
+          "target_retained": true,
+          "complete_target_candidates": 20,
+          "status": "PREFERRED",
+          "used": 698,
+          "target_source_evidence": [
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 43,
+              "packed_nodes": 2,
+              "lane_steps": 5
+            },
+            {
+              "plan_hits": 43,
+              "packed_nodes": 2,
+              "lane_steps": 5
+            }
+          ]
+        },
+        "long-quantity": {
+          "target_retained": true,
+          "complete_target_candidates": 2,
+          "status": "PREFERRED",
+          "used": 379,
+          "target_source_evidence": [
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 25,
+              "packed_nodes": 2,
+              "lane_steps": 8
+            },
+            {
+              "plan_hits": 25,
+              "packed_nodes": 2,
+              "lane_steps": 8
+            }
+          ]
+        }
+      }
+    },
+    "A_without_HowNet": {
+      "a": {
+        "hownet-head": {
+          "target_retained": false,
+          "complete_target_candidates": 0,
+          "status": "UNKNOWN",
+          "used": 323,
+          "target_source_evidence": [],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 0,
+              "lane_steps": 2
+            }
+          ]
+        },
+        "cow-head": {
+          "target_retained": true,
+          "complete_target_candidates": 3,
+          "status": "PREFERRED",
+          "used": 333,
+          "target_source_evidence": [
+            "COW"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 1,
+              "lane_steps": 8
+            }
+          ]
+        },
+        "determiner-modifier": {
+          "target_retained": true,
+          "complete_target_candidates": 4,
+          "status": "PREFERRED",
+          "used": 236,
+          "target_source_evidence": [
+            "COW"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 1,
+              "lane_steps": 4
+            }
+          ]
+        },
+        "long-quantity": {
+          "target_retained": true,
+          "complete_target_candidates": 4,
+          "status": "PREFERRED",
+          "used": 402,
+          "target_source_evidence": [
+            "COW"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 2,
+              "lane_steps": 8
+            }
+          ]
+        }
+      },
+      "b": {
+        "hownet-head": {
+          "target_retained": false,
+          "complete_target_candidates": 0,
+          "status": "UNKNOWN",
+          "used": 125,
+          "target_source_evidence": [],
+          "trace_hints": [
+            {
+              "plan_hits": 9,
+              "packed_nodes": 0,
+              "lane_steps": 2
+            },
+            {
+              "plan_hits": 9,
+              "packed_nodes": 0,
+              "lane_steps": 2
+            }
+          ]
+        },
+        "cow-head": {
+          "target_retained": true,
+          "complete_target_candidates": 3,
+          "status": "PREFERRED",
+          "used": 140,
+          "target_source_evidence": [
+            "COW"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 1,
+              "lane_steps": 8
+            }
+          ]
+        },
+        "determiner-modifier": {
+          "target_retained": true,
+          "complete_target_candidates": 4,
+          "status": "PREFERRED",
+          "used": 195,
+          "target_source_evidence": [
+            "COW"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 1,
+              "lane_steps": 4
+            }
+          ]
+        },
+        "long-quantity": {
+          "target_retained": true,
+          "complete_target_candidates": 4,
+          "status": "PREFERRED",
+          "used": 135,
+          "target_source_evidence": [
+            "COW"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 2,
+              "lane_steps": 8
+            }
+          ]
+        }
+      },
+      "joint": {
+        "hownet-head": {
+          "target_retained": false,
+          "complete_target_candidates": 0,
+          "status": "UNKNOWN",
+          "used": 448,
+          "target_source_evidence": [],
+          "trace_hints": [
+            {
+              "plan_hits": 21,
+              "packed_nodes": 0,
+              "lane_steps": 2
+            },
+            {
+              "plan_hits": 21,
+              "packed_nodes": 0,
+              "lane_steps": 2
+            },
+            {
+              "plan_hits": 21,
+              "packed_nodes": 0,
+              "lane_steps": 2
+            }
+          ]
+        },
+        "cow-head": {
+          "target_retained": true,
+          "complete_target_candidates": 3,
+          "status": "PREFERRED",
+          "used": 473,
+          "target_source_evidence": [
+            "COW"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 18,
+              "packed_nodes": 1,
+              "lane_steps": 8
+            },
+            {
+              "plan_hits": 18,
+              "packed_nodes": 1,
+              "lane_steps": 8
+            }
+          ]
+        },
+        "determiner-modifier": {
+          "target_retained": true,
+          "complete_target_candidates": 4,
+          "status": "PREFERRED",
+          "used": 431,
+          "target_source_evidence": [
+            "COW"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 42,
+              "packed_nodes": 1,
+              "lane_steps": 4
+            },
+            {
+              "plan_hits": 42,
+              "packed_nodes": 1,
+              "lane_steps": 4
+            }
+          ]
+        },
+        "long-quantity": {
+          "target_retained": true,
+          "complete_target_candidates": 4,
+          "status": "PREFERRED",
+          "used": 537,
+          "target_source_evidence": [
+            "COW"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 25,
+              "packed_nodes": 2,
+              "lane_steps": 8
+            },
+            {
+              "plan_hits": 25,
+              "packed_nodes": 2,
+              "lane_steps": 8
+            }
+          ]
+        }
+      }
+    },
+    "A_source_restore": {
+      "a": {
+        "hownet-head": {
+          "target_retained": true,
+          "complete_target_candidates": 5,
+          "status": "PREFERRED",
+          "used": 367,
+          "target_source_evidence": [
+            "COW",
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 1,
+              "lane_steps": 3
+            }
+          ]
+        },
+        "cow-head": {
+          "target_retained": true,
+          "complete_target_candidates": 4,
+          "status": "PREFERRED",
+          "used": 587,
+          "target_source_evidence": [
+            "COW",
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 1,
+              "lane_steps": 8
+            }
+          ]
+        },
+        "determiner-modifier": {
+          "target_retained": true,
+          "complete_target_candidates": 20,
+          "status": "PREFERRED",
+          "used": 564,
+          "target_source_evidence": [
+            "COW",
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 2,
+              "lane_steps": 5
+            }
+          ]
+        },
+        "long-quantity": {
+          "target_retained": true,
+          "complete_target_candidates": 5,
+          "status": "PREFERRED",
+          "used": 478,
+          "target_source_evidence": [
+            "COW",
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 2,
+              "lane_steps": 8
+            }
+          ]
+        }
+      },
+      "b": {
+        "hownet-head": {
+          "target_retained": true,
+          "complete_target_candidates": 5,
+          "status": "PREFERRED",
+          "used": 104,
+          "target_source_evidence": [
+            "COW",
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 1,
+              "lane_steps": 3
+            }
+          ]
+        },
+        "cow-head": {
+          "target_retained": true,
+          "complete_target_candidates": 4,
+          "status": "PREFERRED",
+          "used": 214,
+          "target_source_evidence": [
+            "COW",
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 1,
+              "lane_steps": 8
+            }
+          ]
+        },
+        "determiner-modifier": {
+          "target_retained": true,
+          "complete_target_candidates": 20,
+          "status": "PREFERRED",
+          "used": 294,
+          "target_source_evidence": [
+            "COW",
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 2,
+              "lane_steps": 5
+            }
+          ]
+        },
+        "long-quantity": {
+          "target_retained": true,
+          "complete_target_candidates": 5,
+          "status": "PREFERRED",
+          "used": 137,
+          "target_source_evidence": [
+            "COW",
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 0,
+              "packed_nodes": 2,
+              "lane_steps": 8
+            }
+          ]
+        }
+      },
+      "joint": {
+        "hownet-head": {
+          "target_retained": true,
+          "complete_target_candidates": 5,
+          "status": "PREFERRED",
+          "used": 471,
+          "target_source_evidence": [
+            "COW",
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 11,
+              "packed_nodes": 1,
+              "lane_steps": 3
+            },
+            {
+              "plan_hits": 11,
+              "packed_nodes": 1,
+              "lane_steps": 3
+            }
+          ]
+        },
+        "cow-head": {
+          "target_retained": true,
+          "complete_target_candidates": 4,
+          "status": "PREFERRED",
+          "used": 801,
+          "target_source_evidence": [
+            "COW",
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 19,
+              "packed_nodes": 1,
+              "lane_steps": 8
+            },
+            {
+              "plan_hits": 19,
+              "packed_nodes": 1,
+              "lane_steps": 8
+            }
+          ]
+        },
+        "determiner-modifier": {
+          "target_retained": true,
+          "complete_target_candidates": 21,
+          "status": "PREFERRED",
+          "used": 858,
+          "target_source_evidence": [
+            "COW",
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 43,
+              "packed_nodes": 2,
+              "lane_steps": 5
+            },
+            {
+              "plan_hits": 43,
+              "packed_nodes": 2,
+              "lane_steps": 5
+            }
+          ]
+        },
+        "long-quantity": {
+          "target_retained": true,
+          "complete_target_candidates": 5,
+          "status": "PREFERRED",
+          "used": 615,
+          "target_source_evidence": [
+            "COW",
+            "HOWNET"
+          ],
+          "trace_hints": [
+            {
+              "plan_hits": 25,
+              "packed_nodes": 2,
+              "lane_steps": 8
+            },
+            {
+              "plan_hits": 25,
+              "packed_nodes": 2,
+              "lane_steps": 8
+            }
+          ]
+        }
+      }
+    }
+  },
+  "source_restore_aggregate_exact": true,
+  "full_shape_restore_exact": true,
+  "private_trace_sha256": "1fc2d05488626cb35758ae5b9860126973529ce99f999141ded400ad640eb1e2",
+  "private_trace_bytes": 3433599
+}

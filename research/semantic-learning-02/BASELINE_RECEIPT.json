@@ -1,0 +1,24 @@
+{
+  "task_pack_sha256": "aeaafc106c94a9a4496ca7dad99d3408cab3260e19827847d6ef9847cdffcab2",
+  "task_pack_CRC": "pass",
+  "task_pack_members_verified": 22,
+  "FDA_result_sha256": "4c4776b7189540aad8e96d287524b527fd0b6ebcd81a1dbce54ace8183df3282",
+  "FDA_result_members_verified": 117,
+  "fda_git_head": "bcbac8388698be671bc51d8afce1939fbc3afba6",
+  "upstream_pr": 14,
+  "sl01_pr": 13,
+  "sl01_pr_head": "684e8873d9e89c06ccf3fd662ee88c5b0e9331f7",
+  "sl01_runtime_commit": "4124ac5a6c02c5b6a6d704c931a602df9872c003",
+  "asset_sha256": {
+    "source": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991",
+    "overlay": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f",
+    "context_overlay": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675",
+    "W1": "afeada9ed78b3333da880ef1b454d524354f2c0c17a95af3aa80b3873afcec79"
+  },
+  "FDA_private_index_count": 28125,
+  "FDA_private_index_sha256": "16d6ca3a61426f4feeaa5f0399d6c90c3bd1ebb57386eaa54c14fef5f88746ec",
+  "workstate": "preflight AUTHORIZED",
+  "reference_unit_tests_passed": 34,
+  "reference_actual_live_tests": 9,
+  "research_branch": "research/semantic-learning-02"
+}

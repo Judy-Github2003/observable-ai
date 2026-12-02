@@ -1,0 +1,117 @@
+{
+  "train_runs": [
+    {
+      "measured_round": 0,
+      "path_sha256": "be91a57cb5b36184ec004c2083fcbd793379b9e09f96b55cfb13caa2339b45c6",
+      "tune_N": 401,
+      "calibration_N": 668,
+      "tune_retained": 232,
+      "tune_top1": 229,
+      "tune_correct": 197,
+      "tune_wrong": 133,
+      "calibration_correct": 255,
+      "calibration_wrong": 164,
+      "role_positive_fit_native": 10
+    },
+    {
+      "measured_round": 1,
+      "path_sha256": "77da80f3787e4b6817350a40f3394df8cd67b24cbf0757b31e39c49f4525e134",
+      "tune_N": 401,
+      "calibration_N": 668,
+      "tune_retained": 232,
+      "tune_top1": 228,
+      "tune_correct": 207,
+      "tune_wrong": 138,
+      "calibration_correct": 281,
+      "calibration_wrong": 154,
+      "role_positive_fit_native": 10
+    },
+    {
+      "measured_round": 2,
+      "path_sha256": "ad84d82fc4cf1ed5415893e01a1f043d592a31d2f3c616b02d2845b131fab50c",
+      "tune_N": 401,
+      "calibration_N": 668,
+      "tune_retained": 233,
+      "tune_top1": 232,
+      "tune_correct": 232,
+      "tune_wrong": 141,
+      "calibration_correct": 295,
+      "calibration_wrong": 153,
+      "role_positive_fit_native": 10
+    },
+    {
+      "measured_round": 3,
+      "path_sha256": "906a38ee89b27e0bb73f97c3dd6b393b75969c9b004d0219721df362ef33c12a",
+      "tune_N": 401,
+      "calibration_N": 668,
+      "tune_retained": 233,
+      "tune_top1": 232,
+      "tune_correct": 232,
+      "tune_wrong": 138,
+      "calibration_correct": 294,
+      "calibration_wrong": 155,
+      "role_positive_fit_native": 10
+    }
+  ],
+  "chosen": {
+    "measured_round": 3,
+    "path_sha256": "906a38ee89b27e0bb73f97c3dd6b393b75969c9b004d0219721df362ef33c12a",
+    "tune_N": 401,
+    "calibration_N": 668,
+    "tune_retained": 233,
+    "tune_top1": 232,
+    "tune_correct": 232,
+    "tune_wrong": 138,
+    "calibration_correct": 294,
+    "calibration_wrong": 155,
+    "role_positive_fit_native": 10
+  },
+  "weight_sha256": "a283d3a6de326050c50701145b2c29d5d2839a2c7fd34fcf1ffb75f476dfc20b",
+  "selection_policy": "maximize held development correct-retained, then top1 and correct acceptance, then fewer tune wrong accepts. Calibration wrong count <= E0. Ties prefer earlier.",
+  "compared_to_no_update": [
+    {
+      "fit/N": 3920,
+      "fit/candidate_sha256_changed": 2424,
+      "fit/root_identity_sha256_changed": 639,
+      "fit/generated_sha256_changed": 1697,
+      "tune/N": 466,
+      "tune/candidate_sha256_changed": 398,
+      "tune/root_identity_sha256_changed": 149,
+      "tune/generated_sha256_changed": 334,
+      "calibration/N": 668,
+      "calibration/candidate_sha256_changed": 444,
+      "calibration/root_identity_sha256_changed": 92,
+      "calibration/generated_sha256_changed": 265
+    },
+    {
+      "fit/N": 3920,
+      "fit/candidate_sha256_changed": 2418,
+      "fit/root_identity_sha256_changed": 663,
+      "fit/generated_sha256_changed": 1704,
+      "tune/N": 466,
+      "tune/candidate_sha256_changed": 397,
+      "tune/root_identity_sha256_changed": 145,
+      "tune/generated_sha256_changed": 333,
+      "calibration/N": 668,
+      "calibration/candidate_sha256_changed": 438,
+      "calibration/root_identity_sha256_changed": 86,
+      "calibration/generated_sha256_changed": 265
+    },
+    {
+      "fit/N": 3920,
+      "fit/candidate_sha256_changed": 2444,
+      "fit/root_identity_sha256_changed": 662,
+      "fit/generated_sha256_changed": 1799,
+      "tune/N": 466,
+      "tune/candidate_sha256_changed": 397,
+      "tune/root_identity_sha256_changed": 145,
+      "tune/generated_sha256_changed": 340,
+      "calibration/N": 668,
+      "calibration/candidate_sha256_changed": 442,
+      "calibration/root_identity_sha256_changed": 85,
+      "calibration/generated_sha256_changed": 286
+    }
+  ],
+  "sealed_results_read": false,
+  "selection_stage_notice": "candidate and generated digests are order-sensitive; top1 is separately compared"
+}
