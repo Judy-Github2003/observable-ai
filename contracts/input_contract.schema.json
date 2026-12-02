@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "STCN01 prediction input v1",
+  "type": "object",
+  "required": ["id", "text", "arm"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "minLength": 1},
+    "text": {"type": "string", "minLength": 1},
+    "arm": {"enum": ["A", "B", "C", "D"]},
+    "tokens": {"type": "array", "items": {"type": "object", "required": ["id", "text", "start", "end"], "additionalProperties": false, "properties": {"id": {"type": "string"}, "text": {"type": "string"}, "start": {"type": "integer", "minimum": 0}, "end": {"type": "integer", "minimum": 1}, "pos": {"type": "string"}}}},
+    "syntax_hint": {"type": "array", "items": {"type": "object", "required": ["head", "dependent", "relation"], "additionalProperties": false, "properties": {"head": {"type": ["string", "null"]}, "dependent": {"type": "string"}, "relation": {"type": "string"}}}}
+  },
+  "allOf": [
+    {"if": {"properties": {"arm": {"const": "B"}}}, "then": {"not": {"anyOf": [{"required": ["tokens"]}, {"required": ["syntax_hint"]}]}}, "else": {"required": ["tokens"]}},
+    {"if": {"properties": {"arm": {"const": "D"}}}, "then": {"required": ["syntax_hint"]}, "else": {"not": {"required": ["syntax_hint"]}}}
+  ],
+  "$comment": "Codepoint half-open spans in text. A receives boundary only; C receives POS. E uses separate semantic-input adapter; never add reference/answer to A/B/C/D. Additional cross-field checks in tools/input_contract.py."
+}

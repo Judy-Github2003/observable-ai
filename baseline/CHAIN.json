@@ -1,0 +1,30 @@
+[
+  {
+    "name": "FDA_REPAIR_01_RESULT_2026-12-02.zip",
+    "sha256": "9b05bd5d679f79d9f00d6d7df3610edc64876f081ff339b81e058d16a4895223",
+    "members": 60,
+    "manifest_members": 59,
+    "next": "baseline/FDA_03_RESULT_2026-12-02.zip"
+  },
+  {
+    "name": "FDA_03_RESULT_2026-12-02.zip",
+    "sha256": "af0b9ef3f434c6bbcfb896dce1e775b4c73ee52cf00172b768d9a5c94e7173cf",
+    "members": 83,
+    "manifest_members": 82,
+    "next": "baseline/FDA_02_RESULT_2026-12-02.zip"
+  },
+  {
+    "name": "FDA_02_RESULT_2026-12-02.zip",
+    "sha256": "4829007b8a3b9b6876eb5584ecaca756b7faecb27c576ff16aff2b53189ecbbd",
+    "members": 93,
+    "manifest_members": 92,
+    "next": "baseline/SEMANTIC_LEARNING_02_RESULT_2026-12-02.zip"
+  },
+  {
+    "name": "SEMANTIC_LEARNING_02_RESULT_2026-12-02.zip",
+    "sha256": "ad47ebe091d7cefcd164139b40fa717108367a3b32ffc0382b5b1d965224de6e",
+    "members": 203,
+    "manifest_members": 202,
+    "next": null
+  }
+]
