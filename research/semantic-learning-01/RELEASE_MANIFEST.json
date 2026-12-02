@@ -1,0 +1,47 @@
+{
+  "task": "SEMANTIC-LEARNING-01",
+  "runtime_commit": "4124ac5a6c02c5b6a6d704c931a602df9872c003",
+  "candidate_git_sha": "4124ac5a6c02c5b6a6d704c931a602df9872c003",
+  "parent_git_sha": "cdfe43a2c043197383927130290f757560634817",
+  "parent_pr": 12,
+  "runtime_blob_sha256": {
+    "sl01/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sl01/__main__.py": "36104e70052115c00bc41082cab3cbfa0dbe4f016d7ecf1187f5d00e4c682ced",
+    "sl01/attribution.py": "373b5c679b7b754a7f1ec7479fb1669a8912643fd3915d1b02ef0374d57af7ca",
+    "sl01/calibration.py": "427cb9f914d7ea4c1e329dc35102a1ae27add4c7a9b552acba4b4a608acd1ffe",
+    "sl01/capture.py": "bc4d5090a2f5cf777e7785da37ce2a2d44d0a7ef29cf6dc74007666edb5a4bc3",
+    "sl01/contracts.py": "7bd2daeb00b32aacd408b96110562ec61a388410e781cd2b04773ac6f65e3a0c",
+    "sl01/diagnostics.py": "510e731b1a9ca220401df89c12a998976f6fefc74d03e3e5dd9cbb09c81ec5bd",
+    "sl01/features.py": "87659b5a6a4a2e4f8d85bf10a6e6b089bfdbda377951a4e4fef31bc8a27b002c",
+    "sl01/fit_capture.py": "7db7f76ed0c061d72da8103676bb4e74a28cdc181747f2ccfa7b7119c95028bb",
+    "sl01/forest_training.py": "90e86d47086fcd99c2ed1294452887109102ce0881d922ffa8bca51bf52b9b0c",
+    "sl01/kva_exact.py": "33105c4dbf422fb009811dd0443e6bd6fa19ee02670812577e8eef84d4bbe840",
+    "sl01/live.py": "014c530a2c3f5e50ad1aafeee295e466716dc9ccf185ce48d5f3fc5e30f6b66f",
+    "sl01/losses.py": "a9cf8346508963af5d43d16db1ce7797277f340b1370bbfa4b7e99639889eaa4",
+    "sl01/objectives.py": "9a5657423ce89b712fb8e23e848bca7be6664c0f810ea0d6e88326b516495889",
+    "sl01/offline.py": "18c9b4e17c65b779d13a2a4cc10cacdb34929c0dcabb545f285516eb0414f392",
+    "sl01/packed.py": "15d92f07d3bf56c272148523bf211775973c1265562e9e2cce23afdfc3d8116f",
+    "sl01/params.py": "38abd4d32a10c5b53187f9bc362de3c126cca0ede624e02086584d6211380b3c",
+    "sl01/release_weights.json": "afeada9ed78b3333da880ef1b454d524354f2c0c17a95af3aa80b3873afcec79",
+    "sl01/role_forest.py": "8f7085612c1a6a26a59f56adac28a013d22c9dca31fef6635ec9ef2fac537893",
+    "sl01/training.py": "9e63e5a69cc49a3f6f0dabb6c80b590651e7f8adec5ab773c208c18ff25b6f38"
+  },
+  "weights_file": "sl01/release_weights.json",
+  "weights_sha256": "afeada9ed78b3333da880ef1b454d524354f2c0c17a95af3aa80b3873afcec79",
+  "trained_checkpoint": "W1",
+  "checkpoint_semantic_sha256": "e2cef513143bcf45c8722c99ace8a9d3ad1d5544e5d832623ce937bf561c6c6c",
+  "selection": "highest regenerated exact-top1 on development tune families; prior experimental W2 and W3 retained",
+  "frozen_at_utc": "2026-12-02T09:37:32.312809+00:00",
+  "knowledge_enabled": true,
+  "sealed": {
+    "inputs_sha256": "749bb3192c6492c4158c2bbd029365229d5d37f8ae58102be7df664280f008d5",
+    "references_sha256": "1a457a1be23d6cf320fd91e7021d1a4e973978f89c72d41af782cbe01a3f5e2a",
+    "custody_utc": "2026-12-02T09:28:50Z"
+  },
+  "assets": {
+    "SC02": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991",
+    "SCV2-overlay": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f",
+    "MiCLS": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675"
+  },
+  "status": "RESEARCH_CANDIDATE"
+}

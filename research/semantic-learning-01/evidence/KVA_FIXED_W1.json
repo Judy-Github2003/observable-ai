@@ -1,0 +1,3654 @@
+{
+  "protocol": "SL01-KVA-DEVELOPMENT-v1",
+  "units": 100,
+  "set_count": 32,
+  "coalition_requests": 3200,
+  "restore_requests": 100,
+  "restored_semantics_exactly": true,
+  "activation_eda": "retained_evidence metrics are coarse markers of retained graph/proof identity, not correctness or complete invocation counts",
+  "intervention": "Frozen W1 and same text/budget. Sources are removed from candidate generation and ranking via existing switches. No refitting in this estimand.",
+  "bootstrap": "1,000 paired cluster resamples of measured per-case exact Shapley values; finite fit-informed development sample, not independent validation.",
+  "scope_intervention": "Disables SCVC02 scope contracts and SS01 scope constraints. The separate SS02-construction switch controls its compiled frames and recursive scope proposals. New SL01 contracts remain disabled in all arms.",
+  "ranking_note": "Generated oracle restricted to the paired intersection of observable root traces, with root trace coverage separate.",
+  "cohort": {
+    "protocol": "SL01-KVA-DEVELOPMENT-v1",
+    "cases": 100,
+    "strict_graph_units": 93,
+    "native_partial_role_units": 7,
+    "source_prompt_sha256": "fd5b9d1c594fe75a94da5c705217a0e9e797b8ea8528f6ba4f0c093988117dee",
+    "source_label_sha256": "de97a1845586f48e899c37c6eb6f0d2ca84de5ec80c5bf3485d42b0e7aa4b853",
+    "sample_prompt_sha256": "ceb5efa3b36f5377645947174efa4c517e2914dc443604187d450fc1de299b1e",
+    "sample_label_sha256": "0b9a68f0e5ebb1bf2c06bf4f2a2a3aa413aebabaf6cf3b412ef46ef6a475f7f5",
+    "groups": {
+      "complex_logic": 7,
+      "flat:active": 7,
+      "flat:disposal": 7,
+      "flat:location": 6,
+      "nested:binary": 6,
+      "nested:negation": 6,
+      "predicate_roles": 6,
+      "scope:alternative": 6,
+      "scope:before": 6,
+      "scope:necessity": 6,
+      "scope:quote": 6,
+      "scope:reverse": 6,
+      "shared:nested": 6,
+      "shared:sequence": 6,
+      "syntax_construction": 6,
+      "native_role": 7
+    },
+    "partitions": {
+      "fit": 66,
+      "calibration": 19,
+      "tune": 15
+    },
+    "source_origins": {
+      "prior_main_development": 19,
+      "prior_controlled": 74,
+      "AS-SRL": 7
+    },
+    "switches": {
+      "HowNet": [
+        "HowNet"
+      ],
+      "COW": [
+        "COW"
+      ],
+      "AS-SRL": [
+        "AS-SRL"
+      ],
+      "scope-contracts": [
+        "scope-contracts",
+        "scope-constraints"
+      ],
+      "SS02-construction": [
+        "new-construction"
+      ]
+    },
+    "new_SL01_contracts_enabled": false,
+    "interpretation": "Development cohort balanced by recorded group. AS-SRL native cases are separately scored on observed role span only. No sealed prompts or receipts touch selection."
+  },
+  "replay": {
+    "coalition_count": 32,
+    "observed_pairs": 3200,
+    "restore_pairs": 100,
+    "mask_players": [
+      "HowNet",
+      "COW",
+      "AS-SRL",
+      "scope-contracts",
+      "SS02-construction"
+    ],
+    "runtime_sha256": {
+      "semantic-conversion-02/scvc02/__init__.py": "9425393547ae909dbc6b35af9f391d114c11ef1ef892c9b8bb76d0169b4d7560",
+      "semantic-conversion-02/scvc02/__main__.py": "ab1a0dbad0377e850824b66b35b63cdcca17f70971ca563bb8995d43f9a5e5b8",
+      "semantic-conversion-02/scvc02/composition.py": "6c304d07717f3db9264fe6a8b6050ade43c2582759db608cba22beca3f47a35a",
+      "semantic-conversion-02/scvc02/discourse.py": "53d9966706a0f8ead927b6af7ebbcd1f382de02b4c13160f1a60a5a3990b8e89",
+      "semantic-conversion-02/scvc02/engine.py": "6fc250c20170c32e77edadd6bb81a34ee57c5f4fa68f8f0933cad8799bbf0d8a",
+      "semantic-conversion-02/scvc02/inference.py": "04738c65c1a83d8e62c1c3cfa965be9b0d8c0ba95097c0bd895231daa66e6dc2",
+      "semantic-conversion-02/scvc02/micls_context.py": "46a311135c2a1602a811fa4902cfe0120acc553ad567bb6f65a41119a6805190",
+      "semantic-conversion-02/scvc02/realization.py": "af6b64a7ad86ac54aa91e83e85cb520b1f32b4a422923eb8b67c80e4f871b22c",
+      "semantic-conversion-02/scvc02/scope.py": "d1790d8ffe0d17eb9601de1c77c61c68470ca4a4556ea782c26909c47aa35f60",
+      "semantic-conversion-02/scvc02/source_frames.py": "f611172ac5e4bb67ffa098fb4931e18b719b673a2787abed6f2d7ff64598d3ad",
+      "semantic-conversion-02/scvc02/source_layouts.py": "0af868cc46a3c40efc8d700419e3364cef4bf7aa98da56a2e6f3adb2c7dcb258",
+      "semantic-conversion-02/scvc02/source_lexical.py": "5b50e4e05011f9efdd79ca649401283208ebc1521b917ac9f45f0cd3417b759d",
+      "semantic-conversion-02/scvc02/sources.py": "ce1411e43a994962b47373508d681225a38b0b045b1530320d4651a2d0027aee",
+      "semantic-conversion-02/scvc02/teacher.py": "ad7c5ab2ace755a75e114c86bfe02efb8bda5cae90aef977ba3413557eb3e4e5",
+      "semantic-solver-01/solver01/__main__.py": "e2ef070bbc982399333057f8dad04a8f5e1cd24ae37bb7241bc196b28365ca27",
+      "semantic-solver-01/solver01/binding.py": "021f861f831040645ac1a828830135829b354b6cbc6ec42aa4ac2ff576892024",
+      "semantic-solver-01/solver01/constraints.py": "276cd0a265b242c5583cff1303d8ca7dbf8540c7b72506ac23290f1ff57956e4",
+      "semantic-solver-01/solver01/coverage.py": "b339bf49c51b4c52b0cf028ae997c09dee2cfa563771354e6e06f0f38b763be7",
+      "semantic-solver-01/solver01/decision.py": "2cca3560f6961e319fc5013f3f3f00e013a7d1c79f101ec47b9c5b12b7eae0df",
+      "semantic-solver-01/solver01/derive.py": "f1bc3e61379935f4a0c74865b8fb85dbbc4fde44785ba03182c7aa91c4dc0413",
+      "semantic-solver-01/solver01/engine.py": "8770c21ea3f7aa94de188429d0f2ae0d40ff0e97fd5ddc1cf12ec6d2064dd3ff",
+      "semantic-solver-01/solver01/forest.py": "7e2481fafbd9f147302505ad5a76219ef83086e81d48b1a6d2691ef9e8c8b7ff",
+      "semantic-solver-01/solver01/native_frames.py": "1778f3e0684d33e1a2fd1fef8498ea99b66d8dde8baf72817e925a056e51e0d3",
+      "semantic-solver-01/solver01/recursive.py": "3778f04673c3e3c2faed0954b42085dea0021733f63877e3e58241e74549e0fd",
+      "semantic-solver-01/solver01/validator.py": "8db00e7e938f61be609f8a8f57055dffd813d8b2c4ca8e92416ffdb57298fae4",
+      "semantic-solver-01/solver01/witnesses.py": "656cb6122a414b4078c3e7a327faed949eb2c4733e66148538ab194dad517e69",
+      "semantic-solver-02/solver02/__main__.py": "e7a648828beefb8cf260a85e499286475cfaf2be41463d5335bb5a2fec364921",
+      "semantic-solver-02/solver02/aliases.py": "b69e47af6a7dae65466c2686282f62995d058110bee1c0004ad267b524878552",
+      "semantic-solver-02/solver02/construction.py": "9548635e9abcad204d0156128f0dc7c5db0be484a239d9db308880c611baf1fa",
+      "semantic-solver-02/solver02/engine.py": "940f6973005ad35725c6f6b5f9438813eff1165d7e22570fadf38383c0ded2c5",
+      "semantic-solver-02/solver02/memory.py": "2509efde3d3b0c46b43c4b353ad7e5183a5d573e7e7a484dba8213bc76e39517",
+      "semantic-solver-02/solver02/scoring.py": "ad69af430fb5a7701a2f734cf1972d7d9c16b1cd3003191c512ebf29838e46f2",
+      "semantic-solver-02/solver02/search.py": "3ddb916f068a2cea39192de54373974dfc1cf183e76c09d4fe29d96563dbacf3",
+      "semantic-solver-02/solver02/weights.json": "37203f6e93518d60277e3b94a3e808b5900d46d38e9ea74888c6e89717a91f84",
+      "semantic-learning-01/sl01/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "semantic-learning-01/sl01/attribution.py": "373b5c679b7b754a7f1ec7479fb1669a8912643fd3915d1b02ef0374d57af7ca",
+      "semantic-learning-01/sl01/calibration.py": "427cb9f914d7ea4c1e329dc35102a1ae27add4c7a9b552acba4b4a608acd1ffe",
+      "semantic-learning-01/sl01/capture.py": "bc4d5090a2f5cf777e7785da37ce2a2d44d0a7ef29cf6dc74007666edb5a4bc3",
+      "semantic-learning-01/sl01/contracts.py": "020526356257a0003473d89542cfd290a7d06faf6ff04c9e1d48f9c96a021779",
+      "semantic-learning-01/sl01/diagnostics.py": "510e731b1a9ca220401df89c12a998976f6fefc74d03e3e5dd9cbb09c81ec5bd",
+      "semantic-learning-01/sl01/features.py": "87659b5a6a4a2e4f8d85bf10a6e6b089bfdbda377951a4e4fef31bc8a27b002c",
+      "semantic-learning-01/sl01/fit_capture.py": "7db7f76ed0c061d72da8103676bb4e74a28cdc181747f2ccfa7b7119c95028bb",
+      "semantic-learning-01/sl01/forest_training.py": "90e86d47086fcd99c2ed1294452887109102ce0881d922ffa8bca51bf52b9b0c",
+      "semantic-learning-01/sl01/kva_exact.py": "33105c4dbf422fb009811dd0443e6bd6fa19ee02670812577e8eef84d4bbe840",
+      "semantic-learning-01/sl01/live.py": "014c530a2c3f5e50ad1aafeee295e466716dc9ccf185ce48d5f3fc5e30f6b66f",
+      "semantic-learning-01/sl01/losses.py": "a9cf8346508963af5d43d16db1ce7797277f340b1370bbfa4b7e99639889eaa4",
+      "semantic-learning-01/sl01/objectives.py": "9a5657423ce89b712fb8e23e848bca7be6664c0f810ea0d6e88326b516495889",
+      "semantic-learning-01/sl01/offline.py": "18c9b4e17c65b779d13a2a4cc10cacdb34929c0dcabb545f285516eb0414f392",
+      "semantic-learning-01/sl01/packed.py": "15d92f07d3bf56c272148523bf211775973c1265562e9e2cce23afdfc3d8116f",
+      "semantic-learning-01/sl01/params.py": "38abd4d32a10c5b53187f9bc362de3c126cca0ede624e02086584d6211380b3c",
+      "semantic-learning-01/sl01/role_forest.py": "8f7085612c1a6a26a59f56adac28a013d22c9dca31fef6635ec9ef2fac537893",
+      "semantic-learning-01/sl01/training.py": "9e63e5a69cc49a3f6f0dabb6c80b590651e7f8adec5ab773c208c18ff25b6f38"
+    },
+    "route": "b",
+    "budget": 768,
+    "beam": 16,
+    "weight_sha256": "afeada9ed78b3333da880ef1b454d524354f2c0c17a95af3aa80b3873afcec79",
+    "prompt_sha256": "ceb5efa3b36f5377645947174efa4c517e2914dc443604187d450fc1de299b1e",
+    "network_audit_in_prediction_processes": true,
+    "elapsed_s": 49.95315959999971,
+    "reply_sha256": {
+      "coalition-00.jsonl": "7d4452196a65acb88c62eee6165b33fb79defc8c6fdef4e9cca1958ce230a9b7",
+      "coalition-01.jsonl": "7662b58da40b3842e54420d511d78af2c002f4491291dd0cf7cdd9817b4cf740",
+      "coalition-02.jsonl": "88f07bf815ce655840d5704aca764abbdf0e8fb52e1bd774310a3fe4a26d19d7",
+      "coalition-03.jsonl": "baa1e46232d723fa60c2045fb95b30248cc687ce45472bf28a9dac272e37ee5c",
+      "coalition-04.jsonl": "3a9b2210ec4a27d6040b63ded9ba344ba5de49bb591a430a31ca8a2cd49e68e2",
+      "coalition-05.jsonl": "bfd27f98f2664c6e42934d0d32d225974162735fef871320fc3b85ec8b7c1956",
+      "coalition-06.jsonl": "f1e051bbaf68a1ab47c7d2acaac1915134ef9cdf76304695090bb69a5366b253",
+      "coalition-07.jsonl": "63cf9fc5100e069b49e07a44fca3997c94120b9b5d8c60eac293b22fd9b34e35",
+      "coalition-08.jsonl": "05cffbb70efc157e1e889197022bb719513b20ebacfec51843d6de29d94c8058",
+      "coalition-09.jsonl": "5b23ada3e36a165bea1f186b6726068a3dd2cfacc9f4f3b6beed330f272ce6e1",
+      "coalition-10.jsonl": "df48040375d28ea32fac31a41ccd9e0af78cf9e9f7a52f2fe271b4a67032e247",
+      "coalition-11.jsonl": "ef646122d1d2a61a9236794ac647fc0177e4aed515d7a0b5f219c3ddad2f73ab",
+      "coalition-12.jsonl": "351b0bcac6aa8c90cff72a2da8f857ccdfbfcb8c71dd5595eda06e2d46d974c5",
+      "coalition-13.jsonl": "09c3f5cf57e5c662b2a64b8ec28e34e7ed18822a196926ca34ef9dfc556dde99",
+      "coalition-14.jsonl": "44599b5a47c5fc2bb170cfc7ec8e524f3cae6b0f45905ebdd5e43da6f10bbc34",
+      "coalition-15.jsonl": "5341ea043c2422edb4ec6f3f864a2b03f098a6cca561fddc9fccdcbdc4bc15a5",
+      "coalition-16.jsonl": "ab3c6dbbcbd641840993fd7686f1d3877597d93e9c7822706a4c5763a774fb2c",
+      "coalition-17.jsonl": "a030438729f2dfb186982946b6d57d57a221183e60ba37d45b5761c282c92ced",
+      "coalition-18.jsonl": "ed00520f8d30284dfc2cff7b6784079f0aba5a9747e96c2647335a3fed42c245",
+      "coalition-19.jsonl": "692bd4da7fbd3f076b8e650faa51d8dfccd21d56b8b44ad8f901619fca92cf6d",
+      "coalition-20.jsonl": "fcf484a8312f9267e8b2320c40893d5df6ae35132aecef9b97a78cf524b47534",
+      "coalition-21.jsonl": "039a0ed1814c7b4b99cb1752b670db0bae5bac9bb6ad6692e0bfe949f17c7a12",
+      "coalition-22.jsonl": "a67cf46a22ce1a9834c9234891f34f355d1495af4ade29e699b7dabbe7130d16",
+      "coalition-23.jsonl": "1bb8e870b29f8bd1800fc44ceaa6a8f1adf14adf501ac58efaac3ca57ca3b913",
+      "coalition-24.jsonl": "94d229ea5906a0729fc93ee3b542781ebbad692abad302b301a41219ed1b4cc3",
+      "coalition-25.jsonl": "ab2e2c5bf0c2ed1188b0fe3b7c2893d0e7ae3e3679d19ca7457728dfa36c50b1",
+      "coalition-26.jsonl": "bdb817b2e7b7709202f0165e09c7ae63ea02af0a6c983fd1dd9fa357cbd0fa9c",
+      "coalition-27.jsonl": "c4d0167b3bbff15f21736cfecd342e7c5e9c4ce5ad0244e64a0a8ed04db23d16",
+      "coalition-28.jsonl": "87e1972cc7d4e5983fe27d7e3eb5037882ad13caeaa7fd42bf10689d34ea6e92",
+      "coalition-29.jsonl": "b0b32a3a8f4ee1315e725c3aaa2e91f608383ff78db784d2171d5104a786e545",
+      "coalition-30.jsonl": "5bb7834c7c11769fa3d6556b5a51fb1a92067256f86c1234f0498f2695dd4946",
+      "coalition-31.jsonl": "d52d0c1003c76495480d85e0ef425bc89503ee9d3d3ac300480d29f9de788e5d",
+      "coalition-restore.jsonl": "f31e69d3e9cd641c429f9b9535ce7c1a0cb9a739b07b273d7e7efcbad7e90fbc"
+    }
+  },
+  "attributes": {
+    "accepted_correct": {
+      "empty": 0.4946236559139785,
+      "full": 0.6666666666666666,
+      "gain": 0.17204301075268813,
+      "shapley": {
+        "HowNet": -0.06541218637992834,
+        "COW": -0.01164874551971326,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.27150537634408606,
+        "SS02-construction": -0.0224014336917563
+      },
+      "leave_one_out": {
+        "HowNet": -0.08602150537634412,
+        "COW": 0.0,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.2258064516129032,
+        "SS02-construction": -0.021505376344086113
+      },
+      "standalone": {
+        "HowNet": -0.03225806451612906,
+        "COW": -0.010752688172043001,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.32258064516129037,
+        "SS02-construction": -0.021505376344086002
+      },
+      "interaction": {
+        "HowNet × COW": 0.01612903225806452,
+        "HowNet × AS-SRL": 0.0,
+        "HowNet × scope-contracts": -0.06989247311827951,
+        "HowNet × SS02-construction": -3.67544536472586e-17,
+        "COW × AS-SRL": 0.0,
+        "COW × scope-contracts": -0.016129032258064536,
+        "COW × SS02-construction": 0.010752688172043019,
+        "AS-SRL × scope-contracts": 0.0,
+        "AS-SRL × SS02-construction": 0.0,
+        "scope-contracts × SS02-construction": -0.010752688172043093
+      },
+      "cases": 93,
+      "independent_resampling_groups": 24,
+      "paired_cluster_bootstrap95": {
+        "HowNet": [
+          -0.13813813813813813,
+          -0.006666666666666667
+        ],
+        "COW": [
+          -0.05,
+          0.02027027027027027
+        ],
+        "AS-SRL": [
+          0.0,
+          0.0
+        ],
+        "scope-contracts": [
+          0.08505154639175258,
+          0.478494623655914
+        ],
+        "SS02-construction": [
+          -0.05902777777777778,
+          0.0
+        ],
+        "full_minus_empty": [
+          -0.06666666666666667,
+          0.4065934065934066
+        ]
+      }
+    },
+    "accepted_wrong": {
+      "empty": 0.06451612903225806,
+      "full": 0.13978494623655913,
+      "gain": 0.07526881720430106,
+      "shapley": {
+        "HowNet": 0.05197132616487455,
+        "COW": 0.008960573476702509,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.014336917562724009,
+        "SS02-construction": 0.0
+      },
+      "leave_one_out": {
+        "HowNet": 0.06451612903225805,
+        "COW": 0.010752688172043001,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.03225806451612902,
+        "SS02-construction": 0.0
+      },
+      "standalone": {
+        "HowNet": 0.043010752688172046,
+        "COW": 0.010752688172043015,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.0
+      },
+      "interaction": {
+        "HowNet × COW": -0.0053763440860215145,
+        "HowNet × AS-SRL": 0.0,
+        "HowNet × scope-contracts": 0.026881720430107517,
+        "HowNet × SS02-construction": 0.0,
+        "COW × AS-SRL": 0.0,
+        "COW × scope-contracts": 0.005376344086021501,
+        "COW × SS02-construction": 0.0,
+        "AS-SRL × scope-contracts": 0.0,
+        "AS-SRL × SS02-construction": 0.0,
+        "scope-contracts × SS02-construction": 0.0
+      },
+      "cases": 93,
+      "independent_resampling_groups": 24,
+      "paired_cluster_bootstrap95": {
+        "HowNet": [
+          -0.01372549019607843,
+          0.14864864864864866
+        ],
+        "COW": [
+          0.0,
+          0.024096385542168676
+        ],
+        "AS-SRL": [
+          0.0,
+          0.0
+        ],
+        "scope-contracts": [
+          0.0,
+          0.035519125683060114
+        ],
+        "SS02-construction": [
+          0.0,
+          0.0
+        ],
+        "full_minus_empty": [
+          0.0,
+          0.18823529411764706
+        ]
+      }
+    },
+    "elapsed_ms": {
+      "empty": 3.608483000061824,
+      "full": 74.94249199995465,
+      "gain": 71.33400899989283,
+      "shapley": {
+        "HowNet": 24.092731816638963,
+        "COW": 14.387250816666892,
+        "AS-SRL": -0.3972349333798775,
+        "scope-contracts": 21.32168914997692,
+        "SS02-construction": 11.929572149989932
+      },
+      "leave_one_out": {
+        "HowNet": 21.0624189999362,
+        "COW": 4.555642999930569,
+        "AS-SRL": -9.769795000138402,
+        "scope-contracts": 37.50701199993273,
+        "SS02-construction": 11.639344999857713
+      },
+      "standalone": {
+        "HowNet": 17.158708999886585,
+        "COW": 12.85180600005333,
+        "AS-SRL": 0.05892299986953731,
+        "scope-contracts": 2.448573999936343,
+        "SS02-construction": 0.3912859999581997
+      },
+      "interaction": {
+        "HowNet × COW": -19.99413158344699,
+        "HowNet × AS-SRL": 0.1382242500615877,
+        "HowNet × scope-contracts": 15.542993250034366,
+        "HowNet × SS02-construction": 8.216624083400651,
+        "COW × AS-SRL": -2.2304250833227948,
+        "COW × scope-contracts": 12.119845916737782,
+        "COW × SS02-construction": 1.808547749909242,
+        "AS-SRL × scope-contracts": -0.7819027500560576,
+        "AS-SRL × SS02-construction": -6.954614416690674,
+        "scope-contracts × SS02-construction": 8.177501583280293
+      },
+      "cases": 100,
+      "independent_resampling_groups": 30,
+      "paired_cluster_bootstrap95": {
+        "HowNet": [
+          17.924600213302135,
+          30.10509269695335
+        ],
+        "COW": [
+          10.237906153854919,
+          18.737382772706592
+        ],
+        "AS-SRL": [
+          -1.3462781132608406,
+          0.6293017592364507
+        ],
+        "scope-contracts": [
+          9.430018937776337,
+          33.28409585147823
+        ],
+        "SS02-construction": [
+          8.251420358967898,
+          15.688422383197217
+        ],
+        "full_minus_empty": [
+          50.5973127906674,
+          90.03581444430893
+        ]
+      }
+    },
+    "facet_f1": {
+      "empty": 0.5439068100358423,
+      "full": 0.8402234712718584,
+      "gain": 0.2963166612360161,
+      "shapley": {
+        "HowNet": 0.033599887766554475,
+        "COW": -0.005986160892074886,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.29648071213931426,
+        "SS02-construction": -0.027777777777777783
+      },
+      "leave_one_out": {
+        "HowNet": 0.012191810578907392,
+        "COW": 0.0010454002389486128,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.27376588465298146,
+        "SS02-construction": -0.021505376344086002
+      },
+      "standalone": {
+        "HowNet": 0.07631421744324973,
+        "COW": 0.008288530465949795,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.32258064516129026,
+        "SS02-construction": -0.021505376344086002
+      },
+      "interaction": {
+        "HowNet × COW": -0.022028076463560326,
+        "HowNet × AS-SRL": 0.0,
+        "HowNet × scope-contracts": -0.025965298142717436,
+        "HowNet × SS02-construction": -0.016129032258064575,
+        "COW × AS-SRL": 0.0,
+        "COW × scope-contracts": -0.012096774193548395,
+        "COW × SS02-construction": 0.026881720430107538,
+        "AS-SRL × scope-contracts": 0.0,
+        "AS-SRL × SS02-construction": 0.0,
+        "scope-contracts × SS02-construction": -0.010752688172042963
+      },
+      "cases": 93,
+      "independent_resampling_groups": 24,
+      "paired_cluster_bootstrap95": {
+        "HowNet": [
+          -0.04409320871949739,
+          0.12682995495495494
+        ],
+        "COW": [
+          -0.05690972222222223,
+          0.04015813566375364
+        ],
+        "AS-SRL": [
+          0.0,
+          0.0
+        ],
+        "scope-contracts": [
+          0.10166396103896104,
+          0.5122377622377623
+        ],
+        "SS02-construction": [
+          -0.07524271844660195,
+          0.0
+        ],
+        "full_minus_empty": [
+          0.030170122275385434,
+          0.5619031221303948
+        ]
+      }
+    },
+    "forced_top1": {
+      "empty": 0.4946236559139785,
+      "full": 0.6989247311827957,
+      "gain": 0.20430107526881724,
+      "shapley": {
+        "HowNet": -0.03315412186379928,
+        "COW": -0.017025089605734768,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.28225806451612906,
+        "SS02-construction": -0.02777777777777777
+      },
+      "leave_one_out": {
+        "HowNet": -0.053763440860215006,
+        "COW": 0.0,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.2473118279569893,
+        "SS02-construction": -0.021505376344086002
+      },
+      "standalone": {
+        "HowNet": 0.010752688172043001,
+        "COW": -0.010752688172043001,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.32258064516129037,
+        "SS02-construction": -0.021505376344086002
+      },
+      "interaction": {
+        "HowNet × COW": 1.8214596497756474e-17,
+        "HowNet × AS-SRL": 0.0,
+        "HowNet × scope-contracts": -0.04838709677419354,
+        "HowNet × SS02-construction": -0.016129032258064484,
+        "COW × AS-SRL": 0.0,
+        "COW × scope-contracts": -0.016129032258064536,
+        "COW × SS02-construction": 0.02688172043010753,
+        "AS-SRL × scope-contracts": 0.0,
+        "AS-SRL × SS02-construction": 0.0,
+        "scope-contracts × SS02-construction": -0.010752688172043038
+      },
+      "cases": 93,
+      "independent_resampling_groups": 24,
+      "paired_cluster_bootstrap95": {
+        "HowNet": [
+          -0.0930930930930931,
+          0.025
+        ],
+        "COW": [
+          -0.06684981684981686,
+          0.02
+        ],
+        "AS-SRL": [
+          0.0,
+          0.0
+        ],
+        "scope-contracts": [
+          0.08571428571428572,
+          0.5025
+        ],
+        "SS02-construction": [
+          -0.07524271844660195,
+          0.0
+        ],
+        "full_minus_empty": [
+          -0.047619047619047616,
+          0.4606741573033708
+        ]
+      }
+    },
+    "generated_oracle": {
+      "empty": 0.4946236559139785,
+      "full": 0.7204301075268817,
+      "gain": 0.22580645161290325,
+      "shapley": {
+        "HowNet": -0.01702508960573477,
+        "COW": -0.01702508960573476,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.28763440860215056,
+        "SS02-construction": -0.027777777777777773
+      },
+      "leave_one_out": {
+        "HowNet": -0.032258064516129004,
+        "COW": 0.0,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.2580645161290323,
+        "SS02-construction": -0.021505376344086002
+      },
+      "standalone": {
+        "HowNet": 0.021505376344086002,
+        "COW": -0.010752688172043001,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.32258064516129037,
+        "SS02-construction": -0.021505376344086002
+      },
+      "interaction": {
+        "HowNet × COW": 1.8214596497756474e-17,
+        "HowNet × AS-SRL": 0.0,
+        "HowNet × scope-contracts": -0.037634408602150525,
+        "HowNet × SS02-construction": -0.01612903225806449,
+        "COW × AS-SRL": 0.0,
+        "COW × scope-contracts": -0.016129032258064536,
+        "COW × SS02-construction": 0.02688172043010752,
+        "AS-SRL × scope-contracts": 0.0,
+        "AS-SRL × SS02-construction": 0.0,
+        "scope-contracts × SS02-construction": -0.010752688172043019
+      },
+      "cases": 93,
+      "independent_resampling_groups": 24,
+      "paired_cluster_bootstrap95": {
+        "HowNet": [
+          -0.08024691358024692,
+          0.04216867469879518
+        ],
+        "COW": [
+          -0.06684981684981686,
+          0.02
+        ],
+        "AS-SRL": [
+          0.0,
+          0.0
+        ],
+        "scope-contracts": [
+          0.09020618556701031,
+          0.5085227272727273
+        ],
+        "SS02-construction": [
+          -0.07524271844660195,
+          0.0
+        ],
+        "full_minus_empty": [
+          -0.030612244897959183,
+          0.4842105263157895
+        ]
+      }
+    },
+    "limited": {
+      "empty": 0.13,
+      "full": 0.82,
+      "gain": 0.69,
+      "shapley": {
+        "HowNet": 0.3108333333333333,
+        "COW": 0.2075,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.16083333333333333,
+        "SS02-construction": 0.01083333333333332
+      },
+      "leave_one_out": {
+        "HowNet": 0.21999999999999997,
+        "COW": 0.10999999999999999,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.25,
+        "SS02-construction": 0.0
+      },
+      "standalone": {
+        "HowNet": 0.31,
+        "COW": 0.21000000000000002,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.0
+      },
+      "interaction": {
+        "HowNet × COW": -0.21500000000000005,
+        "HowNet × AS-SRL": 0.0,
+        "HowNet × scope-contracts": 0.13,
+        "HowNet × SS02-construction": -0.004999999999999977,
+        "COW × AS-SRL": 0.0,
+        "COW × scope-contracts": 0.11500000000000002,
+        "COW × SS02-construction": 0.0,
+        "AS-SRL × scope-contracts": 0.0,
+        "AS-SRL × SS02-construction": 0.0,
+        "scope-contracts × SS02-construction": 0.004999999999999977
+      },
+      "cases": 100,
+      "independent_resampling_groups": 30,
+      "paired_cluster_bootstrap95": {
+        "HowNet": [
+          0.19731800766283528,
+          0.4192439862542956
+        ],
+        "COW": [
+          0.1383495145631068,
+          0.273972602739726
+        ],
+        "AS-SRL": [
+          0.0,
+          0.0
+        ],
+        "scope-contracts": [
+          0.0425925925925926,
+          0.29629629629629634
+        ],
+        "SS02-construction": [
+          0.0,
+          0.030487804878048787
+        ],
+        "full_minus_empty": [
+          0.4954954954954955,
+          0.8372093023255814
+        ]
+      }
+    },
+    "native_role_domain_recall": {
+      "empty": 0.0,
+      "full": 0.07142857142857142,
+      "gain": 0.07142857142857142,
+      "shapley": {
+        "HowNet": 0.03571428571428571,
+        "COW": 0.0,
+        "AS-SRL": 0.03571428571428571,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.0
+      },
+      "leave_one_out": {
+        "HowNet": 0.07142857142857142,
+        "COW": 0.0,
+        "AS-SRL": 0.07142857142857142,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.0
+      },
+      "standalone": {
+        "HowNet": 0.0,
+        "COW": 0.0,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.0
+      },
+      "interaction": {
+        "HowNet × COW": 0.0,
+        "HowNet × AS-SRL": 0.07142857142857142,
+        "HowNet × scope-contracts": 0.0,
+        "HowNet × SS02-construction": 0.0,
+        "COW × AS-SRL": 0.0,
+        "COW × scope-contracts": 0.0,
+        "COW × SS02-construction": 0.0,
+        "AS-SRL × scope-contracts": 0.0,
+        "AS-SRL × SS02-construction": 0.0,
+        "scope-contracts × SS02-construction": 0.0
+      },
+      "cases": 7,
+      "independent_resampling_groups": 6,
+      "paired_cluster_bootstrap95": {
+        "HowNet": [
+          0.0,
+          0.08333333333333333
+        ],
+        "COW": [
+          0.0,
+          0.0
+        ],
+        "AS-SRL": [
+          0.0,
+          0.08333333333333333
+        ],
+        "scope-contracts": [
+          0.0,
+          0.0
+        ],
+        "SS02-construction": [
+          0.0,
+          0.0
+        ],
+        "full_minus_empty": [
+          0.0,
+          0.16666666666666666
+        ]
+      }
+    },
+    "retained_count": {
+      "empty": 0.7,
+      "full": 16.62,
+      "gain": 15.920000000000002,
+      "shapley": {
+        "HowNet": 6.61,
+        "COW": 5.126666666666668,
+        "AS-SRL": 0.0,
+        "scope-contracts": 4.421666666666667,
+        "SS02-construction": -0.238333333333333
+      },
+      "leave_one_out": {
+        "HowNet": 1.9700000000000006,
+        "COW": 1.2600000000000016,
+        "AS-SRL": 0.0,
+        "scope-contracts": 6.24,
+        "SS02-construction": -0.46999999999999886
+      },
+      "standalone": {
+        "HowNet": 9.58,
+        "COW": 7.3500000000000005,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.47,
+        "SS02-construction": 0.26
+      },
+      "interaction": {
+        "HowNet × COW": -9.526666666666667,
+        "HowNet × AS-SRL": 0.0,
+        "HowNet × scope-contracts": 2.9083333333333337,
+        "HowNet × SS02-construction": -0.9916666666666661,
+        "COW × AS-SRL": 0.0,
+        "COW × scope-contracts": 3.018333333333333,
+        "COW × SS02-construction": 0.41833333333333395,
+        "AS-SRL × scope-contracts": 0.0,
+        "AS-SRL × SS02-construction": 0.0,
+        "scope-contracts × SS02-construction": -0.15666666666666665
+      },
+      "cases": 100,
+      "independent_resampling_groups": 30,
+      "paired_cluster_bootstrap95": {
+        "HowNet": [
+          4.58008658008658,
+          8.608695652173912
+        ],
+        "COW": [
+          3.666666666666667,
+          6.492296918767507
+        ],
+        "AS-SRL": [
+          0.0,
+          0.0
+        ],
+        "scope-contracts": [
+          1.3516483516483517,
+          7.775641025641026
+        ],
+        "SS02-construction": [
+          -1.1030701754385965,
+          0.37061403508771934
+        ],
+        "full_minus_empty": [
+          11.506172839506172,
+          19.50574712643678
+        ]
+      }
+    },
+    "retained_evidence:AS-SRL": {
+      "empty": 0.0,
+      "full": 0.68,
+      "gain": 0.68,
+      "shapley": {
+        "HowNet": 0.015166666666666669,
+        "COW": -0.0031666666666666675,
+        "AS-SRL": 0.5451666666666667,
+        "scope-contracts": 0.136,
+        "SS02-construction": -0.01316666666666664
+      },
+      "leave_one_out": {
+        "HowNet": 0.020000000000000018,
+        "COW": 0.0,
+        "AS-SRL": 0.68,
+        "scope-contracts": 0.26000000000000006,
+        "SS02-construction": -0.019999999999999907
+      },
+      "standalone": {
+        "HowNet": 0.0,
+        "COW": 0.0,
+        "AS-SRL": 0.39,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.0
+      },
+      "interaction": {
+        "HowNet × COW": -0.0075000000000000015,
+        "HowNet × AS-SRL": 0.040833333333333326,
+        "HowNet × scope-contracts": -0.009166666666666642,
+        "HowNet × SS02-construction": -0.004166666666666666,
+        "COW × AS-SRL": -0.004166666666666665,
+        "COW × scope-contracts": -0.004166666666666675,
+        "COW × SS02-construction": 0.01583333333333334,
+        "AS-SRL × scope-contracts": 0.2791666666666667,
+        "AS-SRL × SS02-construction": -0.025833333333333295,
+        "scope-contracts × SS02-construction": -0.005833333333333288
+      },
+      "cases": 100,
+      "independent_resampling_groups": 30,
+      "paired_cluster_bootstrap95": {
+        "HowNet": [
+          -0.02234848484848485,
+          0.06270833333333334
+        ],
+        "COW": [
+          -0.022457627118644068,
+          0.01337448559670782
+        ],
+        "AS-SRL": [
+          0.3812734082397004,
+          0.6967236467236467
+        ],
+        "scope-contracts": [
+          0.041666666666666664,
+          0.2383177570093458
+        ],
+        "SS02-construction": [
+          -0.03505747126436782,
+          0.0
+        ],
+        "full_minus_empty": [
+          0.4722222222222222,
+          0.8604651162790697
+        ]
+      }
+    },
+    "retained_evidence:COW": {
+      "empty": 0.0,
+      "full": 0.49,
+      "gain": 0.49,
+      "shapley": {
+        "HowNet": -0.12000000000000001,
+        "COW": 0.5433333333333333,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.08833333333333333,
+        "SS02-construction": -0.02166666666666667
+      },
+      "leave_one_out": {
+        "HowNet": -0.30000000000000004,
+        "COW": 0.49,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.12,
+        "SS02-construction": -0.06000000000000005
+      },
+      "standalone": {
+        "HowNet": 0.0,
+        "COW": 0.53,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.0
+      },
+      "interaction": {
+        "HowNet × COW": -0.21000000000000002,
+        "HowNet × AS-SRL": 0.0,
+        "HowNet × scope-contracts": -0.07499999999999998,
+        "HowNet × SS02-construction": -0.01500000000000005,
+        "COW × AS-SRL": 0.0,
+        "COW × scope-contracts": 0.205,
+        "COW × SS02-construction": -0.035,
+        "AS-SRL × scope-contracts": 0.0,
+        "AS-SRL × SS02-construction": 0.0,
+        "scope-contracts × SS02-construction": -0.010000000000000009
+      },
+      "cases": 100,
+      "independent_resampling_groups": 30,
+      "paired_cluster_bootstrap95": {
+        "HowNet": [
+          -0.17931547619047622,
+          -0.05194805194805196
+        ],
+        "COW": [
+          0.40853658536585363,
+          0.6795454545454546
+        ],
+        "AS-SRL": [
+          0.0,
+          0.0
+        ],
+        "scope-contracts": [
+          0.023662551440329218,
+          0.15865384615384615
+        ],
+        "SS02-construction": [
+          -0.03968253968253969,
+          -0.006704980842911878
+        ],
+        "full_minus_empty": [
+          0.3409090909090909,
+          0.6633663366336634
+        ]
+      }
+    },
+    "retained_evidence:HowNet": {
+      "empty": 0.0,
+      "full": 0.81,
+      "gain": 0.81,
+      "shapley": {
+        "HowNet": 0.7008333333333334,
+        "COW": -0.007499999999999997,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.1325,
+        "SS02-construction": -0.015833333333333303
+      },
+      "leave_one_out": {
+        "HowNet": 0.81,
+        "COW": 0.0,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.26,
+        "SS02-construction": -0.019999999999999907
+      },
+      "standalone": {
+        "HowNet": 0.6,
+        "COW": 0.0,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.0
+      },
+      "interaction": {
+        "HowNet × COW": -0.021666666666666647,
+        "HowNet × AS-SRL": 0.0,
+        "HowNet × scope-contracts": 0.2683333333333333,
+        "HowNet × SS02-construction": -0.036666666666666604,
+        "COW × AS-SRL": 0.0,
+        "COW × scope-contracts": -0.0016666666666666865,
+        "COW × SS02-construction": 0.023333333333333334,
+        "AS-SRL × scope-contracts": 0.0,
+        "AS-SRL × SS02-construction": 0.0,
+        "scope-contracts × SS02-construction": -0.006666666666666635
+      },
+      "cases": 100,
+      "independent_resampling_groups": 30,
+      "paired_cluster_bootstrap95": {
+        "HowNet": [
+          0.5528455284552846,
+          0.84
+        ],
+        "COW": [
+          -0.02314814814814815,
+          0.0
+        ],
+        "AS-SRL": [
+          0.0,
+          0.0
+        ],
+        "scope-contracts": [
+          0.036458333333333336,
+          0.23774509803921567
+        ],
+        "SS02-construction": [
+          -0.04377104377104378,
+          0.0
+        ],
+        "full_minus_empty": [
+          0.6161616161616161,
+          0.9528301886792453
+        ]
+      }
+    },
+    "retained_evidence:SS02-construction": {
+      "empty": 0.0,
+      "full": 0.25,
+      "gain": 0.25,
+      "shapley": {
+        "HowNet": -0.046666666666666676,
+        "COW": -0.010000000000000002,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.09666666666666666,
+        "SS02-construction": 0.21000000000000002
+      },
+      "leave_one_out": {
+        "HowNet": -0.09000000000000002,
+        "COW": -0.010000000000000009,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.18,
+        "SS02-construction": 0.25
+      },
+      "standalone": {
+        "HowNet": 0.0,
+        "COW": 0.0,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.16
+      },
+      "interaction": {
+        "HowNet × COW": 0.018333333333333326,
+        "HowNet × AS-SRL": 0.0,
+        "HowNet × scope-contracts": -0.016666666666666677,
+        "HowNet × SS02-construction": -0.09166666666666667,
+        "COW × AS-SRL": 0.0,
+        "COW × scope-contracts": -0.006666666666666672,
+        "COW × SS02-construction": -0.021666666666666664,
+        "AS-SRL × scope-contracts": -1.1564823173178713e-18,
+        "AS-SRL × SS02-construction": 0.0,
+        "scope-contracts × SS02-construction": 0.20333333333333334
+      },
+      "cases": 100,
+      "independent_resampling_groups": 30,
+      "paired_cluster_bootstrap95": {
+        "HowNet": [
+          -0.09039548022598871,
+          -0.01016260162601626
+        ],
+        "COW": [
+          -0.020576131687242802,
+          0.0
+        ],
+        "AS-SRL": [
+          0.0,
+          0.0
+        ],
+        "scope-contracts": [
+          0.00823045267489712,
+          0.1876750700280112
+        ],
+        "SS02-construction": [
+          0.07653061224489796,
+          0.34927536231884054
+        ],
+        "full_minus_empty": [
+          0.07142857142857142,
+          0.42857142857142855
+        ]
+      }
+    },
+    "retained_evidence:scope-contracts": {
+      "empty": 0.06,
+      "full": 0.15,
+      "gain": 0.09,
+      "shapley": {
+        "HowNet": 0.01666666666666666,
+        "COW": 0.006666666666666672,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.06666666666666667,
+        "SS02-construction": 0.0
+      },
+      "leave_one_out": {
+        "HowNet": 0.009999999999999981,
+        "COW": 0.0,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.06999999999999999,
+        "SS02-construction": 0.0
+      },
+      "standalone": {
+        "HowNet": 0.020000000000000004,
+        "COW": 0.010000000000000009,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.06,
+        "SS02-construction": 0.0
+      },
+      "interaction": {
+        "HowNet × COW": -0.015000000000000013,
+        "HowNet × AS-SRL": 0.0,
+        "HowNet × scope-contracts": 0.0049999999999999906,
+        "HowNet × SS02-construction": 0.0,
+        "COW × AS-SRL": 0.0,
+        "COW × scope-contracts": 0.0050000000000000044,
+        "COW × SS02-construction": 0.0,
+        "AS-SRL × scope-contracts": 0.0,
+        "AS-SRL × SS02-construction": 0.0,
+        "scope-contracts × SS02-construction": 0.0
+      },
+      "cases": 100,
+      "independent_resampling_groups": 30,
+      "paired_cluster_bootstrap95": {
+        "HowNet": [
+          0.0,
+          0.04618473895582329
+        ],
+        "COW": [
+          0.0,
+          0.020202020202020204
+        ],
+        "AS-SRL": [
+          0.0,
+          0.0
+        ],
+        "scope-contracts": [
+          0.0,
+          0.20740740740740743
+        ],
+        "SS02-construction": [
+          0.0,
+          0.0
+        ],
+        "full_minus_empty": [
+          0.008849557522123894,
+          0.23931623931623933
+        ]
+      }
+    },
+    "retained_oracle": {
+      "empty": 0.4946236559139785,
+      "full": 0.6989247311827957,
+      "gain": 0.20430107526881724,
+      "shapley": {
+        "HowNet": -0.03315412186379928,
+        "COW": -0.017025089605734768,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.28225806451612906,
+        "SS02-construction": -0.02777777777777777
+      },
+      "leave_one_out": {
+        "HowNet": -0.053763440860215006,
+        "COW": 0.0,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.2473118279569893,
+        "SS02-construction": -0.021505376344086002
+      },
+      "standalone": {
+        "HowNet": 0.010752688172043001,
+        "COW": -0.010752688172043001,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.32258064516129037,
+        "SS02-construction": -0.021505376344086002
+      },
+      "interaction": {
+        "HowNet × COW": 1.8214596497756474e-17,
+        "HowNet × AS-SRL": 0.0,
+        "HowNet × scope-contracts": -0.04838709677419354,
+        "HowNet × SS02-construction": -0.016129032258064484,
+        "COW × AS-SRL": 0.0,
+        "COW × scope-contracts": -0.016129032258064536,
+        "COW × SS02-construction": 0.02688172043010753,
+        "AS-SRL × scope-contracts": 0.0,
+        "AS-SRL × SS02-construction": 0.0,
+        "scope-contracts × SS02-construction": -0.010752688172043038
+      },
+      "cases": 93,
+      "independent_resampling_groups": 24,
+      "paired_cluster_bootstrap95": {
+        "HowNet": [
+          -0.0930930930930931,
+          0.025
+        ],
+        "COW": [
+          -0.06684981684981686,
+          0.02
+        ],
+        "AS-SRL": [
+          0.0,
+          0.0
+        ],
+        "scope-contracts": [
+          0.08571428571428572,
+          0.5025
+        ],
+        "SS02-construction": [
+          -0.07524271844660195,
+          0.0
+        ],
+        "full_minus_empty": [
+          -0.047619047619047616,
+          0.4606741573033708
+        ]
+      }
+    },
+    "root_generation_observed": {
+      "empty": 1.0,
+      "full": 1.0,
+      "gain": 0.0,
+      "shapley": {
+        "HowNet": 0.0,
+        "COW": 0.0,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.0
+      },
+      "leave_one_out": {
+        "HowNet": 0.0,
+        "COW": 0.0,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.0
+      },
+      "standalone": {
+        "HowNet": 0.0,
+        "COW": 0.0,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.0
+      },
+      "interaction": {
+        "HowNet × COW": 0.0,
+        "HowNet × AS-SRL": 0.0,
+        "HowNet × scope-contracts": 0.0,
+        "HowNet × SS02-construction": 0.0,
+        "COW × AS-SRL": 0.0,
+        "COW × scope-contracts": 0.0,
+        "COW × SS02-construction": 0.0,
+        "AS-SRL × scope-contracts": 0.0,
+        "AS-SRL × SS02-construction": 0.0,
+        "scope-contracts × SS02-construction": 0.0
+      },
+      "cases": 93,
+      "independent_resampling_groups": 24,
+      "paired_cluster_bootstrap95": {
+        "HowNet": [
+          0.0,
+          0.0
+        ],
+        "COW": [
+          0.0,
+          0.0
+        ],
+        "AS-SRL": [
+          0.0,
+          0.0
+        ],
+        "scope-contracts": [
+          0.0,
+          0.0
+        ],
+        "SS02-construction": [
+          0.0,
+          0.0
+        ],
+        "full_minus_empty": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "coalitions": [
+    {
+      "mask": 0,
+      "active": [],
+      "candidate_set_changed_vs_full": 87,
+      "forced_identity_changed_vs_full": 45,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 46.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 6.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 360.8483000061824,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 50.583333333333336,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 46.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 46.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 13.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.0,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 70,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 6.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 46.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 1,
+      "active": [
+        "HowNet"
+      ],
+      "candidate_set_changed_vs_full": 73,
+      "forced_identity_changed_vs_full": 31,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 43.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 10.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 2076.719199994841,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 57.68055555555556,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 47.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 48.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 44.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.0,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 1028,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 60.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 8.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 47.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 2,
+      "active": [
+        "COW"
+      ],
+      "candidate_set_changed_vs_full": 84,
+      "forced_identity_changed_vs_full": 42,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 45.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 7.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 1646.0289000115154,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 51.354166666666664,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 45.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 45.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 34.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.0,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 805,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 53.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 7.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 45.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 3,
+      "active": [
+        "COW",
+        "HowNet"
+      ],
+      "candidate_set_changed_vs_full": 35,
+      "forced_identity_changed_vs_full": 27,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 42.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 10.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 2318.0625999830227,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 53.68055555555556,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 43.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 44.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 57.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.0,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 1062,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 41.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 56.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 8.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 43.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 4,
+      "active": [
+        "AS-SRL"
+      ],
+      "candidate_set_changed_vs_full": 87,
+      "forced_identity_changed_vs_full": 45,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 46.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 6.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 366.74059999313613,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 50.583333333333336,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 46.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 46.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 13.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.0,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 70,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 39.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 6.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 46.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 5,
+      "active": [
+        "AS-SRL",
+        "HowNet"
+      ],
+      "candidate_set_changed_vs_full": 73,
+      "forced_identity_changed_vs_full": 31,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 43.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 10.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 2032.2282000197447,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 57.68055555555556,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 47.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 48.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 44.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.5,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 1028,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 47.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 60.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 8.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 47.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 6,
+      "active": [
+        "AS-SRL",
+        "COW"
+      ],
+      "candidate_set_changed_vs_full": 84,
+      "forced_identity_changed_vs_full": 42,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 45.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 7.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 1634.1285000071366,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 51.354166666666664,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 45.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 45.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 34.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.0,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 805,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 40.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 53.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 7.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 45.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 7,
+      "active": [
+        "AS-SRL",
+        "COW",
+        "HowNet"
+      ],
+      "candidate_set_changed_vs_full": 35,
+      "forced_identity_changed_vs_full": 27,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 42.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 10.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 2179.457899985209,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 53.68055555555556,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 43.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 44.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 57.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.5,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 1062,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 43.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 41.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 56.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 8.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 43.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 8,
+      "active": [
+        "scope-contracts"
+      ],
+      "candidate_set_changed_vs_full": 93,
+      "forced_identity_changed_vs_full": 38,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 76.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 6.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 605.7056999998167,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 80.58333333333333,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 76.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 76.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 13.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.0,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 117,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 12.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 76.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 9,
+      "active": [
+        "HowNet",
+        "scope-contracts"
+      ],
+      "candidate_set_changed_vs_full": 71,
+      "forced_identity_changed_vs_full": 8,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 66.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 12.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 3493.1058999991365,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 85.04356060606061,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 72.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 74.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 67.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.0,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 1691,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 88.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 15.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 72.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 10,
+      "active": [
+        "COW",
+        "scope-contracts"
+      ],
+      "candidate_set_changed_vs_full": 88,
+      "forced_identity_changed_vs_full": 33,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 73.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 7.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 2866.585200003101,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 80.00694444444444,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 73.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 73.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 56.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.0,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 1475,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 82.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 14.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 73.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 11,
+      "active": [
+        "COW",
+        "HowNet",
+        "scope-contracts"
+      ],
+      "candidate_set_changed_vs_full": 28,
+      "forced_identity_changed_vs_full": 2,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 64.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 13.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 4113.559600002191,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 80.14078282828282,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 67.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 69.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 82.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.0,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 1709,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 55.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 83.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 15.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 67.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 12,
+      "active": [
+        "AS-SRL",
+        "scope-contracts"
+      ],
+      "candidate_set_changed_vs_full": 93,
+      "forced_identity_changed_vs_full": 38,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 76.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 6.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 546.2147999896843,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 80.58333333333333,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 76.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 76.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 13.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.0,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 117,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 69.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 12.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 76.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 13,
+      "active": [
+        "AS-SRL",
+        "HowNet",
+        "scope-contracts"
+      ],
+      "candidate_set_changed_vs_full": 71,
+      "forced_identity_changed_vs_full": 8,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 66.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 12.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 3927.935699988666,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 85.04356060606061,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 72.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 74.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 67.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.5,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 1691,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 75.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 88.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 15.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 72.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 14,
+      "active": [
+        "AS-SRL",
+        "COW",
+        "scope-contracts"
+      ],
+      "candidate_set_changed_vs_full": 88,
+      "forced_identity_changed_vs_full": 33,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 73.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 7.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 2741.912300003605,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 80.00694444444444,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 73.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 73.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 56.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.0,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 1475,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 69.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 82.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 14.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 73.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 15,
+      "active": [
+        "AS-SRL",
+        "COW",
+        "HowNet",
+        "scope-contracts"
+      ],
+      "candidate_set_changed_vs_full": 28,
+      "forced_identity_changed_vs_full": 2,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 64.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 13.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 6330.314700009694,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 80.14078282828282,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 67.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 69.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 82.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.5,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 1709,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 70.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 55.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 83.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 15.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 67.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 16,
+      "active": [
+        "SS02-construction"
+      ],
+      "candidate_set_changed_vs_full": 85,
+      "forced_identity_changed_vs_full": 43,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 44.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 6.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 399.97690000200237,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 48.583333333333336,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 44.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 44.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 13.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.0,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 96,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 16.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 6.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 44.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 17,
+      "active": [
+        "HowNet",
+        "SS02-construction"
+      ],
+      "candidate_set_changed_vs_full": 64,
+      "forced_identity_changed_vs_full": 26,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 41.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 10.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 3163.622400021268,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 52.68055555555556,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 42.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 43.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 46.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.0,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 920,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 55.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 8.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 8.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 42.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 18,
+      "active": [
+        "COW",
+        "SS02-construction"
+      ],
+      "candidate_set_changed_vs_full": 83,
+      "forced_identity_changed_vs_full": 41,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 44.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 7.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 1553.9137000032497,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 50.354166666666664,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 44.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 44.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 37.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.0,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 834,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 52.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 14.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 7.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 44.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 19,
+      "active": [
+        "COW",
+        "HowNet",
+        "SS02-construction"
+      ],
+      "candidate_set_changed_vs_full": 26,
+      "forced_identity_changed_vs_full": 26,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 41.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 10.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 3855.467999990651,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 52.68055555555556,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 42.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 43.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 57.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.0,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 1038,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 37.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 55.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 7.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 8.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 42.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 20,
+      "active": [
+        "AS-SRL",
+        "SS02-construction"
+      ],
+      "candidate_set_changed_vs_full": 85,
+      "forced_identity_changed_vs_full": 43,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 44.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 6.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 439.1327000066667,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 48.583333333333336,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 44.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 44.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 13.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.0,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 96,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 37.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 16.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 6.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 44.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 21,
+      "active": [
+        "AS-SRL",
+        "HowNet",
+        "SS02-construction"
+      ],
+      "candidate_set_changed_vs_full": 64,
+      "forced_identity_changed_vs_full": 26,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 41.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 10.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 3291.9719999990775,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 52.68055555555556,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 42.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 43.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 46.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.5,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 920,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 42.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 55.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 8.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 8.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 42.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 22,
+      "active": [
+        "AS-SRL",
+        "COW",
+        "SS02-construction"
+      ],
+      "candidate_set_changed_vs_full": 83,
+      "forced_identity_changed_vs_full": 41,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 44.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 7.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 2492.1507999970345,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 50.354166666666664,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 44.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 44.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 37.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.0,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 834,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 39.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 52.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 14.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 7.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 44.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 23,
+      "active": [
+        "AS-SRL",
+        "COW",
+        "HowNet",
+        "SS02-construction"
+      ],
+      "candidate_set_changed_vs_full": 26,
+      "forced_identity_changed_vs_full": 26,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 41.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 10.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 3743.5480000021926,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 52.68055555555556,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 42.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 43.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 57.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.5,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 1038,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 42.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 37.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 55.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 7.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 8.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 42.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 24,
+      "active": [
+        "SS02-construction",
+        "scope-contracts"
+      ],
+      "candidate_set_changed_vs_full": 91,
+      "forced_identity_changed_vs_full": 36,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 74.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 6.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 567.173500003264,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 78.58333333333333,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 74.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 74.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 13.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.0,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 162,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 40.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 12.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 74.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 25,
+      "active": [
+        "HowNet",
+        "SS02-construction",
+        "scope-contracts"
+      ],
+      "candidate_set_changed_vs_full": 53,
+      "forced_identity_changed_vs_full": 1,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 62.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 12.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 6486.858599997504,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 78.04356060606061,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 65.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 67.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 71.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.0,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 1536,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 81.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 26.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 15.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 65.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 26,
+      "active": [
+        "COW",
+        "SS02-construction",
+        "scope-contracts"
+      ],
+      "candidate_set_changed_vs_full": 85,
+      "forced_identity_changed_vs_full": 30,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 70.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 7.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 5704.558799996448,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 77.00694444444444,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 70.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 70.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 60.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.0,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 1465,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 79.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 34.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 14.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 70.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 27,
+      "active": [
+        "COW",
+        "HowNet",
+        "SS02-construction",
+        "scope-contracts"
+      ],
+      "candidate_set_changed_vs_full": 0,
+      "forced_identity_changed_vs_full": 0,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 62.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 13.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 8471.228700009306,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 78.14078282828282,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 65.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 67.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 82.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.0,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 1662,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 49.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 81.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 25.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 15.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 65.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 28,
+      "active": [
+        "AS-SRL",
+        "SS02-construction",
+        "scope-contracts"
+      ],
+      "candidate_set_changed_vs_full": 91,
+      "forced_identity_changed_vs_full": 36,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 74.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 6.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 568.7778999945294,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 78.58333333333333,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 74.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 74.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 13.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.0,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 162,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 67.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 40.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 12.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 74.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 29,
+      "active": [
+        "AS-SRL",
+        "HowNet",
+        "SS02-construction",
+        "scope-contracts"
+      ],
+      "candidate_set_changed_vs_full": 53,
+      "forced_identity_changed_vs_full": 1,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 62.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 12.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 7038.6849000024085,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 78.04356060606061,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 65.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 67.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 71.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.5,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 1536,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 68.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 81.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 26.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 15.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 65.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 30,
+      "active": [
+        "AS-SRL",
+        "COW",
+        "SS02-construction",
+        "scope-contracts"
+      ],
+      "candidate_set_changed_vs_full": 85,
+      "forced_identity_changed_vs_full": 30,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 70.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 7.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 5388.007300001846,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 77.00694444444444,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 70.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 70.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 60.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.0,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 1465,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 66.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 79.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 0.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 34.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 14.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 70.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    },
+    {
+      "mask": 31,
+      "active": [
+        "AS-SRL",
+        "COW",
+        "HowNet",
+        "SS02-construction",
+        "scope-contracts"
+      ],
+      "candidate_set_changed_vs_full": 0,
+      "forced_identity_changed_vs_full": 0,
+      "interventions": {
+        "accepted_correct": {
+          "sum": 62.0,
+          "observed": 93
+        },
+        "accepted_wrong": {
+          "sum": 13.0,
+          "observed": 93
+        },
+        "elapsed_ms": {
+          "sum": 7494.2491999954655,
+          "observed": 100
+        },
+        "facet_f1": {
+          "sum": 78.14078282828282,
+          "observed": 93
+        },
+        "forced_top1": {
+          "sum": 65.0,
+          "observed": 93
+        },
+        "generated_oracle": {
+          "sum": 67.0,
+          "observed": 93
+        },
+        "limited": {
+          "sum": 82.0,
+          "observed": 100
+        },
+        "native_role_domain_recall": {
+          "sum": 0.5,
+          "observed": 7
+        },
+        "retained_count": {
+          "sum": 1662,
+          "observed": 100
+        },
+        "retained_evidence:AS-SRL": {
+          "sum": 68.0,
+          "observed": 100
+        },
+        "retained_evidence:COW": {
+          "sum": 49.0,
+          "observed": 100
+        },
+        "retained_evidence:HowNet": {
+          "sum": 81.0,
+          "observed": 100
+        },
+        "retained_evidence:SS02-construction": {
+          "sum": 25.0,
+          "observed": 100
+        },
+        "retained_evidence:scope-contracts": {
+          "sum": 15.0,
+          "observed": 100
+        },
+        "retained_oracle": {
+          "sum": 65.0,
+          "observed": 93
+        },
+        "root_generation_observed": {
+          "sum": 93.0,
+          "observed": 93
+        }
+      }
+    }
+  ]
+}

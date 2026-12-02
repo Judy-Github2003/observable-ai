@@ -1,0 +1,226 @@
+{
+  "candidate_commit": "4124ac5a6c02c5b6a6d704c931a602df9872c003",
+  "parent_commit": "cdfe43a2c043197383927130290f757560634817",
+  "runtime_bundle_manifest_sha256": "71f13501d04a43070b6766119b3e4bab9313b142b5c4914ab5b64f0eea253a2c",
+  "frozen_weights_sha256": "afeada9ed78b3333da880ef1b454d524354f2c0c17a95af3aa80b3873afcec79",
+  "runtime_blobs_sha256": {
+    "offline_transport.py": "563c20da996b2bab04925ce0cacb8079885450bbe7fdece6390538719fdd409d",
+    "runtime-weights.json": "afeada9ed78b3333da880ef1b454d524354f2c0c17a95af3aa80b3873afcec79",
+    "scvc02/__init__.py": "9425393547ae909dbc6b35af9f391d114c11ef1ef892c9b8bb76d0169b4d7560",
+    "scvc02/__main__.py": "ab1a0dbad0377e850824b66b35b63cdcca17f70971ca563bb8995d43f9a5e5b8",
+    "scvc02/composition.py": "6c304d07717f3db9264fe6a8b6050ade43c2582759db608cba22beca3f47a35a",
+    "scvc02/discourse.py": "53d9966706a0f8ead927b6af7ebbcd1f382de02b4c13160f1a60a5a3990b8e89",
+    "scvc02/engine.py": "6fc250c20170c32e77edadd6bb81a34ee57c5f4fa68f8f0933cad8799bbf0d8a",
+    "scvc02/inference.py": "04738c65c1a83d8e62c1c3cfa965be9b0d8c0ba95097c0bd895231daa66e6dc2",
+    "scvc02/micls_context.py": "46a311135c2a1602a811fa4902cfe0120acc553ad567bb6f65a41119a6805190",
+    "scvc02/realization.py": "af6b64a7ad86ac54aa91e83e85cb520b1f32b4a422923eb8b67c80e4f871b22c",
+    "scvc02/scope.py": "d1790d8ffe0d17eb9601de1c77c61c68470ca4a4556ea782c26909c47aa35f60",
+    "scvc02/source_frames.py": "f611172ac5e4bb67ffa098fb4931e18b719b673a2787abed6f2d7ff64598d3ad",
+    "scvc02/source_layouts.py": "0af868cc46a3c40efc8d700419e3364cef4bf7aa98da56a2e6f3adb2c7dcb258",
+    "scvc02/source_lexical.py": "5b50e4e05011f9efdd79ca649401283208ebc1521b917ac9f45f0cd3417b759d",
+    "scvc02/sources.py": "ce1411e43a994962b47373508d681225a38b0b045b1530320d4651a2d0027aee",
+    "scvc02/teacher.py": "ad7c5ab2ace755a75e114c86bfe02efb8bda5cae90aef977ba3413557eb3e4e5",
+    "sl01/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sl01/__main__.py": "36104e70052115c00bc41082cab3cbfa0dbe4f016d7ecf1187f5d00e4c682ced",
+    "sl01/attribution.py": "373b5c679b7b754a7f1ec7479fb1669a8912643fd3915d1b02ef0374d57af7ca",
+    "sl01/calibration.py": "427cb9f914d7ea4c1e329dc35102a1ae27add4c7a9b552acba4b4a608acd1ffe",
+    "sl01/capture.py": "bc4d5090a2f5cf777e7785da37ce2a2d44d0a7ef29cf6dc74007666edb5a4bc3",
+    "sl01/contracts.py": "7bd2daeb00b32aacd408b96110562ec61a388410e781cd2b04773ac6f65e3a0c",
+    "sl01/diagnostics.py": "510e731b1a9ca220401df89c12a998976f6fefc74d03e3e5dd9cbb09c81ec5bd",
+    "sl01/features.py": "87659b5a6a4a2e4f8d85bf10a6e6b089bfdbda377951a4e4fef31bc8a27b002c",
+    "sl01/fit_capture.py": "7db7f76ed0c061d72da8103676bb4e74a28cdc181747f2ccfa7b7119c95028bb",
+    "sl01/forest_training.py": "90e86d47086fcd99c2ed1294452887109102ce0881d922ffa8bca51bf52b9b0c",
+    "sl01/kva_exact.py": "33105c4dbf422fb009811dd0443e6bd6fa19ee02670812577e8eef84d4bbe840",
+    "sl01/live.py": "014c530a2c3f5e50ad1aafeee295e466716dc9ccf185ce48d5f3fc5e30f6b66f",
+    "sl01/losses.py": "a9cf8346508963af5d43d16db1ce7797277f340b1370bbfa4b7e99639889eaa4",
+    "sl01/objectives.py": "9a5657423ce89b712fb8e23e848bca7be6664c0f810ea0d6e88326b516495889",
+    "sl01/offline.py": "18c9b4e17c65b779d13a2a4cc10cacdb34929c0dcabb545f285516eb0414f392",
+    "sl01/packed.py": "15d92f07d3bf56c272148523bf211775973c1265562e9e2cce23afdfc3d8116f",
+    "sl01/params.py": "38abd4d32a10c5b53187f9bc362de3c126cca0ede624e02086584d6211380b3c",
+    "sl01/release_weights.json": "afeada9ed78b3333da880ef1b454d524354f2c0c17a95af3aa80b3873afcec79",
+    "sl01/role_forest.py": "8f7085612c1a6a26a59f56adac28a013d22c9dca31fef6635ec9ef2fac537893",
+    "sl01/training.py": "9e63e5a69cc49a3f6f0dabb6c80b590651e7f8adec5ab773c208c18ff25b6f38",
+    "solver01/__main__.py": "ef031138c80447370cf6b8a14a4a120cb0af4fc012cb3f7edff5fdeb292b7385",
+    "solver01/binding.py": "80c21f3a93c1e3f43ced18ac1197e30504a4cc7b5e357a1baed5f7e66553d404",
+    "solver01/constraints.py": "d4fae1ac1f5d08a93bb4bbcd0094871625be176488d8ee3843562222aafc2c29",
+    "solver01/coverage.py": "487491a0b1ebaec6b60b867726d06b5f7f1502ddb42eb0decb53ab27bc846e20",
+    "solver01/decision.py": "dc7c04642042f07caba2b455b194973e85d2b36689fb614f4ad8d8d9b44827d9",
+    "solver01/derive.py": "b654db21db2b35e68cd946ba54120268abf5b46abd440b61170ceb3fa3bf6690",
+    "solver01/engine.py": "c6b20c1218753fcac978b449b9913d227393485b54c38fe5a40543a72aa36050",
+    "solver01/forest.py": "5c0eeded8bafa3ce99d9c51a986f856617634bf0664533045c7c69b19d0eff75",
+    "solver01/native_frames.py": "71056cc5cbb99ef3e08fc732352a5c8537639b9d8a13f217716d68b6458c9b42",
+    "solver01/recursive.py": "f802f47e0b912a827ac7393c11b288cda05e38e577e3d719e07add2949d35c36",
+    "solver01/validator.py": "9734e3d70640daf98d9c11855cf6ff458027af14250e8a562b6706d71832e597",
+    "solver01/witnesses.py": "c9dae87f07be48ffcbfdbb10cf02d7ad08960492b0ffec46bedf937f801a3105",
+    "solver02/__main__.py": "ac9ae82b3ff269fd2704cf51375a54c33d71655a074a2776f1abc607fc46dec4",
+    "solver02/aliases.py": "af382250c1c40bf7da7b78b2fb4780262d35f34323209b9c6bdbfbf174097d65",
+    "solver02/construction.py": "d32746ae714ea9e62f6873495df39aa98445756ce1bf21f0b35646e10ac862ef",
+    "solver02/engine.py": "0f14a0eb769c4df268ce0ff165c96553255ffacf0a810d24fada72bc2719ce4d",
+    "solver02/memory.py": "ff6b4ccd5f484473ebff70cad17fc05bd0caf2b696de17781257bd5bd96eacb7",
+    "solver02/scoring.py": "0f60f28c08cc82b100eb3d3d9f4eb6b3ec01f0974aa51213bece5871168ffeed",
+    "solver02/search.py": "d32d28587931ef75968b1f77b74ca81637ed72ddd4e3753ba404620f43f16964",
+    "solver02/weights.json": "464db5dd32966f94e021def31c14880894e73d1571c9267804b9bfa60c83b78e"
+  },
+  "asset_hashes": {
+    "native-observations.sqlite": "bcba1f83c7f2ebe5b7735a2d59ac9c4279d93b4554cb7c22d7597512c472b7ea"
+  },
+  "asset_scope": "same pinned 163-row native projection or source disabled",
+  "uid": 65534,
+  "gid": 65534,
+  "distinct_network_namespaces": true,
+  "network_sentinel": "ENETUNREACH",
+  "host_canary_hidden": true,
+  "runtime_socket_attempts": 0,
+  "external_model_calls": 0,
+  "verified_world_writes": 0,
+  "external_actions": 0,
+  "mode": "knowledge",
+  "turn_count": 90,
+  "cells": {
+    "source_off": {
+      "a": {
+        "turns": 15,
+        "status": {
+          "PREFERRED": 12,
+          "UNKNOWN": 3
+        },
+        "answer_status": {
+          "NO_QUERY": 10,
+          "OBSERVED_CONSENSUS": 2,
+          "UNKNOWN": 2,
+          "AMBIGUOUS": 1
+        },
+        "answers": [
+          "盒子，进而在教室",
+          "盒子，进而在办公室"
+        ],
+        "native_predicates": []
+      },
+      "b": {
+        "turns": 15,
+        "status": {
+          "PREFERRED": 12,
+          "UNKNOWN": 3
+        },
+        "answer_status": {
+          "NO_QUERY": 10,
+          "OBSERVED_CONSENSUS": 2,
+          "UNKNOWN": 2,
+          "AMBIGUOUS": 1
+        },
+        "answers": [
+          "盒子，进而在教室",
+          "盒子，进而在办公室"
+        ],
+        "native_predicates": []
+      },
+      "joint": {
+        "turns": 15,
+        "status": {
+          "PREFERRED": 12,
+          "UNKNOWN": 3
+        },
+        "answer_status": {
+          "NO_QUERY": 10,
+          "OBSERVED_CONSENSUS": 2,
+          "UNKNOWN": 2,
+          "AMBIGUOUS": 1
+        },
+        "answers": [
+          "盒子，进而在教室",
+          "盒子，进而在办公室"
+        ],
+        "native_predicates": []
+      }
+    },
+    "source_on": {
+      "a": {
+        "turns": 15,
+        "status": {
+          "PREFERRED": 14,
+          "UNKNOWN": 1
+        },
+        "answer_status": {
+          "NO_QUERY": 10,
+          "OBSERVED_CONSENSUS": 2,
+          "UNKNOWN": 2,
+          "AMBIGUOUS": 1
+        },
+        "answers": [
+          "盒子，进而在教室",
+          "盒子，进而在办公室"
+        ],
+        "native_predicates": [
+          "source-encourage",
+          "source-event-occur"
+        ]
+      },
+      "b": {
+        "turns": 15,
+        "status": {
+          "PREFERRED": 14,
+          "UNKNOWN": 1
+        },
+        "answer_status": {
+          "NO_QUERY": 10,
+          "OBSERVED_CONSENSUS": 2,
+          "UNKNOWN": 2,
+          "AMBIGUOUS": 1
+        },
+        "answers": [
+          "盒子，进而在教室",
+          "盒子，进而在办公室"
+        ],
+        "native_predicates": [
+          "source-encourage",
+          "source-event-occur"
+        ]
+      },
+      "joint": {
+        "turns": 15,
+        "status": {
+          "PREFERRED": 14,
+          "UNKNOWN": 1
+        },
+        "answer_status": {
+          "NO_QUERY": 10,
+          "OBSERVED_CONSENSUS": 2,
+          "UNKNOWN": 2,
+          "AMBIGUOUS": 1
+        },
+        "answers": [
+          "盒子，进而在教室",
+          "盒子，进而在办公室"
+        ],
+        "native_predicates": [
+          "source-encourage",
+          "source-event-occur"
+        ]
+      }
+    }
+  },
+  "raw_receipt_sha256": "8f8aa0bfc7e3d1b0237c8fc9dfe7f583dd02f92b4f5bd8db2db22b9de63f37c6",
+  "raw_stderr_sha256": "aa59e4d4c9f5c14174151da2255e9784190f6e2c55de2d55fafa859fa58e72ff",
+  "clean_host_frozen_replay": {
+    "unit_tests_passed": 62,
+    "smoke": {
+      "status": "PREFERRED",
+      "predicate": "eat",
+      "roles": {
+        "agent": "小王",
+        "theme": "梨"
+      },
+      "network_control": "Python socket audit hook, no private source paths supplied",
+      "python_socket_events": {},
+      "exact_reference_projection": true
+    },
+    "cli_status": "PREFERRED",
+    "dialogue_smoke": {
+      "turns": 3,
+      "query_status": "PREFERRED",
+      "answer": "盒子，进而在教室",
+      "expected_room_found": true
+    }
+  },
+  "recovery": "The first launcher used the historical shell checkout's CRLF bytes and failed to parse; the successful replay used the exact historical Git shell and launcher blobs."
+}

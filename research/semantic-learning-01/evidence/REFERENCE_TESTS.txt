@@ -1,0 +1,39 @@
+test_bounds (test_learning.LearningTests.test_bounds) ... ok
+test_calibration (test_learning.LearningTests.test_calibration) ... ok
+test_calibration_split (test_learning.LearningTests.test_calibration_split) ... ok
+test_checkpoint (test_learning.LearningTests.test_checkpoint) ... ok
+test_diagnostic_collision (test_learning.LearningTests.test_diagnostic_collision) ... ok
+test_diagnostic_retention (test_learning.LearningTests.test_diagnostic_retention) ... ok
+test_duplicate_choice_rejected (test_learning.LearningTests.test_duplicate_choice_rejected) ... ok
+test_empty_reference_is_unobserved (test_learning.LearningTests.test_empty_reference_is_unobserved) ... ok
+test_feature_collision_distinguishable (test_learning.LearningTests.test_feature_collision_distinguishable) ... ok
+test_forest_check (test_learning.LearningTests.test_forest_check) ... ok
+test_forest_nll (test_learning.LearningTests.test_forest_nll) ... ok
+test_group_leak (test_learning.LearningTests.test_group_leak) ... ok
+test_loss_penalizes_extra (test_learning.LearningTests.test_loss_penalizes_extra) ... ok
+test_missing_layer_mask (test_learning.LearningTests.test_missing_layer_mask) ... ok
+test_multi_reference (test_learning.LearningTests.test_multi_reference) ... ok
+test_nll_finite_diff (test_learning.LearningTests.test_nll_finite_diff) ... ok
+test_no_positive_not_fake_gradient (test_learning.LearningTests.test_no_positive_not_fake_gradient) ... ok
+test_no_surface_identity_features (test_learning.LearningTests.test_no_surface_identity_features) ... ok
+test_only_fit (test_learning.LearningTests.test_only_fit) ... ok
+test_risk_finite_diff (test_learning.LearningTests.test_risk_finite_diff) ... ok
+test_sealed_rejected (test_learning.LearningTests.test_sealed_rejected) ... ok
+test_shapley_budget (test_learning.LearningTests.test_shapley_budget) ... ok
+test_shapley_exact (test_learning.LearningTests.test_shapley_exact) ... ok
+test_shapley_sampled (test_learning.LearningTests.test_shapley_sampled) ... ok
+test_sparse_update (test_learning.LearningTests.test_sparse_update) ... ok
+test_unknown_label_not_negative (test_learning.LearningTests.test_unknown_label_not_negative) ... ok
+test_AND_and_shared (test_packed.TestBackprop.test_AND_and_shared) ... ok
+test_big (test_packed.TestBackprop.test_big) ... ok
+test_cycle (test_packed.TestBackprop.test_cycle) ... ok
+test_derivatives_shared (test_packed.TestBackprop.test_derivatives_shared) ... ok
+test_duplicate_edge (test_packed.TestBackprop.test_duplicate_edge) ... ok
+test_exact (test_packed.TestBackprop.test_exact) ... ok
+test_finite_diff (test_packed.TestBackprop.test_finite_diff) ... ok
+test_missing_child (test_packed.TestBackprop.test_missing_child) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.011s
+
+OK

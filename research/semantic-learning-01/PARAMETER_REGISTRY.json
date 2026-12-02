@@ -1,0 +1,1855 @@
+{
+  "activation": {
+    "join": "modify local quality used to choose multi-clause combinations",
+    "role": "score structural role options before constrained binding",
+    "root": "modify ranked complete and partial retained interpretations",
+    "span": "modify order before bounded clause retention"
+  },
+  "active_nonzero_keys": 457,
+  "archive_blob_sha256": "afeada9ed78b3333da880ef1b454d524354f2c0c17a95af3aa80b3873afcec79",
+  "checkpoint": "W1",
+  "optimizer": "bounded sparse AdaGrad",
+  "row_schema": {
+    "fit_groups_observed": "distinct supervised fit groups supporting this key",
+    "value": "frozen W1 offset weight"
+  },
+  "scopes": [
+    "shared",
+    "stage",
+    "family",
+    "source-task",
+    "contract (explicit allowlist, default off)"
+  ],
+  "sha256": "e2cef513143bcf45c8722c99ace8a9d3ad1d5544e5d832623ce937bf561c6c6c",
+  "step": 62,
+  "weights": {
+    "[\"family\",\"lexical\",\"entity\",\"unknown\"]": {
+      "fit_groups_observed": 2191,
+      "value": -0.12
+    },
+    "[\"family\",\"predicate\",\"read\",\"occurs\"]": {
+      "fit_groups_observed": 473,
+      "value": -0.12
+    },
+    "[\"family\",\"predicate\",\"say\",\"occurs\"]": {
+      "fit_groups_observed": 120,
+      "value": -0.10838917591448272
+    },
+    "[\"family\",\"predicate\",\"see\",\"occurs\"]": {
+      "fit_groups_observed": 952,
+      "value": 0.12
+    },
+    "[\"family\",\"predicate\",\"see-event\",\"occurs\"]": {
+      "fit_groups_observed": 361,
+      "value": -0.11607917172995194
+    },
+    "[\"family\",\"predicate\",\"watch-screen\",\"occurs\"]": {
+      "fit_groups_observed": 447,
+      "value": -0.12
+    },
+    "[\"family\",\"role\",\"buy\",\"agent:entity\"]": {
+      "fit_groups_observed": 272,
+      "value": -0.03211068703534331
+    },
+    "[\"family\",\"role\",\"buy\",\"agent:fruit\"]": {
+      "fit_groups_observed": 45,
+      "value": -0.10621997050482385
+    },
+    "[\"family\",\"role\",\"buy\",\"agent:person\"]": {
+      "fit_groups_observed": 867,
+      "value": 0.12
+    },
+    "[\"family\",\"role\",\"buy\",\"agent:plant\"]": {
+      "fit_groups_observed": 15,
+      "value": -0.05556152598681375
+    },
+    "[\"family\",\"role\",\"buy\",\"agent:quantity\"]": {
+      "fit_groups_observed": 24,
+      "value": -0.04555982414918578
+    },
+    "[\"family\",\"role\",\"buy\",\"agent:social\"]": {
+      "fit_groups_observed": 50,
+      "value": -0.11026350194116631
+    },
+    "[\"family\",\"role\",\"buy\",\"agent:time\"]": {
+      "fit_groups_observed": 69,
+      "value": -0.04312619032299938
+    },
+    "[\"family\",\"role\",\"buy\",\"generic-or-unknown\"]": {
+      "fit_groups_observed": 489,
+      "value": -0.12
+    },
+    "[\"family\",\"role\",\"buy\",\"source:book\"]": {
+      "fit_groups_observed": 51,
+      "value": -0.04936480630547058
+    },
+    "[\"family\",\"role\",\"buy\",\"source:clothing\"]": {
+      "fit_groups_observed": 9,
+      "value": -0.017283520993529696
+    },
+    "[\"family\",\"role\",\"buy\",\"source:document\"]": {
+      "fit_groups_observed": 50,
+      "value": -0.03921936103186326
+    },
+    "[\"family\",\"role\",\"buy\",\"source:entity\"]": {
+      "fit_groups_observed": 340,
+      "value": -0.12
+    },
+    "[\"family\",\"role\",\"buy\",\"source:food\"]": {
+      "fit_groups_observed": 29,
+      "value": -0.09034808620626832
+    },
+    "[\"family\",\"role\",\"buy\",\"source:language\"]": {
+      "fit_groups_observed": 52,
+      "value": -0.09530755250521314
+    },
+    "[\"family\",\"role\",\"buy\",\"source:location\"]": {
+      "fit_groups_observed": 23,
+      "value": -0.029486220140239335
+    },
+    "[\"family\",\"role\",\"buy\",\"source:person\"]": {
+      "fit_groups_observed": 206,
+      "value": -0.12
+    },
+    "[\"family\",\"role\",\"buy\",\"source:plant\"]": {
+      "fit_groups_observed": 114,
+      "value": -0.08338200727372182
+    },
+    "[\"family\",\"role\",\"buy\",\"source:thing\"]": {
+      "fit_groups_observed": 104,
+      "value": -0.10042866983967066
+    },
+    "[\"family\",\"role\",\"buy\",\"source:tool\"]": {
+      "fit_groups_observed": 224,
+      "value": -0.12
+    },
+    "[\"family\",\"role\",\"buy\",\"theme:animal\"]": {
+      "fit_groups_observed": 49,
+      "value": 0.017275609460556
+    },
+    "[\"family\",\"role\",\"buy\",\"theme:book\"]": {
+      "fit_groups_observed": 126,
+      "value": -0.05786611227227237
+    },
+    "[\"family\",\"role\",\"buy\",\"theme:clothing\"]": {
+      "fit_groups_observed": 118,
+      "value": 0.012687363731916325
+    },
+    "[\"family\",\"role\",\"buy\",\"theme:container\"]": {
+      "fit_groups_observed": 118,
+      "value": 0.12
+    },
+    "[\"family\",\"role\",\"buy\",\"theme:document\"]": {
+      "fit_groups_observed": 179,
+      "value": 0.03949423697533197
+    },
+    "[\"family\",\"role\",\"buy\",\"theme:entity\"]": {
+      "fit_groups_observed": 233,
+      "value": 0.0019197007220788632
+    },
+    "[\"family\",\"role\",\"buy\",\"theme:food\"]": {
+      "fit_groups_observed": 119,
+      "value": 0.034687799214310935
+    },
+    "[\"family\",\"role\",\"buy\",\"theme:fruit\"]": {
+      "fit_groups_observed": 170,
+      "value": -0.022928103163957183
+    },
+    "[\"family\",\"role\",\"buy\",\"theme:furniture\"]": {
+      "fit_groups_observed": 55,
+      "value": 0.0982799000136369
+    },
+    "[\"family\",\"role\",\"buy\",\"theme:paper\"]": {
+      "fit_groups_observed": 144,
+      "value": -0.046245899463422155
+    },
+    "[\"family\",\"role\",\"buy\",\"theme:plant\"]": {
+      "fit_groups_observed": 272,
+      "value": -0.056668848709833824
+    },
+    "[\"family\",\"role\",\"buy\",\"theme:thing\"]": {
+      "fit_groups_observed": 238,
+      "value": -0.05827496400642977
+    },
+    "[\"family\",\"role\",\"buy\",\"theme:tool\"]": {
+      "fit_groups_observed": 453,
+      "value": -0.11753521202430912
+    },
+    "[\"family\",\"role\",\"buy\",\"type-grade\"]": {
+      "fit_groups_observed": 983,
+      "value": 0.12
+    },
+    "[\"family\",\"role\",\"drink\",\"agent:entity\"]": {
+      "fit_groups_observed": 459,
+      "value": -0.040040778662153644
+    },
+    "[\"family\",\"role\",\"drink\",\"agent:person\"]": {
+      "fit_groups_observed": 374,
+      "value": 0.08762086022641721
+    },
+    "[\"family\",\"role\",\"drink\",\"agent:plant\"]": {
+      "fit_groups_observed": 44,
+      "value": -0.051818953243809425
+    },
+    "[\"family\",\"role\",\"drink\",\"agent:quantity\"]": {
+      "fit_groups_observed": 47,
+      "value": -0.05674959244900308
+    },
+    "[\"family\",\"role\",\"drink\",\"agent:social\"]": {
+      "fit_groups_observed": 44,
+      "value": -0.04916201536732037
+    },
+    "[\"family\",\"role\",\"drink\",\"agent:time\"]": {
+      "fit_groups_observed": 99,
+      "value": -0.054470299557858745
+    },
+    "[\"family\",\"role\",\"drink\",\"generic-or-unknown\"]": {
+      "fit_groups_observed": 484,
+      "value": -0.025912290111771524
+    },
+    "[\"family\",\"role\",\"drink\",\"theme:drink\"]": {
+      "fit_groups_observed": 319,
+      "value": -0.010471468141978638
+    },
+    "[\"family\",\"role\",\"drink\",\"theme:entity\"]": {
+      "fit_groups_observed": 475,
+      "value": 0.009615347496181766
+    },
+    "[\"family\",\"role\",\"drink\",\"theme:geography\"]": {
+      "fit_groups_observed": 43,
+      "value": 0.002013398302962511
+    },
+    "[\"family\",\"role\",\"drink\",\"theme:liquid\"]": {
+      "fit_groups_observed": 60,
+      "value": -0.007605738790347374
+    },
+    "[\"family\",\"role\",\"drink\",\"theme:plant\"]": {
+      "fit_groups_observed": 51,
+      "value": 0.0004614472524812464
+    },
+    "[\"family\",\"role\",\"drink\",\"theme:thing\"]": {
+      "fit_groups_observed": 132,
+      "value": 0.0015222266954150964
+    },
+    "[\"family\",\"role\",\"drink\",\"type-grade\"]": {
+      "fit_groups_observed": 511,
+      "value": 0.09428482326332141
+    },
+    "[\"family\",\"role\",\"eat\",\"agent:entity\"]": {
+      "fit_groups_observed": 401,
+      "value": -0.043996707653957225
+    },
+    "[\"family\",\"role\",\"eat\",\"agent:person\"]": {
+      "fit_groups_observed": 397,
+      "value": 0.07883353775377916
+    },
+    "[\"family\",\"role\",\"eat\",\"agent:plant\"]": {
+      "fit_groups_observed": 44,
+      "value": -0.06531501790378788
+    },
+    "[\"family\",\"role\",\"eat\",\"agent:quantity\"]": {
+      "fit_groups_observed": 28,
+      "value": -0.047589461748053605
+    },
+    "[\"family\",\"role\",\"eat\",\"agent:social\"]": {
+      "fit_groups_observed": 44,
+      "value": -0.06210955977065415
+    },
+    "[\"family\",\"role\",\"eat\",\"agent:time\"]": {
+      "fit_groups_observed": 77,
+      "value": -0.04761428590582758
+    },
+    "[\"family\",\"role\",\"eat\",\"generic-or-unknown\"]": {
+      "fit_groups_observed": 403,
+      "value": -0.03945245772218129
+    },
+    "[\"family\",\"role\",\"eat\",\"theme:entity\"]": {
+      "fit_groups_observed": 263,
+      "value": 0.009264291400798576
+    },
+    "[\"family\",\"role\",\"eat\",\"theme:food\"]": {
+      "fit_groups_observed": 263,
+      "value": -0.008222174757558924
+    },
+    "[\"family\",\"role\",\"eat\",\"theme:fruit\"]": {
+      "fit_groups_observed": 264,
+      "value": -0.000793894466707909
+    },
+    "[\"family\",\"role\",\"eat\",\"theme:plant\"]": {
+      "fit_groups_observed": 128,
+      "value": -0.003462717964752318
+    },
+    "[\"family\",\"role\",\"eat\",\"theme:tool\"]": {
+      "fit_groups_observed": 19,
+      "value": -0.0044451767959572145
+    },
+    "[\"family\",\"role\",\"eat\",\"type-grade\"]": {
+      "fit_groups_observed": 527,
+      "value": 0.0856799994664311
+    },
+    "[\"family\",\"role\",\"give\",\"agent:entity\"]": {
+      "fit_groups_observed": 89,
+      "value": -0.06662999418538909
+    },
+    "[\"family\",\"role\",\"give\",\"agent:fruit\"]": {
+      "fit_groups_observed": 9,
+      "value": -0.05939826769223629
+    },
+    "[\"family\",\"role\",\"give\",\"agent:location\"]": {
+      "fit_groups_observed": 102,
+      "value": -0.09086545035207111
+    },
+    "[\"family\",\"role\",\"give\",\"agent:person\"]": {
+      "fit_groups_observed": 200,
+      "value": 0.12
+    },
+    "[\"family\",\"role\",\"give\",\"agent:time\"]": {
+      "fit_groups_observed": 102,
+      "value": -0.08824429617091166
+    },
+    "[\"family\",\"role\",\"give\",\"generic-or-unknown\"]": {
+      "fit_groups_observed": 121,
+      "value": -0.055452856567749925
+    },
+    "[\"family\",\"role\",\"give\",\"missing:agent\"]": {
+      "fit_groups_observed": 20,
+      "value": -0.05587270812214002
+    },
+    "[\"family\",\"role\",\"give\",\"missing:recipient\"]": {
+      "fit_groups_observed": 66,
+      "value": -0.11777091293869313
+    },
+    "[\"family\",\"role\",\"give\",\"recipient:entity\"]": {
+      "fit_groups_observed": 67,
+      "value": -0.052723957848622084
+    },
+    "[\"family\",\"role\",\"give\",\"recipient:fruit\"]": {
+      "fit_groups_observed": 35,
+      "value": -0.09932717192984668
+    },
+    "[\"family\",\"role\",\"give\",\"recipient:location\"]": {
+      "fit_groups_observed": 10,
+      "value": -0.004428317757650475
+    },
+    "[\"family\",\"role\",\"give\",\"recipient:person\"]": {
+      "fit_groups_observed": 248,
+      "value": 0.11864397656966193
+    },
+    "[\"family\",\"role\",\"give\",\"theme:book\"]": {
+      "fit_groups_observed": 32,
+      "value": 0.015564828834021821
+    },
+    "[\"family\",\"role\",\"give\",\"theme:container\"]": {
+      "fit_groups_observed": 68,
+      "value": 0.05006445786209269
+    },
+    "[\"family\",\"role\",\"give\",\"theme:document\"]": {
+      "fit_groups_observed": 32,
+      "value": 0.03610570694464922
+    },
+    "[\"family\",\"role\",\"give\",\"theme:entity\"]": {
+      "fit_groups_observed": 75,
+      "value": 0.05730140164569596
+    },
+    "[\"family\",\"role\",\"give\",\"theme:fruit\"]": {
+      "fit_groups_observed": 76,
+      "value": -0.0048127894986801124
+    },
+    "[\"family\",\"role\",\"give\",\"theme:information\"]": {
+      "fit_groups_observed": 30,
+      "value": -0.019374535633821164
+    },
+    "[\"family\",\"role\",\"give\",\"theme:location\"]": {
+      "fit_groups_observed": 42,
+      "value": -0.026783242691721477
+    },
+    "[\"family\",\"role\",\"give\",\"theme:paper\"]": {
+      "fit_groups_observed": 32,
+      "value": 0.03207623611029259
+    },
+    "[\"family\",\"role\",\"give\",\"theme:person\"]": {
+      "fit_groups_observed": 106,
+      "value": -0.11983413087611844
+    },
+    "[\"family\",\"role\",\"give\",\"theme:plant\"]": {
+      "fit_groups_observed": 75,
+      "value": 0.017440852514418702
+    },
+    "[\"family\",\"role\",\"give\",\"theme:thing\"]": {
+      "fit_groups_observed": 32,
+      "value": 0.056006965352095844
+    },
+    "[\"family\",\"role\",\"give\",\"theme:tool\"]": {
+      "fit_groups_observed": 76,
+      "value": -0.029506552199818015
+    },
+    "[\"family\",\"role\",\"give\",\"type-grade\"]": {
+      "fit_groups_observed": 248,
+      "value": 0.12
+    },
+    "[\"family\",\"role\",\"read\",\"agent:entity\"]": {
+      "fit_groups_observed": 239,
+      "value": -0.020780480603828234
+    },
+    "[\"family\",\"role\",\"read\",\"agent:person\"]": {
+      "fit_groups_observed": 362,
+      "value": -0.12
+    },
+    "[\"family\",\"role\",\"read\",\"agent:plant\"]": {
+      "fit_groups_observed": 16,
+      "value": -0.01380591357054537
+    },
+    "[\"family\",\"role\",\"read\",\"agent:quantity\"]": {
+      "fit_groups_observed": 14,
+      "value": -0.022936711144334467
+    },
+    "[\"family\",\"role\",\"read\",\"agent:social\"]": {
+      "fit_groups_observed": 28,
+      "value": -0.02495364616928687
+    },
+    "[\"family\",\"role\",\"read\",\"agent:time\"]": {
+      "fit_groups_observed": 57,
+      "value": -0.021433490341798492
+    },
+    "[\"family\",\"role\",\"read\",\"generic-or-unknown\"]": {
+      "fit_groups_observed": 309,
+      "value": -0.12
+    },
+    "[\"family\",\"role\",\"read\",\"theme:book\"]": {
+      "fit_groups_observed": 55,
+      "value": -0.1031636919426408
+    },
+    "[\"family\",\"role\",\"read\",\"theme:document\"]": {
+      "fit_groups_observed": 180,
+      "value": -0.12
+    },
+    "[\"family\",\"role\",\"read\",\"theme:entity\"]": {
+      "fit_groups_observed": 271,
+      "value": -0.12
+    },
+    "[\"family\",\"role\",\"read\",\"theme:language\"]": {
+      "fit_groups_observed": 62,
+      "value": -0.06989090600433329
+    },
+    "[\"family\",\"role\",\"read\",\"theme:thing\"]": {
+      "fit_groups_observed": 39,
+      "value": -0.036643112503782806
+    },
+    "[\"family\",\"role\",\"read\",\"theme:topic\"]": {
+      "fit_groups_observed": 45,
+      "value": -0.08965744258864802
+    },
+    "[\"family\",\"role\",\"read\",\"type-grade\"]": {
+      "fit_groups_observed": 473,
+      "value": -0.12
+    },
+    "[\"family\",\"role\",\"say\",\"agent:entity\"]": {
+      "fit_groups_observed": 102,
+      "value": -0.018959768381911095
+    },
+    "[\"family\",\"role\",\"say\",\"agent:fruit\"]": {
+      "fit_groups_observed": 24,
+      "value": -0.021293991363793795
+    },
+    "[\"family\",\"role\",\"say\",\"agent:person\"]": {
+      "fit_groups_observed": 120,
+      "value": -0.10632800752832694
+    },
+    "[\"family\",\"role\",\"say\",\"content:operator\"]": {
+      "fit_groups_observed": 120,
+      "value": -0.10838917591448272
+    },
+    "[\"family\",\"role\",\"say\",\"generic-or-unknown\"]": {
+      "fit_groups_observed": 102,
+      "value": -0.018959768381911095
+    },
+    "[\"family\",\"role\",\"say\",\"type-grade\"]": {
+      "fit_groups_observed": 120,
+      "value": -0.1162113255585491
+    },
+    "[\"family\",\"role\",\"see\",\"experiencer:entity\"]": {
+      "fit_groups_observed": 225,
+      "value": -0.006936050497018681
+    },
+    "[\"family\",\"role\",\"see\",\"experiencer:fruit\"]": {
+      "fit_groups_observed": 38,
+      "value": -0.06976727807597365
+    },
+    "[\"family\",\"role\",\"see\",\"experiencer:person\"]": {
+      "fit_groups_observed": 841,
+      "value": 0.12
+    },
+    "[\"family\",\"role\",\"see\",\"experiencer:plant\"]": {
+      "fit_groups_observed": 10,
+      "value": -0.01898774801487703
+    },
+    "[\"family\",\"role\",\"see\",\"experiencer:quantity\"]": {
+      "fit_groups_observed": 12,
+      "value": -0.022543456117518262
+    },
+    "[\"family\",\"role\",\"see\",\"experiencer:social\"]": {
+      "fit_groups_observed": 36,
+      "value": -0.08789411334485078
+    },
+    "[\"family\",\"role\",\"see\",\"experiencer:time\"]": {
+      "fit_groups_observed": 55,
+      "value": -0.02254687708815031
+    },
+    "[\"family\",\"role\",\"see\",\"generic-or-unknown\"]": {
+      "fit_groups_observed": 314,
+      "value": 0.12
+    },
+    "[\"family\",\"role\",\"see\",\"theme:book\"]": {
+      "fit_groups_observed": 135,
+      "value": 0.09214363095484852
+    },
+    "[\"family\",\"role\",\"see\",\"theme:container\"]": {
+      "fit_groups_observed": 168,
+      "value": 0.05051284344182932
+    },
+    "[\"family\",\"role\",\"see\",\"theme:document\"]": {
+      "fit_groups_observed": 260,
+      "value": 0.12
+    },
+    "[\"family\",\"role\",\"see\",\"theme:entity\"]": {
+      "fit_groups_observed": 264,
+      "value": 0.12
+    },
+    "[\"family\",\"role\",\"see\",\"theme:fruit\"]": {
+      "fit_groups_observed": 160,
+      "value": -0.01698119869635091
+    },
+    "[\"family\",\"role\",\"see\",\"theme:language\"]": {
+      "fit_groups_observed": 47,
+      "value": 0.07247556534236721
+    },
+    "[\"family\",\"role\",\"see\",\"theme:paper\"]": {
+      "fit_groups_observed": 80,
+      "value": 0.03241843194462975
+    },
+    "[\"family\",\"role\",\"see\",\"theme:plant\"]": {
+      "fit_groups_observed": 160,
+      "value": 0.04947155256569087
+    },
+    "[\"family\",\"role\",\"see\",\"theme:thing\"]": {
+      "fit_groups_observed": 141,
+      "value": 0.09294384566404792
+    },
+    "[\"family\",\"role\",\"see\",\"theme:tool\"]": {
+      "fit_groups_observed": 160,
+      "value": 0.02862459841096166
+    },
+    "[\"family\",\"role\",\"see\",\"theme:topic\"]": {
+      "fit_groups_observed": 41,
+      "value": 0.09975786728109126
+    },
+    "[\"family\",\"role\",\"see\",\"type-grade\"]": {
+      "fit_groups_observed": 952,
+      "value": 0.12
+    },
+    "[\"family\",\"role\",\"see-event\",\"content:book\"]": {
+      "fit_groups_observed": 56,
+      "value": -0.046532727481176345
+    },
+    "[\"family\",\"role\",\"see-event\",\"content:container\"]": {
+      "fit_groups_observed": 131,
+      "value": -0.05405762474114222
+    },
+    "[\"family\",\"role\",\"see-event\",\"content:document\"]": {
+      "fit_groups_observed": 48,
+      "value": -0.03589648954907076
+    },
+    "[\"family\",\"role\",\"see-event\",\"content:entity\"]": {
+      "fit_groups_observed": 29,
+      "value": -0.019056781302914994
+    },
+    "[\"family\",\"role\",\"see-event\",\"content:fruit\"]": {
+      "fit_groups_observed": 95,
+      "value": -0.033721438103608864
+    },
+    "[\"family\",\"role\",\"see-event\",\"content:paper\"]": {
+      "fit_groups_observed": 67,
+      "value": -0.04240442354570089
+    },
+    "[\"family\",\"role\",\"see-event\",\"content:plant\"]": {
+      "fit_groups_observed": 24,
+      "value": -0.018219474950493583
+    },
+    "[\"family\",\"role\",\"see-event\",\"content:thing\"]": {
+      "fit_groups_observed": 44,
+      "value": -0.036222929749323875
+    },
+    "[\"family\",\"role\",\"see-event\",\"content:tool\"]": {
+      "fit_groups_observed": 32,
+      "value": -0.018151931026820903
+    },
+    "[\"family\",\"role\",\"see-event\",\"experiencer:entity\"]": {
+      "fit_groups_observed": 6,
+      "value": -0.002488909035386784
+    },
+    "[\"family\",\"role\",\"see-event\",\"experiencer:fruit\"]": {
+      "fit_groups_observed": 6,
+      "value": -0.002583886404944812
+    },
+    "[\"family\",\"role\",\"see-event\",\"experiencer:person\"]": {
+      "fit_groups_observed": 361,
+      "value": -0.11590079383089873
+    },
+    "[\"family\",\"role\",\"see-event\",\"generic-or-unknown\"]": {
+      "fit_groups_observed": 35,
+      "value": -0.016658242861849956
+    },
+    "[\"family\",\"role\",\"see-event\",\"type-grade\"]": {
+      "fit_groups_observed": 361,
+      "value": -0.028200289424503394
+    },
+    "[\"family\",\"role\",\"take\",\"agent:entity\"]": {
+      "fit_groups_observed": 204,
+      "value": -0.020140934995883472
+    },
+    "[\"family\",\"role\",\"take\",\"agent:person\"]": {
+      "fit_groups_observed": 364,
+      "value": 0.1151468892802492
+    },
+    "[\"family\",\"role\",\"take\",\"agent:plant\"]": {
+      "fit_groups_observed": 17,
+      "value": -0.044954215686159406
+    },
+    "[\"family\",\"role\",\"take\",\"agent:quantity\"]": {
+      "fit_groups_observed": 15,
+      "value": -0.0628386214397086
+    },
+    "[\"family\",\"role\",\"take\",\"agent:social\"]": {
+      "fit_groups_observed": 51,
+      "value": -0.1149266335783526
+    },
+    "[\"family\",\"role\",\"take\",\"agent:time\"]": {
+      "fit_groups_observed": 62,
+      "value": -0.060332509097896184
+    },
+    "[\"family\",\"role\",\"take\",\"generic-or-unknown\"]": {
+      "fit_groups_observed": 346,
+      "value": -0.11143384406437161
+    },
+    "[\"family\",\"role\",\"take\",\"source:artifact\"]": {
+      "fit_groups_observed": 9,
+      "value": -0.02386708044067561
+    },
+    "[\"family\",\"role\",\"take\",\"source:book\"]": {
+      "fit_groups_observed": 77,
+      "value": -0.1040876631972911
+    },
+    "[\"family\",\"role\",\"take\",\"source:container\"]": {
+      "fit_groups_observed": 95,
+      "value": -0.0849780703390814
+    },
+    "[\"family\",\"role\",\"take\",\"source:document\"]": {
+      "fit_groups_observed": 157,
+      "value": -0.08515615658524044
+    },
+    "[\"family\",\"role\",\"take\",\"source:entity\"]": {
+      "fit_groups_observed": 222,
+      "value": -0.09750503537854883
+    },
+    "[\"family\",\"role\",\"take\",\"source:information\"]": {
+      "fit_groups_observed": 61,
+      "value": -0.08713612460079814
+    },
+    "[\"family\",\"role\",\"take\",\"source:language\"]": {
+      "fit_groups_observed": 61,
+      "value": -0.08532618672394518
+    },
+    "[\"family\",\"role\",\"take\",\"source:medical\"]": {
+      "fit_groups_observed": 56,
+      "value": -0.0698789047156454
+    },
+    "[\"family\",\"role\",\"take\",\"source:person\"]": {
+      "fit_groups_observed": 110,
+      "value": -0.12
+    },
+    "[\"family\",\"role\",\"take\",\"source:tool\"]": {
+      "fit_groups_observed": 226,
+      "value": -0.11316982950304882
+    },
+    "[\"family\",\"role\",\"take\",\"theme:artifact\"]": {
+      "fit_groups_observed": 76,
+      "value": 0.11234259710010261
+    },
+    "[\"family\",\"role\",\"take\",\"theme:book\"]": {
+      "fit_groups_observed": 120,
+      "value": -0.04575551477203195
+    },
+    "[\"family\",\"role\",\"take\",\"theme:container\"]": {
+      "fit_groups_observed": 179,
+      "value": 0.07590652757291233
+    },
+    "[\"family\",\"role\",\"take\",\"theme:document\"]": {
+      "fit_groups_observed": 224,
+      "value": -0.009485859626883711
+    },
+    "[\"family\",\"role\",\"take\",\"theme:entity\"]": {
+      "fit_groups_observed": 301,
+      "value": -0.08594070097622793
+    },
+    "[\"family\",\"role\",\"take\",\"theme:information\"]": {
+      "fit_groups_observed": 18,
+      "value": -0.020989727687918965
+    },
+    "[\"family\",\"role\",\"take\",\"theme:language\"]": {
+      "fit_groups_observed": 18,
+      "value": -0.01820978888477315
+    },
+    "[\"family\",\"role\",\"take\",\"theme:person\"]": {
+      "fit_groups_observed": 52,
+      "value": -0.07395805702369049
+    },
+    "[\"family\",\"role\",\"take\",\"theme:tool\"]": {
+      "fit_groups_observed": 357,
+      "value": -0.00583458120619752
+    },
+    "[\"family\",\"role\",\"take\",\"type-grade\"]": {
+      "fit_groups_observed": 481,
+      "value": -0.07208416472995484
+    },
+    "[\"family\",\"role\",\"wash\",\"agent:entity\"]": {
+      "fit_groups_observed": 376,
+      "value": -0.06328478213697422
+    },
+    "[\"family\",\"role\",\"wash\",\"agent:person\"]": {
+      "fit_groups_observed": 400,
+      "value": 0.12
+    },
+    "[\"family\",\"role\",\"wash\",\"agent:plant\"]": {
+      "fit_groups_observed": 32,
+      "value": -0.08402336563272216
+    },
+    "[\"family\",\"role\",\"wash\",\"agent:quantity\"]": {
+      "fit_groups_observed": 45,
+      "value": -0.05178997910103465
+    },
+    "[\"family\",\"role\",\"wash\",\"agent:social\"]": {
+      "fit_groups_observed": 51,
+      "value": -0.12
+    },
+    "[\"family\",\"role\",\"wash\",\"agent:time\"]": {
+      "fit_groups_observed": 96,
+      "value": -0.045497773835501916
+    },
+    "[\"family\",\"role\",\"wash\",\"generic-or-unknown\"]": {
+      "fit_groups_observed": 408,
+      "value": -0.046622961027567626
+    },
+    "[\"family\",\"role\",\"wash\",\"theme:clothing\"]": {
+      "fit_groups_observed": 196,
+      "value": 0.0025002446653249076
+    },
+    "[\"family\",\"role\",\"wash\",\"theme:container\"]": {
+      "fit_groups_observed": 197,
+      "value": -0.010341102967060431
+    },
+    "[\"family\",\"role\",\"wash\",\"theme:entity\"]": {
+      "fit_groups_observed": 369,
+      "value": 0.014739029410038134
+    },
+    "[\"family\",\"role\",\"wash\",\"theme:tool\"]": {
+      "fit_groups_observed": 338,
+      "value": -0.008041477007114804
+    },
+    "[\"family\",\"role\",\"wash\",\"type-grade\"]": {
+      "fit_groups_observed": 534,
+      "value": 0.11027700816270165
+    },
+    "[\"family\",\"role\",\"watch-screen\",\"experiencer:entity\"]": {
+      "fit_groups_observed": 153,
+      "value": -0.014490249750414443
+    },
+    "[\"family\",\"role\",\"watch-screen\",\"experiencer:person\"]": {
+      "fit_groups_observed": 337,
+      "value": -0.12
+    },
+    "[\"family\",\"role\",\"watch-screen\",\"experiencer:plant\"]": {
+      "fit_groups_observed": 6,
+      "value": -0.02936556033401568
+    },
+    "[\"family\",\"role\",\"watch-screen\",\"experiencer:social\"]": {
+      "fit_groups_observed": 28,
+      "value": -0.04743616983291025
+    },
+    "[\"family\",\"role\",\"watch-screen\",\"experiencer:time\"]": {
+      "fit_groups_observed": 45,
+      "value": -0.021510253409586948
+    },
+    "[\"family\",\"role\",\"watch-screen\",\"generic-or-unknown\"]": {
+      "fit_groups_observed": 281,
+      "value": -0.11632315347188787
+    },
+    "[\"family\",\"role\",\"watch-screen\",\"theme:book\"]": {
+      "fit_groups_observed": 45,
+      "value": -0.0448947715435932
+    },
+    "[\"family\",\"role\",\"watch-screen\",\"theme:document\"]": {
+      "fit_groups_observed": 107,
+      "value": -0.04964332778076535
+    },
+    "[\"family\",\"role\",\"watch-screen\",\"theme:entity\"]": {
+      "fit_groups_observed": 267,
+      "value": -0.1135472934302799
+    },
+    "[\"family\",\"role\",\"watch-screen\",\"theme:language\"]": {
+      "fit_groups_observed": 47,
+      "value": -0.07388700596417305
+    },
+    "[\"family\",\"role\",\"watch-screen\",\"theme:thing\"]": {
+      "fit_groups_observed": 59,
+      "value": -0.034504172040894295
+    },
+    "[\"family\",\"role\",\"watch-screen\",\"theme:topic\"]": {
+      "fit_groups_observed": 50,
+      "value": -0.10044228934767058
+    },
+    "[\"family\",\"role\",\"watch-screen\",\"type-grade\"]": {
+      "fit_groups_observed": 447,
+      "value": -0.11577758034215606
+    },
+    "[\"family\",\"scope\",\"and\",\"arg0=read\"]": {
+      "fit_groups_observed": 34,
+      "value": -0.0857691340366516
+    },
+    "[\"family\",\"scope\",\"and\",\"arg0=see\"]": {
+      "fit_groups_observed": 33,
+      "value": 0.05407576500553096
+    },
+    "[\"family\",\"scope\",\"and\",\"arg0=watch-screen\"]": {
+      "fit_groups_observed": 32,
+      "value": -0.020748045319402296
+    },
+    "[\"family\",\"scope\",\"and\",\"arg1=read\"]": {
+      "fit_groups_observed": 39,
+      "value": -0.06013441948539162
+    },
+    "[\"family\",\"scope\",\"and\",\"arg1=see\"]": {
+      "fit_groups_observed": 39,
+      "value": 0.06324415852941598
+    },
+    "[\"family\",\"scope\",\"and\",\"arg1=watch-screen\"]": {
+      "fit_groups_observed": 39,
+      "value": -0.035673786271148304
+    },
+    "[\"family\",\"scope\",\"cause\",\"arg0=read\"]": {
+      "fit_groups_observed": 34,
+      "value": -0.05171960847923566
+    },
+    "[\"family\",\"scope\",\"cause\",\"arg0=see\"]": {
+      "fit_groups_observed": 33,
+      "value": 0.052669527170459966
+    },
+    "[\"family\",\"scope\",\"cause\",\"arg0=watch-screen\"]": {
+      "fit_groups_observed": 33,
+      "value": -0.038344252799521174
+    },
+    "[\"family\",\"scope\",\"cause\",\"arg1=read\"]": {
+      "fit_groups_observed": 42,
+      "value": -0.04743604561548355
+    },
+    "[\"family\",\"scope\",\"cause\",\"arg1=see\"]": {
+      "fit_groups_observed": 162,
+      "value": 0.07819194746701728
+    },
+    "[\"family\",\"scope\",\"cause\",\"arg1=see-event\"]": {
+      "fit_groups_observed": 118,
+      "value": -0.0705390727108227
+    },
+    "[\"family\",\"scope\",\"cause\",\"arg1=watch-screen\"]": {
+      "fit_groups_observed": 41,
+      "value": -0.04629589197392564
+    },
+    "[\"family\",\"scope\",\"necessary_condition\",\"arg1=see\"]": {
+      "fit_groups_observed": 120,
+      "value": 0.06255509332004455
+    },
+    "[\"family\",\"scope\",\"necessary_condition\",\"arg1=see-event\"]": {
+      "fit_groups_observed": 118,
+      "value": -0.06255509332004455
+    },
+    "[\"family\",\"scope\",\"or\",\"arg0=read\"]": {
+      "fit_groups_observed": 28,
+      "value": -0.06044447971558649
+    },
+    "[\"family\",\"scope\",\"or\",\"arg0=see\"]": {
+      "fit_groups_observed": 27,
+      "value": 0.059865332284002995
+    },
+    "[\"family\",\"scope\",\"or\",\"arg0=watch-screen\"]": {
+      "fit_groups_observed": 26,
+      "value": -0.04178635622819084
+    },
+    "[\"family\",\"scope\",\"or\",\"arg1=read\"]": {
+      "fit_groups_observed": 42,
+      "value": -0.047178053894256236
+    },
+    "[\"family\",\"scope\",\"or\",\"arg1=see\"]": {
+      "fit_groups_observed": 42,
+      "value": 0.054397707484793154
+    },
+    "[\"family\",\"scope\",\"or\",\"arg1=watch-screen\"]": {
+      "fit_groups_observed": 42,
+      "value": -0.03932088680812204
+    },
+    "[\"family\",\"scope\",\"quote\",\"arg0=see\"]": {
+      "fit_groups_observed": 120,
+      "value": 0.04959503119781779
+    },
+    "[\"family\",\"scope\",\"quote\",\"arg0=see-event\"]": {
+      "fit_groups_observed": 74,
+      "value": -0.056326394406673336
+    },
+    "[\"family\",\"scope\",\"quote\",\"parent=reported/slot=1\"]": {
+      "fit_groups_observed": 120,
+      "value": 0.10838917591448273
+    },
+    "[\"family\",\"scope\",\"quote\",\"parent=say/slot=content\"]": {
+      "fit_groups_observed": 120,
+      "value": -0.10838917591448272
+    },
+    "[\"family\",\"scope\",\"reported\",\"arg0=entity\"]": {
+      "fit_groups_observed": 120,
+      "value": 0.10838917591448273
+    },
+    "[\"family\",\"scope\",\"reported\",\"arg1=quote\"]": {
+      "fit_groups_observed": 120,
+      "value": 0.10838917591448273
+    },
+    "[\"family\",\"scope\",\"reported\",\"arity=2\"]": {
+      "fit_groups_observed": 120,
+      "value": 0.10838917591448273
+    },
+    "[\"family\",\"scope\",\"reported\",\"parent=ROOT/slot=root\"]": {
+      "fit_groups_observed": 120,
+      "value": 0.10838917591448273
+    },
+    "[\"family\",\"scope\",\"sequence\",\"arg1=see\"]": {
+      "fit_groups_observed": 8,
+      "value": 0.034173483108801604
+    },
+    "[\"family\",\"scope\",\"sequence\",\"arg1=see-event\"]": {
+      "fit_groups_observed": 7,
+      "value": -0.03417348310880159
+    },
+    "[\"family\",\"scope\",\"simultaneous\",\"arg0=read\"]": {
+      "fit_groups_observed": 34,
+      "value": -0.05321867326022554
+    },
+    "[\"family\",\"scope\",\"simultaneous\",\"arg0=see\"]": {
+      "fit_groups_observed": 33,
+      "value": 0.059917160559356315
+    },
+    "[\"family\",\"scope\",\"simultaneous\",\"arg0=watch-screen\"]": {
+      "fit_groups_observed": 32,
+      "value": -0.02352547915225351
+    },
+    "[\"family\",\"scope\",\"simultaneous\",\"arg1=read\"]": {
+      "fit_groups_observed": 39,
+      "value": -0.042769770644087414
+    },
+    "[\"family\",\"scope\",\"simultaneous\",\"arg1=see\"]": {
+      "fit_groups_observed": 39,
+      "value": 0.05305364678939976
+    },
+    "[\"family\",\"scope\",\"simultaneous\",\"arg1=watch-screen\"]": {
+      "fit_groups_observed": 38,
+      "value": -0.03558990974229809
+    },
+    "[\"shared\",\"lexical\",\"unknown\"]": {
+      "fit_groups_observed": 2191,
+      "value": -0.12
+    },
+    "[\"shared\",\"predicate\",\"occurs\"]": {
+      "fit_groups_observed": 2823,
+      "value": -0.10595587622217259
+    },
+    "[\"shared\",\"role\",\"agent:entity\"]": {
+      "fit_groups_observed": 1852,
+      "value": -0.12
+    },
+    "[\"shared\",\"role\",\"agent:fruit\"]": {
+      "fit_groups_observed": 78,
+      "value": -0.11036476613596402
+    },
+    "[\"shared\",\"role\",\"agent:location\"]": {
+      "fit_groups_observed": 102,
+      "value": -0.09086545035207111
+    },
+    "[\"shared\",\"role\",\"agent:person\"]": {
+      "fit_groups_observed": 2569,
+      "value": 0.014918339650522314
+    },
+    "[\"shared\",\"role\",\"agent:plant\"]": {
+      "fit_groups_observed": 168,
+      "value": -0.10715259025660256
+    },
+    "[\"shared\",\"role\",\"agent:quantity\"]": {
+      "fit_groups_observed": 173,
+      "value": -0.09922579514028028
+    },
+    "[\"shared\",\"role\",\"agent:social\"]": {
+      "fit_groups_observed": 268,
+      "value": -0.12
+    },
+    "[\"shared\",\"role\",\"agent:time\"]": {
+      "fit_groups_observed": 562,
+      "value": -0.12
+    },
+    "[\"shared\",\"role\",\"content:book\"]": {
+      "fit_groups_observed": 56,
+      "value": -0.046532727481176345
+    },
+    "[\"shared\",\"role\",\"content:container\"]": {
+      "fit_groups_observed": 131,
+      "value": -0.05405762474114222
+    },
+    "[\"shared\",\"role\",\"content:document\"]": {
+      "fit_groups_observed": 48,
+      "value": -0.03589648954907076
+    },
+    "[\"shared\",\"role\",\"content:entity\"]": {
+      "fit_groups_observed": 29,
+      "value": -0.019056781302914994
+    },
+    "[\"shared\",\"role\",\"content:fruit\"]": {
+      "fit_groups_observed": 95,
+      "value": -0.033721438103608864
+    },
+    "[\"shared\",\"role\",\"content:operator\"]": {
+      "fit_groups_observed": 120,
+      "value": -0.10838917591448272
+    },
+    "[\"shared\",\"role\",\"content:paper\"]": {
+      "fit_groups_observed": 67,
+      "value": -0.04240442354570089
+    },
+    "[\"shared\",\"role\",\"content:plant\"]": {
+      "fit_groups_observed": 24,
+      "value": -0.018219474950493583
+    },
+    "[\"shared\",\"role\",\"content:thing\"]": {
+      "fit_groups_observed": 44,
+      "value": -0.036222929749323875
+    },
+    "[\"shared\",\"role\",\"content:tool\"]": {
+      "fit_groups_observed": 32,
+      "value": -0.018151931026820903
+    },
+    "[\"shared\",\"role\",\"experiencer:entity\"]": {
+      "fit_groups_observed": 231,
+      "value": -0.014296637018619418
+    },
+    "[\"shared\",\"role\",\"experiencer:fruit\"]": {
+      "fit_groups_observed": 38,
+      "value": -0.06933021204096333
+    },
+    "[\"shared\",\"role\",\"experiencer:person\"]": {
+      "fit_groups_observed": 844,
+      "value": 0.12
+    },
+    "[\"shared\",\"role\",\"experiencer:plant\"]": {
+      "fit_groups_observed": 12,
+      "value": -0.026229477343135466
+    },
+    "[\"shared\",\"role\",\"experiencer:quantity\"]": {
+      "fit_groups_observed": 12,
+      "value": -0.0282767613696258
+    },
+    "[\"shared\",\"role\",\"experiencer:social\"]": {
+      "fit_groups_observed": 37,
+      "value": -0.09745377868460439
+    },
+    "[\"shared\",\"role\",\"experiencer:time\"]": {
+      "fit_groups_observed": 55,
+      "value": -0.0282233434542052
+    },
+    "[\"shared\",\"role\",\"generic-or-unknown\"]": {
+      "fit_groups_observed": 2191,
+      "value": -0.12
+    },
+    "[\"shared\",\"role\",\"missing:agent\"]": {
+      "fit_groups_observed": 20,
+      "value": -0.05587270812214002
+    },
+    "[\"shared\",\"role\",\"missing:recipient\"]": {
+      "fit_groups_observed": 66,
+      "value": -0.11777091293869313
+    },
+    "[\"shared\",\"role\",\"recipient:entity\"]": {
+      "fit_groups_observed": 67,
+      "value": -0.052723957848622084
+    },
+    "[\"shared\",\"role\",\"recipient:fruit\"]": {
+      "fit_groups_observed": 35,
+      "value": -0.09932717192984668
+    },
+    "[\"shared\",\"role\",\"recipient:location\"]": {
+      "fit_groups_observed": 10,
+      "value": -0.004428317757650475
+    },
+    "[\"shared\",\"role\",\"recipient:person\"]": {
+      "fit_groups_observed": 248,
+      "value": 0.11864397656966193
+    },
+    "[\"shared\",\"role\",\"source:artifact\"]": {
+      "fit_groups_observed": 9,
+      "value": -0.02386708044067561
+    },
+    "[\"shared\",\"role\",\"source:book\"]": {
+      "fit_groups_observed": 128,
+      "value": -0.09461093218106643
+    },
+    "[\"shared\",\"role\",\"source:clothing\"]": {
+      "fit_groups_observed": 9,
+      "value": -0.017283520993529696
+    },
+    "[\"shared\",\"role\",\"source:container\"]": {
+      "fit_groups_observed": 95,
+      "value": -0.0849780703390814
+    },
+    "[\"shared\",\"role\",\"source:document\"]": {
+      "fit_groups_observed": 207,
+      "value": -0.09133298053133158
+    },
+    "[\"shared\",\"role\",\"source:entity\"]": {
+      "fit_groups_observed": 562,
+      "value": -0.12
+    },
+    "[\"shared\",\"role\",\"source:food\"]": {
+      "fit_groups_observed": 29,
+      "value": -0.09034808620626832
+    },
+    "[\"shared\",\"role\",\"source:information\"]": {
+      "fit_groups_observed": 61,
+      "value": -0.08713612460079814
+    },
+    "[\"shared\",\"role\",\"source:language\"]": {
+      "fit_groups_observed": 113,
+      "value": -0.11358620420740534
+    },
+    "[\"shared\",\"role\",\"source:location\"]": {
+      "fit_groups_observed": 23,
+      "value": -0.029486220140239335
+    },
+    "[\"shared\",\"role\",\"source:medical\"]": {
+      "fit_groups_observed": 56,
+      "value": -0.0698789047156454
+    },
+    "[\"shared\",\"role\",\"source:person\"]": {
+      "fit_groups_observed": 316,
+      "value": -0.12
+    },
+    "[\"shared\",\"role\",\"source:plant\"]": {
+      "fit_groups_observed": 114,
+      "value": -0.08338200727372182
+    },
+    "[\"shared\",\"role\",\"source:thing\"]": {
+      "fit_groups_observed": 104,
+      "value": -0.10042866983967066
+    },
+    "[\"shared\",\"role\",\"source:tool\"]": {
+      "fit_groups_observed": 450,
+      "value": -0.12
+    },
+    "[\"shared\",\"role\",\"theme:animal\"]": {
+      "fit_groups_observed": 49,
+      "value": 0.017275609460556
+    },
+    "[\"shared\",\"role\",\"theme:artifact\"]": {
+      "fit_groups_observed": 76,
+      "value": 0.11234259710010261
+    },
+    "[\"shared\",\"role\",\"theme:book\"]": {
+      "fit_groups_observed": 331,
+      "value": -0.0497063126043131
+    },
+    "[\"shared\",\"role\",\"theme:clothing\"]": {
+      "fit_groups_observed": 314,
+      "value": 0.01081897628303891
+    },
+    "[\"shared\",\"role\",\"theme:container\"]": {
+      "fit_groups_observed": 595,
+      "value": 0.11894095863901985
+    },
+    "[\"shared\",\"role\",\"theme:document\"]": {
+      "fit_groups_observed": 582,
+      "value": 0.043220644789842375
+    },
+    "[\"shared\",\"role\",\"theme:drink\"]": {
+      "fit_groups_observed": 319,
+      "value": -0.010471468141978638
+    },
+    "[\"shared\",\"role\",\"theme:entity\"]": {
+      "fit_groups_observed": 1736,
+      "value": 0.02325871852095126
+    },
+    "[\"shared\",\"role\",\"theme:food\"]": {
+      "fit_groups_observed": 418,
+      "value": 0.025302603254061064
+    },
+    "[\"shared\",\"role\",\"theme:fruit\"]": {
+      "fit_groups_observed": 526,
+      "value": -0.03137001566394223
+    },
+    "[\"shared\",\"role\",\"theme:furniture\"]": {
+      "fit_groups_observed": 55,
+      "value": 0.0982799000136369
+    },
+    "[\"shared\",\"role\",\"theme:geography\"]": {
+      "fit_groups_observed": 43,
+      "value": 0.002013398302962511
+    },
+    "[\"shared\",\"role\",\"theme:information\"]": {
+      "fit_groups_observed": 48,
+      "value": -0.020568828655814806
+    },
+    "[\"shared\",\"role\",\"theme:language\"]": {
+      "fit_groups_observed": 81,
+      "value": -0.06871545452875936
+    },
+    "[\"shared\",\"role\",\"theme:liquid\"]": {
+      "fit_groups_observed": 60,
+      "value": -0.007605738790347374
+    },
+    "[\"shared\",\"role\",\"theme:location\"]": {
+      "fit_groups_observed": 42,
+      "value": -0.026783242691721477
+    },
+    "[\"shared\",\"role\",\"theme:paper\"]": {
+      "fit_groups_observed": 184,
+      "value": -0.0017039452097675747
+    },
+    "[\"shared\",\"role\",\"theme:person\"]": {
+      "fit_groups_observed": 163,
+      "value": -0.12
+    },
+    "[\"shared\",\"role\",\"theme:plant\"]": {
+      "fit_groups_observed": 524,
+      "value": 0.00538883666026557
+    },
+    "[\"shared\",\"role\",\"theme:thing\"]": {
+      "fit_groups_observed": 464,
+      "value": 0.03545635945400537
+    },
+    "[\"shared\",\"role\",\"theme:tool\"]": {
+      "fit_groups_observed": 1159,
+      "value": -0.10378429083473306
+    },
+    "[\"shared\",\"role\",\"theme:topic\"]": {
+      "fit_groups_observed": 50,
+      "value": -0.07483388341857418
+    },
+    "[\"shared\",\"role\",\"type-grade\"]": {
+      "fit_groups_observed": 2823,
+      "value": 0.024553955353355073
+    },
+    "[\"shared\",\"scope\",\"arg0=entity\"]": {
+      "fit_groups_observed": 120,
+      "value": 0.10838917591448273
+    },
+    "[\"shared\",\"scope\",\"arg0=read\"]": {
+      "fit_groups_observed": 157,
+      "value": -0.1145354682822319
+    },
+    "[\"shared\",\"scope\",\"arg0=see\"]": {
+      "fit_groups_observed": 388,
+      "value": 0.11006806834937752
+    },
+    "[\"shared\",\"scope\",\"arg0=see-event\"]": {
+      "fit_groups_observed": 115,
+      "value": -0.056326394406673336
+    },
+    "[\"shared\",\"scope\",\"arg0=watch-screen\"]": {
+      "fit_groups_observed": 135,
+      "value": -0.05758779141569812
+    },
+    "[\"shared\",\"scope\",\"arg1=quote\"]": {
+      "fit_groups_observed": 120,
+      "value": 0.10838917591448273
+    },
+    "[\"shared\",\"scope\",\"arg1=read\"]": {
+      "fit_groups_observed": 162,
+      "value": -0.09701353259007806
+    },
+    "[\"shared\",\"scope\",\"arg1=see\"]": {
+      "fit_groups_observed": 443,
+      "value": 0.12
+    },
+    "[\"shared\",\"scope\",\"arg1=see-event\"]": {
+      "fit_groups_observed": 268,
+      "value": -0.10056384219900369
+    },
+    "[\"shared\",\"scope\",\"arg1=watch-screen\"]": {
+      "fit_groups_observed": 160,
+      "value": -0.07155146255446929
+    },
+    "[\"shared\",\"scope\",\"arity=2\"]": {
+      "fit_groups_observed": 1534,
+      "value": 0.10595587622217256
+    },
+    "[\"shared\",\"scope\",\"parent=ROOT/slot=root\"]": {
+      "fit_groups_observed": 1534,
+      "value": 0.10595587622217256
+    },
+    "[\"shared\",\"scope\",\"parent=reported/slot=1\"]": {
+      "fit_groups_observed": 120,
+      "value": 0.10838917591448273
+    },
+    "[\"shared\",\"scope\",\"parent=say/slot=content\"]": {
+      "fit_groups_observed": 120,
+      "value": -0.10838917591448272
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"agent:entity\"]": {
+      "fit_groups_observed": 1335,
+      "value": -0.12
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"agent:fruit\"]": {
+      "fit_groups_observed": 78,
+      "value": -0.11036476613596402
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"agent:location\"]": {
+      "fit_groups_observed": 102,
+      "value": -0.09086545035207111
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"agent:person\"]": {
+      "fit_groups_observed": 1532,
+      "value": -0.11969413995943026
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"agent:plant\"]": {
+      "fit_groups_observed": 168,
+      "value": -0.10715259025660256
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"agent:quantity\"]": {
+      "fit_groups_observed": 173,
+      "value": -0.09922579514028028
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"agent:social\"]": {
+      "fit_groups_observed": 268,
+      "value": -0.12
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"agent:time\"]": {
+      "fit_groups_observed": 562,
+      "value": -0.12
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"content:document\"]": {
+      "fit_groups_observed": 48,
+      "value": -0.03589648954907076
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"content:entity\"]": {
+      "fit_groups_observed": 18,
+      "value": -0.013998235466344763
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"content:fruit\"]": {
+      "fit_groups_observed": 26,
+      "value": -0.018070008540819346
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"content:plant\"]": {
+      "fit_groups_observed": 24,
+      "value": -0.018219474950493583
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"content:thing\"]": {
+      "fit_groups_observed": 44,
+      "value": -0.036222929749323875
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"content:tool\"]": {
+      "fit_groups_observed": 32,
+      "value": -0.018151931026820903
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"experiencer:entity\"]": {
+      "fit_groups_observed": 175,
+      "value": -0.02853711566426928
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"experiencer:fruit\"]": {
+      "fit_groups_observed": 38,
+      "value": -0.06933021204096333
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"experiencer:person\"]": {
+      "fit_groups_observed": 436,
+      "value": -0.06152290362280993
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"experiencer:plant\"]": {
+      "fit_groups_observed": 12,
+      "value": -0.026229477343135466
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"experiencer:quantity\"]": {
+      "fit_groups_observed": 12,
+      "value": -0.0282767613696258
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"experiencer:social\"]": {
+      "fit_groups_observed": 37,
+      "value": -0.09745377868460439
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"experiencer:time\"]": {
+      "fit_groups_observed": 55,
+      "value": -0.0282233434542052
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"recipient:entity\"]": {
+      "fit_groups_observed": 43,
+      "value": -0.05204750996292513
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"recipient:fruit\"]": {
+      "fit_groups_observed": 35,
+      "value": -0.09932717192984668
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"recipient:location\"]": {
+      "fit_groups_observed": 10,
+      "value": -0.004428317757650475
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"recipient:person\"]": {
+      "fit_groups_observed": 145,
+      "value": -0.12
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"source:clothing\"]": {
+      "fit_groups_observed": 7,
+      "value": -0.016554201446203433
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"source:document\"]": {
+      "fit_groups_observed": 150,
+      "value": -0.07962367449207768
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"source:entity\"]": {
+      "fit_groups_observed": 539,
+      "value": -0.12
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"source:food\"]": {
+      "fit_groups_observed": 25,
+      "value": -0.061630250309886836
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"source:information\"]": {
+      "fit_groups_observed": 61,
+      "value": -0.08713612460079814
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"source:language\"]": {
+      "fit_groups_observed": 113,
+      "value": -0.11358620420740534
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"source:location\"]": {
+      "fit_groups_observed": 23,
+      "value": -0.029486220140239335
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"source:medical\"]": {
+      "fit_groups_observed": 56,
+      "value": -0.0698789047156454
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"source:person\"]": {
+      "fit_groups_observed": 316,
+      "value": -0.12
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"source:plant\"]": {
+      "fit_groups_observed": 114,
+      "value": -0.08338200727372182
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"source:thing\"]": {
+      "fit_groups_observed": 104,
+      "value": -0.10042866983967066
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"source:tool\"]": {
+      "fit_groups_observed": 439,
+      "value": -0.12
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"theme:clothing\"]": {
+      "fit_groups_observed": 314,
+      "value": 0.07516341414337435
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"theme:document\"]": {
+      "fit_groups_observed": 339,
+      "value": 0.0025722066503945764
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"theme:entity\"]": {
+      "fit_groups_observed": 1267,
+      "value": -0.0640025068065111
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"theme:food\"]": {
+      "fit_groups_observed": 418,
+      "value": 0.06007181003827913
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"theme:fruit\"]": {
+      "fit_groups_observed": 523,
+      "value": 0.07328548068296725
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"theme:geography\"]": {
+      "fit_groups_observed": 43,
+      "value": 0.002013398302962511
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"theme:information\"]": {
+      "fit_groups_observed": 48,
+      "value": -0.020568828655814806
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"theme:language\"]": {
+      "fit_groups_observed": 81,
+      "value": -0.06871545452875936
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"theme:location\"]": {
+      "fit_groups_observed": 42,
+      "value": -0.026783242691721477
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"theme:person\"]": {
+      "fit_groups_observed": 112,
+      "value": -0.07611222427198541
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"theme:plant\"]": {
+      "fit_groups_observed": 524,
+      "value": 0.00538883666026557
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"theme:thing\"]": {
+      "fit_groups_observed": 464,
+      "value": 0.03545635945400537
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"theme:tool\"]": {
+      "fit_groups_observed": 1159,
+      "value": -0.11962112061526335
+    },
+    "[\"source-task\",\"HowNet KDML\",\"role\",\"type-grade\"]": {
+      "fit_groups_observed": 2823,
+      "value": -0.12
+    },
+    "[\"stage\",\"root\",\"lexical\",\"unknown\"]": {
+      "fit_groups_observed": 2191,
+      "value": -0.12
+    },
+    "[\"stage\",\"root\",\"predicate\",\"occurs\"]": {
+      "fit_groups_observed": 2823,
+      "value": -0.10595587622217259
+    },
+    "[\"stage\",\"root\",\"role\",\"agent:entity\"]": {
+      "fit_groups_observed": 1852,
+      "value": -0.12
+    },
+    "[\"stage\",\"root\",\"role\",\"agent:fruit\"]": {
+      "fit_groups_observed": 78,
+      "value": -0.11036476613596402
+    },
+    "[\"stage\",\"root\",\"role\",\"agent:location\"]": {
+      "fit_groups_observed": 102,
+      "value": -0.09086545035207111
+    },
+    "[\"stage\",\"root\",\"role\",\"agent:person\"]": {
+      "fit_groups_observed": 2569,
+      "value": 0.014918339650522314
+    },
+    "[\"stage\",\"root\",\"role\",\"agent:plant\"]": {
+      "fit_groups_observed": 168,
+      "value": -0.10715259025660256
+    },
+    "[\"stage\",\"root\",\"role\",\"agent:quantity\"]": {
+      "fit_groups_observed": 173,
+      "value": -0.09922579514028028
+    },
+    "[\"stage\",\"root\",\"role\",\"agent:social\"]": {
+      "fit_groups_observed": 268,
+      "value": -0.12
+    },
+    "[\"stage\",\"root\",\"role\",\"agent:time\"]": {
+      "fit_groups_observed": 562,
+      "value": -0.12
+    },
+    "[\"stage\",\"root\",\"role\",\"content:book\"]": {
+      "fit_groups_observed": 56,
+      "value": -0.046532727481176345
+    },
+    "[\"stage\",\"root\",\"role\",\"content:container\"]": {
+      "fit_groups_observed": 131,
+      "value": -0.05405762474114222
+    },
+    "[\"stage\",\"root\",\"role\",\"content:document\"]": {
+      "fit_groups_observed": 48,
+      "value": -0.03589648954907076
+    },
+    "[\"stage\",\"root\",\"role\",\"content:entity\"]": {
+      "fit_groups_observed": 29,
+      "value": -0.019056781302914994
+    },
+    "[\"stage\",\"root\",\"role\",\"content:fruit\"]": {
+      "fit_groups_observed": 95,
+      "value": -0.033721438103608864
+    },
+    "[\"stage\",\"root\",\"role\",\"content:operator\"]": {
+      "fit_groups_observed": 120,
+      "value": -0.10838917591448272
+    },
+    "[\"stage\",\"root\",\"role\",\"content:paper\"]": {
+      "fit_groups_observed": 67,
+      "value": -0.04240442354570089
+    },
+    "[\"stage\",\"root\",\"role\",\"content:plant\"]": {
+      "fit_groups_observed": 24,
+      "value": -0.018219474950493583
+    },
+    "[\"stage\",\"root\",\"role\",\"content:thing\"]": {
+      "fit_groups_observed": 44,
+      "value": -0.036222929749323875
+    },
+    "[\"stage\",\"root\",\"role\",\"content:tool\"]": {
+      "fit_groups_observed": 32,
+      "value": -0.018151931026820903
+    },
+    "[\"stage\",\"root\",\"role\",\"experiencer:entity\"]": {
+      "fit_groups_observed": 231,
+      "value": -0.014296637018619418
+    },
+    "[\"stage\",\"root\",\"role\",\"experiencer:fruit\"]": {
+      "fit_groups_observed": 38,
+      "value": -0.06933021204096333
+    },
+    "[\"stage\",\"root\",\"role\",\"experiencer:person\"]": {
+      "fit_groups_observed": 844,
+      "value": 0.12
+    },
+    "[\"stage\",\"root\",\"role\",\"experiencer:plant\"]": {
+      "fit_groups_observed": 12,
+      "value": -0.026229477343135466
+    },
+    "[\"stage\",\"root\",\"role\",\"experiencer:quantity\"]": {
+      "fit_groups_observed": 12,
+      "value": -0.0282767613696258
+    },
+    "[\"stage\",\"root\",\"role\",\"experiencer:social\"]": {
+      "fit_groups_observed": 37,
+      "value": -0.09745377868460439
+    },
+    "[\"stage\",\"root\",\"role\",\"experiencer:time\"]": {
+      "fit_groups_observed": 55,
+      "value": -0.0282233434542052
+    },
+    "[\"stage\",\"root\",\"role\",\"generic-or-unknown\"]": {
+      "fit_groups_observed": 2191,
+      "value": -0.12
+    },
+    "[\"stage\",\"root\",\"role\",\"missing:agent\"]": {
+      "fit_groups_observed": 20,
+      "value": -0.05587270812214002
+    },
+    "[\"stage\",\"root\",\"role\",\"missing:recipient\"]": {
+      "fit_groups_observed": 66,
+      "value": -0.11777091293869313
+    },
+    "[\"stage\",\"root\",\"role\",\"recipient:entity\"]": {
+      "fit_groups_observed": 67,
+      "value": -0.052723957848622084
+    },
+    "[\"stage\",\"root\",\"role\",\"recipient:fruit\"]": {
+      "fit_groups_observed": 35,
+      "value": -0.09932717192984668
+    },
+    "[\"stage\",\"root\",\"role\",\"recipient:location\"]": {
+      "fit_groups_observed": 10,
+      "value": -0.004428317757650475
+    },
+    "[\"stage\",\"root\",\"role\",\"recipient:person\"]": {
+      "fit_groups_observed": 248,
+      "value": 0.11864397656966193
+    },
+    "[\"stage\",\"root\",\"role\",\"source:artifact\"]": {
+      "fit_groups_observed": 9,
+      "value": -0.02386708044067561
+    },
+    "[\"stage\",\"root\",\"role\",\"source:book\"]": {
+      "fit_groups_observed": 128,
+      "value": -0.09461093218106643
+    },
+    "[\"stage\",\"root\",\"role\",\"source:clothing\"]": {
+      "fit_groups_observed": 9,
+      "value": -0.017283520993529696
+    },
+    "[\"stage\",\"root\",\"role\",\"source:container\"]": {
+      "fit_groups_observed": 95,
+      "value": -0.0849780703390814
+    },
+    "[\"stage\",\"root\",\"role\",\"source:document\"]": {
+      "fit_groups_observed": 207,
+      "value": -0.09133298053133158
+    },
+    "[\"stage\",\"root\",\"role\",\"source:entity\"]": {
+      "fit_groups_observed": 562,
+      "value": -0.12
+    },
+    "[\"stage\",\"root\",\"role\",\"source:food\"]": {
+      "fit_groups_observed": 29,
+      "value": -0.09034808620626832
+    },
+    "[\"stage\",\"root\",\"role\",\"source:information\"]": {
+      "fit_groups_observed": 61,
+      "value": -0.08713612460079814
+    },
+    "[\"stage\",\"root\",\"role\",\"source:language\"]": {
+      "fit_groups_observed": 113,
+      "value": -0.11358620420740534
+    },
+    "[\"stage\",\"root\",\"role\",\"source:location\"]": {
+      "fit_groups_observed": 23,
+      "value": -0.029486220140239335
+    },
+    "[\"stage\",\"root\",\"role\",\"source:medical\"]": {
+      "fit_groups_observed": 56,
+      "value": -0.0698789047156454
+    },
+    "[\"stage\",\"root\",\"role\",\"source:person\"]": {
+      "fit_groups_observed": 316,
+      "value": -0.12
+    },
+    "[\"stage\",\"root\",\"role\",\"source:plant\"]": {
+      "fit_groups_observed": 114,
+      "value": -0.08338200727372182
+    },
+    "[\"stage\",\"root\",\"role\",\"source:thing\"]": {
+      "fit_groups_observed": 104,
+      "value": -0.10042866983967066
+    },
+    "[\"stage\",\"root\",\"role\",\"source:tool\"]": {
+      "fit_groups_observed": 450,
+      "value": -0.12
+    },
+    "[\"stage\",\"root\",\"role\",\"theme:animal\"]": {
+      "fit_groups_observed": 49,
+      "value": 0.017275609460556
+    },
+    "[\"stage\",\"root\",\"role\",\"theme:artifact\"]": {
+      "fit_groups_observed": 76,
+      "value": 0.11234259710010261
+    },
+    "[\"stage\",\"root\",\"role\",\"theme:book\"]": {
+      "fit_groups_observed": 331,
+      "value": -0.0497063126043131
+    },
+    "[\"stage\",\"root\",\"role\",\"theme:clothing\"]": {
+      "fit_groups_observed": 314,
+      "value": 0.01081897628303891
+    },
+    "[\"stage\",\"root\",\"role\",\"theme:container\"]": {
+      "fit_groups_observed": 595,
+      "value": 0.11894095863901985
+    },
+    "[\"stage\",\"root\",\"role\",\"theme:document\"]": {
+      "fit_groups_observed": 582,
+      "value": 0.043220644789842375
+    },
+    "[\"stage\",\"root\",\"role\",\"theme:drink\"]": {
+      "fit_groups_observed": 319,
+      "value": -0.010471468141978638
+    },
+    "[\"stage\",\"root\",\"role\",\"theme:entity\"]": {
+      "fit_groups_observed": 1736,
+      "value": 0.02325871852095126
+    },
+    "[\"stage\",\"root\",\"role\",\"theme:food\"]": {
+      "fit_groups_observed": 418,
+      "value": 0.025302603254061064
+    },
+    "[\"stage\",\"root\",\"role\",\"theme:fruit\"]": {
+      "fit_groups_observed": 526,
+      "value": -0.03137001566394223
+    },
+    "[\"stage\",\"root\",\"role\",\"theme:furniture\"]": {
+      "fit_groups_observed": 55,
+      "value": 0.0982799000136369
+    },
+    "[\"stage\",\"root\",\"role\",\"theme:geography\"]": {
+      "fit_groups_observed": 43,
+      "value": 0.002013398302962511
+    },
+    "[\"stage\",\"root\",\"role\",\"theme:information\"]": {
+      "fit_groups_observed": 48,
+      "value": -0.020568828655814806
+    },
+    "[\"stage\",\"root\",\"role\",\"theme:language\"]": {
+      "fit_groups_observed": 81,
+      "value": -0.06871545452875936
+    },
+    "[\"stage\",\"root\",\"role\",\"theme:liquid\"]": {
+      "fit_groups_observed": 60,
+      "value": -0.007605738790347374
+    },
+    "[\"stage\",\"root\",\"role\",\"theme:location\"]": {
+      "fit_groups_observed": 42,
+      "value": -0.026783242691721477
+    },
+    "[\"stage\",\"root\",\"role\",\"theme:paper\"]": {
+      "fit_groups_observed": 184,
+      "value": -0.0017039452097675747
+    },
+    "[\"stage\",\"root\",\"role\",\"theme:person\"]": {
+      "fit_groups_observed": 163,
+      "value": -0.12
+    },
+    "[\"stage\",\"root\",\"role\",\"theme:plant\"]": {
+      "fit_groups_observed": 524,
+      "value": 0.00538883666026557
+    },
+    "[\"stage\",\"root\",\"role\",\"theme:thing\"]": {
+      "fit_groups_observed": 464,
+      "value": 0.03545635945400537
+    },
+    "[\"stage\",\"root\",\"role\",\"theme:tool\"]": {
+      "fit_groups_observed": 1159,
+      "value": -0.10378429083473306
+    },
+    "[\"stage\",\"root\",\"role\",\"theme:topic\"]": {
+      "fit_groups_observed": 50,
+      "value": -0.07483388341857418
+    },
+    "[\"stage\",\"root\",\"role\",\"type-grade\"]": {
+      "fit_groups_observed": 2823,
+      "value": 0.024553955353355073
+    },
+    "[\"stage\",\"root\",\"scope\",\"arg0=entity\"]": {
+      "fit_groups_observed": 120,
+      "value": 0.10838917591448273
+    },
+    "[\"stage\",\"root\",\"scope\",\"arg0=read\"]": {
+      "fit_groups_observed": 157,
+      "value": -0.1145354682822319
+    },
+    "[\"stage\",\"root\",\"scope\",\"arg0=see\"]": {
+      "fit_groups_observed": 388,
+      "value": 0.11006806834937752
+    },
+    "[\"stage\",\"root\",\"scope\",\"arg0=see-event\"]": {
+      "fit_groups_observed": 115,
+      "value": -0.056326394406673336
+    },
+    "[\"stage\",\"root\",\"scope\",\"arg0=watch-screen\"]": {
+      "fit_groups_observed": 135,
+      "value": -0.05758779141569812
+    },
+    "[\"stage\",\"root\",\"scope\",\"arg1=quote\"]": {
+      "fit_groups_observed": 120,
+      "value": 0.10838917591448273
+    },
+    "[\"stage\",\"root\",\"scope\",\"arg1=read\"]": {
+      "fit_groups_observed": 162,
+      "value": -0.09701353259007806
+    },
+    "[\"stage\",\"root\",\"scope\",\"arg1=see\"]": {
+      "fit_groups_observed": 443,
+      "value": 0.12
+    },
+    "[\"stage\",\"root\",\"scope\",\"arg1=see-event\"]": {
+      "fit_groups_observed": 268,
+      "value": -0.10056384219900369
+    },
+    "[\"stage\",\"root\",\"scope\",\"arg1=watch-screen\"]": {
+      "fit_groups_observed": 160,
+      "value": -0.07155146255446929
+    },
+    "[\"stage\",\"root\",\"scope\",\"arity=2\"]": {
+      "fit_groups_observed": 1534,
+      "value": 0.10595587622217256
+    },
+    "[\"stage\",\"root\",\"scope\",\"parent=ROOT/slot=root\"]": {
+      "fit_groups_observed": 1534,
+      "value": 0.10595587622217256
+    },
+    "[\"stage\",\"root\",\"scope\",\"parent=reported/slot=1\"]": {
+      "fit_groups_observed": 120,
+      "value": 0.10838917591448273
+    },
+    "[\"stage\",\"root\",\"scope\",\"parent=say/slot=content\"]": {
+      "fit_groups_observed": 120,
+      "value": -0.10838917591448272
+    }
+  }
+}

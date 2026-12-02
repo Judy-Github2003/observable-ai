@@ -1,0 +1,23 @@
+{
+  "frozen_input_sha256": "749bb3192c6492c4158c2bbd029365229d5d37f8ae58102be7df664280f008d5",
+  "normalized": "NFKC_CASE_PUNCT_SPACE + Windows LCMapStringEx SIMPLIFIED_CHINESE",
+  "retrospective_check": {
+    "actual_training_prompt_union": {
+      "sha256": "fd5b9d1c594fe75a94da5c705217a0e9e797b8ea8528f6ba4f0c093988117dee",
+      "items": 4011,
+      "turns": 4011,
+      "exact_turn": 0,
+      "near_turn_excluding_exact": 0,
+      "exact_sequence": 0
+    },
+    "contract_development": {
+      "sha256": "24b529dfa1ed0bb3525f9bc0888fffa7e11587b6cff1d59d4b03f7f8abfa72c2",
+      "items": 204,
+      "turns": 512,
+      "exact_turn": 0,
+      "near_turn_excluding_exact": 0,
+      "exact_sequence": 0
+    }
+  },
+  "purpose": "Confirm no candidate-side addition of training or public development items after the seal."
+}
