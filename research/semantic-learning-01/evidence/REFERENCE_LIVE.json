@@ -1,0 +1,339 @@
+{
+  "kind": "synthetic mechanism smoke",
+  "zero_delta_parity": [
+    {
+      "text": "小王买了书。",
+      "same": true,
+      "capture_count": 4,
+      "omitted": 0
+    },
+    {
+      "text": "小红把苹果放进盒子。",
+      "same": true,
+      "capture_count": 5,
+      "omitted": 0
+    },
+    {
+      "text": "盒子在教室。",
+      "same": true,
+      "capture_count": 4,
+      "omitted": 0
+    },
+    {
+      "text": "苹果在哪里？",
+      "same": true,
+      "capture_count": 4,
+      "omitted": 0
+    },
+    {
+      "text": "如果小王买了书，那么小李看书，而且小王吃苹果。",
+      "same": true,
+      "capture_count": 35,
+      "omitted": 0
+    },
+    {
+      "text": "小王把材料交给老师，老师转给学生。",
+      "same": true,
+      "capture_count": 17,
+      "omitted": 0
+    }
+  ],
+  "intervention_weights": {
+    "[\"shared\",\"role\",\"type-grade\"]": -2.0,
+    "[\"shared\",\"lexical\",\"local-support\"]": 2.0
+  },
+  "learn_root": false,
+  "retained_changed": 0,
+  "comparison": [
+    {
+      "text": "小王买苹果",
+      "retained_changed": false,
+      "before": [
+        "1454f36105ca90443ca65c4c38db8ddc"
+      ],
+      "after": [
+        "1454f36105ca90443ca65c4c38db8ddc"
+      ],
+      "role_capture_before": 2,
+      "role_capture_after": 2
+    },
+    {
+      "text": "我看苹果",
+      "retained_changed": false,
+      "before": [
+        "254aff86247ce136eb4cda921c3370e6",
+        "4a05fe714a0b5a91caa7ccb291aa524a",
+        "63b819043bcb8bcd9624bc27928aa06d"
+      ],
+      "after": [
+        "254aff86247ce136eb4cda921c3370e6",
+        "4a05fe714a0b5a91caa7ccb291aa524a",
+        "63b819043bcb8bcd9624bc27928aa06d"
+      ],
+      "role_capture_before": 6,
+      "role_capture_after": 6
+    },
+    {
+      "text": "小王吃苹果",
+      "retained_changed": false,
+      "before": [
+        "1f589b5a888f6b9d7a9f30a61492cf8e"
+      ],
+      "after": [
+        "1f589b5a888f6b9d7a9f30a61492cf8e"
+      ],
+      "role_capture_before": 2,
+      "role_capture_after": 2
+    },
+    {
+      "text": "小王吃书",
+      "retained_changed": false,
+      "before": [
+        "bf4770dd3ba136a42bbb35f82c5110ff"
+      ],
+      "after": [
+        "bf4770dd3ba136a42bbb35f82c5110ff"
+      ],
+      "role_capture_before": 2,
+      "role_capture_after": 2
+    },
+    {
+      "text": "老师买书",
+      "retained_changed": false,
+      "before": [
+        "2c5180cb10bf89adf448ffba6601a7d1"
+      ],
+      "after": [
+        "2c5180cb10bf89adf448ffba6601a7d1"
+      ],
+      "role_capture_before": 2,
+      "role_capture_after": 2
+    },
+    {
+      "text": "小王把苹果放进盒子",
+      "retained_changed": false,
+      "before": [
+        "b266a6e917a732de3343ddebc1cbe523"
+      ],
+      "after": [
+        "b266a6e917a732de3343ddebc1cbe523"
+      ],
+      "role_capture_before": 3,
+      "role_capture_after": 3
+    },
+    {
+      "text": "小王把纸交给小李",
+      "retained_changed": false,
+      "before": [
+        "7669ffe424605e532c45a701745a9d85",
+        "bfbc3dbc2b205605c08247729eb1b1ed"
+      ],
+      "after": [
+        "7669ffe424605e532c45a701745a9d85",
+        "bfbc3dbc2b205605c08247729eb1b1ed"
+      ],
+      "role_capture_before": 8,
+      "role_capture_after": 8
+    },
+    {
+      "text": "小李送给了小张书",
+      "retained_changed": false,
+      "before": [
+        "347cda97d51fdcd7e91f018ae0c24990",
+        "3b617afec867a918e76da5eda2b3b41e",
+        "945f6b8bab2e050bbe0533b0d3b642fc",
+        "b675d39a2a89561abe2df971004a54bf",
+        "be9f8dd06bacd3d8720ecdc453e85701",
+        "cb948407858aa7f4dfea998153bc9464"
+      ],
+      "after": [
+        "347cda97d51fdcd7e91f018ae0c24990",
+        "3b617afec867a918e76da5eda2b3b41e",
+        "945f6b8bab2e050bbe0533b0d3b642fc",
+        "b675d39a2a89561abe2df971004a54bf",
+        "be9f8dd06bacd3d8720ecdc453e85701",
+        "cb948407858aa7f4dfea998153bc9464"
+      ],
+      "role_capture_before": 16,
+      "role_capture_after": 16
+    },
+    {
+      "text": "我买了电话",
+      "retained_changed": false,
+      "before": [
+        "5ddaaf5805034c762719967a4169ef2f",
+        "acd7b69b0e2cde44a64b46aa85aada86"
+      ],
+      "after": [
+        "5ddaaf5805034c762719967a4169ef2f",
+        "acd7b69b0e2cde44a64b46aa85aada86"
+      ],
+      "role_capture_before": 2,
+      "role_capture_after": 2
+    },
+    {
+      "text": "我打电话",
+      "retained_changed": false,
+      "before": [
+        "41209529b7f697dcbcd66df610b16ae5",
+        "6c9ce5ab331aa4126dbd8351bc2d415d",
+        "881c53d1861754487b76fcc58aa932b7",
+        "e737add2786913bc689fc96f843e61ca",
+        "f58460e2e710a363c8e672421b2c00fd"
+      ],
+      "after": [
+        "41209529b7f697dcbcd66df610b16ae5",
+        "6c9ce5ab331aa4126dbd8351bc2d415d",
+        "881c53d1861754487b76fcc58aa932b7",
+        "e737add2786913bc689fc96f843e61ca",
+        "f58460e2e710a363c8e672421b2c00fd"
+      ],
+      "role_capture_before": 5,
+      "role_capture_after": 5
+    },
+    {
+      "text": "我坐火车",
+      "retained_changed": false,
+      "before": [
+        "753de47852920632e7ba1e2e93bfd7da"
+      ],
+      "after": [
+        "753de47852920632e7ba1e2e93bfd7da"
+      ],
+      "role_capture_before": 2,
+      "role_capture_after": 2
+    },
+    {
+      "text": "小王读书，接着小李吃苹果",
+      "retained_changed": false,
+      "before": [
+        "c686e9301149b6859df0d01210183981"
+      ],
+      "after": [
+        "c686e9301149b6859df0d01210183981"
+      ],
+      "role_capture_before": 4,
+      "role_capture_after": 4
+    },
+    {
+      "text": "小王不买苹果",
+      "retained_changed": false,
+      "before": [
+        "311f23efb069594d29330882284fdf48",
+        "bd0c5ef69d32cada06dd975299785bb2"
+      ],
+      "after": [
+        "311f23efb069594d29330882284fdf48",
+        "bd0c5ef69d32cada06dd975299785bb2"
+      ],
+      "role_capture_before": 4,
+      "role_capture_after": 4
+    },
+    {
+      "text": "先小王买书，再小李去学校",
+      "retained_changed": false,
+      "before": [
+        "672026aacf5e58b9b56b782e3e4fa41f",
+        "846e7e40f8f3cf40941c75b14cb22501"
+      ],
+      "after": [
+        "672026aacf5e58b9b56b782e3e4fa41f",
+        "846e7e40f8f3cf40941c75b14cb22501"
+      ],
+      "role_capture_before": 4,
+      "role_capture_after": 4
+    },
+    {
+      "text": "苹果被小李拿走",
+      "retained_changed": false,
+      "before": [
+        "5cd1184560111abb48e8525e98e90e66",
+        "6e9d2c9969b1d35918fb4ca3e69f56e3"
+      ],
+      "after": [
+        "5cd1184560111abb48e8525e98e90e66",
+        "6e9d2c9969b1d35918fb4ca3e69f56e3"
+      ],
+      "role_capture_before": 4,
+      "role_capture_after": 4
+    },
+    {
+      "text": "小王去银行",
+      "retained_changed": false,
+      "before": [
+        "d349e40f95fc810f0eecf255177e3843",
+        "e6f11025aec380eaae674f59f546b530"
+      ],
+      "after": [
+        "d349e40f95fc810f0eecf255177e3843",
+        "e6f11025aec380eaae674f59f546b530"
+      ],
+      "role_capture_before": 2,
+      "role_capture_after": 2
+    },
+    {
+      "text": "我在银行",
+      "retained_changed": false,
+      "before": [
+        "48ab215bfe85c9cbf090b6b30049ae69",
+        "574f80e4fa5355b623b1787a3e8e035c"
+      ],
+      "after": [
+        "48ab215bfe85c9cbf090b6b30049ae69",
+        "574f80e4fa5355b623b1787a3e8e035c"
+      ],
+      "role_capture_before": 2,
+      "role_capture_after": 2
+    },
+    {
+      "text": "小王看银行",
+      "retained_changed": false,
+      "before": [
+        "0197349db9bfa864b9db450b6cd8dee1",
+        "050371c97f27e8b4d12c4fb8c4c6bd08",
+        "27988f34c77fa51491a04c357d586046",
+        "78901f3a09c242fba47d1a9faaa0ea24",
+        "9fe27f6e9dec454bd46060d049a5d09c",
+        "d18ca7ddf9648e176d4fbff6d222a96e"
+      ],
+      "after": [
+        "0197349db9bfa864b9db450b6cd8dee1",
+        "050371c97f27e8b4d12c4fb8c4c6bd08",
+        "27988f34c77fa51491a04c357d586046",
+        "78901f3a09c242fba47d1a9faaa0ea24",
+        "9fe27f6e9dec454bd46060d049a5d09c",
+        "d18ca7ddf9648e176d4fbff6d222a96e"
+      ],
+      "role_capture_before": 6,
+      "role_capture_after": 6
+    },
+    {
+      "text": "小李住学校",
+      "retained_changed": false,
+      "before": [
+        "5f19892d4fed54a44c9f6789d88de024",
+        "f6b8780fc4328630840240a749863f5d"
+      ],
+      "after": [
+        "5f19892d4fed54a44c9f6789d88de024",
+        "f6b8780fc4328630840240a749863f5d"
+      ],
+      "role_capture_before": 2,
+      "role_capture_after": 2
+    },
+    {
+      "text": "苹果在盒子里",
+      "retained_changed": false,
+      "before": [
+        "497eaeaf838e3363f650ae1ae8ce3732"
+      ],
+      "after": [
+        "497eaeaf838e3363f650ae1ae8ce3732"
+      ],
+      "role_capture_before": 2,
+      "role_capture_after": 2
+    }
+  ],
+  "source_database": false,
+  "note": "untrained intervention; not a quality gain"
+}
