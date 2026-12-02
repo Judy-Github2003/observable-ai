@@ -1,0 +1,164 @@
+{
+  "scope": "reference IR only; no input parsing and no roundtrip scoring",
+  "origin": "20 teacher-authored family checks expanded deterministically over invented reference scenarios",
+  "independent_checker": "separate projected role/marker/order assertions; Codex authored both sides",
+  "cases": 1000,
+  "families": {
+    "typed-active": {
+      "unique_references": 50,
+      "realized": 50,
+      "licensed_marker_and_order_check": 50,
+      "marker_or_participant_deletion_rejected": 50
+    },
+    "typed-passive": {
+      "unique_references": 50,
+      "realized": 50,
+      "licensed_marker_and_order_check": 50,
+      "marker_or_participant_deletion_rejected": 50
+    },
+    "disposal-three-roles": {
+      "unique_references": 50,
+      "realized": 50,
+      "licensed_marker_and_order_check": 50,
+      "marker_or_participant_deletion_rejected": 50
+    },
+    "active-lending-not-gift": {
+      "unique_references": 50,
+      "realized": 50,
+      "licensed_marker_and_order_check": 50,
+      "marker_or_participant_deletion_rejected": 50
+    },
+    "placement-passive": {
+      "unique_references": 50,
+      "realized": 50,
+      "licensed_marker_and_order_check": 50,
+      "marker_or_participant_deletion_rejected": 50
+    },
+    "directional-motion": {
+      "unique_references": 50,
+      "realized": 50,
+      "licensed_marker_and_order_check": 50,
+      "marker_or_participant_deletion_rejected": 50
+    },
+    "possible": {
+      "unique_references": 50,
+      "realized": 50,
+      "licensed_marker_and_order_check": 50,
+      "marker_or_participant_deletion_rejected": 50
+    },
+    "negation-wide": {
+      "unique_references": 50,
+      "realized": 50,
+      "licensed_marker_and_order_check": 50,
+      "marker_or_participant_deletion_rejected": 50
+    },
+    "possible-wide": {
+      "unique_references": 50,
+      "realized": 50,
+      "licensed_marker_and_order_check": 50,
+      "marker_or_participant_deletion_rejected": 50
+    },
+    "conditional": {
+      "unique_references": 50,
+      "realized": 50,
+      "licensed_marker_and_order_check": 50,
+      "marker_or_participant_deletion_rejected": 50
+    },
+    "causal": {
+      "unique_references": 50,
+      "realized": 50,
+      "licensed_marker_and_order_check": 50,
+      "marker_or_participant_deletion_rejected": 50
+    },
+    "concessive": {
+      "unique_references": 50,
+      "realized": 50,
+      "licensed_marker_and_order_check": 50,
+      "marker_or_participant_deletion_rejected": 50
+    },
+    "negative-direct-quotation": {
+      "unique_references": 50,
+      "realized": 50,
+      "licensed_marker_and_order_check": 50,
+      "marker_or_participant_deletion_rejected": 50
+    },
+    "question-actor": {
+      "unique_references": 50,
+      "realized": 50,
+      "licensed_marker_and_order_check": 50,
+      "marker_or_participant_deletion_rejected": 50
+    },
+    "question-recipient": {
+      "unique_references": 50,
+      "realized": 50,
+      "licensed_marker_and_order_check": 50,
+      "marker_or_participant_deletion_rejected": 50
+    },
+    "past-experience": {
+      "unique_references": 50,
+      "realized": 50,
+      "licensed_marker_and_order_check": 50,
+      "marker_or_participant_deletion_rejected": 50
+    },
+    "quantified-deictic": {
+      "unique_references": 50,
+      "realized": 50,
+      "licensed_marker_and_order_check": 50,
+      "marker_or_participant_deletion_rejected": 50
+    },
+    "genitive-association": {
+      "unique_references": 50,
+      "realized": 50,
+      "licensed_marker_and_order_check": 50,
+      "marker_or_participant_deletion_rejected": 50
+    },
+    "relative-bound-gap": {
+      "unique_references": 50,
+      "realized": 50,
+      "licensed_marker_and_order_check": 50,
+      "marker_or_participant_deletion_rejected": 50
+    },
+    "temporal-order": {
+      "unique_references": 50,
+      "realized": 50,
+      "licensed_marker_and_order_check": 50,
+      "marker_or_participant_deletion_rejected": 50
+    }
+  },
+  "realization_operations_observed": [
+    "OA:SCV2:DEF:REALIZE:bind-variable-surface",
+    "OA:SCV2:DEF:REALIZE:disposal-transfer",
+    "OA:SCV2:DEF:REALIZE:frame-ordered-predicate",
+    "OA:SCV2:DEF:REALIZE:lexical-adverbial",
+    "OA:SCV2:DEF:REALIZE:lexical-motion-path",
+    "OA:SCV2:DEF:REALIZE:nominal-description",
+    "OA:SCV2:DEF:REALIZE:numeral-classifier-head",
+    "OA:SCV2:DEF:REALIZE:passive-location-result",
+    "OA:SCV2:DEF:REALIZE:possessive-description",
+    "OA:SCV2:DEF:REALIZE:recipient-before-theme",
+    "OA:SCV2:DEF:REALIZE:relative-head-gap",
+    "OA:SCV2:DEF:REALIZE:scope-cause",
+    "OA:SCV2:DEF:REALIZE:scope-conditional",
+    "OA:SCV2:DEF:REALIZE:scope-contrast",
+    "OA:SCV2:DEF:REALIZE:scope-negation",
+    "OA:SCV2:DEF:REALIZE:scope-possible",
+    "OA:SCV2:DEF:REALIZE:scope-quote",
+    "OA:SCV2:DEF:REALIZE:scope-temporal_order",
+    "OA:SCV2:DEF:REALIZE:spatial-description",
+    "OA:SCV2:DEF:REALIZE:speech-act-question",
+    "OA:SCV2:DEF:REALIZE:theme-passive",
+    "OA:SCV2:DEF:REALIZE:time-adjunct"
+  ],
+  "latency_ms": {
+    "p50": 0.009399999726156238,
+    "p95": 0.01609999981155852
+  },
+  "negative_controls": {
+    "missing_required_role": "missing_role:recipient",
+    "wrong_role_type": "role_type:agent",
+    "unlicensed_operator": "unsupported_operator_or_arity:undefined",
+    "negated_perfective": "perfective_and_negative_actual_scope_requires_explicit_paraphrase",
+    "unsupported_event": "unavailable_frame:not-known"
+  },
+  "failed_examples": []
+}

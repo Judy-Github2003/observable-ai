@@ -1,0 +1,35 @@
+{
+  "workpack": "fb1d59deed87806ef4e4a176fd3c2f4dd7f283d4821ce34832a8df6b99c076bb",
+  "workpack_crc_pass": true,
+  "manifest_check": "PASS",
+  "task": "SEMANTIC-CONVERSION-01",
+  "version": "2.0",
+  "preflight": "AUTHORIZED",
+  "console_git_head": "b9c1c820885a68ef0c29a8d9813219232841ac99",
+  "authorized_action": "SEMANTIC-CONVERSION-01",
+  "patch_used": "0/1",
+  "workstate_synced": true,
+  "approval_events": [
+    "ev-1796185229718-03f85c",
+    "ev-1796185229722-03bc44",
+    "ev-1796185229727-796c0a"
+  ],
+  "branch": "research/semantic-conversion-01",
+  "base": "research/semantic-content-02",
+  "ls_remote_prior": "7187b5c262e26ef3347d6b2d749caf18bf33a507",
+  "pr_8": {
+    "state": "OPEN",
+    "head": "research/semantic-content-02",
+    "base": "research/semantic-resource-02",
+    "url": "https://github.com/Judy-Github2003/observable-ai/pull/8"
+  },
+  "v1": {
+    "download_present": true,
+    "branch_found": false,
+    "worktree_found": false,
+    "running_process_found": false
+  },
+  "parent_database_sha256": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991",
+  "parent_active": 1000000,
+  "primary_checkout_dirty_preserved": true
+}

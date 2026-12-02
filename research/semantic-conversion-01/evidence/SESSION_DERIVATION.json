@@ -1,0 +1,152 @@
+[
+  {
+    "route": "a",
+    "turns": [
+      {
+        "input": "小红把苹果放进盒子",
+        "status": "RESOLVED",
+        "answer": null,
+        "state": {
+          "revision_before": 0,
+          "revision_after": 1,
+          "commitment": "user_asserted",
+          "verified_world_write": false,
+          "external_action": false
+        },
+        "inference": null
+      },
+      {
+        "input": "盒子在教室",
+        "status": "RESOLVED",
+        "answer": null,
+        "state": {
+          "revision_before": 1,
+          "revision_after": 2,
+          "commitment": "user_asserted",
+          "verified_world_write": false,
+          "external_action": false
+        },
+        "inference": null
+      },
+      {
+        "input": "苹果在哪里",
+        "status": "RESOLVED",
+        "answer": "盒子，进而在教室",
+        "state": {
+          "revision_before": 2,
+          "revision_after": 2,
+          "commitment": "unchanged",
+          "verified_world_write": false,
+          "external_action": false
+        },
+        "inference": {
+          "def": "T:bounded-location-traversal",
+          "chain": [
+            "盒子",
+            "教室"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "route": "b",
+    "turns": [
+      {
+        "input": "小红把苹果放进盒子",
+        "status": "RESOLVED",
+        "answer": null,
+        "state": {
+          "revision_before": 0,
+          "revision_after": 1,
+          "commitment": "user_asserted",
+          "verified_world_write": false,
+          "external_action": false
+        },
+        "inference": null
+      },
+      {
+        "input": "盒子在教室",
+        "status": "RESOLVED",
+        "answer": null,
+        "state": {
+          "revision_before": 1,
+          "revision_after": 2,
+          "commitment": "user_asserted",
+          "verified_world_write": false,
+          "external_action": false
+        },
+        "inference": null
+      },
+      {
+        "input": "苹果在哪里",
+        "status": "RESOLVED",
+        "answer": "盒子，进而在教室",
+        "state": {
+          "revision_before": 2,
+          "revision_after": 2,
+          "commitment": "unchanged",
+          "verified_world_write": false,
+          "external_action": false
+        },
+        "inference": {
+          "def": "T:bounded-location-traversal",
+          "chain": [
+            "盒子",
+            "教室"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "route": "joint",
+    "turns": [
+      {
+        "input": "小红把苹果放进盒子",
+        "status": "RESOLVED",
+        "answer": null,
+        "state": {
+          "revision_before": 0,
+          "revision_after": 1,
+          "commitment": "user_asserted",
+          "verified_world_write": false,
+          "external_action": false
+        },
+        "inference": null
+      },
+      {
+        "input": "盒子在教室",
+        "status": "RESOLVED",
+        "answer": null,
+        "state": {
+          "revision_before": 1,
+          "revision_after": 2,
+          "commitment": "user_asserted",
+          "verified_world_write": false,
+          "external_action": false
+        },
+        "inference": null
+      },
+      {
+        "input": "苹果在哪里",
+        "status": "RESOLVED",
+        "answer": "盒子，进而在教室",
+        "state": {
+          "revision_before": 2,
+          "revision_after": 2,
+          "commitment": "unchanged",
+          "verified_world_write": false,
+          "external_action": false
+        },
+        "inference": {
+          "def": "T:bounded-location-traversal",
+          "chain": [
+            "盒子",
+            "教室"
+          ]
+        }
+      }
+    ]
+  }
+]

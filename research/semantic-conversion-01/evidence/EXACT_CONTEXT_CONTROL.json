@@ -1,0 +1,46 @@
+{
+  "arm": "EXACT_MATCH_CONTEXT_ONLY",
+  "exact_index_active_digests": 270904,
+  "exact_index_sha256": "706bbf2e92c08dbf3ed464bf9ad01ae07fcfd276a778fac0c34d55813c142185",
+  "holdout_overlap_audit_sha256": "38524345e1c3ca06e9aab1028092f582041cbb5654280ee8627551c8edcecef4",
+  "known_positive_controls": {
+    "matched": 64,
+    "tested": 64
+  },
+  "meaning_accuracy": "NA (retrieval contact, no graph computation)",
+  "results": {
+    "extended_dev": {
+      "exact_hits": 0,
+      "retained_exact_hits": 0,
+      "retained_novel_turns": 7511,
+      "retained_units": 7511,
+      "units": 7511,
+      "units_with_exact_match": 0
+    },
+    "extended_holdout": {
+      "exact_hits": 647,
+      "retained_exact_hits": 0,
+      "retained_novel_turns": 13862,
+      "retained_units": 11372,
+      "units": 11372,
+      "units_with_exact_match": 192
+    },
+    "main_dev": {
+      "exact_hits": 1486,
+      "retained_exact_hits": 0,
+      "retained_novel_turns": 13863,
+      "retained_units": 6999,
+      "units": 7000,
+      "units_with_exact_match": 469
+    },
+    "main_holdout": {
+      "exact_hits": 943,
+      "retained_exact_hits": 0,
+      "retained_novel_turns": 6886,
+      "retained_units": 3000,
+      "units": 3000,
+      "units_with_exact_match": 277
+    }
+  },
+  "source": "frozen SC02"
+}
