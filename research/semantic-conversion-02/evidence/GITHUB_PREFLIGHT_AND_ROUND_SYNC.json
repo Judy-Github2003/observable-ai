@@ -1,0 +1,44 @@
+{
+  "previous_pr": 9,
+  "base": "research/semantic-conversion-01",
+  "local_parent_sha": "63500be061efce227b4b7f6aa5f997c15fba73fe",
+  "remote_parent_sha": "63500be061efce227b4b7f6aa5f997c15fba73fe",
+  "initial_preflight": "REFUSED unknown task",
+  "authorized_preflight": "AUTHORIZED",
+  "actual_action": "SEMANTIC-CONVERSION-02",
+  "governance_git_head": "b9c1c820885a68ef0c29a8d9813219232841ac99",
+  "active_pack_status_at_authorize": "IN_PROGRESS",
+  "patch_budget": "0/1",
+  "workstate_in_sync": true,
+  "project_owner_authorization_events": [
+    "ev-1796189690257-9c3898",
+    "ev-1796189690261-5e725b",
+    "ev-1796189690265-26f644"
+  ],
+  "workpack_sha256": "6b29621405810eb55b5e87f82f9e2704a26ff971d46203f756524f0d0923a977",
+  "workpack_crc": "PASS",
+  "workpack_manifest_verified": 14,
+  "checkpoint_pushes": {
+    "R01": {
+      "iteration": "R01",
+      "head": "f7809890ba7ce96947ad49236b58cabffb04459c",
+      "remote": "f7809890ba7ce96947ad49236b58cabffb04459c",
+      "checked_at": "2026-12-02T13:40:24.9145029+08:00",
+      "transport": "non-force push and git ls-remote"
+    },
+    "R02": {
+      "iteration": "R02",
+      "head": "4ba33373abe4a1491063ec7df24162ea0025157a",
+      "remote": "4ba33373abe4a1491063ec7df24162ea0025157a",
+      "checked_at": "2026-12-02T13:48:28.5005583+08:00",
+      "transport": "non-force push and git ls-remote"
+    },
+    "R03": {
+      "iteration": "R03",
+      "head": "1e3d6fbd44f216528651118e649a4e9fd1d532dc",
+      "remote": "1e3d6fbd44f216528651118e649a4e9fd1d532dc",
+      "checked_at": "2026-12-02T14:02:03.6535609+08:00",
+      "transport": "normal push, verified independently using git ls-remote after reconnect"
+    }
+  }
+}

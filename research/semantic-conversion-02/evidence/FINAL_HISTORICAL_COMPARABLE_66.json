@@ -1,0 +1,103 @@
+{
+  "scope": "historical 179-case/269-turn compatible replay; exact projection for the same 66",
+  "questions": 179,
+  "turns": 269,
+  "authentic_66": {
+    "SCV2_B": {
+      "denominator": 66,
+      "exact": 6,
+      "status": {
+        "UNKNOWN": 46,
+        "AMBIGUOUS": 9,
+        "PARTIAL": 5,
+        "RESOLVED": 6
+      },
+      "failures": {},
+      "field_checks": {
+        "predicate_eligible": 66,
+        "predicate_correct": 11,
+        "subject_eligible": 55,
+        "subject_correct": 8,
+        "object_eligible": 57,
+        "object_correct": 10,
+        "operator_eligible": 14,
+        "operator_correct": 4,
+        "speech_eligible": 6,
+        "speech_correct": 1,
+        "relation_eligible": 2,
+        "relation_correct": 0
+      }
+    },
+    "SCVC02_R03_B": {
+      "denominator": 66,
+      "exact": 6,
+      "status": {
+        "UNKNOWN": 44,
+        "RESOLVED": 8,
+        "PARTIAL": 2,
+        "AMBIGUOUS": 12
+      },
+      "failures": {
+        "resolved_wrong": 2
+      },
+      "field_checks": {
+        "predicate_eligible": 66,
+        "predicate_correct": 10,
+        "subject_eligible": 55,
+        "subject_correct": 10,
+        "object_eligible": 57,
+        "object_correct": 8,
+        "operator_eligible": 14,
+        "operator_correct": 1,
+        "speech_eligible": 6,
+        "speech_correct": 1,
+        "relation_eligible": 2,
+        "relation_correct": 0
+      }
+    },
+    "paired_wins": 2,
+    "paired_losses": 2
+  },
+  "historical_profile_statuses": {
+    "SCV2_B": {
+      "UD_documents": 32,
+      "UD_turn_UNKNOWN": 32,
+      "PROJECT_documents": 41,
+      "PROJECT_turn_RESOLVED": 20,
+      "PROJECT_turn_AMBIGUOUS": 8,
+      "PROJECT_turn_UNKNOWN": 15,
+      "PROJECT_turn_PARTIAL": 8,
+      "TA_documents": 66,
+      "TA_turn_UNKNOWN": 46,
+      "TA_turn_AMBIGUOUS": 9,
+      "TA_turn_PARTIAL": 5,
+      "TA_turn_RESOLVED": 6,
+      "DIALOGUE_documents": 40,
+      "DIALOGUE_turn_AMBIGUOUS": 11,
+      "DIALOGUE_turn_UNKNOWN": 82,
+      "DIALOGUE_turn_RESOLVED": 24,
+      "DIALOGUE_turn_PARTIAL": 3
+    },
+    "SCVC02_R03_B": {
+      "UD_documents": 32,
+      "UD_turn_UNKNOWN": 32,
+      "PROJECT_documents": 41,
+      "PROJECT_turn_RESOLVED": 34,
+      "PROJECT_turn_UNKNOWN": 11,
+      "PROJECT_turn_PARTIAL": 4,
+      "PROJECT_turn_AMBIGUOUS": 2,
+      "TA_documents": 66,
+      "TA_turn_UNKNOWN": 44,
+      "TA_turn_RESOLVED": 8,
+      "TA_turn_PARTIAL": 2,
+      "TA_turn_AMBIGUOUS": 12,
+      "DIALOGUE_documents": 40,
+      "DIALOGUE_turn_RESOLVED": 68,
+      "DIALOGUE_turn_UNKNOWN": 52
+    }
+  },
+  "input_sha256": "7171d5331eb1536f7d555bf7e0af96febf4c586ed170818d8a30d17f01611d6d",
+  "prior_metrics_sha256": "879648ea7eb98433d53c4b53147f312318e402a587e770cea08f5c5502c7183a",
+  "candidate_legacy_scorer_metrics_sha256": "090560d339b849078758d7164687ab122fbd7a77793e5dc6c475572d0c36ad14",
+  "known_limits": "legacy labels and field projection; no new main or sealed cases"
+}

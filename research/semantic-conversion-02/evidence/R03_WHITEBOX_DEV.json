@@ -1,0 +1,58 @@
+{
+  "data_pins": {
+    "input_sha256": "50950fbc8bbcc3cae9e55c09ea4f16dbf7adeb9803d247ca374dbbb445ca5959",
+    "reference_sha256": "4858d5af62aab37a9ad275adc0fa6f81297642a9345dec699e71701b76e2681f"
+  },
+  "scope": "evaluator-only reexecution with upstream hooks; R3/R4 teacher projections. These scores are never raw.",
+  "r2_limitation": "native AS-SRL predicate spans only; no independently mapped frame or sense identity",
+  "r5_limitation": "typed roles inferred only where local teacher lexicon is unique; realization viability, not full gold",
+  "by_arm": {
+    "R1_TOKEN_CUTS": {
+      "eligible": 30,
+      "parse_calls": 60,
+      "raw_resolved": 0,
+      "hinted_resolved": 0,
+      "selected_graph_changed": 0,
+      "hook_calls": {}
+    },
+    "R2_PREDICATE_SPANS": {
+      "eligible": 30,
+      "parse_calls": 60,
+      "raw_resolved": 0,
+      "hinted_resolved": 0,
+      "selected_graph_changed": 0,
+      "hook_calls": {}
+    },
+    "R3_CONSTRUCTION": {
+      "eligible": 100,
+      "parse_calls": 200,
+      "raw_resolved": 59,
+      "hinted_resolved": 59,
+      "selected_graph_changed": 0,
+      "raw_projected_exact": 56,
+      "hint_projected_exact": 56,
+      "wins": 0,
+      "losses": 0,
+      "hook_calls": {}
+    },
+    "R4_PROJECTED_BINDINGS": {
+      "eligible": 200,
+      "parse_calls": 400,
+      "raw_resolved": 115,
+      "hinted_resolved": 115,
+      "selected_graph_changed": 0,
+      "raw_projected_exact": 105,
+      "hint_projected_exact": 105,
+      "wins": 0,
+      "losses": 0,
+      "hook_calls": {}
+    },
+    "R5_PROJECTED_IR": {
+      "eligible": 200,
+      "typed_reference_constructed": 108,
+      "realized_from_supplied": 103,
+      "meaningful_accuracy_not_inferred": 200,
+      "hook_calls": {}
+    }
+  }
+}

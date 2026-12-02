@@ -1,0 +1,113 @@
+{
+  "scope": "fixed former development set; only reference limbs consumed by evaluator",
+  "route": "b",
+  "budget": 2048,
+  "distinct_cases": 600,
+  "cohort_before_outcomes": {
+    "ud": 200,
+    "composed_graph": 200,
+    "event_roles": 100,
+    "full_event": 100
+  },
+  "student_reruns": 1200,
+  "input_sha256": "95373fceb3bc7f7e6c8d46dcb1cd4641c5b29d3771af27fb2964caffc62b3d79",
+  "reference_sha256": "7ae4025577764b7d14de9aae0eb98713acaf25d4cd23bb9b179922a19c1a52da",
+  "code_sha256": {
+    "__init__.py": "9425393547ae909dbc6b35af9f391d114c11ef1ef892c9b8bb76d0169b4d7560",
+    "__main__.py": "ab1a0dbad0377e850824b66b35b63cdcca17f70971ca563bb8995d43f9a5e5b8",
+    "composition.py": "6c304d07717f3db9264fe6a8b6050ade43c2582759db608cba22beca3f47a35a",
+    "discourse.py": "53d9966706a0f8ead927b6af7ebbcd1f382de02b4c13160f1a60a5a3990b8e89",
+    "engine.py": "6fc250c20170c32e77edadd6bb81a34ee57c5f4fa68f8f0933cad8799bbf0d8a",
+    "inference.py": "04738c65c1a83d8e62c1c3cfa965be9b0d8c0ba95097c0bd895231daa66e6dc2",
+    "micls_context.py": "46a311135c2a1602a811fa4902cfe0120acc553ad567bb6f65a41119a6805190",
+    "realization.py": "af6b64a7ad86ac54aa91e83e85cb520b1f32b4a422923eb8b67c80e4f871b22c",
+    "scope.py": "d1790d8ffe0d17eb9601de1c77c61c68470ca4a4556ea782c26909c47aa35f60",
+    "source_frames.py": "f611172ac5e4bb67ffa098fb4931e18b719b673a2787abed6f2d7ff64598d3ad",
+    "source_layouts.py": "0af868cc46a3c40efc8d700419e3364cef4bf7aa98da56a2e6f3adb2c7dcb258",
+    "source_lexical.py": "5b50e4e05011f9efdd79ca649401283208ebc1521b917ac9f45f0cd3417b759d",
+    "sources.py": "ce1411e43a994962b47373508d681225a38b0b045b1530320d4651a2d0027aee",
+    "teacher.py": "ad7c5ab2ace755a75e114c86bfe02efb8bda5cae90aef977ba3413557eb3e4e5",
+    "evaluator:intervene.py": "71752aa85c79091b6dee7efc66f5d352a479857e7f4603400038bc954cb53d03"
+  },
+  "source_overlay_sha256": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f",
+  "context_overlay_sha256": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675",
+  "results": {
+    "R0_UD": {
+      "cases": 200,
+      "UNKNOWN": 199,
+      "budget_limited": 1,
+      "search_operations": 33292,
+      "supply_pruned_items": 0,
+      "supply_entered": 0,
+      "PARTIAL": 1
+    },
+    "R0_UD_paired": {
+      "cases": 200,
+      "UNKNOWN": 199,
+      "budget_limited": 1,
+      "search_operations": 33292,
+      "supply_pruned_items": 0,
+      "supply_entered": 0,
+      "native_candidate_spans_gold": 4349,
+      "native_candidate_spans_predicted": 1135,
+      "native_candidate_spans_correct": 514,
+      "native_candidate_spans_exact": 0,
+      "PARTIAL": 1
+    },
+    "R1": {
+      "cases": 200,
+      "UNKNOWN": 200,
+      "budget_limited": 0,
+      "search_operations": 15144,
+      "supply_pruned_items": 2836,
+      "supply_entered": 200,
+      "native_candidate_spans_gold": 4349,
+      "native_candidate_spans_predicted": 464,
+      "native_candidate_spans_correct": 420,
+      "native_candidate_spans_exact": 0
+    },
+    "R0_graph": {
+      "cases": 400,
+      "PARTIAL": 103,
+      "budget_limited": 0,
+      "search_operations": 75418,
+      "supply_pruned_items": 0,
+      "supply_entered": 0,
+      "AMBIGUOUS": 137,
+      "RESOLVED": 160
+    },
+    "R2": {
+      "cases": 400,
+      "PARTIAL": 128,
+      "budget_limited": 0,
+      "search_operations": 59533,
+      "supply_pruned_items": 695,
+      "supply_entered": 400,
+      "paired_baseline_exact": 116,
+      "projection_exact": 141,
+      "paired_wins": 25,
+      "paired_losses": 0,
+      "AMBIGUOUS": 94,
+      "RESOLVED": 178
+    },
+    "R5": {
+      "cases": 400,
+      "rendered": 366,
+      "independent_surface_projection_check": 363,
+      "renderer_declined": 34
+    }
+  },
+  "R5_entity_type_adaptation": {
+    "role_derived_type": 343,
+    "independent_known_lexeme": 857
+  },
+  "limits": {
+    "R0": "unconditioned Engine.parse; regular A/B baseline is scored elsewhere",
+    "R1": "native UD token boundaries only; no native full semantic labels on these cases",
+    "R2": "source text and supplied frame identities; anchors filtered before composition and no role/scope supplied",
+    "R3": "N/A: this cohort lacks independently aligned reference clause or construction boundaries",
+    "R4": "N/A: this cohort lacks aligned compatible frame/role/scope annotations",
+    "R5": "reference projection adapted with explicit types; output checked with inherited independent surface projection, not full semantic gold"
+  },
+  "sealed_access": "NONE"
+}

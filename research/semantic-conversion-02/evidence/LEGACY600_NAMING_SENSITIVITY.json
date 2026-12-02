@@ -1,0 +1,32 @@
+{
+  "scope": "historical 600, locked answers; separate naming sensitivity only",
+  "units": 600,
+  "metrics": {
+    "resolved": 23,
+    "strict_exact": 6,
+    "strict_wrong_resolved": 17,
+    "compatibility_exact": 11,
+    "compatibility_wrong_resolved": 12
+  },
+  "recovered_by_family": {
+    "conditional-sufficiency": 3,
+    "temporal-after": 2
+  },
+  "residual_label_pairs": {
+    "('and', 'simultaneous')": 2,
+    "('concession', 'concession')": 2,
+    "('contrast', 'contrast')": 3,
+    "('before', 'temporal_order')": 1,
+    "('cause', 'cause')": 2,
+    "('conditional', 'sufficient_condition')": 2
+  },
+  "permitted_aliases": {
+    "temporal_order": "before",
+    "sufficient_condition": "conditional only in legacy conditional-sufficiency"
+  },
+  "sha256": {
+    "input": "33dd57a2ac98d9ef5c034e3313a7195684abc165fb3260bea71e107f1058894a",
+    "reference": "a04ed24391c679ce4b00e5de93a678e74457c6be3555df447d48499024446887",
+    "answers": "3281a689d7a61b6ce00c6eaa125fd784bacd3452448b5571469e3b337407867c"
+  }
+}
