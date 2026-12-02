@@ -1,0 +1,39 @@
+{
+  "runtime_commit": "0e46796455a841eb561e1a66586f46f246a3744e",
+  "parent_commit": "0dd06b1bce68ab4f7430154018fb59034387aea4",
+  "solver_runtime_files": 12,
+  "parent_runtime_files": 14,
+  "parent_hashes_match_release": true,
+  "runtime_files_loaded_as_git_blobs": true,
+  "native_projection_rows": 163,
+  "native_projection_sha256": "bcba1f83c7f2ebe5b7735a2d59ac9c4279d93b4554cb7c22d7597512c472b7ea",
+  "native_projection_scope": "Private staged subset of exact SC02 AS-SRL predicate occurrences; no official raw transcripts or gold files exposed.",
+  "isolated_uid": 65534,
+  "isolated_gid": 65534,
+  "network_namespace_receipt": "namespaces host=net:[4026531833] guest=net:[4026532253]",
+  "network_sentinel": "ENETUNREACH",
+  "host_canary_hidden": true,
+  "runtime_socket_events": 0,
+  "turns": 48,
+  "world_writes": 0,
+  "external_actions": 0,
+  "receipt_sha256": "63bea536aecbfce17b19d7bb63e24dbfce8171dadd097e7d30a7213a33533291",
+  "previous_runtime_commit": "953af68fe5f86cb15756de12da93eb1ffffb1c0a",
+  "previous_48_turn_receipt_identical": true,
+  "prior_observations": [
+    {
+      "id": "CSP-CLI-TUPLE-KEY",
+      "reproducer": "小王买了书，随后交给了小李。",
+      "phase": "Pre-R05 integration CLI native A trace produced TypeError before serializing the turn.",
+      "cause": "Trace assignment had mapping key ((), theme).",
+      "fix": "Retain assignments as ordered sequences of key-value pairs; final six-turn CLI turn sequence succeeds."
+    },
+    {
+      "id": "PIVOTAL-OUTER-SUBJECT",
+      "reproducer": "学校鼓励学生买书。",
+      "phase": "Before local control context fix all A/B/joint succeeded in a fresh context and lost the complete candidate after prior outer subjects.",
+      "cause": "Inherited implicit subject filled the child slot before overt controller binding.",
+      "fix": "Isolate embedded subject domain; offline final has one complete candidate with 学生 both recipient and embedded agent in fresh and multi-turn contexts for each route."
+    }
+  ]
+}

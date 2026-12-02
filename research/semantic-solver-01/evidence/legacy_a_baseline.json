@@ -1,0 +1,493 @@
+{
+  "reference_sha256": "a04ed24391c679ce4b00e5de93a678e74457c6be3555df447d48499024446887",
+  "answers_sha256": "40872c27d8126e828118d451bdd642b52c9c590a47ae6faa14a2f00743604900",
+  "by_group": {
+    "complex_logic": {
+      "units": 600,
+      "AMBIGUOUS": 536,
+      "non_unknown": 600,
+      "budget_exhausted": 4,
+      "search_work": 453025,
+      "reference_graphs": 600,
+      "generated_candidates": 102397,
+      "retained_candidates": 9502,
+      "generated_correct_candidates": 1055,
+      "root_recall": 37,
+      "retention_recall": 27,
+      "display_topk": 25,
+      "resolved_graphs": 18,
+      "exact_resolved": 3,
+      "top_graph_exact": 5,
+      "false_resolved": 15,
+      "RESOLVED": 18,
+      "PARTIAL": 46
+    }
+  },
+  "work_and_retention": {},
+  "case_items": [
+    {
+      "id": "SCV2:00e3b9f80d9c2706dee41f80",
+      "turn": 0,
+      "status": "RESOLVED",
+      "exact": false,
+      "root_recall": false,
+      "retention_recall": false,
+      "display_topk": false
+    },
+    {
+      "id": "SCV2:044c8d02c89a0f85c67afa45",
+      "turn": 0,
+      "status": "RESOLVED",
+      "exact": true,
+      "root_recall": true,
+      "retention_recall": true,
+      "display_topk": true
+    },
+    {
+      "id": "SCV2:04c17859e7ed04b0ad8cc6aa",
+      "turn": 0,
+      "status": "AMBIGUOUS",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": false,
+      "display_topk": false
+    },
+    {
+      "id": "SCV2:058dc1176b651ec90c44099c",
+      "turn": 0,
+      "status": "RESOLVED",
+      "exact": false,
+      "root_recall": false,
+      "retention_recall": false,
+      "display_topk": false
+    },
+    {
+      "id": "SCV2:05debba106e3f1dcb3e10fcc",
+      "turn": 0,
+      "status": "AMBIGUOUS",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": true,
+      "display_topk": true
+    },
+    {
+      "id": "SCV2:08830bc89d929564975d9e9e",
+      "turn": 0,
+      "status": "AMBIGUOUS",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": false,
+      "display_topk": false
+    },
+    {
+      "id": "SCV2:0890b1e83eba220afa5b5a2f",
+      "turn": 0,
+      "status": "AMBIGUOUS",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": false,
+      "display_topk": false
+    },
+    {
+      "id": "SCV2:099275cfd41a7381f04452ea",
+      "turn": 0,
+      "status": "RESOLVED",
+      "exact": true,
+      "root_recall": true,
+      "retention_recall": true,
+      "display_topk": true
+    },
+    {
+      "id": "SCV2:099a507e9bbb81c80c2041b9",
+      "turn": 0,
+      "status": "AMBIGUOUS",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": true,
+      "display_topk": true
+    },
+    {
+      "id": "SCV2:0a48a0204a78aaa8115e8c85",
+      "turn": 0,
+      "status": "RESOLVED",
+      "exact": false,
+      "root_recall": false,
+      "retention_recall": false,
+      "display_topk": false
+    },
+    {
+      "id": "SCV2:0b7d7e5ef2a47d0a07477913",
+      "turn": 0,
+      "status": "AMBIGUOUS",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": false,
+      "display_topk": false
+    },
+    {
+      "id": "SCV2:0ea5e79d98b90dd91d19d3e7",
+      "turn": 0,
+      "status": "RESOLVED",
+      "exact": false,
+      "root_recall": false,
+      "retention_recall": false,
+      "display_topk": false
+    },
+    {
+      "id": "SCV2:0f04a2189f24a08b6426bcce",
+      "turn": 0,
+      "status": "PARTIAL",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": true,
+      "display_topk": true
+    },
+    {
+      "id": "SCV2:0f06bebb89c24bb9bae7abec",
+      "turn": 0,
+      "status": "PARTIAL",
+      "exact": true,
+      "root_recall": true,
+      "retention_recall": true,
+      "display_topk": true
+    },
+    {
+      "id": "SCV2:0fe2ce711fb7e0bb1638621e",
+      "turn": 0,
+      "status": "AMBIGUOUS",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": true,
+      "display_topk": true
+    },
+    {
+      "id": "SCV2:100987e7fe9255881c84f5ba",
+      "turn": 0,
+      "status": "RESOLVED",
+      "exact": false,
+      "root_recall": false,
+      "retention_recall": false,
+      "display_topk": false
+    },
+    {
+      "id": "SCV2:10ba18b462f604bb4987aa7a",
+      "turn": 0,
+      "status": "AMBIGUOUS",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": true,
+      "display_topk": true
+    },
+    {
+      "id": "SCV2:1185a5a4459e8f90fc94d419",
+      "turn": 0,
+      "status": "AMBIGUOUS",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": true,
+      "display_topk": true
+    },
+    {
+      "id": "SCV2:1236cce7301d2817c373662a",
+      "turn": 0,
+      "status": "AMBIGUOUS",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": true,
+      "display_topk": false
+    },
+    {
+      "id": "SCV2:12e98fec6a7bdb50875683e5",
+      "turn": 0,
+      "status": "RESOLVED",
+      "exact": false,
+      "root_recall": false,
+      "retention_recall": false,
+      "display_topk": false
+    },
+    {
+      "id": "SCV2:1469507d2223f2bb584e978b",
+      "turn": 0,
+      "status": "PARTIAL",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": true,
+      "display_topk": true
+    },
+    {
+      "id": "SCV2:1507f2c07041948e2cb7ad31",
+      "turn": 0,
+      "status": "RESOLVED",
+      "exact": false,
+      "root_recall": false,
+      "retention_recall": false,
+      "display_topk": false
+    },
+    {
+      "id": "SCV2:15c2c513380f5e9fa571351b",
+      "turn": 0,
+      "status": "PARTIAL",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": true,
+      "display_topk": true
+    },
+    {
+      "id": "SCV2:16ec3d269cc5a90d70cb0b35",
+      "turn": 0,
+      "status": "PARTIAL",
+      "exact": true,
+      "root_recall": true,
+      "retention_recall": true,
+      "display_topk": true
+    },
+    {
+      "id": "SCV2:170cbd999cd2383b9c9a63af",
+      "turn": 0,
+      "status": "RESOLVED",
+      "exact": true,
+      "root_recall": true,
+      "retention_recall": true,
+      "display_topk": true
+    },
+    {
+      "id": "SCV2:18cc94527b0b3b8168cd0b86",
+      "turn": 0,
+      "status": "RESOLVED",
+      "exact": false,
+      "root_recall": false,
+      "retention_recall": false,
+      "display_topk": false
+    },
+    {
+      "id": "SCV2:191bfaab537d95e0ba0a2829",
+      "turn": 0,
+      "status": "PARTIAL",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": true,
+      "display_topk": true
+    },
+    {
+      "id": "SCV2:19546f356a14c89db7b2b284",
+      "turn": 0,
+      "status": "AMBIGUOUS",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": true,
+      "display_topk": true
+    },
+    {
+      "id": "SCV2:1ab5654d637450bd9f14c0e6",
+      "turn": 0,
+      "status": "PARTIAL",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": true,
+      "display_topk": true
+    },
+    {
+      "id": "SCV2:1b65ecb41f8b31832f7e8096",
+      "turn": 0,
+      "status": "AMBIGUOUS",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": false,
+      "display_topk": false
+    },
+    {
+      "id": "SCV2:1be0fd7b750b8b693f4a7696",
+      "turn": 0,
+      "status": "RESOLVED",
+      "exact": false,
+      "root_recall": false,
+      "retention_recall": false,
+      "display_topk": false
+    },
+    {
+      "id": "SCV2:1e2aa7cc2f33afe09e3b48f9",
+      "turn": 0,
+      "status": "AMBIGUOUS",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": false,
+      "display_topk": false
+    },
+    {
+      "id": "SCV2:1e5b4f33ead75c70fa843762",
+      "turn": 0,
+      "status": "PARTIAL",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": true,
+      "display_topk": true
+    },
+    {
+      "id": "SCV2:1f55a366e064f6bc71af2fcd",
+      "turn": 0,
+      "status": "RESOLVED",
+      "exact": false,
+      "root_recall": false,
+      "retention_recall": false,
+      "display_topk": false
+    },
+    {
+      "id": "SCV2:231c6dcf2f89696cfac6155f",
+      "turn": 0,
+      "status": "PARTIAL",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": true,
+      "display_topk": true
+    },
+    {
+      "id": "SCV2:23477fb92d4fcf3e57e572b3",
+      "turn": 0,
+      "status": "AMBIGUOUS",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": false,
+      "display_topk": false
+    },
+    {
+      "id": "SCV2:24b2bd25d8382a62da4ba37c",
+      "turn": 0,
+      "status": "PARTIAL",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": true,
+      "display_topk": true
+    },
+    {
+      "id": "SCV2:24feb538a0796667a7186aff",
+      "turn": 0,
+      "status": "AMBIGUOUS",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": false,
+      "display_topk": false
+    },
+    {
+      "id": "SCV2:263747341419bdc981c33de7",
+      "turn": 0,
+      "status": "AMBIGUOUS",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": false,
+      "display_topk": false
+    },
+    {
+      "id": "SCV2:29365e85c38e4a4ede63713b",
+      "turn": 0,
+      "status": "RESOLVED",
+      "exact": false,
+      "root_recall": false,
+      "retention_recall": false,
+      "display_topk": false
+    },
+    {
+      "id": "SCV2:29455fb855c8ef00b4d18716",
+      "turn": 0,
+      "status": "PARTIAL",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": true,
+      "display_topk": true
+    },
+    {
+      "id": "SCV2:2c2983d389d18b75f7490c76",
+      "turn": 0,
+      "status": "AMBIGUOUS",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": true,
+      "display_topk": false
+    },
+    {
+      "id": "SCV2:2cb49df35bcc901068e9ee77",
+      "turn": 0,
+      "status": "AMBIGUOUS",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": true,
+      "display_topk": true
+    },
+    {
+      "id": "SCV2:2daa496c1c1149b39448b97b",
+      "turn": 0,
+      "status": "AMBIGUOUS",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": true,
+      "display_topk": true
+    },
+    {
+      "id": "SCV2:2de5785856d1af9aed5a4baf",
+      "turn": 0,
+      "status": "RESOLVED",
+      "exact": false,
+      "root_recall": false,
+      "retention_recall": false,
+      "display_topk": false
+    },
+    {
+      "id": "SCV2:2e10b3ca07acadd751d25aff",
+      "turn": 0,
+      "status": "AMBIGUOUS",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": false,
+      "display_topk": false
+    },
+    {
+      "id": "SCV2:2fa961871ff0b437e390822b",
+      "turn": 0,
+      "status": "RESOLVED",
+      "exact": false,
+      "root_recall": false,
+      "retention_recall": false,
+      "display_topk": false
+    },
+    {
+      "id": "SCV2:3124ddced4c6b87a445142eb",
+      "turn": 0,
+      "status": "AMBIGUOUS",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": true,
+      "display_topk": true
+    },
+    {
+      "id": "SCV2:312fa014bc89fc55d9fa17a7",
+      "turn": 0,
+      "status": "PARTIAL",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": true,
+      "display_topk": true
+    },
+    {
+      "id": "SCV2:3177d35b2c856e16f7de8206",
+      "turn": 0,
+      "status": "RESOLVED",
+      "exact": false,
+      "root_recall": false,
+      "retention_recall": false,
+      "display_topk": false
+    },
+    {
+      "id": "SCV2:32000aa68dce3c2028f8f310",
+      "turn": 0,
+      "status": "RESOLVED",
+      "exact": false,
+      "root_recall": true,
+      "retention_recall": true,
+      "display_topk": true
+    }
+  ],
+  "latency_ms": {
+    "0.5": 21.759100000053877,
+    "0.95": 51.87439999917842,
+    "0.99": 76.02549999955954
+  }
+}

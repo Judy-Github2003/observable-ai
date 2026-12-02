@@ -1,0 +1,79 @@
+{
+  "R00": {
+    "git_commit": "0dd06b1bce68ab4f7430154018fb59034387aea4",
+    "hypothesis": "冻结实际 SCVC02 R03，重跑旧 B 600、开发及参考包",
+    "observed": "参考源码与基线分离，单测 42/42。旧 600 错误 17 逐条复播。",
+    "failure": "参考包自身不用于结果声称。",
+    "ablation": "shadow",
+    "legacy_or_source_report": "evidence/LEGACY600_baseline.json",
+    "dev_report": "evidence/DEV_baseline.json",
+    "rollback": "Use the prior round Git commit in a separate worktree; keep frozen history read-only.",
+    "regression": "All 46 original tests and 69 final candidate tests passed."
+  },
+  "R01": {
+    "git_commit": "f8680aa20585f676604a700240b0fd6ada162140",
+    "hypothesis": "独立验证和决策能否解释错误完整图，同时保留可用结构",
+    "observed": "同一生成器与保留；旧决策 shadow 精确复现。5 个历史错误得到局部证据检查原因。",
+    "failure": "严格决策同时移除原正确 6 次 RESOLVED；不可用弃答置换正确覆盖。",
+    "ablation": "score-only、no-validator",
+    "legacy_or_source_report": "evidence/LEGACY600_proof.json",
+    "dev_report": "evidence/DEV_proof.json",
+    "rollback": "Use the prior round Git commit in a separate worktree; keep frozen history read-only.",
+    "regression": "All 46 original tests and 69 final candidate tests passed."
+  },
+  "R02": {
+    "git_commit": "577d1c69c2743f84540e060545423e19b789b3bd",
+    "hypothesis": "扩大输入跨度保留能否找回因 beam 丢失的根",
+    "observed": "旧 600 根 38→56，保留 28→38，前 12 25→26。",
+    "failure": "开发集根 1096→1006，子节点增长挤压实际工作与森林预算。",
+    "ablation": "no-forest、old-retention",
+    "legacy_or_source_report": "evidence/legacy_forest.json",
+    "dev_report": "evidence/dev_forest.json",
+    "rollback": "Use the prior round Git commit in a separate worktree; keep frozen history read-only.",
+    "regression": "All 46 original tests and 69 final candidate tests passed."
+  },
+  "R03": {
+    "git_commit": "6876582f6865952952f4777a0e8d5d36be75f331",
+    "hypothesis": "类型和跨度域先缩窄后回溯能否补足短句并限制候选",
+    "observed": "开发集正确根 1006→1114，类型约束真实裁剪并记录回溯。",
+    "failure": "历史宽句根 56→26；历史非 UNKNOWN 441→86，证实单一 CSP 路径会失去旧跨度。",
+    "ablation": "no-csp、no-role-filter、no-propagation",
+    "legacy_or_source_report": "evidence/legacy_csp.json",
+    "dev_report": "evidence/dev_csp.json",
+    "rollback": "Use the prior round Git commit in a separate worktree; keep frozen history read-only.",
+    "regression": "All 46 original tests and 69 final candidate tests passed."
+  },
+  "R04": {
+    "git_commit": "bc8e93d8c2ec49c3c66c9dfbe2908c866c46b8ad",
+    "hypothesis": "让算子消费子候选并对本地省略共享论元",
+    "observed": "真实词序的新条件产生正确候选，附加并列控制闭合主语与主题。",
+    "failure": "旧样本统计没有迁移提升；显式多义仍使正确根部分或歧义。",
+    "ablation": "no-recursion、no-scope-search",
+    "legacy_or_source_report": "evidence/legacy_recursive.json",
+    "dev_report": "evidence/dev_recursive.json",
+    "rollback": "Use the prior round Git commit in a separate worktree; keep frozen history read-only.",
+    "regression": "All 46 original tests and 69 final candidate tests passed."
+  },
+  "R05": {
+    "git_commit": "953af68fe5f86cb15756de12da93eb1ffffb1c0a",
+    "hypothesis": "局部原生角色合同能否新增正确的语义根",
+    "observed": "真实训练来源九个映射，局部 A/B 从 0/14 到 10/14，恢复可复验。",
+    "failure": "来源支持的使役只在明确入口通过，端到端决策仍保持 PARTIAL 或歧义。",
+    "ablation": "no-native，并比较 support/off 与 restore",
+    "legacy_or_source_report": "evidence/R05_NATIVE_FRAME_PROBE.json",
+    "dev_report": null,
+    "rollback": "Use the prior round Git commit in a separate worktree; keep frozen history read-only.",
+    "regression": "All 46 original tests and 69 final candidate tests passed."
+  },
+  "R06": {
+    "git_commit": "0e46796455a841eb561e1a66586f46f246a3744e",
+    "hypothesis": "预算内原 B 补充与根优先能否找回部分根",
+    "observed": "历史正确根 26→43、保留 23→33；独立 seal 正确 RESOLVED 仅 23/745。",
+    "failure": "检索与证明负担仍大，整体正确覆盖与性能未达标。",
+    "ablation": "no-recovery、sealed paired",
+    "legacy_or_source_report": "evidence/legacy_final_native.json",
+    "dev_report": "evidence/dev_final_native.json",
+    "rollback": "Use the prior round Git commit in a separate worktree; keep frozen history read-only.",
+    "regression": "All 46 original tests and 69 final candidate tests passed."
+  }
+}

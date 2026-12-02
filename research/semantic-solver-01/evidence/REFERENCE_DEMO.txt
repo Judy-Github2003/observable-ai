@@ -1,0 +1,4 @@
+小王送书给小李 => RESOLVED candidates= 1 ONE_VALID_COMPLETE_GRAPH_EXHAUSTIVELY_FOUND
+小王把书送给小李 => RESOLVED candidates= 1 ONE_VALID_COMPLETE_GRAPH_EXHAUSTIVELY_FOUND
+negated graph => RESOLVED
+note: this is a constrained example, not a complete Mandarin parser.
