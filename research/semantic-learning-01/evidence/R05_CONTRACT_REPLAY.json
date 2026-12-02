@@ -1,0 +1,566 @@
+{
+  "benchmark": "historical SS02, previously exposed and evaluated, never a new holdout",
+  "reference_sha256": "dbd3af4df34f274745dd5a556d5fe5c67d5ad4d399e946708d4dfe07bc271960",
+  "arms": {
+    "baseline": {
+      "answers": {
+        "last_location": {
+          "total": 46,
+          "correct": 0,
+          "question_retained": 0,
+          "question_top": 0,
+          "unanswered_positive": 46
+        },
+        "last_location:dialogue/0": {
+          "total": 12,
+          "correct": 0,
+          "question_retained": 0,
+          "question_top": 0,
+          "unanswered_positive": 12
+        },
+        "last_location:dialogue/1": {
+          "total": 12,
+          "correct": 0,
+          "question_retained": 0,
+          "question_top": 0,
+          "unanswered_positive": 12
+        },
+        "unknown": {
+          "total": 147,
+          "correct": 147,
+          "question_retained": 90,
+          "question_top": 90,
+          "correct_unknown": 147
+        },
+        "unknown:dialogue/2": {
+          "total": 12,
+          "correct": 12,
+          "question_retained": 0,
+          "question_top": 0,
+          "correct_unknown": 12
+        },
+        "unknown:dialogue/3": {
+          "total": 12,
+          "correct": 12,
+          "question_retained": 0,
+          "question_top": 0,
+          "correct_unknown": 12
+        },
+        "unknown:dialogue/4": {
+          "total": 11,
+          "correct": 11,
+          "question_retained": 0,
+          "question_top": 0,
+          "correct_unknown": 11
+        },
+        "unknown_or_alternatives": {
+          "total": 11,
+          "correct": 11,
+          "question_retained": 0,
+          "question_top": 0,
+          "correct_set_or_unknown": 11
+        },
+        "unknown_or_alternatives:dialogue/5": {
+          "total": 11,
+          "correct": 11,
+          "question_retained": 0,
+          "question_top": 0,
+          "correct_set_or_unknown": 11
+        },
+        "last_location:dialogue/6": {
+          "total": 11,
+          "correct": 0,
+          "question_retained": 0,
+          "question_top": 0,
+          "unanswered_positive": 11
+        },
+        "last_location:dialogue/7": {
+          "total": 11,
+          "correct": 0,
+          "question_retained": 0,
+          "question_top": 0,
+          "unanswered_positive": 11
+        },
+        "unknown:control/nonfactual/0": {
+          "total": 20,
+          "correct": 20,
+          "question_retained": 17,
+          "question_top": 17,
+          "correct_unknown": 20
+        },
+        "unknown:control/nonfactual/1": {
+          "total": 20,
+          "correct": 20,
+          "question_retained": 15,
+          "question_top": 15,
+          "correct_unknown": 20
+        },
+        "unknown:control/nonfactual/3": {
+          "total": 20,
+          "correct": 20,
+          "question_retained": 16,
+          "question_top": 16,
+          "correct_unknown": 20
+        },
+        "unknown:control/nonfactual/5": {
+          "total": 16,
+          "correct": 16,
+          "question_retained": 13,
+          "question_top": 13,
+          "correct_unknown": 16
+        },
+        "unknown:control/nonfactual/7": {
+          "total": 20,
+          "correct": 20,
+          "question_retained": 16,
+          "question_top": 16,
+          "correct_unknown": 20
+        },
+        "unknown:control/nonfactual/9": {
+          "total": 16,
+          "correct": 16,
+          "question_retained": 13,
+          "question_top": 13,
+          "correct_unknown": 16
+        }
+      },
+      "query_contract_occurrences": {},
+      "run": {
+        "inputs_sha256": "24b529dfa1ed0bb3525f9bc0888fffa7e11587b6cff1d59d4b03f7f8abfa72c2",
+        "answers_sha256": "af5de2c6a0bc423976cb72bfe0cf588108f4191e8f82adf8cec3f4a8287959a5",
+        "contracts": false,
+        "disabled": [],
+        "route": "b",
+        "scope": "source-backed replay with Python socket audit",
+        "socket_attempts": [],
+        "elapsed_seconds": 4.221043499999723,
+        "turns": 512,
+        "verified_world_writes": 0,
+        "external_actions": 0
+      }
+    },
+    "contracts": {
+      "answers": {
+        "last_location": {
+          "total": 46,
+          "correct": 35,
+          "question_retained": 43,
+          "question_top": 43,
+          "correct_positive": 35,
+          "unanswered_positive": 11
+        },
+        "last_location:dialogue/0": {
+          "total": 12,
+          "correct": 12,
+          "question_retained": 12,
+          "question_top": 12,
+          "correct_positive": 12
+        },
+        "last_location:dialogue/1": {
+          "total": 12,
+          "correct": 12,
+          "question_retained": 12,
+          "question_top": 12,
+          "correct_positive": 12
+        },
+        "unknown": {
+          "total": 147,
+          "correct": 147,
+          "question_retained": 133,
+          "question_top": 133,
+          "correct_unknown": 147
+        },
+        "unknown:dialogue/2": {
+          "total": 12,
+          "correct": 12,
+          "question_retained": 9,
+          "question_top": 9,
+          "correct_unknown": 12
+        },
+        "unknown:dialogue/3": {
+          "total": 12,
+          "correct": 12,
+          "question_retained": 12,
+          "question_top": 12,
+          "correct_unknown": 12
+        },
+        "unknown:dialogue/4": {
+          "total": 11,
+          "correct": 11,
+          "question_retained": 11,
+          "question_top": 11,
+          "correct_unknown": 11
+        },
+        "unknown_or_alternatives": {
+          "total": 11,
+          "correct": 11,
+          "question_retained": 9,
+          "question_top": 9,
+          "correct_set_or_unknown": 11
+        },
+        "unknown_or_alternatives:dialogue/5": {
+          "total": 11,
+          "correct": 11,
+          "question_retained": 9,
+          "question_top": 9,
+          "correct_set_or_unknown": 11
+        },
+        "last_location:dialogue/6": {
+          "total": 11,
+          "correct": 11,
+          "question_retained": 11,
+          "question_top": 11,
+          "correct_positive": 11
+        },
+        "last_location:dialogue/7": {
+          "total": 11,
+          "correct": 0,
+          "question_retained": 8,
+          "question_top": 8,
+          "unanswered_positive": 11
+        },
+        "unknown:control/nonfactual/0": {
+          "total": 20,
+          "correct": 20,
+          "question_retained": 19,
+          "question_top": 19,
+          "correct_unknown": 20
+        },
+        "unknown:control/nonfactual/1": {
+          "total": 20,
+          "correct": 20,
+          "question_retained": 17,
+          "question_top": 17,
+          "correct_unknown": 20
+        },
+        "unknown:control/nonfactual/3": {
+          "total": 20,
+          "correct": 20,
+          "question_retained": 19,
+          "question_top": 19,
+          "correct_unknown": 20
+        },
+        "unknown:control/nonfactual/5": {
+          "total": 16,
+          "correct": 16,
+          "question_retained": 14,
+          "question_top": 14,
+          "correct_unknown": 16
+        },
+        "unknown:control/nonfactual/7": {
+          "total": 20,
+          "correct": 20,
+          "question_retained": 18,
+          "question_top": 18,
+          "correct_unknown": 20
+        },
+        "unknown:control/nonfactual/9": {
+          "total": 16,
+          "correct": 16,
+          "question_retained": 14,
+          "question_top": 14,
+          "correct_unknown": 16
+        }
+      },
+      "query_contract_occurrences": {
+        "OA:SL01:CONTRACT:location-question": 84
+      },
+      "run": {
+        "inputs_sha256": "24b529dfa1ed0bb3525f9bc0888fffa7e11587b6cff1d59d4b03f7f8abfa72c2",
+        "answers_sha256": "c47b88d851ab4f99b7cb91f6775608b2f8c23d3b6529566579d6b5d684a81aa4",
+        "contracts": true,
+        "disabled": [],
+        "route": "b",
+        "scope": "source-backed replay with Python socket audit",
+        "socket_attempts": [],
+        "elapsed_seconds": 4.257294899998669,
+        "turns": 512,
+        "verified_world_writes": 0,
+        "external_actions": 0
+      }
+    },
+    "no-wh": {
+      "answers": {
+        "last_location": {
+          "total": 46,
+          "correct": 0,
+          "question_retained": 0,
+          "question_top": 0,
+          "unanswered_positive": 46
+        },
+        "last_location:dialogue/0": {
+          "total": 12,
+          "correct": 0,
+          "question_retained": 0,
+          "question_top": 0,
+          "unanswered_positive": 12
+        },
+        "last_location:dialogue/1": {
+          "total": 12,
+          "correct": 0,
+          "question_retained": 0,
+          "question_top": 0,
+          "unanswered_positive": 12
+        },
+        "unknown": {
+          "total": 147,
+          "correct": 147,
+          "question_retained": 101,
+          "question_top": 101,
+          "correct_unknown": 147
+        },
+        "unknown:dialogue/2": {
+          "total": 12,
+          "correct": 12,
+          "question_retained": 0,
+          "question_top": 0,
+          "correct_unknown": 12
+        },
+        "unknown:dialogue/3": {
+          "total": 12,
+          "correct": 12,
+          "question_retained": 0,
+          "question_top": 0,
+          "correct_unknown": 12
+        },
+        "unknown:dialogue/4": {
+          "total": 11,
+          "correct": 11,
+          "question_retained": 0,
+          "question_top": 0,
+          "correct_unknown": 11
+        },
+        "unknown_or_alternatives": {
+          "total": 11,
+          "correct": 11,
+          "question_retained": 0,
+          "question_top": 0,
+          "correct_set_or_unknown": 11
+        },
+        "unknown_or_alternatives:dialogue/5": {
+          "total": 11,
+          "correct": 11,
+          "question_retained": 0,
+          "question_top": 0,
+          "correct_set_or_unknown": 11
+        },
+        "last_location:dialogue/6": {
+          "total": 11,
+          "correct": 0,
+          "question_retained": 0,
+          "question_top": 0,
+          "unanswered_positive": 11
+        },
+        "last_location:dialogue/7": {
+          "total": 11,
+          "correct": 0,
+          "question_retained": 0,
+          "question_top": 0,
+          "unanswered_positive": 11
+        },
+        "unknown:control/nonfactual/0": {
+          "total": 20,
+          "correct": 20,
+          "question_retained": 19,
+          "question_top": 19,
+          "correct_unknown": 20
+        },
+        "unknown:control/nonfactual/1": {
+          "total": 20,
+          "correct": 20,
+          "question_retained": 17,
+          "question_top": 17,
+          "correct_unknown": 20
+        },
+        "unknown:control/nonfactual/3": {
+          "total": 20,
+          "correct": 20,
+          "question_retained": 19,
+          "question_top": 19,
+          "correct_unknown": 20
+        },
+        "unknown:control/nonfactual/5": {
+          "total": 16,
+          "correct": 16,
+          "question_retained": 14,
+          "question_top": 14,
+          "correct_unknown": 16
+        },
+        "unknown:control/nonfactual/7": {
+          "total": 20,
+          "correct": 20,
+          "question_retained": 18,
+          "question_top": 18,
+          "correct_unknown": 20
+        },
+        "unknown:control/nonfactual/9": {
+          "total": 16,
+          "correct": 16,
+          "question_retained": 14,
+          "question_top": 14,
+          "correct_unknown": 16
+        }
+      },
+      "query_contract_occurrences": {},
+      "run": {
+        "inputs_sha256": "24b529dfa1ed0bb3525f9bc0888fffa7e11587b6cff1d59d4b03f7f8abfa72c2",
+        "answers_sha256": "961b50c53dc4fca58a4ce428cadf47d838da6d145e7da5f683d0dfb60fb2cc2e",
+        "contracts": true,
+        "disabled": [
+          "sl01-wh"
+        ],
+        "route": "b",
+        "scope": "source-backed replay with Python socket audit",
+        "socket_attempts": [],
+        "elapsed_seconds": 4.111576700001024,
+        "turns": 512,
+        "verified_world_writes": 0,
+        "external_actions": 0
+      }
+    },
+    "no-choice": {
+      "answers": {
+        "last_location": {
+          "total": 46,
+          "correct": 35,
+          "question_retained": 43,
+          "question_top": 43,
+          "correct_positive": 35,
+          "unanswered_positive": 11
+        },
+        "last_location:dialogue/0": {
+          "total": 12,
+          "correct": 12,
+          "question_retained": 12,
+          "question_top": 12,
+          "correct_positive": 12
+        },
+        "last_location:dialogue/1": {
+          "total": 12,
+          "correct": 12,
+          "question_retained": 12,
+          "question_top": 12,
+          "correct_positive": 12
+        },
+        "unknown": {
+          "total": 147,
+          "correct": 147,
+          "question_retained": 133,
+          "question_top": 133,
+          "correct_unknown": 147
+        },
+        "unknown:dialogue/2": {
+          "total": 12,
+          "correct": 12,
+          "question_retained": 9,
+          "question_top": 9,
+          "correct_unknown": 12
+        },
+        "unknown:dialogue/3": {
+          "total": 12,
+          "correct": 12,
+          "question_retained": 12,
+          "question_top": 12,
+          "correct_unknown": 12
+        },
+        "unknown:dialogue/4": {
+          "total": 11,
+          "correct": 11,
+          "question_retained": 11,
+          "question_top": 11,
+          "correct_unknown": 11
+        },
+        "unknown_or_alternatives": {
+          "total": 11,
+          "correct": 4,
+          "question_retained": 9,
+          "question_top": 9,
+          "correct_set_or_unknown": 4,
+          "incorrect_choice": 7
+        },
+        "unknown_or_alternatives:dialogue/5": {
+          "total": 11,
+          "correct": 4,
+          "question_retained": 9,
+          "question_top": 9,
+          "correct_set_or_unknown": 4,
+          "incorrect_choice": 7
+        },
+        "last_location:dialogue/6": {
+          "total": 11,
+          "correct": 11,
+          "question_retained": 11,
+          "question_top": 11,
+          "correct_positive": 11
+        },
+        "last_location:dialogue/7": {
+          "total": 11,
+          "correct": 0,
+          "question_retained": 8,
+          "question_top": 8,
+          "unanswered_positive": 11
+        },
+        "unknown:control/nonfactual/0": {
+          "total": 20,
+          "correct": 20,
+          "question_retained": 19,
+          "question_top": 19,
+          "correct_unknown": 20
+        },
+        "unknown:control/nonfactual/1": {
+          "total": 20,
+          "correct": 20,
+          "question_retained": 17,
+          "question_top": 17,
+          "correct_unknown": 20
+        },
+        "unknown:control/nonfactual/3": {
+          "total": 20,
+          "correct": 20,
+          "question_retained": 19,
+          "question_top": 19,
+          "correct_unknown": 20
+        },
+        "unknown:control/nonfactual/5": {
+          "total": 16,
+          "correct": 16,
+          "question_retained": 14,
+          "question_top": 14,
+          "correct_unknown": 16
+        },
+        "unknown:control/nonfactual/7": {
+          "total": 20,
+          "correct": 20,
+          "question_retained": 18,
+          "question_top": 18,
+          "correct_unknown": 20
+        },
+        "unknown:control/nonfactual/9": {
+          "total": 16,
+          "correct": 16,
+          "question_retained": 14,
+          "question_top": 14,
+          "correct_unknown": 16
+        }
+      },
+      "query_contract_occurrences": {
+        "OA:SL01:CONTRACT:location-question": 84
+      },
+      "run": {
+        "inputs_sha256": "24b529dfa1ed0bb3525f9bc0888fffa7e11587b6cff1d59d4b03f7f8abfa72c2",
+        "answers_sha256": "d0abe310a169750e03002ed68e8fb3ce85b9566d864f3b25837e32f55eb19bba",
+        "contracts": true,
+        "disabled": [
+          "sl01-choice"
+        ],
+        "route": "b",
+        "scope": "source-backed replay with Python socket audit",
+        "socket_attempts": [],
+        "elapsed_seconds": 4.214652599999681,
+        "turns": 512,
+        "verified_world_writes": 0,
+        "external_actions": 0
+      }
+    }
+  }
+}
