@@ -1,0 +1,51 @@
+{
+  "status": "REVIEWED_WITH_DISPUTES",
+  "method": "MODEL_ADJUDICATED_NOT_HUMAN",
+  "procedure": "Independent reviewer B read all references and source turns without using predictions. Scope direction, semantic selection, discourse support, and answer type were adjudicated on the given material. Literal code-point offsets are locators only.",
+  "by_level": {
+    "5": {
+      "SUPPORTED": 18,
+      "AMBIGUOUS": 1,
+      "PROJECTION_RISK": 3
+    },
+    "6": {
+      "SUPPORTED": 20,
+      "PROJECTION_RISK": 15,
+      "ALTERNATIVE_VALID": 6,
+      "DISPUTED": 1
+    },
+    "7": {
+      "SUPPORTED": 18,
+      "AMBIGUOUS": 3,
+      "DISPUTED": 1
+    },
+    "0": {
+      "SUPPORTED": 3
+    },
+    "1": {
+      "SUPPORTED": 3
+    },
+    "2": {
+      "SUPPORTED": 3
+    },
+    "3": {
+      "SUPPORTED": 2,
+      "PROJECTION_RISK": 1
+    },
+    "4": {
+      "SUPPORTED": 2
+    }
+  },
+  "reviewed": {
+    "high": 80,
+    "control": 20
+  },
+  "without_retrievable_surface_witness": 0,
+  "panel_sha256": "5561facf82c94a890a85e5c6541fcfeb2b6742c1c8dc99b40eb6d8e7f5501363",
+  "private_adjudications_sha256": "651d67e6a8155d7875339286e55bf13157f810bfb8bdf7b461bc60330aec81f2",
+  "private_manual_findings_sha256": "fb6b0c60918e2f2d7c3780856542a327c5baa93d14e55e19cf34e623b99f943f",
+  "limits": [
+    "This is a model review. It preserves projected reading and comprehension disagreements.",
+    "No historical gold, historical grade or training inputs were changed."
+  ]
+}

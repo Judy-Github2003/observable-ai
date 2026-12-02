@@ -1,0 +1,38 @@
+{
+  "native_train_prompts": 985,
+  "archived_no_objective": 947,
+  "first_observed_boundary": {
+    "LAYOUT_OBSERVED_ROLE_DOMAIN_ABSENT": 830,
+    "NO_MATCHING_LAYOUT_OR_ROLE_DOMAIN_OBSERVED": 116,
+    "NO_GOLD_IN_DOMAIN": 28,
+    "LOSS_PATH_COMPUTED": 10,
+    "ROLE_DOMAIN_OBSERVED_NO_OBJECTIVE": 1
+  },
+  "within_947": {
+    "LAYOUT_OBSERVED_ROLE_DOMAIN_ABSENT": 830,
+    "NO_MATCHING_LAYOUT_OR_ROLE_DOMAIN_OBSERVED": 116,
+    "ROLE_DOMAIN_OBSERVED_NO_OBJECTIVE": 1
+  },
+  "objective_recomputation": {
+    "status_counts_equal": 985,
+    "cases_with_nonzero_recomputed_role_gradient": 1
+  },
+  "layout_guards_within_830": {
+    "cases_with_same_anchor_and_frame": 830,
+    "cases_with_exact_clause": 549,
+    "cases_with_observed_emitter_empty_domain_guard": 830,
+    "cases_with_observed_exact_clause_empty_domain_guard": 549
+  },
+  "training_dimensions_are_separate": [
+    "Native references cover local roles, not complete events/root graphs.",
+    "Exact raw-to-compact alignment is a reference validation, not a layout execution.",
+    "No recorded layout/domain remains observational under the frozen capture and search bounds.",
+    "No observed objective yields no recorded joint gradient. Recomputed gradients of observed forests are separate."
+  ],
+  "source_hashes": {
+    "corpus": "d8a86d3278d1a81077b235f63100009e2e8529ba0619a9a1dc95726de2a2ba8b",
+    "training_scores": "206b917832f604723a1148a54ca92069e96b327e42acfe3fe801a8846e1b0431",
+    "frozen_role_state": "4f629203df0738d6870411b55a6e010580b7ef5912fdd1742d73c06622d0284b",
+    "private_case_lines": "8e281488cbb5dfaeaf06c84cbc8e39ffd602b39a02940e03eb2042f333553d03"
+  }
+}

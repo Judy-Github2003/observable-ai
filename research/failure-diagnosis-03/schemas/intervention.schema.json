@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FDA-03 Causal Intervention",
+  "type": "object",
+  "required": [
+    "trial_id",
+    "target_definition",
+    "invariants",
+    "arms",
+    "grade"
+  ],
+  "properties": {
+    "trial_id": {
+      "type": "string"
+    },
+    "target_definition": {
+      "type": "string"
+    },
+    "invariants": {
+      "type": "object"
+    },
+    "arms": {
+      "type": "array",
+      "minItems": 5,
+      "items": {
+        "type": "object",
+        "required": [
+          "arm",
+          "input_sha256",
+          "output_sha256",
+          "target_result",
+          "evidence_ref"
+        ],
+        "properties": {
+          "arm": {
+            "enum": [
+              "baseline",
+              "treatment",
+              "sham",
+              "restore",
+              "negative"
+            ]
+          },
+          "input_sha256": {
+            "type": "string"
+          },
+          "output_sha256": {
+            "type": "string"
+          },
+          "target_result": {
+            "type": "boolean"
+          },
+          "evidence_ref": {
+            "type": "string"
+          },
+          "safe": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "grade": {
+      "enum": [
+        "HYPOTHESIS",
+        "CAUSAL_LOCAL",
+        "CAUSAL_END_TO_END"
+      ]
+    },
+    "confounders": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}
