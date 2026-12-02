@@ -1,0 +1,26 @@
+{
+  "cases": 687,
+  "custody_status": "FROZEN_TEACHER_CONTROLLED_BEFORE_CANDIDATE_FREEZE",
+  "exclusions": {
+    "within_set_normalized_case_collision": 28,
+    "within_set_normalized_turn_collision": 1
+  },
+  "frozen_at_utc": "2026-12-02T07:25:08.106403+00:00",
+  "gold_contract": "scope/operator and predicate-role graph projection; complete session may require answer",
+  "group_count": 38,
+  "hashes": {
+    "inputs.jsonl": "2db30d2d1ec62bdd67c51bffad98d52952f13daf3753f03f16e969d6ebd93e61",
+    "references.jsonl": "a4d8d7e3de5dae8e965fe36d0dc14554d0ec403c1bb1403cca0b27a7f6d399d4"
+  },
+  "independent_human_reviews": 0,
+  "limits": [
+    "No measurements of real user-turn prevalence. Multiple cases reuse authored atoms; report grouped results.",
+    "No near-duplicate, full training corpus, synonym, frame, or distribution independence claim.",
+    "Controlled corpus contains an explicitly labeled unmapped-reference stratum. Coverage across projected role semantics is separate from types, aspect, evidence, and truth.",
+    "Independent adjudication protocol provided. No external linguistic adjudication performed."
+  ],
+  "normalization": "NFKC_CASE_PUNCT_SPACE + Windows LCMapStringEx SIMPLIFIED_CHINESE",
+  "prior_distinct_turn_hashes": 46019,
+  "source_kind": "synthetic Mandarin authored by separate evaluator subagent",
+  "turns": 745
+}

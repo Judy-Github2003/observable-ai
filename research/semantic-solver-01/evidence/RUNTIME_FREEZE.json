@@ -1,0 +1,47 @@
+{
+  "task": "SEMANTIC-SOLVER-01",
+  "stage": "native",
+  "candidate_git_sha": "0e46796455a841eb561e1a66586f46f246a3744e",
+  "base_git_sha": "0dd06b1bce68ab4f7430154018fb59034387aea4",
+  "runtime_blob_sha256": {
+    "semantic-solver-01/solver01/__main__.py": "ef031138c80447370cf6b8a14a4a120cb0af4fc012cb3f7edff5fdeb292b7385",
+    "semantic-solver-01/solver01/binding.py": "80c21f3a93c1e3f43ced18ac1197e30504a4cc7b5e357a1baed5f7e66553d404",
+    "semantic-solver-01/solver01/constraints.py": "d4fae1ac1f5d08a93bb4bbcd0094871625be176488d8ee3843562222aafc2c29",
+    "semantic-solver-01/solver01/coverage.py": "487491a0b1ebaec6b60b867726d06b5f7f1502ddb42eb0decb53ab27bc846e20",
+    "semantic-solver-01/solver01/decision.py": "dc7c04642042f07caba2b455b194973e85d2b36689fb614f4ad8d8d9b44827d9",
+    "semantic-solver-01/solver01/derive.py": "b654db21db2b35e68cd946ba54120268abf5b46abd440b61170ceb3fa3bf6690",
+    "semantic-solver-01/solver01/engine.py": "c6b20c1218753fcac978b449b9913d227393485b54c38fe5a40543a72aa36050",
+    "semantic-solver-01/solver01/forest.py": "5c0eeded8bafa3ce99d9c51a986f856617634bf0664533045c7c69b19d0eff75",
+    "semantic-solver-01/solver01/native_frames.py": "71056cc5cbb99ef3e08fc732352a5c8537639b9d8a13f217716d68b6458c9b42",
+    "semantic-solver-01/solver01/recursive.py": "f802f47e0b912a827ac7393c11b288cda05e38e577e3d719e07add2949d35c36",
+    "semantic-solver-01/solver01/validator.py": "9734e3d70640daf98d9c11855cf6ff458027af14250e8a562b6706d71832e597",
+    "semantic-solver-01/solver01/witnesses.py": "c9dae87f07be48ffcbfdbb10cf02d7ad08960492b0ffec46bedf937f801a3105",
+    "semantic-conversion-02/scvc02/__init__.py": "9425393547ae909dbc6b35af9f391d114c11ef1ef892c9b8bb76d0169b4d7560",
+    "semantic-conversion-02/scvc02/__main__.py": "ab1a0dbad0377e850824b66b35b63cdcca17f70971ca563bb8995d43f9a5e5b8",
+    "semantic-conversion-02/scvc02/composition.py": "6c304d07717f3db9264fe6a8b6050ade43c2582759db608cba22beca3f47a35a",
+    "semantic-conversion-02/scvc02/discourse.py": "53d9966706a0f8ead927b6af7ebbcd1f382de02b4c13160f1a60a5a3990b8e89",
+    "semantic-conversion-02/scvc02/engine.py": "6fc250c20170c32e77edadd6bb81a34ee57c5f4fa68f8f0933cad8799bbf0d8a",
+    "semantic-conversion-02/scvc02/inference.py": "04738c65c1a83d8e62c1c3cfa965be9b0d8c0ba95097c0bd895231daa66e6dc2",
+    "semantic-conversion-02/scvc02/micls_context.py": "46a311135c2a1602a811fa4902cfe0120acc553ad567bb6f65a41119a6805190",
+    "semantic-conversion-02/scvc02/realization.py": "af6b64a7ad86ac54aa91e83e85cb520b1f32b4a422923eb8b67c80e4f871b22c",
+    "semantic-conversion-02/scvc02/scope.py": "d1790d8ffe0d17eb9601de1c77c61c68470ca4a4556ea782c26909c47aa35f60",
+    "semantic-conversion-02/scvc02/source_frames.py": "f611172ac5e4bb67ffa098fb4931e18b719b673a2787abed6f2d7ff64598d3ad",
+    "semantic-conversion-02/scvc02/source_layouts.py": "0af868cc46a3c40efc8d700419e3364cef4bf7aa98da56a2e6f3adb2c7dcb258",
+    "semantic-conversion-02/scvc02/source_lexical.py": "5b50e4e05011f9efdd79ca649401283208ebc1521b917ac9f45f0cd3417b759d",
+    "semantic-conversion-02/scvc02/sources.py": "ce1411e43a994962b47373508d681225a38b0b045b1530320d4651a2d0027aee",
+    "semantic-conversion-02/scvc02/teacher.py": "ad7c5ab2ace755a75e114c86bfe02efb8bda5cae90aef977ba3413557eb3e4e5"
+  },
+  "scope": "research only",
+  "frozen_at_utc": "2026-12-02T07:34:15.838478+00:00",
+  "source_files": {
+    "SC02 immutable release.sqlite": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991",
+    "SCV2 source_contracts.sqlite": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f",
+    "SCVC02 micls-context-r02.json": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675"
+  },
+  "sealed_custody": {
+    "inputs": "2db30d2d1ec62bdd67c51bffad98d52952f13daf3753f03f16e969d6ebd93e61",
+    "references": "a4d8d7e3de5dae8e965fe36d0dc14554d0ec403c1bb1403cca0b27a7f6d399d4",
+    "freeze": "9a2f365d6195d6e658f547829195dfb93c9bf62ced5070eadcd398bd974eca71",
+    "seal_precedes_runtime_freeze": true
+  }
+}

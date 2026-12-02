@@ -1,0 +1,38 @@
+{
+  "reference_sha256": "5fbde5db9c4c564c7982ad6d09913ec0b62d99401bb6935d60c9047447af3217",
+  "answers_sha256": "2f7ae6272920ef5dcf368467ee9651923b0647cd819705bcdded26ce170f77bf",
+  "by_group": {
+    "controlled:conditional-conjunction-attachment": {
+      "units": 120,
+      "AMBIGUOUS": 120,
+      "non_unknown": 120,
+      "budget_exhausted": 5,
+      "search_work": 122008,
+      "ambiguity_cases": 120,
+      "ambiguity_correct": 120,
+      "ambiguity_witnesses_complete": 120,
+      "status_control": 120,
+      "status_correct": 120,
+      "control_false_resolved": 0
+    }
+  },
+  "work_and_retention": {
+    "interned_nodes": 40308,
+    "shared_nodes_reused": 217092,
+    "alternatives": 19512,
+    "truncated": 90,
+    "forest_omissions": 102,
+    "csp_calls": 360,
+    "csp_checks": 17460,
+    "csp_nodes": 2844,
+    "csp_truncations": 0,
+    "csp_unsat": 0,
+    "csp_values_pruned": 1908
+  },
+  "case_items": [],
+  "latency_ms": {
+    "0.5": 134.94230000014795,
+    "0.95": 271.31569999983185,
+    "0.99": 312.95959999988554
+  }
+}

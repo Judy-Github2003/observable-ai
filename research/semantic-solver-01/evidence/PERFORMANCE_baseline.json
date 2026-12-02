@@ -1,0 +1,32 @@
+{
+  "mode": "baseline",
+  "count": 110,
+  "p50_p95_p99_ms": [
+    9.485500000664615,
+    111.94260000047507,
+    122.34480000006442
+  ],
+  "peak_process_rss_bytes": 39604224,
+  "work": {
+    "generator_work": 72860,
+    "budget_exhausted": 20
+  },
+  "statuses": {
+    "UNKNOWN": 45,
+    "PARTIAL": 40,
+    "AMBIGUOUS": 15,
+    "RESOLVED": 10
+  },
+  "engine_sql_statements": {
+    "parent": 151,
+    "overlay": 367
+  },
+  "source_cache": {
+    "hits": 3359,
+    "misses": 151,
+    "maxsize": 16384,
+    "currsize": 151
+  },
+  "replay_deterministic": true,
+  "replay_sha256": "8bdb28b358a53348bf76e7e37f555c1dcb3ca8e5d6167890575ea08e169d6b4e"
+}

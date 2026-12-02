@@ -1,0 +1,2020 @@
+{
+  "by_family": {
+    "alternative": {
+      "exact_agreement": 25
+    },
+    "and-conditional": {
+      "preferred_projection_with_ambiguity_note": 25
+    },
+    "argument-sharing": {
+      "preferred_projection_with_ambiguity_note": 24
+    },
+    "atomic-buy": {
+      "exact_agreement": 24
+    },
+    "atomic-give": {
+      "exact_agreement": 24
+    },
+    "atomic-place": {
+      "exact_agreement": 24
+    },
+    "before": {
+      "exact_agreement": 24
+    },
+    "necessary": {
+      "exact_agreement": 24
+    },
+    "nonactual-conditional": {
+      "operator_contract_mismatch": 24
+    },
+    "quotation": {
+      "exact_agreement": 24
+    },
+    "reverse-cause": {
+      "exact_agreement": 24
+    },
+    "sequence-conditional": {
+      "preferred_projection_with_ambiguity_note": 24
+    },
+    "type-negative": {
+      "type_negative_status_too_specific": 10
+    }
+  },
+  "individual_receipts": [
+    {
+      "family": "alternative",
+      "id": "ss01-dev-00557",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "and-conditional",
+      "id": "ss01-dev-00516",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "argument-sharing",
+      "id": "ss01-dev-00651",
+      "notes": [
+        "favored_local_ellipsis"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "atomic-buy",
+      "id": "ss01-dev-00023",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-give",
+      "id": "ss01-dev-01143",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-place",
+      "id": "ss01-dev-01267",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "before",
+      "id": "ss01-dev-01009",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "necessary",
+      "id": "ss01-dev-00208",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "nonactual-conditional",
+      "id": "ss01-dev-00340",
+      "notes": [],
+      "result": "operator_contract_mismatch"
+    },
+    {
+      "family": "quotation",
+      "id": "ss01-dev-00618",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "reverse-cause",
+      "id": "ss01-dev-00180",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "sequence-conditional",
+      "id": "ss01-dev-00612",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "type-negative",
+      "id": "ss01-dev-00962",
+      "notes": [
+        "type_negative_partial_or_unknown"
+      ],
+      "result": "type_negative_status_too_specific"
+    },
+    {
+      "family": "alternative",
+      "id": "ss01-dev-00139",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "and-conditional",
+      "id": "ss01-dev-00666",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "argument-sharing",
+      "id": "ss01-dev-00511",
+      "notes": [
+        "favored_local_ellipsis"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "atomic-buy",
+      "id": "ss01-dev-00233",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-give",
+      "id": "ss01-dev-01031",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-place",
+      "id": "ss01-dev-01271",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "before",
+      "id": "ss01-dev-00175",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "necessary",
+      "id": "ss01-dev-00866",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "nonactual-conditional",
+      "id": "ss01-dev-00766",
+      "notes": [],
+      "result": "operator_contract_mismatch"
+    },
+    {
+      "family": "quotation",
+      "id": "ss01-dev-00944",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "reverse-cause",
+      "id": "ss01-dev-00271",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "sequence-conditional",
+      "id": "ss01-dev-00834",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "type-negative",
+      "id": "ss01-dev-00254",
+      "notes": [
+        "type_negative_partial_or_unknown"
+      ],
+      "result": "type_negative_status_too_specific"
+    },
+    {
+      "family": "alternative",
+      "id": "ss01-dev-00325",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "and-conditional",
+      "id": "ss01-dev-00685",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "argument-sharing",
+      "id": "ss01-dev-00994",
+      "notes": [
+        "favored_local_ellipsis"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "atomic-buy",
+      "id": "ss01-dev-00707",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-give",
+      "id": "ss01-dev-00094",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-place",
+      "id": "ss01-dev-01222",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "before",
+      "id": "ss01-dev-00971",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "necessary",
+      "id": "ss01-dev-01051",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "nonactual-conditional",
+      "id": "ss01-dev-00311",
+      "notes": [],
+      "result": "operator_contract_mismatch"
+    },
+    {
+      "family": "quotation",
+      "id": "ss01-dev-00859",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "reverse-cause",
+      "id": "ss01-dev-00356",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "sequence-conditional",
+      "id": "ss01-dev-00343",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "type-negative",
+      "id": "ss01-dev-00034",
+      "notes": [
+        "type_negative_partial_or_unknown"
+      ],
+      "result": "type_negative_status_too_specific"
+    },
+    {
+      "family": "alternative",
+      "id": "ss01-dev-00083",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "and-conditional",
+      "id": "ss01-dev-00406",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "argument-sharing",
+      "id": "ss01-dev-00771",
+      "notes": [
+        "favored_local_ellipsis"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "atomic-buy",
+      "id": "ss01-dev-00509",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-give",
+      "id": "ss01-dev-00920",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-place",
+      "id": "ss01-dev-01213",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "before",
+      "id": "ss01-dev-00583",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "necessary",
+      "id": "ss01-dev-00643",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "nonactual-conditional",
+      "id": "ss01-dev-00590",
+      "notes": [],
+      "result": "operator_contract_mismatch"
+    },
+    {
+      "family": "quotation",
+      "id": "ss01-dev-00765",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "reverse-cause",
+      "id": "ss01-dev-00503",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "sequence-conditional",
+      "id": "ss01-dev-00566",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "type-negative",
+      "id": "ss01-dev-00718",
+      "notes": [
+        "type_negative_partial_or_unknown"
+      ],
+      "result": "type_negative_status_too_specific"
+    },
+    {
+      "family": "alternative",
+      "id": "ss01-dev-00613",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "and-conditional",
+      "id": "ss01-dev-00879",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "argument-sharing",
+      "id": "ss01-dev-01041",
+      "notes": [
+        "favored_local_ellipsis"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "atomic-buy",
+      "id": "ss01-dev-00465",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-give",
+      "id": "ss01-dev-00993",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-place",
+      "id": "ss01-dev-01164",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "before",
+      "id": "ss01-dev-00495",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "necessary",
+      "id": "ss01-dev-00502",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "nonactual-conditional",
+      "id": "ss01-dev-00051",
+      "notes": [],
+      "result": "operator_contract_mismatch"
+    },
+    {
+      "family": "quotation",
+      "id": "ss01-dev-00978",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "reverse-cause",
+      "id": "ss01-dev-00338",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "sequence-conditional",
+      "id": "ss01-dev-00361",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "type-negative",
+      "id": "ss01-dev-00486",
+      "notes": [
+        "type_negative_partial_or_unknown"
+      ],
+      "result": "type_negative_status_too_specific"
+    },
+    {
+      "family": "alternative",
+      "id": "ss01-dev-00729",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "and-conditional",
+      "id": "ss01-dev-01111",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "argument-sharing",
+      "id": "ss01-dev-00013",
+      "notes": [
+        "favored_local_ellipsis"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "atomic-buy",
+      "id": "ss01-dev-00929",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-give",
+      "id": "ss01-dev-00892",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-place",
+      "id": "ss01-dev-01168",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "before",
+      "id": "ss01-dev-01056",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "necessary",
+      "id": "ss01-dev-00478",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "nonactual-conditional",
+      "id": "ss01-dev-00553",
+      "notes": [],
+      "result": "operator_contract_mismatch"
+    },
+    {
+      "family": "quotation",
+      "id": "ss01-dev-00125",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "reverse-cause",
+      "id": "ss01-dev-01099",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "sequence-conditional",
+      "id": "ss01-dev-01066",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "type-negative",
+      "id": "ss01-dev-00266",
+      "notes": [
+        "type_negative_partial_or_unknown"
+      ],
+      "result": "type_negative_status_too_specific"
+    },
+    {
+      "family": "alternative",
+      "id": "ss01-dev-00205",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "and-conditional",
+      "id": "ss01-dev-01130",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "argument-sharing",
+      "id": "ss01-dev-00733",
+      "notes": [
+        "favored_local_ellipsis"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "atomic-buy",
+      "id": "ss01-dev-00519",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-give",
+      "id": "ss01-dev-00688",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-place",
+      "id": "ss01-dev-01229",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "before",
+      "id": "ss01-dev-00727",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "necessary",
+      "id": "ss01-dev-00819",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "nonactual-conditional",
+      "id": "ss01-dev-00785",
+      "notes": [],
+      "result": "operator_contract_mismatch"
+    },
+    {
+      "family": "quotation",
+      "id": "ss01-dev-00190",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "reverse-cause",
+      "id": "ss01-dev-00923",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "sequence-conditional",
+      "id": "ss01-dev-00900",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "type-negative",
+      "id": "ss01-dev-00498",
+      "notes": [
+        "type_negative_partial_or_unknown"
+      ],
+      "result": "type_negative_status_too_specific"
+    },
+    {
+      "family": "alternative",
+      "id": "ss01-dev-00835",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "and-conditional",
+      "id": "ss01-dev-00127",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "argument-sharing",
+      "id": "ss01-dev-00559",
+      "notes": [
+        "favored_local_ellipsis"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "atomic-buy",
+      "id": "ss01-dev-00939",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-give",
+      "id": "ss01-dev-00594",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-place",
+      "id": "ss01-dev-01194",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "before",
+      "id": "ss01-dev-00251",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "necessary",
+      "id": "ss01-dev-00142",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "nonactual-conditional",
+      "id": "ss01-dev-00396",
+      "notes": [],
+      "result": "operator_contract_mismatch"
+    },
+    {
+      "family": "quotation",
+      "id": "ss01-dev-00480",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "reverse-cause",
+      "id": "ss01-dev-00319",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "sequence-conditional",
+      "id": "ss01-dev-00314",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "type-negative",
+      "id": "ss01-dev-00022",
+      "notes": [
+        "type_negative_partial_or_unknown"
+      ],
+      "result": "type_negative_status_too_specific"
+    },
+    {
+      "family": "alternative",
+      "id": "ss01-dev-00381",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "and-conditional",
+      "id": "ss01-dev-00146",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "argument-sharing",
+      "id": "ss01-dev-00743",
+      "notes": [
+        "favored_local_ellipsis"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "atomic-buy",
+      "id": "ss01-dev-00243",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-give",
+      "id": "ss01-dev-00864",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-place",
+      "id": "ss01-dev-01274",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "before",
+      "id": "ss01-dev-00749",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "necessary",
+      "id": "ss01-dev-00014",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "nonactual-conditional",
+      "id": "ss01-dev-00572",
+      "notes": [],
+      "result": "operator_contract_mismatch"
+    },
+    {
+      "family": "quotation",
+      "id": "ss01-dev-00812",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "reverse-cause",
+      "id": "ss01-dev-00996",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "sequence-conditional",
+      "id": "ss01-dev-00678",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "type-negative",
+      "id": "ss01-dev-00950",
+      "notes": [
+        "type_negative_partial_or_unknown"
+      ],
+      "result": "type_negative_status_too_specific"
+    },
+    {
+      "family": "alternative",
+      "id": "ss01-dev-00961",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "and-conditional",
+      "id": "ss01-dev-00424",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "argument-sharing",
+      "id": "ss01-dev-00160",
+      "notes": [
+        "favored_local_ellipsis"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "atomic-buy",
+      "id": "ss01-dev-00983",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-give",
+      "id": "ss01-dev-01002",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-place",
+      "id": "ss01-dev-01186",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "before",
+      "id": "ss01-dev-00592",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "necessary",
+      "id": "ss01-dev-00364",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "nonactual-conditional",
+      "id": "ss01-dev-00619",
+      "notes": [],
+      "result": "operator_contract_mismatch"
+    },
+    {
+      "family": "quotation",
+      "id": "ss01-dev-00886",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "reverse-cause",
+      "id": "ss01-dev-00820",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "sequence-conditional",
+      "id": "ss01-dev-00455",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "type-negative",
+      "id": "ss01-dev-00730",
+      "notes": [
+        "type_negative_partial_or_unknown"
+      ],
+      "result": "type_negative_status_too_specific"
+    },
+    {
+      "family": "alternative",
+      "id": "ss01-dev-00253",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "and-conditional",
+      "id": "ss01-dev-00647",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "argument-sharing",
+      "id": "ss01-dev-00345",
+      "notes": [
+        "favored_local_ellipsis"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "atomic-buy",
+      "id": "ss01-dev-00951",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-give",
+      "id": "ss01-dev-00632",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-place",
+      "id": "ss01-dev-01224",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "before",
+      "id": "ss01-dev-00463",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "necessary",
+      "id": "ss01-dev-00048",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "nonactual-conditional",
+      "id": "ss01-dev-00989",
+      "notes": [],
+      "result": "operator_contract_mismatch"
+    },
+    {
+      "family": "quotation",
+      "id": "ss01-dev-01128",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "reverse-cause",
+      "id": "ss01-dev-00227",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "sequence-conditional",
+      "id": "ss01-dev-01039",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "alternative",
+      "id": "ss01-dev-00891",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "and-conditional",
+      "id": "ss01-dev-00165",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "argument-sharing",
+      "id": "ss01-dev-00383",
+      "notes": [
+        "favored_local_ellipsis"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "atomic-buy",
+      "id": "ss01-dev-00055",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-give",
+      "id": "ss01-dev-01124",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-place",
+      "id": "ss01-dev-01262",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "before",
+      "id": "ss01-dev-00483",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "necessary",
+      "id": "ss01-dev-00763",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "nonactual-conditional",
+      "id": "ss01-dev-00135",
+      "notes": [],
+      "result": "operator_contract_mismatch"
+    },
+    {
+      "family": "quotation",
+      "id": "ss01-dev-00098",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "reverse-cause",
+      "id": "ss01-dev-00849",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "sequence-conditional",
+      "id": "ss01-dev-00474",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "alternative",
+      "id": "ss01-dev-00901",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "and-conditional",
+      "id": "ss01-dev-01018",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "argument-sharing",
+      "id": "ss01-dev-00903",
+      "notes": [
+        "favored_local_ellipsis"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "atomic-buy",
+      "id": "ss01-dev-00487",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-give",
+      "id": "ss01-dev-00670",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-place",
+      "id": "ss01-dev-01253",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "before",
+      "id": "ss01-dev-00918",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "necessary",
+      "id": "ss01-dev-00550",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "nonactual-conditional",
+      "id": "ss01-dev-00534",
+      "notes": [],
+      "result": "operator_contract_mismatch"
+    },
+    {
+      "family": "quotation",
+      "id": "ss01-dev-00163",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "reverse-cause",
+      "id": "ss01-dev-01005",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "sequence-conditional",
+      "id": "ss01-dev-00760",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "alternative",
+      "id": "ss01-dev-01077",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "and-conditional",
+      "id": "ss01-dev-00312",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "argument-sharing",
+      "id": "ss01-dev-00671",
+      "notes": [
+        "favored_local_ellipsis"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "atomic-buy",
+      "id": "ss01-dev-00751",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-give",
+      "id": "ss01-dev-01022",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-place",
+      "id": "ss01-dev-01162",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "before",
+      "id": "ss01-dev-00824",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "necessary",
+      "id": "ss01-dev-00954",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "nonactual-conditional",
+      "id": "ss01-dev-00684",
+      "notes": [],
+      "result": "operator_contract_mismatch"
+    },
+    {
+      "family": "quotation",
+      "id": "ss01-dev-01118",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "reverse-cause",
+      "id": "ss01-dev-01090",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "sequence-conditional",
+      "id": "ss01-dev-00399",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "alternative",
+      "id": "ss01-dev-00845",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "and-conditional",
+      "id": "ss01-dev-00118",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "argument-sharing",
+      "id": "ss01-dev-00141",
+      "notes": [
+        "favored_local_ellipsis"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "atomic-buy",
+      "id": "ss01-dev-00277",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-give",
+      "id": "ss01-dev-00940",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-place",
+      "id": "ss01-dev-01223",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "before",
+      "id": "ss01-dev-00937",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "necessary",
+      "id": "ss01-dev-00161",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "nonactual-conditional",
+      "id": "ss01-dev-00211",
+      "notes": [],
+      "result": "operator_contract_mismatch"
+    },
+    {
+      "family": "quotation",
+      "id": "ss01-dev-00228",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "reverse-cause",
+      "id": "ss01-dev-00421",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "sequence-conditional",
+      "id": "ss01-dev-00484",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "alternative",
+      "id": "ss01-dev-01021",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "and-conditional",
+      "id": "ss01-dev-00620",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "argument-sharing",
+      "id": "ss01-dev-00327",
+      "notes": [
+        "favored_local_ellipsis"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "atomic-buy",
+      "id": "ss01-dev-00697",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-give",
+      "id": "ss01-dev-00846",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-place",
+      "id": "ss01-dev-01278",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "before",
+      "id": "ss01-dev-01029",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "necessary",
+      "id": "ss01-dev-00531",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "nonactual-conditional",
+      "id": "ss01-dev-00860",
+      "notes": [],
+      "result": "operator_contract_mismatch"
+    },
+    {
+      "family": "quotation",
+      "id": "ss01-dev-00442",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "reverse-cause",
+      "id": "ss01-dev-00237",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "sequence-conditional",
+      "id": "ss01-dev-00622",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "alternative",
+      "id": "ss01-dev-00779",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "and-conditional",
+      "id": "ss01-dev-00823",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "argument-sharing",
+      "id": "ss01-dev-00298",
+      "notes": [
+        "favored_local_ellipsis"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "atomic-buy",
+      "id": "ss01-dev-00963",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-give",
+      "id": "ss01-dev-00732",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-place",
+      "id": "ss01-dev-01269",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "before",
+      "id": "ss01-dev-01085",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "necessary",
+      "id": "ss01-dev-00468",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "nonactual-conditional",
+      "id": "ss01-dev-01092",
+      "notes": [],
+      "result": "operator_contract_mismatch"
+    },
+    {
+      "family": "quotation",
+      "id": "ss01-dev-00524",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "reverse-cause",
+      "id": "ss01-dev-01043",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "sequence-conditional",
+      "id": "ss01-dev-00138",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "alternative",
+      "id": "ss01-dev-00437",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "and-conditional",
+      "id": "ss01-dev-00704",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "argument-sharing",
+      "id": "ss01-dev-00539",
+      "notes": [
+        "favored_local_ellipsis"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "atomic-buy",
+      "id": "ss01-dev-00973",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-give",
+      "id": "ss01-dev-01058",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-place",
+      "id": "ss01-dev-01235",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "before",
+      "id": "ss01-dev-00777",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "necessary",
+      "id": "ss01-dev-00038",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "nonactual-conditional",
+      "id": "ss01-dev-01027",
+      "notes": [],
+      "result": "operator_contract_mismatch"
+    },
+    {
+      "family": "quotation",
+      "id": "ss01-dev-01062",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "reverse-cause",
+      "id": "ss01-dev-00394",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "sequence-conditional",
+      "id": "ss01-dev-00426",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "alternative",
+      "id": "ss01-dev-01133",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "and-conditional",
+      "id": "ss01-dev-00397",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "argument-sharing",
+      "id": "ss01-dev-00965",
+      "notes": [
+        "favored_local_ellipsis"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "atomic-buy",
+      "id": "ss01-dev-00741",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-give",
+      "id": "ss01-dev-00679",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-place",
+      "id": "ss01-dev-01210",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "before",
+      "id": "ss01-dev-00379",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "necessary",
+      "id": "ss01-dev-00226",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "nonactual-conditional",
+      "id": "ss01-dev-00851",
+      "notes": [],
+      "result": "operator_contract_mismatch"
+    },
+    {
+      "family": "quotation",
+      "id": "ss01-dev-00562",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "reverse-cause",
+      "id": "ss01-dev-00365",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "sequence-conditional",
+      "id": "ss01-dev-00436",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "alternative",
+      "id": "ss01-dev-00485",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "and-conditional",
+      "id": "ss01-dev-00415",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "argument-sharing",
+      "id": "ss01-dev-00131",
+      "notes": [
+        "favored_local_ellipsis"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "atomic-buy",
+      "id": "ss01-dev-00011",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-give",
+      "id": "ss01-dev-00873",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-place",
+      "id": "ss01-dev-01165",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "before",
+      "id": "ss01-dev-00425",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "necessary",
+      "id": "ss01-dev-00942",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "nonactual-conditional",
+      "id": "ss01-dev-01007",
+      "notes": [],
+      "result": "operator_contract_mismatch"
+    },
+    {
+      "family": "quotation",
+      "id": "ss01-dev-00210",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "reverse-cause",
+      "id": "ss01-dev-00375",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "sequence-conditional",
+      "id": "ss01-dev-00546",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "alternative",
+      "id": "ss01-dev-00371",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "and-conditional",
+      "id": "ss01-dev-00748",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "argument-sharing",
+      "id": "ss01-dev-00279",
+      "notes": [
+        "favored_local_ellipsis"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "atomic-buy",
+      "id": "ss01-dev-00035",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-give",
+      "id": "ss01-dev-00103",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-place",
+      "id": "ss01-dev-01211",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "before",
+      "id": "ss01-dev-01112",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "necessary",
+      "id": "ss01-dev-00067",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "nonactual-conditional",
+      "id": "ss01-dev-00869",
+      "notes": [],
+      "result": "operator_contract_mismatch"
+    },
+    {
+      "family": "quotation",
+      "id": "ss01-dev-00664",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "reverse-cause",
+      "id": "ss01-dev-00905",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "sequence-conditional",
+      "id": "ss01-dev-00032",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "alternative",
+      "id": "ss01-dev-01123",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "and-conditional",
+      "id": "ss01-dev-00656",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "argument-sharing",
+      "id": "ss01-dev-01144",
+      "notes": [
+        "favored_local_ellipsis"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "atomic-buy",
+      "id": "ss01-dev-00001",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-give",
+      "id": "ss01-dev-00438",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-place",
+      "id": "ss01-dev-01260",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "before",
+      "id": "ss01-dev-00657",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "necessary",
+      "id": "ss01-dev-00076",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "nonactual-conditional",
+      "id": "ss01-dev-00897",
+      "notes": [],
+      "result": "operator_contract_mismatch"
+    },
+    {
+      "family": "quotation",
+      "id": "ss01-dev-00320",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "reverse-cause",
+      "id": "ss01-dev-00015",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "sequence-conditional",
+      "id": "ss01-dev-00854",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "alternative",
+      "id": "ss01-dev-00497",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "and-conditional",
+      "id": "ss01-dev-00294",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "argument-sharing",
+      "id": "ss01-dev-01050",
+      "notes": [
+        "favored_local_ellipsis"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "atomic-buy",
+      "id": "ss01-dev-00255",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-give",
+      "id": "ss01-dev-00382",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-place",
+      "id": "ss01-dev-01249",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "before",
+      "id": "ss01-dev-01094",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "necessary",
+      "id": "ss01-dev-00734",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "nonactual-conditional",
+      "id": "ss01-dev-00693",
+      "notes": [],
+      "result": "operator_contract_mismatch"
+    },
+    {
+      "family": "quotation",
+      "id": "ss01-dev-00850",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "reverse-cause",
+      "id": "ss01-dev-00247",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "sequence-conditional",
+      "id": "ss01-dev-00863",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "alternative",
+      "id": "ss01-dev-00149",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "and-conditional",
+      "id": "ss01-dev-00062",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "argument-sharing",
+      "id": "ss01-dev-00419",
+      "notes": [
+        "favored_local_ellipsis"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "atomic-buy",
+      "id": "ss01-dev-00045",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-give",
+      "id": "ss01-dev-00930",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "atomic-place",
+      "id": "ss01-dev-01171",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "before",
+      "id": "ss01-dev-00101",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "necessary",
+      "id": "ss01-dev-00540",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "nonactual-conditional",
+      "id": "ss01-dev-01073",
+      "notes": [],
+      "result": "operator_contract_mismatch"
+    },
+    {
+      "family": "quotation",
+      "id": "ss01-dev-00784",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "reverse-cause",
+      "id": "ss01-dev-00635",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "sequence-conditional",
+      "id": "ss01-dev-00082",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    },
+    {
+      "family": "alternative",
+      "id": "ss01-dev-01067",
+      "notes": [],
+      "result": "exact_agreement"
+    },
+    {
+      "family": "and-conditional",
+      "id": "ss01-dev-00554",
+      "notes": [
+        "context_can_change_coordination_scope"
+      ],
+      "result": "preferred_projection_with_ambiguity_note"
+    }
+  ],
+  "labels_sha256": "46f4f398f1685df18651d88406e8b95120a63fbad65497f9fcda744bd1b421e0",
+  "outcomes": {
+    "exact_agreement": 193,
+    "operator_contract_mismatch": 24,
+    "preferred_projection_with_ambiguity_note": 73,
+    "type_negative_status_too_specific": 10
+  },
+  "review_sha256": "aee876dc62f49498f8485b7b5ea54058544b81be8e74e8d6b0f6eb3ed25931a9",
+  "reviewed": 300
+}
