@@ -1,0 +1,18 @@
+{
+  "counts": {
+    "prior_failure": 60,
+    "HYPOTHESIS": 46,
+    "exact_sham": 90,
+    "exact_restore": 90,
+    "wrong_boundary_changed": 90,
+    "no_natural_target_in_observed_domain": 46,
+    "native_candidates": 34,
+    "unresolved": 46,
+    "CAUSAL_LOCAL": 44,
+    "prior_success": 30
+  },
+  "runs": 450,
+  "case_trace_sha256": "61d844745a0422f55ea762618efc4c70fc2c532ce23f1a39cde2f1ee50e659db",
+  "method": "development-only; baseline merges two adjacent same-text word tokens; treatment restores licensed tokenization",
+  "limits": "Effects are local to tested boundary intervention; false silence and alternative parse routes remain unresolved. Negative supplies a wrong POS diagnostic separately."
+}

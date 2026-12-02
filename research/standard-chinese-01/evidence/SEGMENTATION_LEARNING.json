@@ -1,0 +1,153 @@
+{
+  "selected": "learning-pass1",
+  "suites": {
+    "learning-pass1": {
+      "cases": 360,
+      "metrics": {
+        "cases": 360,
+        "top1": 57,
+        "in_domain": 198,
+        "tp_spans": 7223,
+        "ref_spans": 8802,
+        "pred_spans": 8026,
+        "nonzero": 198,
+        "changed_weights": 225
+      },
+      "objective_sum": 512.76205273387,
+      "mean_observed_nll": 2.5897073370397474,
+      "span_f1": 0.8584502020442121,
+      "seconds": 17.117329799999425,
+      "configured_k": 16,
+      "updated": true,
+      "inputs_sha256": "349565058580167d4c3237af617985e89fdf0b3b02e6a25b6325438060df76f3",
+      "initial_optimizer_sha256": null,
+      "sample_file_sha256": "bd07292c62eba0c4a17d9b6de18c67cc3c42bd1b61695ced5feaa5ee9558a8a5",
+      "assets": {
+        "source": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991",
+        "overlay": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f",
+        "context_overlay": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675",
+        "w1": "afeada9ed78b3333da880ef1b454d524354f2c0c17a95af3aa80b3873afcec79"
+      },
+      "pin_lex_train_overlay": "d3f52b62cb42d83c63edb9ab640868640f7ae3717b2f0c5f750076f0c7b215f1",
+      "parameter_sha256": "41a7fa8bc0e13e382792c45939d73f6c5d59686da85ed956e8cc0e3578a177d1",
+      "optimizer_sha256": "c12f6fc64bf79d9fa44cd0da53925039c6c985c0ce0f2481b7a13e369e1b7a28"
+    },
+    "learning-pass2": {
+      "cases": 360,
+      "metrics": {
+        "cases": 360,
+        "top1": 124,
+        "in_domain": 275,
+        "tp_spans": 8155,
+        "ref_spans": 8802,
+        "pred_spans": 8876,
+        "nonzero": 275,
+        "changed_weights": 226
+      },
+      "objective_sum": 640.4827223368336,
+      "mean_observed_nll": 2.3290280812248496,
+      "span_f1": 0.9226156805068446,
+      "seconds": 21.079721599999175,
+      "configured_k": 16,
+      "updated": true,
+      "inputs_sha256": "349565058580167d4c3237af617985e89fdf0b3b02e6a25b6325438060df76f3",
+      "initial_optimizer_sha256": "c12f6fc64bf79d9fa44cd0da53925039c6c985c0ce0f2481b7a13e369e1b7a28",
+      "sample_file_sha256": "e684bd7c27fa2f56ac6d549a490ad9bae29065fa60d26f65efd0b7bdb94659b8",
+      "assets": {
+        "source": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991",
+        "overlay": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f",
+        "context_overlay": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675",
+        "w1": "afeada9ed78b3333da880ef1b454d524354f2c0c17a95af3aa80b3873afcec79"
+      },
+      "pin_lex_train_overlay": "d3f52b62cb42d83c63edb9ab640868640f7ae3717b2f0c5f750076f0c7b215f1",
+      "parameter_sha256": "35adbf22fca4c6ec4c4a6565d67e1578cfe46ea6f9388bff25a582d94bcd4993",
+      "optimizer_sha256": "479a6901faa8193c9134974b7914441a0cceae1a2612a56e6337424e6e935aa5"
+    },
+    "learning-tune0": {
+      "cases": 240,
+      "metrics": {
+        "cases": 240,
+        "top1": 10,
+        "in_domain": 51,
+        "tp_spans": 4474,
+        "ref_spans": 5892,
+        "pred_spans": 5651,
+        "nonzero": 51
+      },
+      "objective_sum": 132.71058007613053,
+      "mean_observed_nll": 2.602168236786873,
+      "span_f1": 0.7751884258858183,
+      "seconds": 14.784756200002448,
+      "configured_k": 16,
+      "updated": false,
+      "inputs_sha256": "1d7baf3aef3c19b5d57012984179165c006e2e6b357f98f95cc24266ad21da12",
+      "initial_optimizer_sha256": null,
+      "sample_file_sha256": "073c297eb9cdf056e20b965b6ce4e84ce69c95bd8443142a9304403ac6bc1f5a",
+      "assets": {
+        "source": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991",
+        "overlay": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f",
+        "context_overlay": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675",
+        "w1": "afeada9ed78b3333da880ef1b454d524354f2c0c17a95af3aa80b3873afcec79"
+      },
+      "pin_lex_train_overlay": "d3f52b62cb42d83c63edb9ab640868640f7ae3717b2f0c5f750076f0c7b215f1"
+    },
+    "learning-tune1": {
+      "cases": 240,
+      "metrics": {
+        "cases": 240,
+        "top1": 24,
+        "in_domain": 67,
+        "tp_spans": 5081,
+        "ref_spans": 5892,
+        "pred_spans": 6271,
+        "nonzero": 67
+      },
+      "objective_sum": 160.38881651341669,
+      "mean_observed_nll": 2.39386293303607,
+      "span_f1": 0.8354846666118556,
+      "seconds": 26.746272900003532,
+      "configured_k": 16,
+      "updated": false,
+      "inputs_sha256": "1d7baf3aef3c19b5d57012984179165c006e2e6b357f98f95cc24266ad21da12",
+      "initial_optimizer_sha256": "c12f6fc64bf79d9fa44cd0da53925039c6c985c0ce0f2481b7a13e369e1b7a28",
+      "sample_file_sha256": "6674a2b4dcee6acdd0c412bb506bd61d6e33764bbb4d16f00284af7a405b35be",
+      "assets": {
+        "source": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991",
+        "overlay": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f",
+        "context_overlay": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675",
+        "w1": "afeada9ed78b3333da880ef1b454d524354f2c0c17a95af3aa80b3873afcec79"
+      },
+      "pin_lex_train_overlay": "d3f52b62cb42d83c63edb9ab640868640f7ae3717b2f0c5f750076f0c7b215f1"
+    },
+    "learning-tune2": {
+      "cases": 240,
+      "metrics": {
+        "cases": 240,
+        "top1": 10,
+        "in_domain": 51,
+        "tp_spans": 4392,
+        "ref_spans": 5892,
+        "pred_spans": 5584,
+        "nonzero": 51
+      },
+      "objective_sum": 122.24249947070157,
+      "mean_observed_nll": 2.396911754327482,
+      "span_f1": 0.7654234925060996,
+      "seconds": 23.969986400006746,
+      "configured_k": 16,
+      "updated": false,
+      "inputs_sha256": "1d7baf3aef3c19b5d57012984179165c006e2e6b357f98f95cc24266ad21da12",
+      "initial_optimizer_sha256": "479a6901faa8193c9134974b7914441a0cceae1a2612a56e6337424e6e935aa5",
+      "sample_file_sha256": "8781ef61fefef737c025f2bb8cbaa8433581f5095180bfcf40289dcbea21b77e",
+      "assets": {
+        "source": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991",
+        "overlay": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f",
+        "context_overlay": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675",
+        "w1": "afeada9ed78b3333da880ef1b454d524354f2c0c17a95af3aa80b3873afcec79"
+      },
+      "pin_lex_train_overlay": "d3f52b62cb42d83c63edb9ab640868640f7ae3717b2f0c5f750076f0c7b215f1"
+    }
+  },
+  "policy": "fit=official train hashed 360; tune=official dev hashed 240; each process regenerates candidates",
+  "comparison_scope": "The selected weights were frozen before the 800-item exam and score is compared with B0."
+}
