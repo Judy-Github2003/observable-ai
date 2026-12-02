@@ -1,0 +1,19 @@
+{
+  "unit_tests": 46,
+  "ud_raw_positives_per_route": 3,
+  "reference_expression": [
+    260,
+    460,
+    480
+  ],
+  "reference_n": 500,
+  "same_lookup_semantics": [
+    596,
+    596
+  ],
+  "p95_ms": [
+    25.4349,
+    10.4569
+  ],
+  "frozen_before_sealed": true
+}

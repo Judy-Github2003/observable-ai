@@ -1,0 +1,364 @@
+{
+  "baseline_scv2": {
+    "families": {
+      "active-transfer": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "cause-before-effect": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "coherent-shared-role-sequence": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "counterfactual": {
+        "otherwise_unsupported": 20,
+        "references": 20
+      },
+      "direct-quotation-with-local-question": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "disposal-gift": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "document-segment-order": {
+        "otherwise_unsupported": 20,
+        "references": 20
+      },
+      "existential-domain": {
+        "otherwise_unsupported": 20,
+        "references": 20
+      },
+      "explicit-location-correction": {
+        "otherwise_unsupported": 20,
+        "references": 20
+      },
+      "forall-over-event-negation": {
+        "otherwise_unsupported": 20,
+        "references": 20
+      },
+      "hypothetical-concession": {
+        "otherwise_unsupported": 20,
+        "references": 20
+      },
+      "necessary-condition": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "negated-second-event": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "negation-over-forall": {
+        "otherwise_unsupported": 20,
+        "references": 20
+      },
+      "negative-relative-gap": {
+        "lexical_direction_or_scope_mismatch": 20,
+        "references": 20,
+        "rendered": 20
+      },
+      "old-and-new-location-order": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "ordinary-condition": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "parallel-not-sequence": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "passive-loan": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "pivotal-local-controller": {
+        "otherwise_unsupported": 20,
+        "references": 20
+      },
+      "pivotal-with-negative-content": {
+        "otherwise_unsupported": 20,
+        "references": 20
+      },
+      "purpose-after-action": {
+        "otherwise_unsupported": 20,
+        "references": 20
+      },
+      "sufficient-condition": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "temporal-order": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "unlicensed-double-quantifier-scope": {
+        "expected_declined": 20,
+        "references": 20
+      }
+    },
+    "refusal_reasons": {
+      "scope_over_non_prefixable_construction": 20,
+      "unavailable_frame:cause-action": 40,
+      "unsupported_kind:document": 20,
+      "unsupported_operator_or_arity:concession": 20,
+      "unsupported_operator_or_arity:correction": 20,
+      "unsupported_operator_or_arity:counterfactual": 20,
+      "unsupported_operator_or_arity:exists": 20,
+      "unsupported_operator_or_arity:forall": 40,
+      "unsupported_operator_or_arity:purpose": 20
+    },
+    "totals": {
+      "expected_declined": 20,
+      "lexical_direction_or_scope_mismatch": 20,
+      "marker_semantics_pass": 260,
+      "order_negative_rejected": 260,
+      "order_negatives": 260,
+      "otherwise_unsupported": 200,
+      "references": 500,
+      "removal_negative_rejected": 260,
+      "removal_negatives": 260,
+      "rendered": 280
+    }
+  },
+  "candidate": {
+    "families": {
+      "active-transfer": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "cause-before-effect": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "coherent-shared-role-sequence": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "counterfactual": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "direct-quotation-with-local-question": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "disposal-gift": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "document-segment-order": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "existential-domain": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "explicit-location-correction": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "forall-over-event-negation": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "hypothetical-concession": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "necessary-condition": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "negated-second-event": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "negation-over-forall": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "negative-relative-gap": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "old-and-new-location-order": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "ordinary-condition": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "parallel-not-sequence": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "passive-loan": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "pivotal-local-controller": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "pivotal-with-negative-content": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "purpose-after-action": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "sufficient-condition": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "temporal-order": {
+        "marker_semantics_pass": 20,
+        "order_negative_rejected": 20,
+        "references": 20,
+        "removal_negative_rejected": 20,
+        "rendered": 20
+      },
+      "unlicensed-double-quantifier-scope": {
+        "expected_declined": 20,
+        "references": 20
+      }
+    },
+    "refusal_reasons": {
+      "quantifier_scope_cannot_be_preserved": 20
+    },
+    "totals": {
+      "expected_declined": 20,
+      "marker_semantics_pass": 480,
+      "order_negative_rejected": 480,
+      "order_negatives": 480,
+      "references": 500,
+      "removal_negative_rejected": 480,
+      "removal_negatives": 480,
+      "rendered": 480
+    }
+  },
+  "elapsed_s": 0.014593,
+  "independent_human_review": false,
+  "metric": "ordered lexical role, scope and discourse obligations; no parser roundtrip",
+  "origin": "25 teacher-authored families × 20 distinct controlled graph scenarios",
+  "reference_graphs_sha256": "9d026cd95d704f3464ab2e6f52b1e825ec577d7df4b4b59cbcffcf5ed0b4d8c4",
+  "sealed_suite_contact": false
+}

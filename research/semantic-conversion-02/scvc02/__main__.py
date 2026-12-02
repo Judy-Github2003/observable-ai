@@ -11,6 +11,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source-db", help="Path to the immutable SC02 database or its containing directory")
     parser.add_argument("--source-overlay", help="Path to the separate compiled V2 source contracts")
+    parser.add_argument("--context-overlay", help="Opt in to the local train-only MiCLS diagnostic overlay")
     parser.add_argument("--route", choices=("a", "b", "joint"), default="joint")
     parser.add_argument("--budget", type=int, default=2048)
     parser.add_argument("--beam", type=int, default=16)
@@ -30,7 +31,8 @@ def main():
         with open(args.ir, encoding="utf-8") as stream:
             emit({"text": realize(json.load(stream), style=args.style)})
         return
-    engine = Engine(args.source_db, args.disable, args.source_overlay, source_mode=args.source_mode)
+    engine = Engine(args.source_db, args.disable, args.source_overlay, source_mode=args.source_mode,
+                    context_overlay=args.context_overlay)
     if args.session:
         session = engine.session(args.route, args.budget)
         for line in sys.stdin:
@@ -48,4 +50,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-

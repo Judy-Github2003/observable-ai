@@ -532,4 +532,3 @@ def validate_teacher():
     for lexeme in LEXEMES:
         assert lexeme.surface and lexeme.key and lexeme.evidence, lexeme
         assert lexeme.semantic_type == "any" or lexeme.semantic_type in TYPE_PARENTS, lexeme
-

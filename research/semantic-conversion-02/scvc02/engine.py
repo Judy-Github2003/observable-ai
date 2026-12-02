@@ -1,6 +1,6 @@
 """Codex, 2026-12-02: extend SCV2 search with explicit scope and stage diagnosis."""
 from collections import Counter, defaultdict
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from functools import lru_cache
 from itertools import product
 import json
@@ -9,6 +9,7 @@ from time import perf_counter
 
 from .composition import (content_index, control_subject, controlled_content, has_free_query,
                           open_slots, prefix_scopes, quantified_graphs, suffix_scopes)
+from .discourse import correction_prefix, document_spans, plan_location_correction, share_sequence
 from .inference import Deriver, Presentation
 from .source_lexical import contextual_weight
 from .teacher import FRAMES, LEXEMES, NEW_FRAMES, NEW_SENSES, is_a
@@ -26,6 +27,7 @@ PERSON = re.compile(r"(?:小[李王张赵刘陈林周孙吴郑何罗高]|[张王
 TITLE = re.compile(r"[张王李赵刘陈杨黄孙周吴郑何徐郭林高罗梁宋唐谢许](?:老师|医生|教授|同学|先生|女士|师傅)$")
 PROFILE = "mandarin"
 MAX_LENGTH = 192
+MAX_DOCUMENT_SEGMENTS = 32
 SPAN_TRANSLATION = str.maketrans(",?‘’「」", "，？“”“”")
 MODIFIER_FORMS = {"很", "特别", "非常", "最", "更", "比较", "太"}
 SEQUENCERS = ("已经", "正在", "仍然", "马上", "才", "就", "又", "也", "正", "在")
@@ -73,6 +75,7 @@ class Candidate:
     construction: str
     complete: bool
     route: str
+    uncertain: bool = False
 
 
 @dataclass(frozen=True)
@@ -101,17 +104,21 @@ LAYOUTS = (
     Layout("topic", (1, "，", 0), (2,), 3),
     Layout("topic-question", (1, 0), (), 2),
     Layout("ellipsis", (), (1,), 2),
+    Layout("ellipsis-recipient", (), (2,), 3),
     Layout("ellipsis", (), (), 1, 1),
 )
-HARD_ALTERNATIONS = {"disposal", "passive", "topic"}
+HARD_ALTERNATIONS = {"disposal", "passive", "topic", "source-disposal"}
 
 
 class Engine:
     """An immutable knowledge overlay. Sessions own their state."""
-    def __init__(self, source_path=None, disabled=(), overlay=None, *, source_mode="proposal"):
+    def __init__(self, source_path=None, disabled=(), overlay=None, *, source_mode="proposal",
+                 context_overlay=None, lexical_prefetch=False):
         if source_mode not in {"off", "support", "proposal"}:
             raise ValueError("source_mode must be off, support or proposal")
         self.source_mode = source_mode
+        self.lexical_prefetch = lexical_prefetch
+        self.analysis_factory = Analysis
         self.disabled = frozenset(disabled)
         self.lexicon = defaultdict(list)
         self.frames = defaultdict(list)
@@ -130,14 +137,19 @@ class Engine:
         self.max_lexeme = max((len(key) for key in self.lexicon), default=1)
         self.sources = None
         self.frame_source_forms = frozenset()
+        self.source_layouts = ()
         self._context_forms = ()
-        if (source_path is not None or overlay is not None) and "sources" not in self.disabled:
+        if (source_path is not None or overlay is not None or context_overlay is not None) and "sources" not in self.disabled:
             from .sources import SourceContracts
-            self.sources = SourceContracts(source_path, disabled=disabled, overlay=overlay)
+            self.sources = SourceContracts(source_path, disabled=disabled, overlay=overlay,
+                                           context_overlay=context_overlay)
             self._context_forms = self.sources.context_forms()
             if source_mode == "proposal" and self.sources.overlay is not None:
                 from .source_frames import FRAME_FORMS
+                from .source_layouts import licensed_disposals
                 self.frame_source_forms = FRAME_FORMS
+                if "source-layouts" not in self.disabled:
+                    self.source_layouts = licensed_disposals(self.sources, source_mode)
 
     @lru_cache(maxsize=16384)
     def source_lexemes(self, surface):
@@ -184,6 +196,8 @@ class Engine:
         offsets = tuple(i for i, char in enumerate(text) if not char.isspace())
         text = "".join(text[i] for i in offsets).translate(SPAN_TRANSLATION)
         if len(text) > MAX_LENGTH:
+            if "document-chunks" not in self.disabled:
+                return self.parse_document(text, offsets, route, budget, context, trace, beam, display, diagnostic)
             return {"status": "PARTIAL", "graph": None, "candidates": [], "bindings": {},
                     "trace": {"reason": "length_budget", "maximum": MAX_LENGTH}}
         interrogative = text.endswith("？") or text.rstrip("。！").endswith(("吗", "么"))
@@ -192,7 +206,8 @@ class Engine:
             text = text[:-1]
         # Joint arms get disjoint budget shares; independent arms get the same total budget.
         routes = ("a", "b") if route == "joint" else (route,)
-        works = [Analysis(self, text, arm, max(1, budget // len(routes)), context or {}, trace, beam, diagnostic)
+        works = [self.analysis_factory(self, text, arm, max(1, budget // len(routes)), context or {},
+                                       trace, beam, diagnostic)
                  for arm in routes]
         paths = defaultdict(list)
         for work in works:
@@ -203,7 +218,8 @@ class Engine:
                 if text.startswith("请"):
                     graph = operator("imperative", graph)
                 paths[canonical(graph)].append(Candidate(
-                    graph, option.score, option.evidence, option.construction, option.complete, option.route
+                    graph, option.score, option.evidence, option.construction, option.complete, option.route,
+                    option.uncertain
                 ))
         ranked = []
         for family in paths.values():
@@ -212,7 +228,7 @@ class Engine:
             evidence = sorted({ref for c in family for ref in c.evidence})
             ranked.append({"graph": leader.graph, "score": leader.score + int(len(ancestry) == 2),
                            "routes": ancestry, "construction": leader.construction, "complete": leader.complete,
-                           "evidence": evidence})
+                           "evidence": evidence, "uncertain": leader.uncertain})
         ranked.sort(key=lambda c: (-c["complete"], -c["score"], canonical(c["graph"])))
         top = ranked[0] if ranked else None
         tied = top and len(ranked) > 1 and all(top[k] == ranked[1][k] for k in ("score", "complete"))
@@ -242,6 +258,40 @@ class Engine:
 
     def session(self, route="joint", budget=2048):
         return Session(self, route, budget)
+
+    def parse_document(self, text, offsets, route, budget, context, trace, beam, display, diagnostic):
+        started = perf_counter()
+        spans = document_spans(text, MAX_LENGTH)
+        parsed_parts = []
+        allowance = budget
+        used_total = 0
+        for index, (lo, hi) in enumerate(spans):
+            row = {"normalized_span": [lo, hi], "input_span": [offsets[lo], offsets[hi - 1] + 1],
+                   "status": "PARTIAL", "graph": None}
+            if index >= MAX_DOCUMENT_SEGMENTS or allowance <= 0:
+                row["reason"] = "document_budget"
+            elif hi - lo > MAX_LENGTH:
+                row["reason"] = "indivisible_length"
+            else:
+                local_budget = max(1, allowance // (min(len(spans), MAX_DOCUMENT_SEGMENTS) - index))
+                parsed = self.parse(text[lo:hi], route, local_budget, context, trace,
+                                    beam=beam, display=display, diagnostic=diagnostic)
+                trace_data = parsed["trace"]
+                consumed = trace_data.get("used", local_budget)
+                allowance -= consumed
+                used_total += consumed
+                row.update(status=parsed["status"], graph=parsed["graph"], work=consumed)
+                if trace or diagnostic:
+                    row["trace"] = trace_data
+            parsed_parts.append(row)
+        complete = len(parsed_parts) > 1 and all(row["status"] == "RESOLVED" for row in parsed_parts)
+        graph = {"kind": "document", "segments": [{k: v for k, v in row.items() if k != "trace"}
+                                                   for row in parsed_parts]}
+        status = "RESOLVED" if complete else "PARTIAL"
+        return {"status": status, "graph": graph, "candidates": [], "bindings": {},
+                "trace": {"reason": "document_boundary", "segments": parsed_parts, "used": used_total,
+                          "budget_exhausted": any(row.get("reason") == "document_budget" for row in parsed_parts),
+                          "elapsed_ms": 1000 * (perf_counter() - started), "route": route}}
 
 
 class Analysis:
@@ -296,7 +346,7 @@ class Analysis:
             return teacher, ()
         # Prefetch on short utterances and use the existing indexed single lookup
         # on longer clauses to avoid materializing unrelated spans from documents.
-        if self.source_lexical_batch is None and len(self.text) <= 32:
+        if self.engine.lexical_prefetch and self.source_lexical_batch is None and len(self.text) <= 32:
             surfaces = {self.text[i:j] for i in range(len(self.text))
                         for j in range(i + 1, min(len(self.text), i + 8) + 1)
                         if all(ch not in "，。？！；：“”" for ch in self.text[i:j])}
@@ -364,7 +414,7 @@ class Analysis:
                         variants.append(Nominal(
                             entity(base.graph["name"] + right, "location"), base.score + 1,
                             (*base.evidence, "T:localizer"), base.certain))
-            if left in {"这个", "那个", "这些", "那些", "每个", "所有", "这", "那", "每"}:
+            if left in {"这个", "那个", "这些", "那些", "每个", "所有", "这", "那", "每", "有些", "一些"}:
                 for noun in self.nominal(cut, hi):
                     if noun.graph["kind"] == "entity":
                         variants.append(Nominal({**noun.graph, "determiner": left}, noun.score + 1,
@@ -436,7 +486,8 @@ class Analysis:
                                 relative["adverbial"] = clause.graph["adverbial"]
                         variants.append(Nominal({**noun.graph, "relative": relative}, noun.score + clause.score + 2,
                                                 (*noun.evidence, *clause.evidence, "T:relative",
-                                                 *self.engine.source_support("construction", "relative")), noun.certain))
+                                                 *self.engine.source_support("construction", "relative")),
+                                                noun.certain and not clause.uncertain))
         unique = {}
         for item in sorted(variants, key=lambda n: (-n.certain, -n.score, canonical(n.graph))):
             unique.setdefault(canonical(item.graph), item)
@@ -469,6 +520,9 @@ class Analysis:
             return None
         if construction in HARD_ALTERNATIONS and len(frame.roles) < 2:
             return None
+        if construction == "ellipsis-recipient" and (
+                len(frame.roles) < 3 or frame.roles[1].name != "theme" or frame.roles[2].name != "recipient"):
+            return None
         for index, value in bindings.items():
             if not self.role_ok(frame.roles[index], value):
                 self.rejections["role_type_conflict"] += 1
@@ -484,6 +538,9 @@ class Analysis:
         certain = not missing and all(x.certain for x in bindings.values())
         cue = self.text[anchor[0]:anchor[1]]
         extras = ()
+        if construction == "source-disposal":
+            extras = tuple(reference for layout in self.engine.source_layouts if layout.accepts(frame)
+                           for reference in (layout.identity, *layout.evidence))
         if frame.key in {"freeze-assets", "lift-freeze", "increase-holding", "reduce-holding", "pledge", "disclose", "buy", "sell"}:
             if any(n.graph.get("type") in {"financial", "amount"} for n in bindings.values()):
                 extras = self.engine.source_support("event", "financial-disclosure|" + cue)
@@ -509,7 +566,8 @@ class Analysis:
         bonus = 2 if construction in HARD_ALTERNATIONS else int(construction in {"dative", "double-object"})
         score = sum(x.score for x in bindings.values()) + bonus + anchor[1] - anchor[0] - 2 * len(missing)
         self.note("bound", construction=construction, anchor=anchor, bindings=resolved, rule=frame.key, evidence=evidence)
-        return Candidate(graph, score, tuple(evidence), construction, certain, self.route)
+        return Candidate(graph, score, tuple(evidence), construction, certain, self.route,
+                         not all(item.certain for item in bindings.values()))
 
     def pre(self, lo, end):
         if "typed-scope" not in self.engine.disabled:
@@ -568,9 +626,14 @@ class Analysis:
 
     def chart(self, lo, hi):
         for start, end, frame in self.frame_anchors(lo, hi):
+            source_layouts = tuple(
+                Layout("source-disposal", (0, item.marker, 1), suffix, n)
+                for item in self.engine.source_layouts if item.accepts(frame)
+                for n, suffix in ((2, ()), (3, (2,)), (3, ("给", 2)))
+            )
             for left, polarity in self.pre(lo, start):
                 for right, final, aspect in self.post(end, hi):
-                    for spec in LAYOUTS:
+                    for spec in (*LAYOUTS, *source_layouts):
                         width = len(frame.roles)
                         if self.engine.disabled.intersection({"grammar", "grammar:" + spec.key}):
                             continue
@@ -579,7 +642,7 @@ class Analysis:
                         for prefix in self.daughters(spec.before, lo, left):
                             for suffix in self.daughters(spec.after, right, final):
                                 bindings = {**prefix, **suffix}
-                                if spec.key == "ellipsis":
+                                if spec.key in {"ellipsis", "ellipsis-recipient"}:
                                     bindings.update(self.implicit())
                                 candidate = self.finish(frame, bindings, spec.key, aspect, polarity, (start, end))
                                 if candidate:
@@ -613,8 +676,10 @@ class Analysis:
         for start, end, frame in self.frame_anchors(lo, hi):
             for left, polarity in self.pre(lo, start):
                 signals = []
+                source_markers = tuple((item.marker, "source-disposal", (0, 1))
+                                       for item in self.engine.source_layouts if item.accepts(frame))
                 for marker, construction, roles in (("把", "disposal", (0, 1)), ("被", "passive", (1, 0)),
-                                                     ("，", "topic", (1, 0)), ("给", "dative", (0, 2))):
+                                                     ("，", "topic", (1, 0)), ("给", "dative", (0, 2)), *source_markers):
                     for pivot in range(lo + 1, left - len(marker)):
                         if self.text.startswith(marker, pivot):
                             signals.append((construction, roles,
@@ -633,6 +698,9 @@ class Analysis:
                             prefixes = tuple({0: n} for n in self.nominal(lo, left))
                         for prefix in prefixes:
                             orders = ((1, 2), (2, 1)) if len(argument_tail) == 2 else ((1,),) if argument_tail else ((),)
+                            if left == lo and len(argument_tail) == 1 and len(frame.roles) >= 3:
+                                if frame.roles[1].name == "theme" and frame.roles[2].name == "recipient":
+                                    orders += ((2,),)
                             for order in orders:
                                 layout = "double-object" if len(order) == 2 else "ellipsis" if left == lo else "active"
                                 if len(order) == 2 and right < final:
@@ -672,7 +740,7 @@ class Analysis:
         if self.text[lo:lo + 1] == "“" and self.text[hi - 1:hi] == "”":
             for item in self.clause(lo + 1, hi - 1):
                 yield Candidate(operator("quote", item.graph), item.score + 2, (*item.evidence, "T:quote"),
-                                "quote", item.complete, self.route)
+                                "quote", item.complete, self.route, item.uncertain)
 
     def top_pivots(self, lo, hi, needle):
         depth = 0
@@ -700,12 +768,25 @@ class Analysis:
                         if not self.tick("scope_composition"):
                             return
                         refs = self.engine.source_support("discourse", draft.source_key)
-                        graph = operator(draft.operator, left.graph, right.graph)
-                        yield Candidate(graph, left.score + right.score + draft.strength,
-                                        (*left.evidence, *right.evidence, draft.contract_id, *refs),
-                                        draft.operator, left.complete and right.complete, self.route)
+                        yield self.compose_pair(draft.operator, left, right, draft.strength,
+                                                (draft.contract_id, *refs))
                 return
         yield from self.legacy_paired(lo, hi)
+
+    def compose_pair(self, name, left, right, bonus, evidence):
+        right_graph, right_complete = right.graph, right.complete
+        if name == "sequence" and left.complete and not right.complete and not right.uncertain:
+            if "discourse-sharing" not in self.engine.disabled:
+                sharing = share_sequence(left.graph, right.graph, self.accepts_embedded)
+                if sharing:
+                    right_graph, right_complete = sharing.graph, True
+                    evidence = (*evidence, *sharing.evidence)
+                    self.note("shared_roles", slots=[binding.role for binding in sharing.bindings],
+                              evidence=sharing.evidence)
+        graph = operator(name, left.graph, right_graph)
+        return Candidate(graph, left.score + right.score + bonus + 2 * (right_complete and not right.complete),
+                         (*left.evidence, *right.evidence, *evidence),
+                         name, left.complete and right_complete, self.route, left.uncertain or right.uncertain)
 
     def legacy_paired(self, lo, hi):
         patterns = (
@@ -730,9 +811,7 @@ class Analysis:
                         if not self.tick("scope_composition"):
                             return
                         refs = self.engine.source_support("discourse", support)
-                        yield Candidate(operator(operation, left.graph, right.graph), left.score + right.score + 3,
-                                        (*left.evidence, *right.evidence, "T:scope:" + operation, *refs),
-                                        operation, left.complete and right.complete, self.route)
+                        yield self.compose_pair(operation, left, right, 3, ("T:scope:" + operation, *refs))
 
     def accepts_embedded(self, event, role, actor):
         contract = self.engine.frame_contract(event["predicate"])
@@ -760,7 +839,7 @@ class Analysis:
                                 if embedded is None:
                                     continue
                                 value = Nominal(embedded, body.score, (*body.evidence, "T:pivotal-controller"),
-                                                recipient.certain)
+                                                recipient.certain and not body.uncertain)
                                 result = self.finish(frame, {0: actor, 1: recipient, index: value},
                                                      "pivotal", None, polarity, (start, end))
                                 if result:
@@ -773,7 +852,8 @@ class Analysis:
                             frame.key, actor.graph, body.graph, self.accepts_embedded)
                         if embedded is None:
                             continue
-                        value = Nominal(embedded, body.score, (*body.evidence, "T:typed-proposition-content"))
+                        value = Nominal(embedded, body.score, (*body.evidence, "T:typed-proposition-content"),
+                                        not body.uncertain)
                         result = self.finish(frame, {0: actor, index: value}, "complement", None, polarity, (start, end))
                         if result:
                             yield result
@@ -801,10 +881,18 @@ class Analysis:
                             scope += (Candidate(operator("reported", speaker.graph, content.graph),
                                                 speaker.score + content.score + 2,
                                                 (*speaker.evidence, *content.evidence, "T:reported-content"),
-                                                "reported", speaker.certain and content.complete, self.route),)
+                                                "reported", speaker.certain and content.complete, self.route,
+                                                not speaker.certain or content.uncertain),)
             if "typed-complements" not in self.engine.disabled:
                 scope += tuple(self.complements(lo, hi))
             light_prefixes = (("请", "imperative"), ("其实", "correction"), ("据说", "reported"))
+            if "state-correction" not in self.engine.disabled:
+                correction = correction_prefix(self.text, lo, hi)
+                if correction is not None:
+                    for c in self.clause(correction, hi):
+                        scope += (Candidate(operator("correction", c.graph), c.score + 3,
+                                            (*c.evidence, "T:explicit-correction"), "correction",
+                                            c.complete, self.route, c.uncertain),)
             if "typed-scope" not in self.engine.disabled:
                 for draft in prefix_scopes(self.text, lo, hi):
                     for c in self.clause(draft.boundary, hi):
@@ -815,23 +903,24 @@ class Analysis:
                             graph = ({**graph, "adverbial": name.split(":", 1)[1]}
                                      if name.startswith("adverb:") else operator(name, graph))
                         scope += (Candidate(graph, c.score + 1, (*c.evidence, *draft.evidence),
-                                            "unary", c.complete, self.route),)
+                                            "unary", c.complete, self.route, c.uncertain),)
             else:
                 light_prefixes += (*MODALS, *((x, "negation") for x in NEGATION))
             for prefix, wrapper in light_prefixes:
                 if self.text.startswith(prefix, lo, hi):
                     scope += tuple(Candidate(operator(wrapper, c.graph) if wrapper != "imperative" else c.graph, c.score + 1,
-                                             (*c.evidence, "T:prefix:" + wrapper), wrapper, c.complete, self.route)
+                                             (*c.evidence, "T:prefix:" + wrapper), wrapper, c.complete, self.route,
+                                             c.uncertain)
                                    for c in self.clause(lo + len(prefix), hi))
         basic = tuple(self.chart(lo, hi) if self.route == "a" else self.constraint(lo, hi))
         options = [*scope, *basic]
         if not options:
             for part in self.nominal(lo, hi):
-                options.append(Candidate(part.graph, part.score, part.evidence, "nominal", False, self.route))
+                options.append(Candidate(part.graph, part.score, part.evidence, "nominal", False, self.route,
+                                         not part.certain))
         if "quantifiers" not in self.engine.disabled:
-            options = [Candidate(graph, option.score,
-                                 option.evidence + (("T:typed-quantifier",) if graph is not option.graph else ()),
-                                 option.construction, option.complete, option.route)
+            options = [replace(option, graph=graph, evidence=(*option.evidence, "T:typed-quantifier"))
+                       if graph is not option.graph else option
                        for option in options for graph in quantified_graphs(option.graph)]
         options.sort(key=lambda c: (-c.complete, -c.score, canonical(c.graph)))
         distinct = {}
@@ -844,7 +933,8 @@ class Analysis:
         if self.diagnostic and (lo, hi) == (0, len(self.text)):
             self.root_generations = [
                 {"graph": option.graph, "score": option.score, "complete": option.complete,
-                 "construction": option.construction, "retained": rank < self.beam}
+                 "construction": option.construction, "retained": rank < self.beam,
+                 "uncertain": option.uncertain}
                 for rank, option in enumerate(values)
             ]
         return retained
@@ -877,13 +967,16 @@ class Session:
     def remember(self, event, replace=False):
         key = canonical(event)
         retracted = 0
+        correction = None
         if replace:
-            subject = self.subject(event)
-            previous = len(self.assertions)
-            self.assertions = {k: v for k, v in self.assertions.items()
-                               if k == key or v["predicate"] != event["predicate"]
-                               or self.subject(v) != subject}
-            retracted = previous - len(self.assertions)
+            if "state-correction" in self.engine.disabled:
+                return None
+            correction = plan_location_correction(self.assertions, event, self.deriver.direct)
+            if correction is None:
+                return None
+            for old in correction.superseded:
+                del self.assertions[old]
+                retracted += 1
         if key not in self.assertions:
             self.assertions[key] = event
             self.revision += 1
@@ -903,6 +996,7 @@ class Session:
                 ("things", [item for item in entities if item.get("type") not in ANIMATE])):
             distinct = {canonical(item): item for item in (*mentions, *self.context.get(group, ()))}
             self.context[group] = list(distinct.values())[:4]
+        return correction
 
     def project(self, pattern):
         if pattern.get("kind") != "event":
@@ -944,7 +1038,12 @@ class Session:
             for event in Presentation.asserted_events(graph):
                 self.remember(event)
             if operation == "correction" and len(args) == 1 and args[0].get("kind") == "event":
-                self.remember(args[0], replace=True)
+                revision = self.remember(args[0], replace=True)
+                if revision:
+                    result["trace"]["correction"] = {
+                        "target": revision.target, "previous_locations": revision.previous_locations,
+                        "replacement_location": revision.replacement_location, "evidence": revision.evidence,
+                    }
             elif operation == "question" and len(args) == 1:
                 answer = self.project(args[0])
                 pattern = args[0]
@@ -959,4 +1058,3 @@ class Session:
                            "verified_world_write": False, "external_action": False}
         result["answer"] = answer
         return result
-

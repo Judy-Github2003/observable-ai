@@ -1,0 +1,496 @@
+{
+  "input_sha256": "50950fbc8bbcc3cae9e55c09ea4f16dbf7adeb9803d247ca374dbbb445ca5959",
+  "reference_sha256": "4858d5af62aab37a9ad275adc0fa6f81297642a9345dec699e71701b76e2681f",
+  "projection": "SCV2 scoring contract (partial projection, not full IR); native strata separate",
+  "legacy_frame_forms": "fixed legacy projection for native AS-SRL comparability",
+  "baseline": {
+    "answer_sha256": "c4ab61c1c6c15a2e02608add182d3ea1195dc28fb026d24b87b47f265f8a3610",
+    "units": 600,
+    "turn_statuses": {
+      "PARTIAL": 78,
+      "AMBIGUOUS": 246,
+      "RESOLVED": 253,
+      "UNKNOWN": 143
+    },
+    "groups": {
+      "complex_logic:composed_graph": {
+        "units": 240,
+        "turns": 240,
+        "PARTIAL": 43,
+        "verified_world_writes": 0,
+        "external_actions": 0,
+        "exhausted_searches": 0,
+        "reference_graph_units": 240,
+        "reference_selected_graph": 29,
+        "reference_graph_exact": 24,
+        "reference_graph_partial_match": 5,
+        "reference_top12_recall": 62,
+        "transfer_units": 240,
+        "transfer_exact": 24,
+        "predicted_expression_units": 240,
+        "predicted_expression_checked": 22,
+        "RESOLVED": 37,
+        "AMBIGUOUS": 121,
+        "UNKNOWN": 39
+      },
+      "dialogue_sessions:reference_dialogue": {
+        "units": 60,
+        "turns": 180,
+        "AMBIGUOUS": 47,
+        "verified_world_writes": 0,
+        "external_actions": 0,
+        "exhausted_searches": 0,
+        "RESOLVED": 116,
+        "reference_session_units": 60,
+        "reference_session_answer_correct": 36,
+        "reference_session_exact": 11,
+        "PARTIAL": 13,
+        "UNKNOWN": 4
+      },
+      "syntax_construction:full_event": {
+        "units": 100,
+        "turns": 100,
+        "AMBIGUOUS": 32,
+        "verified_world_writes": 0,
+        "external_actions": 0,
+        "exhausted_searches": 0,
+        "reference_graph_units": 100,
+        "reference_selected_graph": 55,
+        "reference_graph_exact": 54,
+        "reference_graph_partial_match": 1,
+        "reference_top12_recall": 74,
+        "predicted_expression_units": 100,
+        "predicted_expression_checked": 52,
+        "RESOLVED": 55,
+        "transfer_units": 50,
+        "transfer_exact": 30,
+        "PARTIAL": 12,
+        "UNKNOWN": 1
+      },
+      "predicate_roles:as_srl": {
+        "units": 30,
+        "turns": 30,
+        "UNKNOWN": 29,
+        "verified_world_writes": 0,
+        "external_actions": 0,
+        "exhausted_searches": 0,
+        "predicate_anchor_gold": 60,
+        "predicate_candidate_hits": 18,
+        "predicate_selected_hits": 0,
+        "aligned_role_gold": 81,
+        "aligned_role_predicted": 0,
+        "aligned_role_correct": 0,
+        "aligned_role_exact": 0,
+        "aligned_role_candidate_hits": 0,
+        "AMBIGUOUS": 1
+      },
+      "predicate_roles:event_roles": {
+        "units": 100,
+        "turns": 100,
+        "AMBIGUOUS": 45,
+        "verified_world_writes": 0,
+        "external_actions": 0,
+        "exhausted_searches": 0,
+        "reference_graph_units": 100,
+        "reference_selected_graph": 41,
+        "reference_graph_exact": 40,
+        "reference_graph_partial_match": 1,
+        "reference_top12_recall": 68,
+        "transfer_units": 100,
+        "transfer_exact": 40,
+        "RESOLVED": 45,
+        "PARTIAL": 8,
+        "UNKNOWN": 2
+      },
+      "lexical_wsd:wsd": {
+        "units": 40,
+        "turns": 40,
+        "UNKNOWN": 38,
+        "verified_world_writes": 0,
+        "external_actions": 0,
+        "exhausted_searches": 1,
+        "candidate_target_span_units": 40,
+        "candidate_target_span_recall": 6,
+        "native_sense_candidates": 0,
+        "native_sense_candidate_correct": 0,
+        "native_sense_selected": 0,
+        "native_sense_selected_correct": 0,
+        "PARTIAL": 2
+      },
+      "syntax_construction:ud": {
+        "units": 30,
+        "turns": 30,
+        "UNKNOWN": 30,
+        "verified_world_writes": 0,
+        "external_actions": 0,
+        "exhausted_searches": 0,
+        "candidate_boundary_gold": 635,
+        "candidate_boundary_predicted": 150,
+        "candidate_boundary_correct": 63,
+        "candidate_boundary_exact": 0
+      }
+    },
+    "diagnoses": {
+      "complex_logic:composed_graph": {
+        "binding_or_composition": 138,
+        "complete": 24,
+        "selected_or_incomplete": 38,
+        "operator_candidate_unobserved": 40
+      },
+      "dialogue_sessions:reference_dialogue": {
+        "dialogue": 60
+      },
+      "syntax_construction:full_event": {
+        "selected_or_incomplete": 20,
+        "complete": 54,
+        "binding_or_composition": 26
+      },
+      "predicate_roles:as_srl": {
+        "native_layer_only": 30
+      },
+      "predicate_roles:event_roles": {
+        "binding_or_composition": 32,
+        "selected_or_incomplete": 28,
+        "complete": 40
+      },
+      "lexical_wsd:wsd": {
+        "native_layer_only": 40
+      },
+      "syntax_construction:ud": {
+        "native_layer_only": 30
+      }
+    },
+    "root_candidate_stages": {
+      "complex_logic:composed_graph": {
+        "reference_units": 240,
+        "selected_projection": 24,
+        "wrong_resolved_projection": 13,
+        "recall_at_12": 62,
+        "shown_any": 62,
+        "not_instrumented": 240
+      },
+      "syntax_construction:full_event": {
+        "reference_units": 100,
+        "selected_projection": 54,
+        "wrong_resolved_projection": 1,
+        "recall_at_12": 74,
+        "shown_any": 74,
+        "not_instrumented": 100
+      },
+      "predicate_roles:event_roles": {
+        "reference_units": 100,
+        "selected_projection": 40,
+        "wrong_resolved_projection": 5,
+        "recall_at_12": 68,
+        "shown_any": 68,
+        "not_instrumented": 100
+      }
+    },
+    "input_length_latency": {
+      "dialogue:1-24": {
+        "turns": 180,
+        "p50_ms": 0.51585,
+        "p95_ms": 1.6451,
+        "p99_ms": 3.6139,
+        "median_reported_search_operations": 18.0
+      },
+      "single:1-24": {
+        "turns": 485,
+        "p50_ms": 1.095,
+        "p95_ms": 4.6664,
+        "p99_ms": 7.7799,
+        "median_reported_search_operations": 50
+      },
+      "single:25-80": {
+        "turns": 45,
+        "p50_ms": 2.5085,
+        "p95_ms": 8.5062,
+        "p99_ms": 11.3756,
+        "median_reported_search_operations": 170
+      },
+      "single:81+": {
+        "turns": 10,
+        "p50_ms": 3.9325,
+        "p95_ms": 25.6409,
+        "p99_ms": 25.6409,
+        "median_reported_search_operations": 914
+      }
+    }
+  },
+  "candidate": {
+    "answer_sha256": "9d516c90352b281a8094928a0e1f903d037dade6271e7b047c13c3407737afbe",
+    "units": 600,
+    "turn_statuses": {
+      "RESOLVED": 294,
+      "AMBIGUOUS": 186,
+      "PARTIAL": 145,
+      "UNKNOWN": 95
+    },
+    "groups": {
+      "complex_logic:composed_graph": {
+        "units": 240,
+        "turns": 240,
+        "RESOLVED": 52,
+        "verified_world_writes": 0,
+        "external_actions": 0,
+        "exhausted_searches": 0,
+        "reference_graph_units": 240,
+        "reference_selected_graph": 28,
+        "reference_graph_exact": 22,
+        "reference_graph_partial_match": 6,
+        "reference_top12_recall": 43,
+        "transfer_units": 240,
+        "transfer_exact": 22,
+        "predicted_expression_units": 240,
+        "predicted_expression_checked": 20,
+        "AMBIGUOUS": 106,
+        "PARTIAL": 82
+      },
+      "syntax_construction:full_event": {
+        "units": 100,
+        "turns": 100,
+        "PARTIAL": 19,
+        "verified_world_writes": 0,
+        "external_actions": 0,
+        "exhausted_searches": 0,
+        "reference_graph_units": 100,
+        "reference_selected_graph": 57,
+        "reference_graph_exact": 56,
+        "reference_graph_partial_match": 1,
+        "reference_top12_recall": 75,
+        "predicted_expression_units": 100,
+        "predicted_expression_checked": 54,
+        "RESOLVED": 59,
+        "transfer_units": 50,
+        "transfer_exact": 31,
+        "AMBIGUOUS": 22
+      },
+      "predicate_roles:event_roles": {
+        "units": 100,
+        "turns": 100,
+        "RESOLVED": 56,
+        "verified_world_writes": 0,
+        "external_actions": 0,
+        "exhausted_searches": 0,
+        "reference_graph_units": 100,
+        "reference_selected_graph": 50,
+        "reference_graph_exact": 49,
+        "reference_graph_partial_match": 1,
+        "reference_top12_recall": 72,
+        "transfer_units": 100,
+        "transfer_exact": 49,
+        "AMBIGUOUS": 30,
+        "PARTIAL": 14
+      },
+      "dialogue_sessions:reference_dialogue": {
+        "units": 60,
+        "turns": 180,
+        "RESOLVED": 127,
+        "verified_world_writes": 0,
+        "external_actions": 0,
+        "exhausted_searches": 0,
+        "PARTIAL": 25,
+        "reference_session_units": 60,
+        "reference_session_answer_correct": 39,
+        "reference_session_exact": 14,
+        "AMBIGUOUS": 28
+      },
+      "lexical_wsd:wsd": {
+        "units": 40,
+        "turns": 40,
+        "UNKNOWN": 36,
+        "verified_world_writes": 0,
+        "external_actions": 0,
+        "exhausted_searches": 3,
+        "candidate_target_span_units": 40,
+        "candidate_target_span_recall": 6,
+        "native_sense_candidates": 0,
+        "native_sense_candidate_correct": 0,
+        "native_sense_selected": 0,
+        "native_sense_selected_correct": 0,
+        "PARTIAL": 4
+      },
+      "syntax_construction:ud": {
+        "units": 30,
+        "turns": 30,
+        "UNKNOWN": 29,
+        "verified_world_writes": 0,
+        "external_actions": 0,
+        "exhausted_searches": 1,
+        "candidate_boundary_gold": 635,
+        "candidate_boundary_predicted": 158,
+        "candidate_boundary_correct": 69,
+        "candidate_boundary_exact": 0,
+        "PARTIAL": 1
+      },
+      "predicate_roles:as_srl": {
+        "units": 30,
+        "turns": 30,
+        "UNKNOWN": 30,
+        "verified_world_writes": 0,
+        "external_actions": 0,
+        "exhausted_searches": 0,
+        "predicate_anchor_gold": 60,
+        "predicate_candidate_hits": 18,
+        "predicate_selected_hits": 0,
+        "aligned_role_gold": 81,
+        "aligned_role_predicted": 0,
+        "aligned_role_correct": 0,
+        "aligned_role_exact": 0,
+        "aligned_role_candidate_hits": 0
+      }
+    },
+    "diagnoses": {
+      "complex_logic:composed_graph": {
+        "complete": 22,
+        "binding_or_composition": 197,
+        "selected_or_incomplete": 21
+      },
+      "syntax_construction:full_event": {
+        "binding_or_composition": 25,
+        "complete": 56,
+        "selected_or_incomplete": 19
+      },
+      "predicate_roles:event_roles": {
+        "complete": 49,
+        "selected_or_incomplete": 23,
+        "binding_or_composition": 28
+      },
+      "dialogue_sessions:reference_dialogue": {
+        "dialogue": 60
+      },
+      "lexical_wsd:wsd": {
+        "native_layer_only": 40
+      },
+      "syntax_construction:ud": {
+        "native_layer_only": 30
+      },
+      "predicate_roles:as_srl": {
+        "native_layer_only": 30
+      }
+    },
+    "root_candidate_stages": {
+      "complex_logic:composed_graph": {
+        "reference_units": 240,
+        "selected_projection": 22,
+        "wrong_resolved_projection": 30,
+        "recall_at_12": 43,
+        "shown_any": 43,
+        "instrumented": 240,
+        "generated_projection": 58,
+        "retained_projection": 44,
+        "pre_display_projection": 44,
+        "NOT_GENERATED_AT_ROOT": 182,
+        "RANKED_WRONG_OR_UNRESOLVED": 22,
+        "PRUNED_ROOT": 14
+      },
+      "syntax_construction:full_event": {
+        "reference_units": 100,
+        "selected_projection": 56,
+        "wrong_resolved_projection": 3,
+        "recall_at_12": 75,
+        "shown_any": 75,
+        "instrumented": 100,
+        "generated_projection": 75,
+        "retained_projection": 75,
+        "pre_display_projection": 75,
+        "NOT_GENERATED_AT_ROOT": 25,
+        "RANKED_WRONG_OR_UNRESOLVED": 19
+      },
+      "predicate_roles:event_roles": {
+        "reference_units": 100,
+        "selected_projection": 49,
+        "wrong_resolved_projection": 7,
+        "recall_at_12": 72,
+        "shown_any": 72,
+        "instrumented": 100,
+        "generated_projection": 72,
+        "retained_projection": 72,
+        "pre_display_projection": 72,
+        "RANKED_WRONG_OR_UNRESOLVED": 23,
+        "NOT_GENERATED_AT_ROOT": 28
+      }
+    },
+    "input_length_latency": {
+      "dialogue:1-24": {
+        "turns": 180,
+        "p50_ms": 7.596,
+        "p95_ms": 14.0411,
+        "p99_ms": 17.3143,
+        "median_reported_search_operations": 35.0
+      },
+      "single:1-24": {
+        "turns": 485,
+        "p50_ms": 17.43,
+        "p95_ms": 38.4085,
+        "p99_ms": 48.7015,
+        "median_reported_search_operations": 110
+      },
+      "single:25-80": {
+        "turns": 45,
+        "p50_ms": 8.43,
+        "p95_ms": 34.5502,
+        "p99_ms": 39.8911,
+        "median_reported_search_operations": 207
+      },
+      "single:81+": {
+        "turns": 10,
+        "p50_ms": 12.21675,
+        "p95_ms": 26.834,
+        "p99_ms": 26.834,
+        "median_reported_search_operations": 1114
+      }
+    }
+  },
+  "by_group": {
+    "complex_logic:composed_graph": {
+      "units": 240,
+      "baseline_correct": 24,
+      "candidate_correct": 22,
+      "wins": 10,
+      "losses": 12,
+      "paired_delta": -0.008333333333333333,
+      "mcnemar_exact_two_sided": 0.8318119049072266
+    },
+    "dialogue_sessions:reference_dialogue": {
+      "units": 60,
+      "baseline_correct": 11,
+      "candidate_correct": 14,
+      "wins": 3,
+      "losses": 0,
+      "paired_delta": 0.05,
+      "mcnemar_exact_two_sided": 0.25
+    },
+    "predicate_roles:event_roles": {
+      "units": 100,
+      "baseline_correct": 40,
+      "candidate_correct": 49,
+      "wins": 10,
+      "losses": 1,
+      "paired_delta": 0.09,
+      "mcnemar_exact_two_sided": 0.01171875
+    },
+    "syntax_construction:full_event": {
+      "units": 100,
+      "baseline_correct": 54,
+      "candidate_correct": 56,
+      "wins": 4,
+      "losses": 2,
+      "paired_delta": 0.02,
+      "mcnemar_exact_two_sided": 0.6875
+    }
+  },
+  "combined_graph_and_session_projection": {
+    "units": 500,
+    "baseline_correct": 129,
+    "candidate_correct": 141,
+    "wins": 27,
+    "losses": 15,
+    "paired_delta": 0.024,
+    "mcnemar_exact_two_sided": 0.08842954698775429
+  },
+  "source_provenance": {
+    "SYNTHETIC": 500,
+    "NATIVE": 100
+  }
+}

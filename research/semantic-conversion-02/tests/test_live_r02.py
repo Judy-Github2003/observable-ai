@@ -81,7 +81,9 @@ class CompositionIntegration(unittest.TestCase):
                 graph = self.parse("小王洗完杯子以后，小李倒入了水", arm)
                 self.assertEqual(graph["operator"], "temporal_order")
                 self.assertEqual([a["predicate"] for a in graph["args"]], ["wash-finish", "pour"])
-                self.assertEqual(self.parse("下雨", arm)["predicate"], "rain")
+                rain = self.parse("下雨", arm)
+                self.assertEqual(rain["predicate"], "rain")
+                self.assertEqual(realize(rain), "下雨。")
 
     def test_normalized_spans_preserve_source_offsets(self):
         result = self.engine.parse("  小 王买书？ ", "b", diagnostic=True)

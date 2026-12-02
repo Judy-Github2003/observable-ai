@@ -58,4 +58,3 @@ class Deriver:
             subject = new
             depth -= 1
         return tuple(chain), "budget" if subject in locations else "complete"
-

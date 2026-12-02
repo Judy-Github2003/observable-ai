@@ -3,10 +3,14 @@
 from dataclasses import dataclass
 
 from .composition import open_slots, realizable_quantifier
-from .teacher import FRAMES_BY_KEY, FUNCTIONS, is_a
+from .source_frames import FRAME_MAPS
+from .teacher import FRAMES_BY_KEY, FUNCTIONS, Frame, is_a
 
 
 REALIZATION = "OA:SCV2:DEF:REALIZE:"
+_RENDER_FRAMES = {**FRAMES_BY_KEY, **{
+    item.key: Frame(item.key, (item.cue,), item.roles, (item.identity,)) for item in FRAME_MAPS
+}}
 _CANONICAL_MODIFIER = {
     canonical: aliases.split()[0] for aliases, canonical in FUNCTIONS["ADJ"].items()
 }
@@ -23,6 +27,7 @@ _SURFACE_DETERMINERS = {
     "这": "proximal", "这个": "proximal", "那": "distal", "那个": "distal",
     "这些": "proximal_plural", "那些": "distal_plural",
     "每": "universal", "每个": "universal", "所有": "all",
+    "有些": "existential", "一些": "existential",
 }
 _DETERMINERS.update({"proximal_plural": "这些", "distal_plural": "那些"})
 _VARIABLES = {
@@ -150,6 +155,13 @@ class _Renderer:
             return self.operator(node, depth, prefix)
         elif kind == "relation":
             return self.relation(node, depth, prefix)
+        elif kind == "document":
+            segments = node.get("segments", [])
+            if prefix or not segments or not all(item.get("status") == "RESOLVED" for item in segments):
+                raise _Unsupported("document_has_unresolved_segments")
+            self.note("document-preserve-segment-order")
+            clauses = (self.render(item["graph"], depth + 1, embedded=True) for item in segments)
+            return "".join(clause if clause.endswith(("。", "？", "！")) else clause + "。" for clause in clauses)
         elif kind == "answer" and isinstance(node.get("value"), dict):
             self.note("project-answer")
             result = self.render(node["value"], depth + 1, embedded=True)
@@ -205,7 +217,7 @@ class _Renderer:
         if not isinstance(relative, dict):
             raise _Unsupported("malformed_relative_clause")
         predicate = relative.get("predicate")
-        frame = FRAMES_BY_KEY.get(predicate) if isinstance(predicate, str) else None
+        frame = _RENDER_FRAMES.get(predicate) if isinstance(predicate, str) else None
         roles = relative.get("roles")
         gap = relative.get("head_role")
         if body := relative.get("scoped_body"):
@@ -237,7 +249,7 @@ class _Renderer:
 
     def event(self, node, depth, prefix, embedded, gap=None):
         predicate = node.get("predicate")
-        frame = FRAMES_BY_KEY.get(predicate) if isinstance(predicate, str) else None
+        frame = _RENDER_FRAMES.get(predicate) if isinstance(predicate, str) else None
         roles = node.get("roles")
         if not frame or not isinstance(roles, dict):
             raise _Unsupported(f"unavailable_frame:{predicate}")
@@ -264,8 +276,9 @@ class _Renderer:
                         + self.event(body, depth + 1, inner_prefix, True, gap=controller))
         bound = [(role.name, roles[role.name]) for role in frame.roles if roles.get(role.name) is not None]
         words = [(role, self.render(value, depth + 1, embedded=True)) for role, value in bound]
-        subject = "" if gap == frame.roles[0].name else words[0][1]
-        middle = words if gap == frame.roles[0].name else words[1:]
+        skipped_subject = bool(frame.roles and gap == frame.roles[0].name)
+        subject = "" if skipped_subject or not words else words[0][1]
+        middle = words if skipped_subject else words[1:]
         aspect = node.get("aspect")
         if aspect is not None and str(aspect).lower() not in _ASPECT:
             raise _Unsupported(f"unsupported_aspect:{aspect}")
@@ -414,6 +427,9 @@ class _Renderer:
             self.note("scope-" + operation)
             connector = "，并且" if operation == "and" else "，或者"
             return connector.join(self.render(arg, depth + 1, embedded=True) for arg in args)
+        if operation == "correction" and len(args) == 1:
+            self.note("explicit-correction")
+            return "更正：" + self.render(args[0], depth + 1, embedded=True)
         if operation in {"quote", "reported"} and len(args) in {1, 2}:
             self.note("scope-" + operation)
             clause = self.render(args[-1], depth + 1, embedded=True)
@@ -462,4 +478,3 @@ def realize_detailed(graph, style="neutral"):
 def realize(graph, style="neutral"):
     """Return explicit Mandarin, with failure available through realize_detailed."""
     return realize_detailed(graph, style).text
-
