@@ -1,0 +1,283 @@
+{
+  "created_by": "Codex independent data author",
+  "created_on": "2026-12-03",
+  "official_source": {
+    "name": "Universal Dependencies Chinese GSDSimp",
+    "uri": "https://universaldependencies.org/treebanks/zh_gsdsimp/",
+    "license": "CC BY-SA 4.0",
+    "split_sha256": {
+      "train": "956636fe612a1166e8b19e7413fee2e73d68231aca2f0455be2c616b947d629d",
+      "dev": "d03f1eeb93b16071bfbbe6c76b971554be87c9a2307b3f3a820dd7c07f73fb63",
+      "test": "3af8046a6f32477b4d5cf3dd06bbf38682a380fe77aade3f68de97e51ab94900"
+    }
+  },
+  "development": {
+    "total": 1200,
+    "positive": 960,
+    "controls": 240,
+    "levels_positive": {
+      "L1": 100,
+      "L2": 162,
+      "L3": 221,
+      "L4": 90,
+      "L5": 267,
+      "L6": 120
+    },
+    "by_origin": {
+      "structured_generator": 900,
+      "ud_gsdsimp_train": 300
+    },
+    "by_capability": {
+      "answer": 270,
+      "boundary": 1200,
+      "head": 300,
+      "pos": 300,
+      "region": 90,
+      "relation": 300,
+      "semantic": 660
+    },
+    "by_transfer": {},
+    "by_family": {
+      "attachment_scope": 30,
+      "ba": 50,
+      "bei": 40,
+      "condition_scope": 30,
+      "coordination": 90,
+      "existence": 17,
+      "explicit_question": 120,
+      "native_compound": 177,
+      "native_expanded": 101,
+      "native_simple": 22,
+      "negation_scope": 30,
+      "property": 16,
+      "quantity_attribute": 100,
+      "reported_scope": 30,
+      "role_reversal": 30,
+      "time_location_event": 120,
+      "transitive": 107,
+      "type_mismatch": 30,
+      "unauthorized_fact": 30,
+      "unknown_coreference": 30
+    },
+    "files": {
+      "prompts.A.jsonl": "0e23f74b1ae3fb1506375f43ff1646441aade1ef7fecc69fa0350089a758725d",
+      "prompts.B.jsonl": "d65dadb497fe2d92ab5bb5ba896384e391567672c22572f8f57e80824310baf6",
+      "references.jsonl": "b05fe4998edb794216c0963c2e428deb7b3cffc56e9db8e2219847df90ae162a"
+    }
+  },
+  "sealed": {
+    "total": 800,
+    "positive": 600,
+    "controls": 200,
+    "levels_positive": {
+      "L0": 60,
+      "L1": 100,
+      "L2": 140,
+      "L3": 120,
+      "L4": 60,
+      "L5": 60,
+      "L6": 60
+    },
+    "by_origin": {
+      "independent_teacher": 204,
+      "structured_generator": 396,
+      "ud_gsdsimp_test": 200
+    },
+    "by_capability": {
+      "answer": 210,
+      "boundary": 800,
+      "head": 200,
+      "pos": 260,
+      "region": 50,
+      "relation": 200,
+      "semantic": 440
+    },
+    "by_transfer": {
+      "candidate_oov_probe": 60,
+      "new_author_combination": 180,
+      "new_combination": 47,
+      "new_filler": 80,
+      "same_meaning_new_diathesis": 33
+    },
+    "by_family": {
+      "active": 11,
+      "active_equivalent": 2,
+      "alternative": 1,
+      "attachment_scope": 25,
+      "attribute": 4,
+      "attribute_sentence": 5,
+      "ba": 20,
+      "bei": 20,
+      "causal": 2,
+      "classification": 5,
+      "comparative": 2,
+      "comparison": 1,
+      "comparison_query": 2,
+      "condition_scope": 25,
+      "conditional_alternative": 1,
+      "conditional_query": 3,
+      "contrast": 4,
+      "coordination": 8,
+      "count_query": 5,
+      "dative_variant": 3,
+      "destination": 2,
+      "disposal_variant": 2,
+      "duration": 1,
+      "entity_query": 2,
+      "existence": 19,
+      "experiencer": 1,
+      "explicit_reference": 5,
+      "if": 4,
+      "instrument": 2,
+      "intransitive": 3,
+      "inventory_arithmetic": 31,
+      "language": 1,
+      "lexical_action": 7,
+      "lexical_generated": 36,
+      "lexical_noun": 10,
+      "lexical_numeral": 2,
+      "lexical_quality": 5,
+      "location": 4,
+      "location_event": 3,
+      "location_query": 2,
+      "measure_term": 1,
+      "native_compound": 35,
+      "native_expanded": 90,
+      "native_simple": 75,
+      "negation_scope": 25,
+      "negative": 1,
+      "nested_attribute": 2,
+      "ownership": 3,
+      "ownership_attribute": 2,
+      "ownership_sentence": 1,
+      "passive_equivalent": 2,
+      "purpose": 2,
+      "quantity": 2,
+      "quantity_attribute": 72,
+      "quantity_event": 4,
+      "quantity_unit": 4,
+      "recipient_query": 2,
+      "relative_location": 4,
+      "reported_scope": 25,
+      "result": 5,
+      "role_reversal": 25,
+      "sentential_intransitive": 1,
+      "sequence": 4,
+      "source": 2,
+      "source_query": 1,
+      "state_query": 1,
+      "theme_query": 3,
+      "time": 3,
+      "time_location_event": 2,
+      "time_query": 2,
+      "transfer": 3,
+      "transfer_state": 2,
+      "transitive": 26,
+      "type_mismatch": 25,
+      "unauthorized_update": 25,
+      "unknown_coreference": 25,
+      "yes_no_query": 2
+    },
+    "files": {
+      "prompts.A.jsonl": "a6d3a19b947932951d1a93cad6e793f5c12ee71da23d973bdac8a1d5acd1606c",
+      "prompts.B.jsonl": "007d265ee937212b911f62591c8099f7f63c44e0d218be3dbd2e5911ab226984",
+      "references.jsonl": "242a7c91788a4514f9ec491baaaaec0ba3028cd4726bceb6a5c2884250196009"
+    }
+  },
+  "native_test_disjoint_extra": {
+    "total": 250,
+    "positive": 250,
+    "controls": 0,
+    "levels_positive": {
+      "L2": 7,
+      "L3": 40,
+      "L5": 203
+    },
+    "by_origin": {
+      "ud_gsdsimp_test": 250
+    },
+    "by_capability": {
+      "boundary": 250,
+      "head": 250,
+      "pos": 250,
+      "relation": 250
+    },
+    "by_transfer": {},
+    "by_family": {
+      "native_compound": 203,
+      "native_expanded": 40,
+      "native_simple": 7
+    },
+    "files": {
+      "prompts.A.jsonl": "bf2d3b30140c55b26b995ebf8ab6df3bea374fc6f833bd5fe3a456872b27fddc",
+      "prompts.B.jsonl": "256a7d7d1f0d50fa0489790906e9a294c3b37eb94dc72ed502edc59558e2ebf9",
+      "references.jsonl": "87e379563a9aea115185da595d04d6fbb5d25d9583dfe97d997ac8f3bfdc7c9c"
+    }
+  },
+  "diagnostic": {
+    "pairs": {
+      "boundary": 12,
+      "pos": 12,
+      "syntax": 12
+    },
+    "files": {
+      "diagnostic.prompts.jsonl": "660c5b43d670966cc2d933bd30006baf15e0c60d021f349876730d197561935e",
+      "diagnostic.references.jsonl": "92fb2e1e81363984c6f8b5cf59f3f9f31a1f87686bbb0e62bcb420cf62a3223c"
+    }
+  },
+  "overlap_audit": {
+    "prior_normalized_prompt_texts_indexed": 11544,
+    "exact_intersection_development_and_historical": 0,
+    "exact_intersection_official_test_and_official_train_dev": 0,
+    "normalization": "NFKC and remove whitespace"
+  },
+  "positive_semantic_references": 340,
+  "independent_positive_semantic_references": 180,
+  "transfer_targeted_positives": 340,
+  "limitations": [
+    "Official test rows carry published tokens, UPOS and dependencies only. There is no native full-semantic gold.",
+    "Independent cases were individually composed by an isolated model author. No human adjudication or candidate lexical inventory audit was used.",
+    "Novel author combinations and fillers refer to development construction and vocabulary rather than proof of model/lexicon OOV.",
+    "Comparable semantics are intended target projections. An adapter must identify independently unsupported or incomparable projections.",
+    "Exact prompt overlap audit does not establish that historical course materials contain no paraphrases."
+  ],
+  "conditioned_diagnostic": {
+    "prompts.C.jsonl": {
+      "count": 200,
+      "sha256": "b8b2c2d533594aeb89f3a0d014c5886164aad996ac6bc119711a1ec1789120dd"
+    },
+    "prompts.D.jsonl": {
+      "count": 200,
+      "sha256": "7bff19771a9831b098855a5ab70f5fd5402d70981ab4fdc0312c50868cc4cabb"
+    },
+    "prompts.DnoPOS.jsonl": {
+      "count": 200,
+      "sha256": "ea7acff30ea23ca6c03e6c1811f22b4d9f094e2ed77ce4c9b7fb4dc82e513186"
+    },
+    "prompts.E.jsonl": {
+      "count": 60,
+      "sha256": "59f7f57563c58f5694c841595e1df2a66cde275eed85d0a14e947c70e0a5afed"
+    }
+  },
+  "normalization_diagnostic": {
+    "pairs": 12,
+    "cell_runs": 48,
+    "span_audit": {
+      "split_some": 1,
+      "source_coverage": 28,
+      "target_coverage": 27
+    },
+    "files": {
+      "prompts.A.jsonl": "0a41e6ea43eac9a22990543e4ca7a33ecc3448d80cb80a4784c13e9026168084",
+      "prompts.B.jsonl": "a7bdb1b6bde64febf6314ffe60e304cbf377a1cf6def8d3d02f796ad5b18e691",
+      "references.jsonl": "a24f67b37f0b3aba460c9f2bbd3183187cb861f293b4dc549e0ec58b7bb82af2",
+      "alignments.jsonl": "cb51e499f456489eee1e2a289cfdf017726e3139ddf557fefb8813cb52547cc6"
+    },
+    "origin": "independent_teacher_synthetic_colloquial"
+  },
+  "semantic_signature_audit": {
+    "development_unique_exact_targets": 637,
+    "sealed_unique_exact_targets": 318,
+    "exact_cross_split_semantic_target_intersection": 0
+  }
+}

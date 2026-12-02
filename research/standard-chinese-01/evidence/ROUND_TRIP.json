@@ -1,0 +1,117 @@
+{
+  "counts": {
+    "inputs": 35,
+    "rendered_with_graph": 15,
+    "core_graph_preserved": 13,
+    "preserved_original_classifier": 3
+  },
+  "evidence": [
+    {
+      "case": "STCN-PUB-001",
+      "normalized_wording": "三个红色的苹果",
+      "core_equal": true,
+      "before": "c00e43656ce4483aa9198f9a1caee12818d549f0322df66da3e252b8866d608c",
+      "after": "c00e43656ce4483aa9198f9a1caee12818d549f0322df66da3e252b8866d608c"
+    },
+    {
+      "case": "STCN-PUB-008",
+      "normalized_wording": "苹果在桌子上。",
+      "core_equal": true,
+      "before": "a95628f81088e111f50fd776608c88aaaf924687ad08cc54dedbeb06f5617359",
+      "after": "a95628f81088e111f50fd776608c88aaaf924687ad08cc54dedbeb06f5617359"
+    },
+    {
+      "case": "STCN-PUB-011",
+      "normalized_wording": "小王正在跑。",
+      "core_equal": true,
+      "before": "f4e61291325b98c67afeffff7217b3a01ee483e6a2f10d97d76dbc9a7bb3022a",
+      "after": "f4e61291325b98c67afeffff7217b3a01ee483e6a2f10d97d76dbc9a7bb3022a"
+    },
+    {
+      "case": "STCN-PUB-012",
+      "normalized_wording": "小王买了苹果。",
+      "core_equal": true,
+      "before": "a565d1fbe3196ff555005d51970c20b3b138a8204579e2d550fb6c5feb00c628",
+      "after": "a565d1fbe3196ff555005d51970c20b3b138a8204579e2d550fb6c5feb00c628"
+    },
+    {
+      "case": "STCN-PUB-013",
+      "normalized_wording": "公司买了设备。",
+      "core_equal": true,
+      "before": "1d0cf21af4f2c148933131dfc0d1e6ca1f1ffce9267c1c884ae88d20cd64da3a",
+      "after": "1d0cf21af4f2c148933131dfc0d1e6ca1f1ffce9267c1c884ae88d20cd64da3a"
+    },
+    {
+      "case": "STCN-PUB-014",
+      "normalized_wording": "小李读了这本书。",
+      "core_equal": false,
+      "before": "e3c19eae4bf142c1910a8f4a034c88a443aaf6e7d7764a6f65853d10b2da3051",
+      "after": null
+    },
+    {
+      "case": "STCN-PUB-015",
+      "normalized_wording": "小王昨天买了三个红色的苹果。",
+      "core_equal": true,
+      "before": "6139167bb1aae37c6fa5885d6844692e21602ee0c7b4d7a8a37df049874fcd6d",
+      "after": "6139167bb1aae37c6fa5885d6844692e21602ee0c7b4d7a8a37df049874fcd6d"
+    },
+    {
+      "case": "STCN-PUB-017",
+      "normalized_wording": "小王把苹果放在桌子上。",
+      "core_equal": true,
+      "before": "17688fbe401336b40e5acb134757f42a7d09289690085835a34c968a799f964a",
+      "after": "17688fbe401336b40e5acb134757f42a7d09289690085835a34c968a799f964a"
+    },
+    {
+      "case": "STCN-PUB-019",
+      "normalized_wording": "小王给了小李一个苹果。",
+      "core_equal": true,
+      "before": "7e6a6027ed5672fce9f12d96d5aeea215cd81694bab656af34414181b03a776a",
+      "after": "7e6a6027ed5672fce9f12d96d5aeea215cd81694bab656af34414181b03a776a"
+    },
+    {
+      "case": "STCN-PUB-024",
+      "normalized_wording": "小王没确认钥匙在抽屉里。",
+      "core_equal": true,
+      "before": "c2bbbaa7a0f479dc64513e694b7a5c6d89cf2e26d0a769fdd19c120b5e36270a",
+      "after": "c2bbbaa7a0f479dc64513e694b7a5c6d89cf2e26d0a769fdd19c120b5e36270a"
+    },
+    {
+      "case": "STCN-PUB-026",
+      "normalized_wording": "先小王买了苹果，然后小王把苹果放在桌子上。",
+      "core_equal": false,
+      "before": "bab88f4031288a066d5b50b2f33a053b5146ea01604fe60338edd5a1d2616421",
+      "after": "14663b4a3125da9448eb66959cdc2fbe5f11446b4c29ef2d5070800207cab532"
+    },
+    {
+      "case": "STCN-PUB-028",
+      "normalized_wording": "这个苹果在哪里？",
+      "core_equal": true,
+      "before": "a7cd2fee8fd2874e9cc6571062a7fb4e139bf9a0fb41a7d0aec278eefaae9a9e",
+      "after": "a7cd2fee8fd2874e9cc6571062a7fb4e139bf9a0fb41a7d0aec278eefaae9a9e"
+    },
+    {
+      "case": "STCN-PUB-030",
+      "normalized_wording": "小王认为苹果在桌子上。",
+      "core_equal": true,
+      "before": "084d3e068ca2969b382840534545ed3f48bc71e02c745b6ea289cad9b1ddcaf7",
+      "after": "084d3e068ca2969b382840534545ed3f48bc71e02c745b6ea289cad9b1ddcaf7"
+    },
+    {
+      "case": "STCN-PUB-032",
+      "normalized_wording": "小王的苹果",
+      "core_equal": true,
+      "before": "0dfa16631a9ced45e8909a7a26756dd10a4b9363def918bdd58c2864afb05dd4",
+      "after": "0dfa16631a9ced45e8909a7a26756dd10a4b9363def918bdd58c2864afb05dd4"
+    },
+    {
+      "case": "STCN-PUB-033",
+      "normalized_wording": "小王说小李不买苹果。",
+      "core_equal": true,
+      "before": "4a3a156078c8a6bc033f65b2988efd39f9726ac9c38dd2facf30e018148efcf4",
+      "after": "4a3a156078c8a6bc033f65b2988efd39f9726ac9c38dd2facf30e018148efcf4"
+    }
+  ],
+  "prediction_sha256": "f4a676ba0aa38f6415f54fbdb19bbc40c70dd902d51b7984e88c680128d851b2",
+  "scope": "public development round-trip; only conserved projected graph features are compared; no independent wording certificate"
+}
