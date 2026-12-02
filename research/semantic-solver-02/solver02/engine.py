@@ -6,10 +6,12 @@ from math import tanh
 
 from scvc02.engine import canonical
 from solver01.engine import SolverEngine
+from .aliases import ExactSenseKeys
+from .construction import ConstructionAnalysis, ConstructionRecoveryAnalysis, attach_knowledge
 from .scoring import DEFAULT_WEIGHTS, MIN_MARGIN, MIN_SCORE, choose, identity, measure, score, valid_weights
 from .search import GradedAnalysis, GradedRecoveryAnalysis
 
-MODES = ("legacy-rank", "rank", "graded", "learned", "memory-only", "hybrid")
+MODES = ("legacy-rank", "rank", "graded", "learned", "construction", "memory-only", "hybrid")
 RANK_ONLY = frozenset(("legacy-rank", "rank", "memory-only"))
 
 
@@ -26,6 +28,13 @@ class GradedEngine(SolverEngine):
         self.upstream_weights = {"role": 1.0, "lexical": .4, "open": 1.15, "construction": .5}
         self.analysis_type = GradedAnalysis
         self.recovery_type = GradedRecoveryAnalysis
+        self.exact_sense_keys = None
+        if mode in {"construction", "hybrid"}:
+            self.analysis_type = ConstructionAnalysis
+            self.recovery_type = ConstructionRecoveryAnalysis
+            attach_knowledge(self)
+            if "exact-aliases" not in self.disabled:
+                self.exact_sense_keys = ExactSenseKeys(self.source_lexemes)
 
     def _work(self, args, forest):
         if self.mode in RANK_ONLY:
@@ -113,7 +122,21 @@ class GradedEngine(SolverEngine):
             if ranked:
                 lead = max(ranked, key=lambda item: (item["score"], item["complete"]))
                 output.append(dict(lead, candidate_id=identity(lead["graph"])))
-        return sorted(output, key=lambda row: (-row["score"], row["candidate_id"]))
+        ordered = sorted(output, key=lambda row: (-row["score"], row["candidate_id"]))
+        if self.exact_sense_keys is None:
+            return ordered
+        unique = {}
+        for item in ordered:
+            key, aliases = self.exact_sense_keys.graph(item["graph"])
+            if key in unique:
+                unique[key].setdefault("exact_alias_alternatives", []).append(
+                    {"candidate_id":item["candidate_id"],"graph":item["graph"],"evidence":item["evidence"],
+                     "derivations":item["derivations"],"source_keys":aliases})
+            else:
+                if aliases and verbose:
+                    item["exact_source_keys"] = aliases
+                unique[key] = item
+        return list(unique.values())
 
     def parse(self, text, route="joint", budget=2048, context=None, trace=False, *, beam=16,
               display=12, diagnostic=False):
