@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FDA optional capture configuration",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "fda.config.v1"
+    },
+    "mode": {
+      "enum": [
+        "off",
+        "counters",
+        "full"
+      ],
+      "default": "off"
+    },
+    "cap": {
+      "type": "integer",
+      "minimum": 0,
+      "default": 2000
+    }
+  },
+  "required": [
+    "schema_version"
+  ]
+}

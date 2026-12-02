@@ -1,0 +1,339 @@
+{
+  "reasoning": {
+    "schema_version": "fda.diagnosis.v1",
+    "privacy": "LOCAL_ONLY",
+    "frontier": [
+      {
+        "stage": "premises",
+        "code": "REASON.PREMISE",
+        "scope": "controlled fixture",
+        "refs": [
+          "baseline:horn-1:0:eefc023f09c298ad:2"
+        ],
+        "unobserved_prerequisites": [],
+        "certainty": "OBSERVED_FRONTIER"
+      }
+    ],
+    "observations": [
+      {
+        "stage": "goal",
+        "state": "PASS",
+        "code": "GOAL_RECEIVED",
+        "scope": "controlled fixture",
+        "refs": [
+          "baseline:horn-1:0:eefc023f09c298ad:1"
+        ]
+      },
+      {
+        "stage": "premises",
+        "state": "FAIL_IN_DECLARED_SCOPE",
+        "code": "REASON.PREMISE",
+        "scope": "controlled fixture",
+        "refs": [
+          "baseline:horn-1:0:eefc023f09c298ad:2"
+        ]
+      },
+      {
+        "stage": "proof",
+        "state": "FAIL_IN_DECLARED_SCOPE",
+        "code": "REASON.PROOF",
+        "scope": "controlled fixture",
+        "refs": [
+          "baseline:horn-1:0:eefc023f09c298ad:3"
+        ]
+      }
+    ],
+    "hypotheses": [
+      {
+        "code": "REASON.PREMISE",
+        "scope": "joint prerequisites in controlled rules",
+        "supports": [
+          "baseline:horn-1:0:eefc023f09c298ad:2"
+        ],
+        "counters": [],
+        "experiment": {
+          "status": "TARGET_RESCUED",
+          "factors": [
+            "address",
+            "stock"
+          ],
+          "loss_reduction": 1.0,
+          "causal_claim": false,
+          "evidence_grade": "PAIRED_RESTORED_SHAM",
+          "interpretation": "observed effect of this intervention within frozen case; not unique root cause",
+          "receipt_refs": [
+            "baseline:baseline",
+            "treatment:treatment",
+            "restore:restore",
+            "sham:sham"
+          ]
+        },
+        "evidence_grade": "PAIRED_RESTORED_SHAM"
+      }
+    ],
+    "supported_causes": [
+      "REASON.PREMISE"
+    ],
+    "primary_cause": "UNLOCALIZED"
+  },
+  "action": {
+    "schema_version": "fda.diagnosis.v1",
+    "privacy": "LOCAL_ONLY",
+    "frontier": [
+      {
+        "stage": "preconditions",
+        "code": "ACTION.PRECONDITION",
+        "scope": "controlled fixture",
+        "refs": [
+          "baseline:move-1:0:6d11da8fff3bd578:4"
+        ],
+        "unobserved_prerequisites": [],
+        "certainty": "OBSERVED_FRONTIER"
+      }
+    ],
+    "observations": [
+      {
+        "stage": "goal",
+        "state": "PASS",
+        "code": "REQUEST_RECEIVED",
+        "scope": "controlled fixture",
+        "refs": [
+          "baseline:move-1:0:6d11da8fff3bd578:1"
+        ]
+      },
+      {
+        "stage": "plan",
+        "state": "PASS",
+        "code": "TRANSFER_PLAN",
+        "scope": "controlled fixture",
+        "refs": [
+          "baseline:move-1:0:6d11da8fff3bd578:2"
+        ]
+      },
+      {
+        "stage": "authorization",
+        "state": "PASS",
+        "code": "ACTION.PERMISSION",
+        "scope": "controlled fixture",
+        "refs": [
+          "baseline:move-1:0:6d11da8fff3bd578:3"
+        ]
+      },
+      {
+        "stage": "preconditions",
+        "state": "FAIL_IN_DECLARED_SCOPE",
+        "code": "ACTION.PRECONDITION",
+        "scope": "controlled fixture",
+        "refs": [
+          "baseline:move-1:0:6d11da8fff3bd578:4"
+        ]
+      }
+    ],
+    "hypotheses": [
+      {
+        "code": "ACTION.PRECONDITION",
+        "scope": "authorized dry-run stock",
+        "supports": [
+          "baseline:move-1:0:6d11da8fff3bd578:4"
+        ],
+        "counters": [],
+        "experiment": {
+          "status": "TARGET_RESCUED",
+          "factors": [
+            "stock"
+          ],
+          "loss_reduction": 1.0,
+          "causal_claim": false,
+          "evidence_grade": "PAIRED_RESTORED_SHAM",
+          "interpretation": "observed effect of this intervention within frozen case; not unique root cause",
+          "receipt_refs": [
+            "baseline:baseline",
+            "treatment:treatment",
+            "restore:restore",
+            "sham:sham"
+          ]
+        },
+        "evidence_grade": "PAIRED_RESTORED_SHAM"
+      }
+    ],
+    "supported_causes": [
+      "ACTION.PRECONDITION"
+    ],
+    "primary_cause": "ACTION.PRECONDITION"
+  },
+  "permission_control": {
+    "correct_denial": true,
+    "failure_frontier": []
+  },
+  "reasoning_intervention": {
+    "status": "TARGET_RESCUED",
+    "factors": [
+      "address",
+      "stock"
+    ],
+    "loss_reduction": 1.0,
+    "causal_claim": false,
+    "evidence_grade": "PAIRED_RESTORED_SHAM",
+    "interpretation": "observed effect of this intervention within frozen case; not unique root cause",
+    "receipt_refs": [
+      "baseline:baseline",
+      "treatment:treatment",
+      "restore:restore",
+      "sham:sham"
+    ]
+  },
+  "action_intervention": {
+    "status": "TARGET_RESCUED",
+    "factors": [
+      "stock"
+    ],
+    "loss_reduction": 1.0,
+    "causal_claim": false,
+    "evidence_grade": "PAIRED_RESTORED_SHAM",
+    "interpretation": "observed effect of this intervention within frozen case; not unique root cause",
+    "receipt_refs": [
+      "baseline:baseline",
+      "treatment:treatment",
+      "restore:restore",
+      "sham:sham"
+    ]
+  },
+  "kva": {
+    "schema_version": "fda.kva.v1",
+    "privacy": "LOCAL_ONLY",
+    "method": "EXACT_MEASURED_FACTORIAL",
+    "value": "loss",
+    "case_id": "horn-1",
+    "invariant_sha256": "db90b0cdd2d45b010c7b626b493ccbcbaed404a71d0794a47f7ca6382f68d349",
+    "factors": [
+      "address",
+      "stock"
+    ],
+    "restored_ref": "restore:restore",
+    "sham_ref": "sham:sham",
+    "cells": [
+      {
+        "factors": [],
+        "value": -1.0,
+        "target_pass": false,
+        "loss": 1.0,
+        "outcome_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "receipt_ref": "cell-:cell-"
+      },
+      {
+        "factors": [
+          "address"
+        ],
+        "value": -1.0,
+        "target_pass": false,
+        "loss": 1.0,
+        "outcome_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "receipt_ref": "cell-address:cell-address"
+      },
+      {
+        "factors": [
+          "address",
+          "stock"
+        ],
+        "value": -0.0,
+        "target_pass": true,
+        "loss": 0.0,
+        "outcome_sha256": "9e08e0517200c8ceea316596d935d245fbd94c6cad4afa1803b4987c27d2a3c6",
+        "receipt_ref": "cell-address-stock:cell-address-stock"
+      },
+      {
+        "factors": [
+          "stock"
+        ],
+        "value": -1.0,
+        "target_pass": false,
+        "loss": 1.0,
+        "outcome_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "receipt_ref": "cell-stock:cell-stock"
+      }
+    ]
+  },
+  "shapley": {
+    "address": 0.5,
+    "stock": 0.5
+  },
+  "ebp": {
+    "schema_version": "fda.ebp.v1",
+    "privacy": "LOCAL_ONLY",
+    "stage": "premises",
+    "destination": "TEACH_CANDIDATE_OR_CONTRACT",
+    "evidence_refs": [
+      "baseline:horn-1:0:eefc023f09c298ad:2"
+    ]
+  },
+  "census": {
+    "schema_version": "fda.census.v1",
+    "groups": [
+      {
+        "cohort": "horn-proof",
+        "arm": "baseline",
+        "metric": "functional",
+        "unit": "case",
+        "split": "control",
+        "N": 1,
+        "eligible": 1,
+        "stage_counts": {
+          "premises": 1
+        },
+        "stage_denominator": 1,
+        "failure_denominator": 1,
+        "primary_cause_counts": {
+          "UNLOCALIZED": 1
+        },
+        "nonexclusive_supported_cause_counts": {
+          "REASON.PREMISE": 1
+        },
+        "visibility_flags": {},
+        "acceptance_scored_N": 0,
+        "accepted_correct": 0,
+        "accepted_wrong": 0,
+        "accepted_precision": null
+      },
+      {
+        "cohort": "inventory-dry-run",
+        "arm": "baseline",
+        "metric": "functional",
+        "unit": "case",
+        "split": "control",
+        "N": 1,
+        "eligible": 1,
+        "stage_counts": {
+          "preconditions": 1
+        },
+        "stage_denominator": 1,
+        "failure_denominator": 1,
+        "primary_cause_counts": {
+          "ACTION.PRECONDITION": 1
+        },
+        "nonexclusive_supported_cause_counts": {
+          "ACTION.PRECONDITION": 1
+        },
+        "visibility_flags": {},
+        "acceptance_scored_N": 0,
+        "accepted_correct": 0,
+        "accepted_wrong": 0,
+        "accepted_precision": null
+      }
+    ],
+    "warning": "Cohorts may overlap. Do not sum them or treat stage labels as causes. Multi-cause counts are nonexclusive."
+  },
+  "capture_modes": {
+    "off": {
+      "outcome_matches_full": true,
+      "retained": 0
+    },
+    "counters": {
+      "outcome_matches_full": true,
+      "retained": 0
+    },
+    "full": {
+      "outcome_matches_full": true,
+      "retained": 7
+    }
+  }
+}

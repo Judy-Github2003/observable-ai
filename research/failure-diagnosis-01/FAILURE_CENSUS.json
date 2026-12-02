@@ -1,0 +1,785 @@
+{
+  "schema_version": "fda.research.census.v1",
+  "task": "FDA-01",
+  "scope": "historical diagnostics; cohorts can overlap",
+  "reason_census": {
+    "F01": {
+      "technical_name": "LEXICAL_SPAN",
+      "description_zh": "词形/分词候选",
+      "validated_scopes": {}
+    },
+    "F02": {
+      "technical_name": "SENSE_INVENTORY",
+      "description_zh": "正确义项缺失",
+      "validated_scopes": {}
+    },
+    "F03": {
+      "technical_name": "TYPE_MAPPING",
+      "description_zh": "类型或来源映射",
+      "validated_scopes": {},
+      "observed_missing_surface_mapping_occurrences": {
+        "train": 12450,
+        "dev": 860,
+        "test": 1685
+      }
+    },
+    "F04": {
+      "technical_name": "PREDICATE_ANCHOR",
+      "description_zh": "谓词身份及跨度",
+      "validated_scopes": {}
+    },
+    "F05": {
+      "technical_name": "FRAME_COVERAGE",
+      "description_zh": "谓词配价合同",
+      "validated_scopes": {}
+    },
+    "F06": {
+      "technical_name": "ARGUMENT_DOMAIN",
+      "description_zh": "论元候选域",
+      "validated_scopes": {}
+    },
+    "F07": {
+      "technical_name": "ROLE_BINDING",
+      "description_zh": "论元角色绑定",
+      "validated_scopes": {}
+    },
+    "F08": {
+      "technical_name": "CONSTRUCTION",
+      "description_zh": "构式转换合同",
+      "validated_scopes": {}
+    },
+    "F09": {
+      "technical_name": "COMPOSITION",
+      "description_zh": "递归组合",
+      "validated_scopes": {}
+    },
+    "F10": {
+      "technical_name": "SCOPE",
+      "description_zh": "作用域",
+      "validated_scopes": {
+        "forced_wrong_graph_negative_controls_128": 18
+      }
+    },
+    "F11": {
+      "technical_name": "CONSTRAINT_REJECT",
+      "description_zh": "错误约束拒绝",
+      "validated_scopes": {}
+    },
+    "F12": {
+      "technical_name": "SEARCH_LIMIT",
+      "description_zh": "搜索预算或保留限制",
+      "validated_scopes": {
+        "graph_stratified_panel_450": 66
+      }
+    },
+    "F13": {
+      "technical_name": "FEATURE_COLLISION",
+      "description_zh": "表征/评分特征碰撞",
+      "validated_scopes": {},
+      "actual_vector_and_offset_collisions": {
+        "development_W1": {
+          "eligible": 61,
+          "observed": 0
+        },
+        "historical_strict_SL01": {
+          "eligible": 5,
+          "observed": 0
+        }
+      }
+    },
+    "F14": {
+      "technical_name": "RANKING",
+      "description_zh": "排序",
+      "validated_scopes": {}
+    },
+    "F15": {
+      "technical_name": "ACCEPTANCE",
+      "description_zh": "接受策略",
+      "validated_scopes": {
+        "graph_stratified_panel_450": 30
+      }
+    },
+    "F16": {
+      "technical_name": "MEMORY_STATE",
+      "description_zh": "指代/更正/状态",
+      "validated_scopes": {
+        "historical_correction_regressions_16": 10
+      }
+    },
+    "F17": {
+      "technical_name": "EXECUTION",
+      "description_zh": "Def/执行",
+      "validated_scopes": {}
+    },
+    "F18": {
+      "technical_name": "REALIZATION",
+      "description_zh": "表达",
+      "validated_scopes": {}
+    },
+    "F19": {
+      "technical_name": "REFERENCE",
+      "description_zh": "参考歧义或评分口径",
+      "validated_scopes": {}
+    },
+    "UNLOCALIZED": {
+      "technical_name": "UNLOCALIZED",
+      "description_zh": "证据不足",
+      "validated_scopes": {},
+      "unique_primary_cause_unidentified": {
+        "challenge/SL01/strict": 572,
+        "development/W0/strict": 2404,
+        "development/W1/strict": 2090,
+        "historical_custody/SL01/strict": 743,
+        "historical_positive_dialogue": 181,
+        "historical_39_dialogue_failures": 22
+      }
+    }
+  },
+  "by_observed_stage": {
+    "development_live": {
+      "mode": "development",
+      "cases": 4011,
+      "root_projection_uses_pinned_comparator": true,
+      "counts": {
+        "development": 4004,
+        "development/any_observation_cap_omitted": 2849,
+        "development/feature_collision_eligible": 61,
+        "development/feature_collision_observed": 0,
+        "development/feature_collision_unknown": 0,
+        "no_graph_reference_or_native_separate": 7
+      },
+      "groups": {
+        "development": {
+          "FIRST_CORRECT_NOT_ACCEPTED": 171,
+          "fit/FIRST_CORRECT_NOT_ACCEPTED": 112,
+          "CORRECT_ACCEPTED": 1914,
+          "fit/CORRECT_ACCEPTED": 1462,
+          "SOME_EXPECTED_BINDINGS_OBSERVED_NO_CORRECT_ROOT": 1162,
+          "fit/SOME_EXPECTED_BINDINGS_OBSERVED_NO_CORRECT_ROOT": 773,
+          "calibration/SOME_EXPECTED_BINDINGS_OBSERVED_NO_CORRECT_ROOT": 248,
+          "tune/FIRST_CORRECT_NOT_ACCEPTED": 27,
+          "tune/CORRECT_ACCEPTED": 197,
+          "RETENTION_MISS_OBSERVED": 75,
+          "fit/RETENTION_MISS_OBSERVED": 61,
+          "calibration/FIRST_CORRECT_NOT_ACCEPTED": 32,
+          "LAYOUT_OBSERVED_NO_EXACT_OVERT_VALUE_ASSIGNMENT_OBSERVED": 597,
+          "calibration/LAYOUT_OBSERVED_NO_EXACT_OVERT_VALUE_ASSIGNMENT_OBSERVED": 91,
+          "calibration/CORRECT_ACCEPTED": 255,
+          "PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 24,
+          "calibration/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 24,
+          "fit/LAYOUT_OBSERVED_NO_EXACT_OVERT_VALUE_ASSIGNMENT_OBSERVED": 477,
+          "RANKING_MISS": 61,
+          "fit/RANKING_MISS": 50,
+          "tune/SOME_EXPECTED_BINDINGS_OBSERVED_NO_CORRECT_ROOT": 141,
+          "tune/LAYOUT_OBSERVED_NO_EXACT_OVERT_VALUE_ASSIGNMENT_OBSERVED": 29,
+          "calibration/RETENTION_MISS_OBSERVED": 8,
+          "calibration/RANKING_MISS": 10,
+          "tune/RETENTION_MISS_OBSERVED": 6,
+          "tune/RANKING_MISS": 1
+        }
+      },
+      "comparisons_to_archived_baseline": {},
+      "capture_sha256": "00bb2cdd284bfc8ac6edd192a357193e4dfe274e526f11e4405fccf88ec55857",
+      "private_case_index_sha256": "a1d5d0742516feff7816d2698534cfbf469f871a5d5a061f7078dfb0fefe54dc",
+      "notes": "Element identities anywhere in local spans; roles are value projections. Absence inside observed slice is not a verified cause."
+    },
+    "historical_live": {
+      "mode": "historical",
+      "cases": 1242,
+      "root_projection_uses_pinned_comparator": true,
+      "counts": {
+        "strict": 770,
+        "strict/any_observation_cap_omitted": 8,
+        "strict/feature_collision_eligible": 5,
+        "strict/feature_collision_observed": 0,
+        "strict/feature_collision_unknown": 0,
+        "structure_only": 63,
+        "structure_only/any_observation_cap_omitted": 2,
+        "no_graph_reference_or_native_separate": 1001
+      },
+      "groups": {
+        "strict": {
+          "CORRECT_ACCEPTED": 27,
+          "event/form-00/CORRECT_ACCEPTED": 4,
+          "event/form-01/CORRECT_ACCEPTED": 9,
+          "PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 583,
+          "event/form-02/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 22,
+          "event/form-03/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 22,
+          "event/form-04/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 21,
+          "event/form-05/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 22,
+          "event/form-06/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 22,
+          "event/form-07/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 22,
+          "event/form-08/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 22,
+          "event/form-09/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 22,
+          "event/form-10/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 21,
+          "LAYOUT_OBSERVED_NO_EXACT_OVERT_VALUE_ASSIGNMENT_OBSERVED": 23,
+          "event/form-12/LAYOUT_OBSERVED_NO_EXACT_OVERT_VALUE_ASSIGNMENT_OBSERVED": 16,
+          "event/form-13/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 22,
+          "event/form-14/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 18,
+          "event/form-00/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 11,
+          "event/form-01/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 10,
+          "event/form-12/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 6,
+          "FIRST_CORRECT_NOT_ACCEPTED": 10,
+          "event/form-01/FIRST_CORRECT_NOT_ACCEPTED": 3,
+          "event/form-14/LAYOUT_OBSERVED_NO_EXACT_OVERT_VALUE_ASSIGNMENT_OBSERVED": 4,
+          "event/form-04/LAYOUT_OBSERVED_NO_EXACT_OVERT_VALUE_ASSIGNMENT_OBSERVED": 1,
+          "event/form-00/FIRST_CORRECT_NOT_ACCEPTED": 3,
+          "RANKING_MISS": 5,
+          "event/form-00/RANKING_MISS": 3,
+          "event/form-00/LAYOUT_OBSERVED_NO_EXACT_OVERT_VALUE_ASSIGNMENT_OBSERVED": 1,
+          "event/form-10/LAYOUT_OBSERVED_NO_EXACT_OVERT_VALUE_ASSIGNMENT_OBSERVED": 1,
+          "SOME_EXPECTED_BINDINGS_OBSERVED_NO_CORRECT_ROOT": 122,
+          "scope/if-leading/SOME_EXPECTED_BINDINGS_OBSERVED_NO_CORRECT_ROOT": 12,
+          "scope/if-leading/CORRECT_ACCEPTED": 4,
+          "scope/if-leading/FIRST_CORRECT_NOT_ACCEPTED": 1,
+          "scope/if-leading/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 3,
+          "scope/if-leading/RANKING_MISS": 1,
+          "scope/if-trailing/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 21,
+          "scope/unless/SOME_EXPECTED_BINDINGS_OBSERVED_NO_CORRECT_ROOT": 13,
+          "scope/unless/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 6,
+          "scope/unless/CORRECT_ACCEPTED": 2,
+          "scope/reverse-cause/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 7,
+          "scope/reverse-cause/SOME_EXPECTED_BINDINGS_OBSERVED_NO_CORRECT_ROOT": 11,
+          "scope/reverse-cause/CORRECT_ACCEPTED": 3,
+          "scope/forward-cause/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 21,
+          "scope/prior/CORRECT_ACCEPTED": 3,
+          "scope/prior/SOME_EXPECTED_BINDINGS_OBSERVED_NO_CORRECT_ROOT": 7,
+          "scope/prior/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 8,
+          "scope/prior/FIRST_CORRECT_NOT_ACCEPTED": 2,
+          "scope/prior/RANKING_MISS": 1,
+          "scope/following/SOME_EXPECTED_BINDINGS_OBSERVED_NO_CORRECT_ROOT": 13,
+          "scope/following/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 5,
+          "scope/following/FIRST_CORRECT_NOT_ACCEPTED": 1,
+          "scope/following/CORRECT_ACCEPTED": 2,
+          "scope/simultaneous/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 21,
+          "scope/independent/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 5,
+          "scope/independent/SOME_EXPECTED_BINDINGS_OBSERVED_NO_CORRECT_ROOT": 16,
+          "scope/concession/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 12,
+          "scope/concession/SOME_EXPECTED_BINDINGS_OBSERVED_NO_CORRECT_ROOT": 9,
+          "scope/concession-modal/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 16,
+          "scope/concession-modal/SOME_EXPECTED_BINDINGS_OBSERVED_NO_CORRECT_ROOT": 5,
+          "scope/choice/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 21,
+          "scope/disjunction/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 21,
+          "scope/addition/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 21,
+          "scope/purpose/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 21,
+          "scope/necessity/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 21,
+          "scope/sufficiency/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 21,
+          "scope/sequence/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 9,
+          "scope/sequence/SOME_EXPECTED_BINDINGS_OBSERVED_NO_CORRECT_ROOT": 12,
+          "scope/negated-alternative/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 21,
+          "scope/goal-condition/SOME_EXPECTED_BINDINGS_OBSERVED_NO_CORRECT_ROOT": 12,
+          "scope/goal-condition/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 9,
+          "scope/inferred-opposition/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 21,
+          "scope/time-negation/SOME_EXPECTED_BINDINGS_OBSERVED_NO_CORRECT_ROOT": 12,
+          "scope/time-negation/PREDICATES_OBSERVED_NO_MATCHING_LAYOUT_OBSERVED": 9
+        },
+        "structure_only": {
+          "STRUCTURE_ONLY_KEEP_PRIOR_METRIC": 63,
+          "scope/denied-cause/STRUCTURE_ONLY_KEEP_PRIOR_METRIC": 21,
+          "scope/quotation/STRUCTURE_ONLY_KEEP_PRIOR_METRIC": 21,
+          "scope/quoted-conditional/STRUCTURE_ONLY_KEEP_PRIOR_METRIC": 21
+        }
+      },
+      "comparisons_to_archived_baseline": {
+        "turns": 1834,
+        "status_different": 0,
+        "top1_different": 0,
+        "graph_different": 0,
+        "answer_different": 0,
+        "state_different": 0,
+        "retained_different": 0,
+        "generated_different": 0,
+        "accepted_different": 0,
+        "search_limited_different": 0,
+        "score_different": 0,
+        "margin_different": 0,
+        "query_trace_different": 0
+      },
+      "capture_sha256": "748aeb6c5995b41c00333ac85dcb3eeea48fbc594fa043ec246c07ccc90fa196",
+      "private_case_index_sha256": "5a2862a5251e283ba5cd307ed4dde08770e1ae685e6f2080943dc5997878e5d8",
+      "notes": "Element identities anywhere in local spans; roles are value projections. Absence inside observed slice is not a verified cause."
+    },
+    "challenge_live": {
+      "mode": "challenge",
+      "cases": 600,
+      "root_projection_uses_pinned_comparator": true,
+      "counts": {
+        "strict": 600,
+        "strict/any_observation_cap_omitted": 542,
+        "strict/feature_collision_eligible": 6,
+        "strict/feature_collision_observed": 0,
+        "strict/feature_collision_unknown": 0
+      },
+      "groups": {
+        "strict": {
+          "LAYOUT_OBSERVED_NO_EXACT_OVERT_VALUE_ASSIGNMENT_OBSERVED": 189,
+          "controlled_operator/LAYOUT_OBSERVED_NO_EXACT_OVERT_VALUE_ASSIGNMENT_OBSERVED": 189,
+          "SOME_EXPECTED_BINDINGS_OBSERVED_NO_CORRECT_ROOT": 356,
+          "controlled_operator/SOME_EXPECTED_BINDINGS_OBSERVED_NO_CORRECT_ROOT": 356,
+          "RETENTION_MISS_OBSERVED": 18,
+          "controlled_operator/RETENTION_MISS_OBSERVED": 18,
+          "CORRECT_ACCEPTED": 28,
+          "controlled_operator/CORRECT_ACCEPTED": 28,
+          "FIRST_CORRECT_NOT_ACCEPTED": 3,
+          "controlled_operator/FIRST_CORRECT_NOT_ACCEPTED": 3,
+          "RANKING_MISS": 6,
+          "controlled_operator/RANKING_MISS": 6
+        }
+      },
+      "comparisons_to_archived_baseline": {
+        "turns": 600,
+        "status_different": 0,
+        "top1_different": 0,
+        "graph_different": 0,
+        "answer_different": 0,
+        "state_different": 0,
+        "retained_different": 0,
+        "generated_different": 0,
+        "accepted_different": 0,
+        "search_limited_different": 0,
+        "score_different": 0,
+        "margin_different": 0,
+        "query_trace_different": 0
+      },
+      "capture_sha256": "3232f70ff632b07acbc10c9d0ae13a466c002c91116aee30912c6599344767a8",
+      "private_case_index_sha256": "eb99bd6d6d2b625270e188c0525cbee4a22003ccce205fc46806f4d16cdbb932",
+      "notes": "Element identities anywhere in local spans; roles are value projections. Absence inside observed slice is not a verified cause."
+    }
+  },
+  "frozen_graph_counts": {
+    "challenge/R05_ONLY/historical_17": {
+      "accepted": 17,
+      "accepted_correct": 1,
+      "accepted_wrong": 16,
+      "any_anchor_span_recorded/None": 1,
+      "cause/UNLOCALIZED": 16,
+      "denominator": 17,
+      "expected_predicate_any_path_seen_in_root/True": 1,
+      "expected_predicate_at_reference_path_seen_in_root/True": 1,
+      "feature_collision_eligible": 0,
+      "feature_collision_hit": 0,
+      "generated": 1,
+      "limited": 16,
+      "local_layout/NOT_CAPTURED": 17,
+      "missing_correct_root/any_anchor_span_recorded/None": 16,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/True": 16,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/True": 16,
+      "retained": 1,
+      "stage/CORRECT_ACCEPTED": 1,
+      "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16,
+      "top1": 1
+    },
+    "challenge/R05_ONLY/strict": {
+      "accepted": 137,
+      "accepted_correct": 21,
+      "accepted_wrong": 116,
+      "any_anchor_span_recorded/None": 51,
+      "cause/UNLOCALIZED": 579,
+      "denominator": 600,
+      "expected_predicate_any_path_seen_in_root/True": 51,
+      "expected_predicate_at_reference_path_seen_in_root/True": 51,
+      "feature_collision_eligible": 0,
+      "feature_collision_hit": 0,
+      "generated": 51,
+      "limited": 579,
+      "local_layout/NOT_CAPTURED": 600,
+      "missing_correct_root/any_anchor_span_recorded/None": 549,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/True": 549,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/True": 549,
+      "retained": 32,
+      "stage/CORRECT_ACCEPTED": 21,
+      "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+      "stage/RANKING_MISS": 8,
+      "stage/RETENTION_OR_VALIDATION_MISS": 19,
+      "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 549,
+      "top1": 24
+    },
+    "challenge/SL01/historical_17": {
+      "accepted": 17,
+      "accepted_correct": 1,
+      "accepted_wrong": 16,
+      "any_anchor_span_recorded/None": 1,
+      "cause/UNLOCALIZED": 16,
+      "denominator": 17,
+      "expected_predicate_any_path_seen_in_root/True": 1,
+      "expected_predicate_at_reference_path_seen_in_root/True": 1,
+      "feature_collision_eligible": 0,
+      "feature_collision_hit": 0,
+      "generated": 1,
+      "limited": 16,
+      "local_layout/NOT_CAPTURED": 17,
+      "missing_correct_root/any_anchor_span_recorded/None": 16,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/True": 16,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/True": 16,
+      "retained": 1,
+      "stage/CORRECT_ACCEPTED": 1,
+      "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16,
+      "top1": 1
+    },
+    "challenge/SL01/strict": {
+      "accepted": 195,
+      "accepted_correct": 28,
+      "accepted_wrong": 167,
+      "any_anchor_span_recorded/None": 55,
+      "cause/UNLOCALIZED": 572,
+      "denominator": 600,
+      "expected_predicate_any_path_seen_in_root/True": 55,
+      "expected_predicate_at_reference_path_seen_in_root/True": 55,
+      "feature_collision_eligible": 0,
+      "feature_collision_hit": 0,
+      "generated": 55,
+      "limited": 579,
+      "local_layout/NOT_CAPTURED": 600,
+      "missing_correct_root/any_anchor_span_recorded/None": 545,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/True": 545,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/True": 545,
+      "retained": 37,
+      "stage/CORRECT_ACCEPTED": 28,
+      "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+      "stage/RANKING_MISS": 6,
+      "stage/RETENTION_OR_VALIDATION_MISS": 18,
+      "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 545,
+      "top1": 31
+    },
+    "challenge/SS02/historical_17": {
+      "accepted": 17,
+      "accepted_correct": 1,
+      "accepted_wrong": 16,
+      "any_anchor_span_recorded/None": 1,
+      "cause/UNLOCALIZED": 16,
+      "denominator": 17,
+      "expected_predicate_any_path_seen_in_root/True": 1,
+      "expected_predicate_at_reference_path_seen_in_root/True": 1,
+      "feature_collision_eligible": 0,
+      "feature_collision_hit": 0,
+      "generated": 1,
+      "limited": 16,
+      "local_layout/NOT_CAPTURED": 17,
+      "missing_correct_root/any_anchor_span_recorded/None": 16,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/True": 16,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/True": 16,
+      "retained": 1,
+      "stage/CORRECT_ACCEPTED": 1,
+      "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16,
+      "top1": 1
+    },
+    "challenge/SS02/strict": {
+      "accepted": 131,
+      "accepted_correct": 19,
+      "accepted_wrong": 112,
+      "any_anchor_span_recorded/None": 51,
+      "cause/UNLOCALIZED": 581,
+      "denominator": 600,
+      "expected_predicate_any_path_seen_in_root/True": 51,
+      "expected_predicate_at_reference_path_seen_in_root/True": 51,
+      "feature_collision_eligible": 0,
+      "feature_collision_hit": 0,
+      "generated": 51,
+      "limited": 579,
+      "local_layout/NOT_CAPTURED": 600,
+      "missing_correct_root/any_anchor_span_recorded/None": 549,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/True": 549,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/True": 549,
+      "retained": 29,
+      "stage/CORRECT_ACCEPTED": 19,
+      "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+      "stage/RANKING_MISS": 7,
+      "stage/RETENTION_OR_VALIDATION_MISS": 22,
+      "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 549,
+      "top1": 22
+    },
+    "challenge/W1_ONLY/historical_17": {
+      "accepted": 17,
+      "accepted_correct": 1,
+      "accepted_wrong": 16,
+      "any_anchor_span_recorded/None": 1,
+      "cause/UNLOCALIZED": 16,
+      "denominator": 17,
+      "expected_predicate_any_path_seen_in_root/True": 1,
+      "expected_predicate_at_reference_path_seen_in_root/True": 1,
+      "feature_collision_eligible": 0,
+      "feature_collision_hit": 0,
+      "generated": 1,
+      "limited": 16,
+      "local_layout/NOT_CAPTURED": 17,
+      "missing_correct_root/any_anchor_span_recorded/None": 16,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/True": 16,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/True": 16,
+      "retained": 1,
+      "stage/CORRECT_ACCEPTED": 1,
+      "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16,
+      "top1": 1
+    },
+    "challenge/W1_ONLY/strict": {
+      "accepted": 195,
+      "accepted_correct": 26,
+      "accepted_wrong": 169,
+      "any_anchor_span_recorded/None": 55,
+      "cause/UNLOCALIZED": 574,
+      "denominator": 600,
+      "expected_predicate_any_path_seen_in_root/True": 55,
+      "expected_predicate_at_reference_path_seen_in_root/True": 55,
+      "feature_collision_eligible": 0,
+      "feature_collision_hit": 0,
+      "generated": 55,
+      "limited": 579,
+      "local_layout/NOT_CAPTURED": 600,
+      "missing_correct_root/any_anchor_span_recorded/None": 545,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/True": 545,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/True": 545,
+      "retained": 34,
+      "stage/CORRECT_ACCEPTED": 26,
+      "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+      "stage/RANKING_MISS": 5,
+      "stage/RETENTION_OR_VALIDATION_MISS": 21,
+      "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 545,
+      "top1": 29
+    },
+    "development/W0/strict": {
+      "accepted": 3314,
+      "accepted_correct": 1600,
+      "accepted_wrong": 1714,
+      "any_anchor_span_recorded/None": 2143,
+      "cause/UNLOCALIZED": 2404,
+      "denominator": 4004,
+      "expected_predicate_any_path_seen_in_root/True": 2143,
+      "expected_predicate_at_reference_path_seen_in_root/True": 2143,
+      "feature_collision_eligible": 395,
+      "feature_collision_hit": 0,
+      "generated": 2143,
+      "limited": 3296,
+      "local_layout/NOT_CAPTURED": 4004,
+      "missing_correct_root/any_anchor_span_recorded/None": 1861,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/False": 256,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/True": 1605,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/False": 256,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/True": 1605,
+      "retained": 2029,
+      "root_capture_cap_signal": 1871,
+      "stage/CORRECT_ACCEPTED": 1600,
+      "stage/EMPTY_OBSERVED_ROOT_POOL": 256,
+      "stage/FIRST_CORRECT_NOT_ACCEPTED": 34,
+      "stage/RANKING_MISS": 395,
+      "stage/RETENTION_OR_VALIDATION_MISS": 114,
+      "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1605,
+      "top1": 1634
+    },
+    "development/W1/strict": {
+      "accepted": 3144,
+      "accepted_correct": 1914,
+      "accepted_wrong": 1230,
+      "any_anchor_span_recorded/None": 2172,
+      "cause/UNLOCALIZED": 2090,
+      "denominator": 4004,
+      "expected_predicate_any_path_seen_in_root/True": 2172,
+      "expected_predicate_at_reference_path_seen_in_root/True": 2172,
+      "feature_collision_eligible": 61,
+      "feature_collision_hit": 0,
+      "generated": 2172,
+      "joint_role_assignment_seen/None": 9,
+      "joint_role_assignment_seen/True": 76,
+      "limited": 3296,
+      "local_layout/ALIGNED_VALUE_PROJECTION": 96,
+      "local_layout/ALIGNMENT_UNVERIFIED": 129,
+      "local_layout/NOT_CAPTURED": 3768,
+      "local_layout/NO_ALIGNED_VALUES": 9,
+      "local_layout/NO_EXPECTED_FRAME_IN_CAPTURED_LAYOUTS": 2,
+      "missing_correct_root/any_anchor_span_recorded/None": 1832,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/False": 256,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/True": 1576,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/False": 256,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/True": 1576,
+      "missing_correct_root/joint_role_assignment_seen/False": 20,
+      "retained": 2146,
+      "root_capture_cap_signal": 1873,
+      "stage/CORRECT_ACCEPTED": 1914,
+      "stage/EMPTY_OBSERVED_ROOT_POOL": 256,
+      "stage/FIRST_CORRECT_NOT_ACCEPTED": 171,
+      "stage/RANKING_MISS": 61,
+      "stage/RETENTION_OR_VALIDATION_MISS": 26,
+      "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1576,
+      "top1": 2085
+    },
+    "historical_custody/SL01/strict": {
+      "accepted": 33,
+      "accepted_correct": 27,
+      "accepted_wrong": 6,
+      "any_anchor_span_recorded/True": 42,
+      "cause/UNLOCALIZED": 743,
+      "denominator": 770,
+      "expected_predicate_any_path_seen_in_root/True": 42,
+      "expected_predicate_at_reference_path_seen_in_root/True": 42,
+      "feature_collision_eligible": 0,
+      "feature_collision_hit": 0,
+      "generated": 42,
+      "limited": 56,
+      "local_layout/NOT_CAPTURED": 770,
+      "missing_correct_root/any_anchor_span_recorded/True": 728,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/False": 724,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/True": 4,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/False": 726,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/True": 2,
+      "retained": 42,
+      "stage/CORRECT_ACCEPTED": 27,
+      "stage/EMPTY_OBSERVED_ROOT_POOL": 717,
+      "stage/FIRST_CORRECT_NOT_ACCEPTED": 10,
+      "stage/RANKING_MISS": 5,
+      "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 11,
+      "top1": 37
+    },
+    "historical_custody/SL01/structure_only": {
+      "accepted": 4,
+      "accepted_wrong": 4,
+      "cause/UNLOCALIZED": 63,
+      "denominator": 63,
+      "feature_collision_eligible": 0,
+      "feature_collision_hit": 0,
+      "limited": 18,
+      "local_layout/NOT_CAPTURED": 63,
+      "missing_correct_root/any_anchor_span_recorded/True": 63,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/False": 57,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/True": 6,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/False": 57,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/True": 6,
+      "stage/EMPTY_OBSERVED_ROOT_POOL": 57,
+      "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+    },
+    "historical_custody/SS02/strict": {
+      "accepted": 36,
+      "accepted_correct": 30,
+      "accepted_wrong": 6,
+      "any_anchor_span_recorded/True": 42,
+      "cause/UNLOCALIZED": 740,
+      "denominator": 770,
+      "expected_predicate_any_path_seen_in_root/True": 42,
+      "expected_predicate_at_reference_path_seen_in_root/True": 42,
+      "feature_collision_eligible": 0,
+      "feature_collision_hit": 0,
+      "generated": 42,
+      "limited": 56,
+      "local_layout/NOT_CAPTURED": 770,
+      "missing_correct_root/any_anchor_span_recorded/True": 728,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/False": 724,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/True": 4,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/False": 726,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/True": 2,
+      "retained": 42,
+      "stage/CORRECT_ACCEPTED": 30,
+      "stage/EMPTY_OBSERVED_ROOT_POOL": 717,
+      "stage/FIRST_CORRECT_NOT_ACCEPTED": 6,
+      "stage/RANKING_MISS": 6,
+      "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 11,
+      "top1": 36
+    },
+    "historical_custody/SS02/structure_only": {
+      "accepted": 4,
+      "accepted_wrong": 4,
+      "cause/UNLOCALIZED": 63,
+      "denominator": 63,
+      "feature_collision_eligible": 0,
+      "feature_collision_hit": 0,
+      "limited": 18,
+      "local_layout/NOT_CAPTURED": 63,
+      "missing_correct_root/any_anchor_span_recorded/True": 63,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/False": 57,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/True": 6,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/False": 57,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/True": 6,
+      "stage/EMPTY_OBSERVED_ROOT_POOL": 57,
+      "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+    }
+  },
+  "dialogue_scope_sizes": {
+    "historical_39": 39,
+    "historical_positive": 181,
+    "historical_unsupported": 128
+  },
+  "dialogue_archive_parity": {
+    "historical_39": {
+      "matched": 39
+    },
+    "historical_positive": {
+      "matched": 181
+    },
+    "historical_unsupported": {
+      "matched": 128
+    }
+  },
+  "private_evidence_index": {
+    "sha256": "16d6ca3a61426f4feeaa5f0399d6c90c3bd1ebb57386eaa54c14fef5f88746ec",
+    "shards": {
+      "graph/census-pinned/CAUSE_EVIDENCE_GRAPH.jsonl": {
+        "sha256": "9190f4da3d379982ab5fa055fd0884abb8ccdda9f9ff342775231b7f0df92e45",
+        "bytes": 13825904,
+        "rows": 12156
+      },
+      "graph/score-pinned/GRAPH_INTERVENTION_EVIDENCE.jsonl": {
+        "sha256": "c82694ba4759fdeaa0a14d9823d77a1c86fa890c8ac901488d40a1d4cba08534",
+        "bytes": 6579353,
+        "rows": 480
+      },
+      "local-dev/CAUSE_EVIDENCE_LOCAL.private.jsonl": {
+        "sha256": "a1d5d0742516feff7816d2698534cfbf469f871a5d5a061f7078dfb0fefe54dc",
+        "bytes": 7106319,
+        "rows": 4004
+      },
+      "local-historical/CAUSE_EVIDENCE_LOCAL.private.jsonl": {
+        "sha256": "5a2862a5251e283ba5cd307ed4dde08770e1ae685e6f2080943dc5997878e5d8",
+        "bytes": 1311674,
+        "rows": 833
+      },
+      "local-challenge/CAUSE_EVIDENCE_LOCAL.private.jsonl": {
+        "sha256": "eb99bd6d6d2b625270e188c0525cbee4a22003ccce205fc46806f4d16cdbb932",
+        "bytes": 1155998,
+        "rows": 600
+      },
+      "dialogue/run03/cause_evidence.jsonl": {
+        "sha256": "dab0ca7e6cc81e2485b1a3a25ff188d4e9ea7196180543e448fb4e20efe243e6",
+        "bytes": 1122150,
+        "rows": 348
+      },
+      "native/old_screen.private.jsonl": {
+        "sha256": "b62d50368ef7f573e6c38cac96d9946172a7c86d8b787a62a8e91bc972272ac4",
+        "bytes": 44358,
+        "rows": 466
+      },
+      "native/train.private.jsonl": {
+        "sha256": "a148b8b324e0879363dbd993eda4075f3080d8a968c9364988904acc8528b0fd",
+        "bytes": 2346339,
+        "rows": 7500
+      },
+      "native/dev.private.jsonl": {
+        "sha256": "6c59a980520458496befc676c13ff5ea517b513172a68ce7f1e532966f4ae827",
+        "bytes": 158003,
+        "rows": 500
+      },
+      "native/test.private.jsonl": {
+        "sha256": "45413752545c34afe2c153b7369d6be79cbdd23910d0a7e3e02d1ed8d8a900e5",
+        "bytes": 313813,
+        "rows": 1000
+      },
+      "native/train.role-evidence.private.jsonl": {
+        "sha256": "65491b9ea46174dad53dd3ca9ca8563a344a0f8b86ac6ea879c8d91251b4e7c3",
+        "bytes": 95762,
+        "rows": 149
+      },
+      "native/dev.role-evidence.private.jsonl": {
+        "sha256": "588830eca1a264a86db9cd669c51a07f3a4591dddd9909dbbacc32c9aedf53ac",
+        "bytes": 5041,
+        "rows": 7
+      },
+      "native/test.role-evidence.private.jsonl": {
+        "sha256": "d2d0e1bffd1e7162641fd3a38425689616e89ac659dbe36dacc5a4af7e3600ba",
+        "bytes": 9437,
+        "rows": 14
+      },
+      "native/handoff-final.private.jsonl": {
+        "sha256": "41f105336ec618a7dc9000adcb05a428aab0a56d4ddab0cad7e738b60bca4f09",
+        "bytes": 97492,
+        "rows": 68
+      }
+    },
+    "rows_are_scoped_observations_not_distinct_requests": 28125
+  },
+  "interpretation": "Empty validated_scopes means no distinct causal estimate, not zero prevalence. Effective effects are nonexclusive; includes a negative stress cohort separately."
+}

@@ -1,0 +1,4247 @@
+{
+  "asset_receipts": {
+    "W0": [
+      {
+        "rows": 502,
+        "sha256": "95ec60802297c858496653bcb3745b857507233a51d89cd4bb01d2de7e2afea3"
+      },
+      {
+        "rows": 502,
+        "sha256": "a29503d674c98f389a44beb4eec5dc277149098cf676dd268b40ddd41a2a96b3"
+      },
+      {
+        "rows": 502,
+        "sha256": "deb026f28dd2812bf01af9f0c2f6e40bec93710cc047a40dfe5d7d70db5ef7cb"
+      },
+      {
+        "rows": 501,
+        "sha256": "9f0efc2ab0929bfd3d406be3ce0a487cfc2a099280a9897ae70e437bedf63013"
+      },
+      {
+        "rows": 501,
+        "sha256": "7e2c89f8ba811783e2441cd486758134dc732ad7f26735e61f849ef9d032c4ab"
+      },
+      {
+        "rows": 501,
+        "sha256": "abe726d88e18d3d1dc12e8e3a17834648b29d28b1a7e72c9c5134bb5e4afadab"
+      },
+      {
+        "rows": 501,
+        "sha256": "9f0e3ab393a76588a02c25f9fb223fe522d57cff8a3d0056fa517c5b1bed2eaf"
+      },
+      {
+        "rows": 501,
+        "sha256": "ec6ff361d21b18f025b4529b5ca99caa3e52dbfddf4080f248c01daa433b5279"
+      }
+    ],
+    "W1": [
+      {
+        "rows": 502,
+        "sha256": "88df82264b0a6ebc909924936458f7d620d3b5c415dab72740c9e81daf676dbc"
+      },
+      {
+        "rows": 502,
+        "sha256": "ddbaad5670f80578910676bccaf0df07970ef7cc68a3cef783d27a96cb1106e2"
+      },
+      {
+        "rows": 502,
+        "sha256": "347a8a18dcd47fc31ec7d90f39848fd3f10cce0958b38e2115d51c21430f2d74"
+      },
+      {
+        "rows": 501,
+        "sha256": "a71293eabacd3797dde953ed0eecb64e331b8cbaef548c87604ae93ba27af620"
+      },
+      {
+        "rows": 501,
+        "sha256": "8b3924d8192b9a2bbee53f1c8127306441dbb153d39649b17fb487d6a379239c"
+      },
+      {
+        "rows": 501,
+        "sha256": "cae204ea2fd76a940daf599ac91e0fbeff972b7ede55b5de873ee896c272a4d9"
+      },
+      {
+        "rows": 501,
+        "sha256": "c3aaadf65a5c23bdc983f9bdf9e51fd04ca91defb8b5a1412b4cdfe899baf160"
+      },
+      {
+        "rows": 501,
+        "sha256": "b3aee03841cd102f5ecb7eff61775d1eef78e240ba79f5a224fd673685286a10"
+      }
+    ],
+    "challenge": [
+      {
+        "arm": "SS02",
+        "input_sha256": "33dd57a2ac98d9ef5c034e3313a7195684abc165fb3260bea71e107f1058894a",
+        "module_pins_verified": 28,
+        "reference_sha256": "a04ed24391c679ce4b00e5de93a678e74457c6be3555df447d48499024446887",
+        "rows": 600,
+        "sha256": "387013750781b6355197536aea6e95d68368f7f7f136cb6ac1be275252f049e4"
+      },
+      {
+        "arm": "SL01",
+        "input_sha256": "33dd57a2ac98d9ef5c034e3313a7195684abc165fb3260bea71e107f1058894a",
+        "module_pins_verified": 35,
+        "reference_sha256": "a04ed24391c679ce4b00e5de93a678e74457c6be3555df447d48499024446887",
+        "rows": 600,
+        "sha256": "3cb6161cf20e9918e4c7e3db45dc7f515fbc736ea799eec23b799a19b25ba2b3"
+      },
+      {
+        "arm": "W1_ONLY",
+        "input_sha256": "33dd57a2ac98d9ef5c034e3313a7195684abc165fb3260bea71e107f1058894a",
+        "module_pins_verified": 33,
+        "reference_sha256": "a04ed24391c679ce4b00e5de93a678e74457c6be3555df447d48499024446887",
+        "rows": 600,
+        "sha256": "70eefe6e0618075bd47d6c60b37add65dbd79c735ab46bbedef69e0ddc848e69"
+      },
+      {
+        "arm": "R05_ONLY",
+        "input_sha256": "33dd57a2ac98d9ef5c034e3313a7195684abc165fb3260bea71e107f1058894a",
+        "module_pins_verified": 35,
+        "reference_sha256": "a04ed24391c679ce4b00e5de93a678e74457c6be3555df447d48499024446887",
+        "rows": 600,
+        "sha256": "70680076efa3a58d7060068c09f2d7b392e8e078c73a13759296c7deeab456d4"
+      }
+    ],
+    "historical_custody": [
+      {
+        "arm": "SS02",
+        "frozen_commit": "0d9d49a5ccd496ed7506dea767534c54096de4ae",
+        "input_sha256": "749bb3192c6492c4158c2bbd029365229d5d37f8ae58102be7df664280f008d5",
+        "reference_sha256": "1a457a1be23d6cf320fd91e7021d1a4e973978f89c72d41af782cbe01a3f5e2a",
+        "rows": 1834,
+        "sha256": "7b8b5df3647e5f813dddabecc4d3ba7218368cc41d651faa0c4f0748707eb716",
+        "snapshot_files_verified": 34
+      },
+      {
+        "arm": "SL01",
+        "frozen_commit": "4124ac5a6c02c5b6a6d704c931a602df9872c003",
+        "input_sha256": "749bb3192c6492c4158c2bbd029365229d5d37f8ae58102be7df664280f008d5",
+        "reference_sha256": "1a457a1be23d6cf320fd91e7021d1a4e973978f89c72d41af782cbe01a3f5e2a",
+        "rows": 1834,
+        "sha256": "d0160c5d312a7ca32883100aed3bc742c922add8c82b568a67129c3ec65f7835",
+        "snapshot_files_verified": 53
+      }
+    ]
+  },
+  "comparison": {
+    "challenge/SS02/historical_17 -> challenge/SL01/historical_17": {
+      "decision_transitions": {
+        "correct -> correct": 1,
+        "wrong -> wrong": 16
+      },
+      "denominator": 17,
+      "stage_transitions": {
+        "CORRECT_ACCEPTED -> CORRECT_ACCEPTED": 1,
+        "WRONG_ONLY_OBSERVED_ROOT_POOL -> WRONG_ONLY_OBSERVED_ROOT_POOL": 16
+      }
+    },
+    "challenge/SS02/strict -> challenge/SL01/strict": {
+      "decision_transitions": {
+        "abstained -> abstained": 386,
+        "abstained -> correct": 9,
+        "abstained -> wrong": 74,
+        "correct -> correct": 19,
+        "wrong -> abstained": 19,
+        "wrong -> wrong": 93
+      },
+      "denominator": 600,
+      "stage_transitions": {
+        "CORRECT_ACCEPTED -> CORRECT_ACCEPTED": 19,
+        "FIRST_CORRECT_NOT_ACCEPTED -> CORRECT_ACCEPTED": 2,
+        "FIRST_CORRECT_NOT_ACCEPTED -> FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "RANKING_MISS -> FIRST_CORRECT_NOT_ACCEPTED": 2,
+        "RANKING_MISS -> RANKING_MISS": 5,
+        "RETENTION_OR_VALIDATION_MISS -> CORRECT_ACCEPTED": 6,
+        "RETENTION_OR_VALIDATION_MISS -> RANKING_MISS": 1,
+        "RETENTION_OR_VALIDATION_MISS -> RETENTION_OR_VALIDATION_MISS": 15,
+        "WRONG_ONLY_OBSERVED_ROOT_POOL -> CORRECT_ACCEPTED": 1,
+        "WRONG_ONLY_OBSERVED_ROOT_POOL -> RETENTION_OR_VALIDATION_MISS": 3,
+        "WRONG_ONLY_OBSERVED_ROOT_POOL -> WRONG_ONLY_OBSERVED_ROOT_POOL": 545
+      }
+    },
+    "development/W0/strict -> development/W1/strict": {
+      "decision_transitions": {
+        "abstained -> abstained": 442,
+        "abstained -> correct": 130,
+        "abstained -> wrong": 118,
+        "correct -> abstained": 112,
+        "correct -> correct": 1488,
+        "wrong -> abstained": 306,
+        "wrong -> correct": 296,
+        "wrong -> wrong": 1112
+      },
+      "denominator": 4004,
+      "stage_transitions": {
+        "CORRECT_ACCEPTED -> CORRECT_ACCEPTED": 1488,
+        "CORRECT_ACCEPTED -> FIRST_CORRECT_NOT_ACCEPTED": 112,
+        "EMPTY_OBSERVED_ROOT_POOL -> EMPTY_OBSERVED_ROOT_POOL": 256,
+        "FIRST_CORRECT_NOT_ACCEPTED -> CORRECT_ACCEPTED": 4,
+        "FIRST_CORRECT_NOT_ACCEPTED -> FIRST_CORRECT_NOT_ACCEPTED": 30,
+        "RANKING_MISS -> CORRECT_ACCEPTED": 327,
+        "RANKING_MISS -> FIRST_CORRECT_NOT_ACCEPTED": 10,
+        "RANKING_MISS -> RANKING_MISS": 58,
+        "RETENTION_OR_VALIDATION_MISS -> CORRECT_ACCEPTED": 79,
+        "RETENTION_OR_VALIDATION_MISS -> FIRST_CORRECT_NOT_ACCEPTED": 14,
+        "RETENTION_OR_VALIDATION_MISS -> RANKING_MISS": 3,
+        "RETENTION_OR_VALIDATION_MISS -> RETENTION_OR_VALIDATION_MISS": 14,
+        "RETENTION_OR_VALIDATION_MISS -> WRONG_ONLY_OBSERVED_ROOT_POOL": 4,
+        "WRONG_ONLY_OBSERVED_ROOT_POOL -> CORRECT_ACCEPTED": 16,
+        "WRONG_ONLY_OBSERVED_ROOT_POOL -> FIRST_CORRECT_NOT_ACCEPTED": 5,
+        "WRONG_ONLY_OBSERVED_ROOT_POOL -> RETENTION_OR_VALIDATION_MISS": 12,
+        "WRONG_ONLY_OBSERVED_ROOT_POOL -> WRONG_ONLY_OBSERVED_ROOT_POOL": 1572
+      }
+    },
+    "historical_custody/SS02/strict -> historical_custody/SL01/strict": {
+      "decision_transitions": {
+        "abstained -> abstained": 731,
+        "abstained -> correct": 3,
+        "correct -> abstained": 6,
+        "correct -> correct": 24,
+        "wrong -> wrong": 6
+      },
+      "denominator": 770,
+      "stage_transitions": {
+        "CORRECT_ACCEPTED -> CORRECT_ACCEPTED": 24,
+        "CORRECT_ACCEPTED -> FIRST_CORRECT_NOT_ACCEPTED": 6,
+        "EMPTY_OBSERVED_ROOT_POOL -> EMPTY_OBSERVED_ROOT_POOL": 717,
+        "FIRST_CORRECT_NOT_ACCEPTED -> CORRECT_ACCEPTED": 3,
+        "FIRST_CORRECT_NOT_ACCEPTED -> FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "RANKING_MISS -> FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "RANKING_MISS -> RANKING_MISS": 5,
+        "WRONG_ONLY_OBSERVED_ROOT_POOL -> WRONG_ONLY_OBSERVED_ROOT_POOL": 11
+      }
+    },
+    "historical_custody/SS02/structure_only -> historical_custody/SL01/structure_only": {
+      "decision_transitions": {
+        "abstained -> abstained": 59,
+        "wrong -> wrong": 4
+      },
+      "denominator": 63,
+      "stage_transitions": {
+        "EMPTY_OBSERVED_ROOT_POOL -> EMPTY_OBSERVED_ROOT_POOL": 57,
+        "WRONG_ONLY_OBSERVED_ROOT_POOL -> WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      }
+    }
+  },
+  "panel": {
+    "deduplication": "one unit per legacy folded text across sampled cohorts, deterministic by stage/family",
+    "input_sha256": "585d513d5ae82be65e1ccaebc23beb082af1f665d77d5055447370c790dea00b",
+    "reference_sha256": "ea85a2e8ac3ff1f56ade6a69459bcf2689b52686b37f3d76d37de6f44656b6f1",
+    "selection": {
+      "challenge": [
+        80,
+        9
+      ],
+      "development": [
+        260,
+        12
+      ],
+      "historical_custody": [
+        110,
+        9
+      ]
+    }
+  },
+  "private_case_index_sha256": "9190f4da3d379982ab5fa055fd0884abb8ccdda9f9ff342775231b7f0df92e45",
+  "schema": "fda.graph-census.v1",
+  "scope": "historical diagnosis, cohorts not mutually exclusive",
+  "scorers_sha256": {
+    "SL01": "e315cef4829e550e7c2f9fe6cc9ae75f8e1bb54a17be96d4579f075c0efdffb3",
+    "legacy": "0281a594b4a42b77c8951a7727b0226b39da3f683623de8466c0241ac45330cb"
+  },
+  "seconds": 69.11658560000069,
+  "strata": {
+    "challenge/R05_ONLY/historical_17": {
+      "configuration/b/2048/16": {
+        "denominator": 17,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16
+      },
+      "construction/unobserved": {
+        "denominator": 17,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16
+      },
+      "family/complex_logic": {
+        "denominator": 17,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16
+      },
+      "length/13-24": {
+        "denominator": 17,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16
+      },
+      "operator/and": {
+        "denominator": 2,
+        "flag/limited": 2,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 2
+      },
+      "operator/before": {
+        "denominator": 3,
+        "flag/limited": 3,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 3
+      },
+      "operator/cause": {
+        "denominator": 2,
+        "flag/limited": 2,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 2
+      },
+      "operator/concession": {
+        "denominator": 2,
+        "flag/limited": 2,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 2
+      },
+      "operator/conditional": {
+        "denominator": 5,
+        "flag/limited": 4,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 5
+      },
+      "operator/contrast": {
+        "denominator": 3,
+        "flag/limited": 3,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 2
+      },
+      "operator/not": {
+        "denominator": 6,
+        "flag/limited": 6,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "predicate/buy": {
+        "denominator": 5,
+        "flag/limited": 5,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 4
+      },
+      "predicate/drink": {
+        "denominator": 9,
+        "flag/limited": 8,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 9
+      },
+      "predicate/eat": {
+        "denominator": 10,
+        "flag/limited": 10,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 9
+      },
+      "predicate/take": {
+        "denominator": 3,
+        "flag/limited": 3,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 3
+      },
+      "predicate/wash": {
+        "denominator": 7,
+        "flag/limited": 6,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 7
+      },
+      "reference_depth/2": {
+        "denominator": 11,
+        "flag/limited": 10,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 10
+      },
+      "reference_depth/3": {
+        "denominator": 6,
+        "flag/limited": 6,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "route/b": {
+        "denominator": 17,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16
+      },
+      "source/SYNTHETIC": {
+        "denominator": 17,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16
+      },
+      "split/holdout": {
+        "denominator": 17,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16
+      }
+    },
+    "challenge/R05_ONLY/strict": {
+      "configuration/b/2048/16": {
+        "denominator": 600,
+        "flag/limited": 579,
+        "stage/CORRECT_ACCEPTED": 21,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 8,
+        "stage/RETENTION_OR_VALIDATION_MISS": 19,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 549
+      },
+      "construction/unobserved": {
+        "denominator": 600,
+        "flag/limited": 579,
+        "stage/CORRECT_ACCEPTED": 21,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 8,
+        "stage/RETENTION_OR_VALIDATION_MISS": 19,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 549
+      },
+      "family/complex_logic": {
+        "denominator": 600,
+        "flag/limited": 579,
+        "stage/CORRECT_ACCEPTED": 21,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 8,
+        "stage/RETENTION_OR_VALIDATION_MISS": 19,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 549
+      },
+      "length/00-12": {
+        "denominator": 3,
+        "flag/limited": 3,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 2
+      },
+      "length/13-24": {
+        "denominator": 597,
+        "flag/limited": 576,
+        "stage/CORRECT_ACCEPTED": 20,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 8,
+        "stage/RETENTION_OR_VALIDATION_MISS": 19,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 547
+      },
+      "operator/and": {
+        "denominator": 94,
+        "flag/limited": 94,
+        "stage/RANKING_MISS": 6,
+        "stage/RETENTION_OR_VALIDATION_MISS": 5,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 83
+      },
+      "operator/before": {
+        "denominator": 104,
+        "flag/limited": 100,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 104
+      },
+      "operator/cause": {
+        "denominator": 104,
+        "flag/limited": 101,
+        "stage/CORRECT_ACCEPTED": 10,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/RETENTION_OR_VALIDATION_MISS": 2,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 91
+      },
+      "operator/concession": {
+        "denominator": 106,
+        "flag/limited": 101,
+        "stage/CORRECT_ACCEPTED": 9,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/RETENTION_OR_VALIDATION_MISS": 7,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 89
+      },
+      "operator/conditional": {
+        "denominator": 100,
+        "flag/limited": 94,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 100
+      },
+      "operator/contrast": {
+        "denominator": 92,
+        "flag/limited": 89,
+        "stage/CORRECT_ACCEPTED": 2,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/RANKING_MISS": 2,
+        "stage/RETENTION_OR_VALIDATION_MISS": 5,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 82
+      },
+      "operator/not": {
+        "denominator": 162,
+        "flag/limited": 161,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 162
+      },
+      "predicate/buy": {
+        "denominator": 206,
+        "flag/limited": 206,
+        "stage/CORRECT_ACCEPTED": 5,
+        "stage/RETENTION_OR_VALIDATION_MISS": 17,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 184
+      },
+      "predicate/drink": {
+        "denominator": 191,
+        "flag/limited": 170,
+        "stage/CORRECT_ACCEPTED": 10,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 4,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 174
+      },
+      "predicate/eat": {
+        "denominator": 187,
+        "flag/limited": 180,
+        "stage/CORRECT_ACCEPTED": 10,
+        "stage/RANKING_MISS": 2,
+        "stage/RETENTION_OR_VALIDATION_MISS": 5,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 170
+      },
+      "predicate/see": {
+        "denominator": 202,
+        "flag/limited": 202,
+        "stage/RANKING_MISS": 2,
+        "stage/RETENTION_OR_VALIDATION_MISS": 12,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 188
+      },
+      "predicate/take": {
+        "denominator": 203,
+        "flag/limited": 203,
+        "stage/CORRECT_ACCEPTED": 6,
+        "stage/RANKING_MISS": 4,
+        "stage/RETENTION_OR_VALIDATION_MISS": 2,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 191
+      },
+      "predicate/wash": {
+        "denominator": 211,
+        "flag/limited": 197,
+        "stage/CORRECT_ACCEPTED": 11,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 4,
+        "stage/RETENTION_OR_VALIDATION_MISS": 2,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 191
+      },
+      "reference_depth/2": {
+        "denominator": 438,
+        "flag/limited": 418,
+        "stage/CORRECT_ACCEPTED": 21,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 8,
+        "stage/RETENTION_OR_VALIDATION_MISS": 19,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 387
+      },
+      "reference_depth/3": {
+        "denominator": 162,
+        "flag/limited": 161,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 162
+      },
+      "route/b": {
+        "denominator": 600,
+        "flag/limited": 579,
+        "stage/CORRECT_ACCEPTED": 21,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 8,
+        "stage/RETENTION_OR_VALIDATION_MISS": 19,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 549
+      },
+      "source/SYNTHETIC": {
+        "denominator": 600,
+        "flag/limited": 579,
+        "stage/CORRECT_ACCEPTED": 21,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 8,
+        "stage/RETENTION_OR_VALIDATION_MISS": 19,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 549
+      },
+      "split/holdout": {
+        "denominator": 600,
+        "flag/limited": 579,
+        "stage/CORRECT_ACCEPTED": 21,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 8,
+        "stage/RETENTION_OR_VALIDATION_MISS": 19,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 549
+      }
+    },
+    "challenge/SL01/historical_17": {
+      "configuration/b/2048/16": {
+        "denominator": 17,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16
+      },
+      "construction/unobserved": {
+        "denominator": 17,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16
+      },
+      "family/complex_logic": {
+        "denominator": 17,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16
+      },
+      "length/13-24": {
+        "denominator": 17,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16
+      },
+      "operator/and": {
+        "denominator": 2,
+        "flag/limited": 2,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 2
+      },
+      "operator/before": {
+        "denominator": 3,
+        "flag/limited": 3,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 3
+      },
+      "operator/cause": {
+        "denominator": 2,
+        "flag/limited": 2,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 2
+      },
+      "operator/concession": {
+        "denominator": 2,
+        "flag/limited": 2,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 2
+      },
+      "operator/conditional": {
+        "denominator": 5,
+        "flag/limited": 4,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 5
+      },
+      "operator/contrast": {
+        "denominator": 3,
+        "flag/limited": 3,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 2
+      },
+      "operator/not": {
+        "denominator": 6,
+        "flag/limited": 6,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "predicate/buy": {
+        "denominator": 5,
+        "flag/limited": 5,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 4
+      },
+      "predicate/drink": {
+        "denominator": 9,
+        "flag/limited": 8,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 9
+      },
+      "predicate/eat": {
+        "denominator": 10,
+        "flag/limited": 10,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 9
+      },
+      "predicate/take": {
+        "denominator": 3,
+        "flag/limited": 3,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 3
+      },
+      "predicate/wash": {
+        "denominator": 7,
+        "flag/limited": 6,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 7
+      },
+      "reference_depth/2": {
+        "denominator": 11,
+        "flag/limited": 10,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 10
+      },
+      "reference_depth/3": {
+        "denominator": 6,
+        "flag/limited": 6,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "route/b": {
+        "denominator": 17,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16
+      },
+      "source/SYNTHETIC": {
+        "denominator": 17,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16
+      },
+      "split/holdout": {
+        "denominator": 17,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16
+      }
+    },
+    "challenge/SL01/strict": {
+      "configuration/b/2048/16": {
+        "denominator": 600,
+        "flag/limited": 579,
+        "stage/CORRECT_ACCEPTED": 28,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 6,
+        "stage/RETENTION_OR_VALIDATION_MISS": 18,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 545
+      },
+      "construction/unobserved": {
+        "denominator": 600,
+        "flag/limited": 579,
+        "stage/CORRECT_ACCEPTED": 28,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 6,
+        "stage/RETENTION_OR_VALIDATION_MISS": 18,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 545
+      },
+      "family/complex_logic": {
+        "denominator": 600,
+        "flag/limited": 579,
+        "stage/CORRECT_ACCEPTED": 28,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 6,
+        "stage/RETENTION_OR_VALIDATION_MISS": 18,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 545
+      },
+      "length/00-12": {
+        "denominator": 3,
+        "flag/limited": 3,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 2
+      },
+      "length/13-24": {
+        "denominator": 597,
+        "flag/limited": 576,
+        "stage/CORRECT_ACCEPTED": 27,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 6,
+        "stage/RETENTION_OR_VALIDATION_MISS": 18,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 543
+      },
+      "operator/and": {
+        "denominator": 94,
+        "flag/limited": 94,
+        "stage/RANKING_MISS": 6,
+        "stage/RETENTION_OR_VALIDATION_MISS": 6,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 82
+      },
+      "operator/before": {
+        "denominator": 104,
+        "flag/limited": 100,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 104
+      },
+      "operator/cause": {
+        "denominator": 104,
+        "flag/limited": 101,
+        "stage/CORRECT_ACCEPTED": 10,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/RETENTION_OR_VALIDATION_MISS": 3,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 90
+      },
+      "operator/concession": {
+        "denominator": 106,
+        "flag/limited": 101,
+        "stage/CORRECT_ACCEPTED": 13,
+        "stage/RETENTION_OR_VALIDATION_MISS": 6,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 87
+      },
+      "operator/conditional": {
+        "denominator": 100,
+        "flag/limited": 94,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 100
+      },
+      "operator/contrast": {
+        "denominator": 92,
+        "flag/limited": 89,
+        "stage/CORRECT_ACCEPTED": 5,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 2,
+        "stage/RETENTION_OR_VALIDATION_MISS": 3,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 82
+      },
+      "operator/not": {
+        "denominator": 162,
+        "flag/limited": 161,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 162
+      },
+      "predicate/buy": {
+        "denominator": 206,
+        "flag/limited": 206,
+        "stage/CORRECT_ACCEPTED": 8,
+        "stage/RETENTION_OR_VALIDATION_MISS": 14,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 184
+      },
+      "predicate/drink": {
+        "denominator": 191,
+        "flag/limited": 170,
+        "stage/CORRECT_ACCEPTED": 12,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/RANKING_MISS": 4,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 174
+      },
+      "predicate/eat": {
+        "denominator": 187,
+        "flag/limited": 180,
+        "stage/CORRECT_ACCEPTED": 12,
+        "stage/RANKING_MISS": 2,
+        "stage/RETENTION_OR_VALIDATION_MISS": 3,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 170
+      },
+      "predicate/see": {
+        "denominator": 202,
+        "flag/limited": 202,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 2,
+        "stage/RETENTION_OR_VALIDATION_MISS": 14,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 185
+      },
+      "predicate/take": {
+        "denominator": 203,
+        "flag/limited": 203,
+        "stage/CORRECT_ACCEPTED": 8,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 2,
+        "stage/RANKING_MISS": 2,
+        "stage/RETENTION_OR_VALIDATION_MISS": 4,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 187
+      },
+      "predicate/wash": {
+        "denominator": 211,
+        "flag/limited": 197,
+        "stage/CORRECT_ACCEPTED": 15,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/RANKING_MISS": 4,
+        "stage/RETENTION_OR_VALIDATION_MISS": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 190
+      },
+      "reference_depth/2": {
+        "denominator": 438,
+        "flag/limited": 418,
+        "stage/CORRECT_ACCEPTED": 28,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 6,
+        "stage/RETENTION_OR_VALIDATION_MISS": 18,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 383
+      },
+      "reference_depth/3": {
+        "denominator": 162,
+        "flag/limited": 161,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 162
+      },
+      "route/b": {
+        "denominator": 600,
+        "flag/limited": 579,
+        "stage/CORRECT_ACCEPTED": 28,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 6,
+        "stage/RETENTION_OR_VALIDATION_MISS": 18,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 545
+      },
+      "source/SYNTHETIC": {
+        "denominator": 600,
+        "flag/limited": 579,
+        "stage/CORRECT_ACCEPTED": 28,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 6,
+        "stage/RETENTION_OR_VALIDATION_MISS": 18,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 545
+      },
+      "split/holdout": {
+        "denominator": 600,
+        "flag/limited": 579,
+        "stage/CORRECT_ACCEPTED": 28,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 6,
+        "stage/RETENTION_OR_VALIDATION_MISS": 18,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 545
+      }
+    },
+    "challenge/SS02/historical_17": {
+      "configuration/b/2048/16": {
+        "denominator": 17,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16
+      },
+      "construction/unobserved": {
+        "denominator": 17,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16
+      },
+      "family/complex_logic": {
+        "denominator": 17,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16
+      },
+      "length/13-24": {
+        "denominator": 17,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16
+      },
+      "operator/and": {
+        "denominator": 2,
+        "flag/limited": 2,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 2
+      },
+      "operator/before": {
+        "denominator": 3,
+        "flag/limited": 3,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 3
+      },
+      "operator/cause": {
+        "denominator": 2,
+        "flag/limited": 2,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 2
+      },
+      "operator/concession": {
+        "denominator": 2,
+        "flag/limited": 2,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 2
+      },
+      "operator/conditional": {
+        "denominator": 5,
+        "flag/limited": 4,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 5
+      },
+      "operator/contrast": {
+        "denominator": 3,
+        "flag/limited": 3,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 2
+      },
+      "operator/not": {
+        "denominator": 6,
+        "flag/limited": 6,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "predicate/buy": {
+        "denominator": 5,
+        "flag/limited": 5,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 4
+      },
+      "predicate/drink": {
+        "denominator": 9,
+        "flag/limited": 8,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 9
+      },
+      "predicate/eat": {
+        "denominator": 10,
+        "flag/limited": 10,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 9
+      },
+      "predicate/take": {
+        "denominator": 3,
+        "flag/limited": 3,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 3
+      },
+      "predicate/wash": {
+        "denominator": 7,
+        "flag/limited": 6,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 7
+      },
+      "reference_depth/2": {
+        "denominator": 11,
+        "flag/limited": 10,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 10
+      },
+      "reference_depth/3": {
+        "denominator": 6,
+        "flag/limited": 6,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "route/b": {
+        "denominator": 17,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16
+      },
+      "source/SYNTHETIC": {
+        "denominator": 17,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16
+      },
+      "split/holdout": {
+        "denominator": 17,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16
+      }
+    },
+    "challenge/SS02/strict": {
+      "configuration/b/2048/16": {
+        "denominator": 600,
+        "flag/limited": 579,
+        "stage/CORRECT_ACCEPTED": 19,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 7,
+        "stage/RETENTION_OR_VALIDATION_MISS": 22,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 549
+      },
+      "construction/unobserved": {
+        "denominator": 600,
+        "flag/limited": 579,
+        "stage/CORRECT_ACCEPTED": 19,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 7,
+        "stage/RETENTION_OR_VALIDATION_MISS": 22,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 549
+      },
+      "family/complex_logic": {
+        "denominator": 600,
+        "flag/limited": 579,
+        "stage/CORRECT_ACCEPTED": 19,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 7,
+        "stage/RETENTION_OR_VALIDATION_MISS": 22,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 549
+      },
+      "length/00-12": {
+        "denominator": 3,
+        "flag/limited": 3,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 2
+      },
+      "length/13-24": {
+        "denominator": 597,
+        "flag/limited": 576,
+        "stage/CORRECT_ACCEPTED": 18,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 7,
+        "stage/RETENTION_OR_VALIDATION_MISS": 22,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 547
+      },
+      "operator/and": {
+        "denominator": 94,
+        "flag/limited": 94,
+        "stage/RANKING_MISS": 5,
+        "stage/RETENTION_OR_VALIDATION_MISS": 6,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 83
+      },
+      "operator/before": {
+        "denominator": 104,
+        "flag/limited": 100,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 104
+      },
+      "operator/cause": {
+        "denominator": 104,
+        "flag/limited": 101,
+        "stage/CORRECT_ACCEPTED": 9,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/RETENTION_OR_VALIDATION_MISS": 3,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 91
+      },
+      "operator/concession": {
+        "denominator": 106,
+        "flag/limited": 101,
+        "stage/CORRECT_ACCEPTED": 9,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/RETENTION_OR_VALIDATION_MISS": 7,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 89
+      },
+      "operator/conditional": {
+        "denominator": 100,
+        "flag/limited": 94,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 100
+      },
+      "operator/contrast": {
+        "denominator": 92,
+        "flag/limited": 89,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/RANKING_MISS": 2,
+        "stage/RETENTION_OR_VALIDATION_MISS": 6,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 82
+      },
+      "operator/not": {
+        "denominator": 162,
+        "flag/limited": 161,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 162
+      },
+      "predicate/buy": {
+        "denominator": 206,
+        "flag/limited": 206,
+        "stage/CORRECT_ACCEPTED": 5,
+        "stage/RETENTION_OR_VALIDATION_MISS": 17,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 184
+      },
+      "predicate/drink": {
+        "denominator": 191,
+        "flag/limited": 170,
+        "stage/CORRECT_ACCEPTED": 10,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 4,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 174
+      },
+      "predicate/eat": {
+        "denominator": 187,
+        "flag/limited": 180,
+        "stage/CORRECT_ACCEPTED": 10,
+        "stage/RANKING_MISS": 2,
+        "stage/RETENTION_OR_VALIDATION_MISS": 5,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 170
+      },
+      "predicate/see": {
+        "denominator": 202,
+        "flag/limited": 202,
+        "stage/RANKING_MISS": 2,
+        "stage/RETENTION_OR_VALIDATION_MISS": 12,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 188
+      },
+      "predicate/take": {
+        "denominator": 203,
+        "flag/limited": 203,
+        "stage/CORRECT_ACCEPTED": 4,
+        "stage/RANKING_MISS": 3,
+        "stage/RETENTION_OR_VALIDATION_MISS": 5,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 191
+      },
+      "predicate/wash": {
+        "denominator": 211,
+        "flag/limited": 197,
+        "stage/CORRECT_ACCEPTED": 9,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 3,
+        "stage/RETENTION_OR_VALIDATION_MISS": 5,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 191
+      },
+      "reference_depth/2": {
+        "denominator": 438,
+        "flag/limited": 418,
+        "stage/CORRECT_ACCEPTED": 19,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 7,
+        "stage/RETENTION_OR_VALIDATION_MISS": 22,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 387
+      },
+      "reference_depth/3": {
+        "denominator": 162,
+        "flag/limited": 161,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 162
+      },
+      "route/b": {
+        "denominator": 600,
+        "flag/limited": 579,
+        "stage/CORRECT_ACCEPTED": 19,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 7,
+        "stage/RETENTION_OR_VALIDATION_MISS": 22,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 549
+      },
+      "source/SYNTHETIC": {
+        "denominator": 600,
+        "flag/limited": 579,
+        "stage/CORRECT_ACCEPTED": 19,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 7,
+        "stage/RETENTION_OR_VALIDATION_MISS": 22,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 549
+      },
+      "split/holdout": {
+        "denominator": 600,
+        "flag/limited": 579,
+        "stage/CORRECT_ACCEPTED": 19,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 7,
+        "stage/RETENTION_OR_VALIDATION_MISS": 22,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 549
+      }
+    },
+    "challenge/W1_ONLY/historical_17": {
+      "configuration/b/2048/16": {
+        "denominator": 17,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16
+      },
+      "construction/unobserved": {
+        "denominator": 17,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16
+      },
+      "family/complex_logic": {
+        "denominator": 17,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16
+      },
+      "length/13-24": {
+        "denominator": 17,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16
+      },
+      "operator/and": {
+        "denominator": 2,
+        "flag/limited": 2,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 2
+      },
+      "operator/before": {
+        "denominator": 3,
+        "flag/limited": 3,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 3
+      },
+      "operator/cause": {
+        "denominator": 2,
+        "flag/limited": 2,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 2
+      },
+      "operator/concession": {
+        "denominator": 2,
+        "flag/limited": 2,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 2
+      },
+      "operator/conditional": {
+        "denominator": 5,
+        "flag/limited": 4,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 5
+      },
+      "operator/contrast": {
+        "denominator": 3,
+        "flag/limited": 3,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 2
+      },
+      "operator/not": {
+        "denominator": 6,
+        "flag/limited": 6,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "predicate/buy": {
+        "denominator": 5,
+        "flag/limited": 5,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 4
+      },
+      "predicate/drink": {
+        "denominator": 9,
+        "flag/limited": 8,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 9
+      },
+      "predicate/eat": {
+        "denominator": 10,
+        "flag/limited": 10,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 9
+      },
+      "predicate/take": {
+        "denominator": 3,
+        "flag/limited": 3,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 3
+      },
+      "predicate/wash": {
+        "denominator": 7,
+        "flag/limited": 6,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 7
+      },
+      "reference_depth/2": {
+        "denominator": 11,
+        "flag/limited": 10,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 10
+      },
+      "reference_depth/3": {
+        "denominator": 6,
+        "flag/limited": 6,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "route/b": {
+        "denominator": 17,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16
+      },
+      "source/SYNTHETIC": {
+        "denominator": 17,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16
+      },
+      "split/holdout": {
+        "denominator": 17,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16
+      }
+    },
+    "challenge/W1_ONLY/strict": {
+      "configuration/b/2048/16": {
+        "denominator": 600,
+        "flag/limited": 579,
+        "stage/CORRECT_ACCEPTED": 26,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 5,
+        "stage/RETENTION_OR_VALIDATION_MISS": 21,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 545
+      },
+      "construction/unobserved": {
+        "denominator": 600,
+        "flag/limited": 579,
+        "stage/CORRECT_ACCEPTED": 26,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 5,
+        "stage/RETENTION_OR_VALIDATION_MISS": 21,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 545
+      },
+      "family/complex_logic": {
+        "denominator": 600,
+        "flag/limited": 579,
+        "stage/CORRECT_ACCEPTED": 26,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 5,
+        "stage/RETENTION_OR_VALIDATION_MISS": 21,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 545
+      },
+      "length/00-12": {
+        "denominator": 3,
+        "flag/limited": 3,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 2
+      },
+      "length/13-24": {
+        "denominator": 597,
+        "flag/limited": 576,
+        "stage/CORRECT_ACCEPTED": 25,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 5,
+        "stage/RETENTION_OR_VALIDATION_MISS": 21,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 543
+      },
+      "operator/and": {
+        "denominator": 94,
+        "flag/limited": 94,
+        "stage/RANKING_MISS": 5,
+        "stage/RETENTION_OR_VALIDATION_MISS": 7,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 82
+      },
+      "operator/before": {
+        "denominator": 104,
+        "flag/limited": 100,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 104
+      },
+      "operator/cause": {
+        "denominator": 104,
+        "flag/limited": 101,
+        "stage/CORRECT_ACCEPTED": 9,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/RETENTION_OR_VALIDATION_MISS": 4,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 90
+      },
+      "operator/concession": {
+        "denominator": 106,
+        "flag/limited": 101,
+        "stage/CORRECT_ACCEPTED": 13,
+        "stage/RETENTION_OR_VALIDATION_MISS": 6,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 87
+      },
+      "operator/conditional": {
+        "denominator": 100,
+        "flag/limited": 94,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 100
+      },
+      "operator/contrast": {
+        "denominator": 92,
+        "flag/limited": 89,
+        "stage/CORRECT_ACCEPTED": 4,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 2,
+        "stage/RETENTION_OR_VALIDATION_MISS": 4,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 82
+      },
+      "operator/not": {
+        "denominator": 162,
+        "flag/limited": 161,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 162
+      },
+      "predicate/buy": {
+        "denominator": 206,
+        "flag/limited": 206,
+        "stage/CORRECT_ACCEPTED": 8,
+        "stage/RETENTION_OR_VALIDATION_MISS": 14,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 184
+      },
+      "predicate/drink": {
+        "denominator": 191,
+        "flag/limited": 170,
+        "stage/CORRECT_ACCEPTED": 12,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/RANKING_MISS": 4,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 174
+      },
+      "predicate/eat": {
+        "denominator": 187,
+        "flag/limited": 180,
+        "stage/CORRECT_ACCEPTED": 12,
+        "stage/RANKING_MISS": 2,
+        "stage/RETENTION_OR_VALIDATION_MISS": 3,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 170
+      },
+      "predicate/see": {
+        "denominator": 202,
+        "flag/limited": 202,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 2,
+        "stage/RETENTION_OR_VALIDATION_MISS": 14,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 185
+      },
+      "predicate/take": {
+        "denominator": 203,
+        "flag/limited": 203,
+        "stage/CORRECT_ACCEPTED": 6,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 2,
+        "stage/RANKING_MISS": 1,
+        "stage/RETENTION_OR_VALIDATION_MISS": 7,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 187
+      },
+      "predicate/wash": {
+        "denominator": 211,
+        "flag/limited": 197,
+        "stage/CORRECT_ACCEPTED": 13,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/RANKING_MISS": 3,
+        "stage/RETENTION_OR_VALIDATION_MISS": 4,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 190
+      },
+      "reference_depth/2": {
+        "denominator": 438,
+        "flag/limited": 418,
+        "stage/CORRECT_ACCEPTED": 26,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 5,
+        "stage/RETENTION_OR_VALIDATION_MISS": 21,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 383
+      },
+      "reference_depth/3": {
+        "denominator": 162,
+        "flag/limited": 161,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 162
+      },
+      "route/b": {
+        "denominator": 600,
+        "flag/limited": 579,
+        "stage/CORRECT_ACCEPTED": 26,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 5,
+        "stage/RETENTION_OR_VALIDATION_MISS": 21,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 545
+      },
+      "source/SYNTHETIC": {
+        "denominator": 600,
+        "flag/limited": 579,
+        "stage/CORRECT_ACCEPTED": 26,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 5,
+        "stage/RETENTION_OR_VALIDATION_MISS": 21,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 545
+      },
+      "split/holdout": {
+        "denominator": 600,
+        "flag/limited": 579,
+        "stage/CORRECT_ACCEPTED": 26,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 5,
+        "stage/RETENTION_OR_VALIDATION_MISS": 21,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 545
+      }
+    },
+    "development/W0/strict": {
+      "configuration/b/768/16": {
+        "denominator": 4004,
+        "flag/limited": 3296,
+        "flag/root_capture_cap_signal": 1871,
+        "stage/CORRECT_ACCEPTED": 1600,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 256,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 34,
+        "stage/RANKING_MISS": 395,
+        "stage/RETENTION_OR_VALIDATION_MISS": 114,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1605
+      },
+      "construction/unobserved": {
+        "denominator": 4004,
+        "flag/limited": 3296,
+        "flag/root_capture_cap_signal": 1871,
+        "stage/CORRECT_ACCEPTED": 1600,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 256,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 34,
+        "stage/RANKING_MISS": 395,
+        "stage/RETENTION_OR_VALIDATION_MISS": 114,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1605
+      },
+      "family/complex_logic": {
+        "denominator": 1400,
+        "flag/limited": 1380,
+        "flag/root_capture_cap_signal": 1175,
+        "stage/CORRECT_ACCEPTED": 228,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 5,
+        "stage/RANKING_MISS": 93,
+        "stage/RETENTION_OR_VALIDATION_MISS": 66,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1008
+      },
+      "family/flat:active": {
+        "denominator": 30,
+        "flag/limited": 25,
+        "stage/CORRECT_ACCEPTED": 30
+      },
+      "family/flat:disposal": {
+        "denominator": 120,
+        "flag/limited": 112,
+        "stage/CORRECT_ACCEPTED": 120
+      },
+      "family/flat:location": {
+        "denominator": 120,
+        "flag/limited": 66,
+        "stage/CORRECT_ACCEPTED": 81,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 24,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 9,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "family/nested:binary": {
+        "denominator": 120,
+        "flag/limited": 120,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 120
+      },
+      "family/nested:negation": {
+        "denominator": 120,
+        "flag/limited": 120,
+        "flag/root_capture_cap_signal": 120,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 120
+      },
+      "family/predicate_roles": {
+        "denominator": 934,
+        "flag/limited": 534,
+        "flag/root_capture_cap_signal": 12,
+        "stage/CORRECT_ACCEPTED": 504,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 11,
+        "stage/RANKING_MISS": 121,
+        "stage/RETENTION_OR_VALIDATION_MISS": 2,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 296
+      },
+      "family/scope:alternative": {
+        "denominator": 40,
+        "flag/limited": 40,
+        "flag/root_capture_cap_signal": 40,
+        "stage/CORRECT_ACCEPTED": 40
+      },
+      "family/scope:before": {
+        "denominator": 120,
+        "flag/limited": 120,
+        "flag/root_capture_cap_signal": 116,
+        "stage/CORRECT_ACCEPTED": 106,
+        "stage/RETENTION_OR_VALIDATION_MISS": 14
+      },
+      "family/scope:necessity": {
+        "denominator": 120,
+        "flag/limited": 120,
+        "flag/root_capture_cap_signal": 120,
+        "stage/CORRECT_ACCEPTED": 106,
+        "stage/RETENTION_OR_VALIDATION_MISS": 14
+      },
+      "family/scope:quote": {
+        "denominator": 120,
+        "flag/limited": 116,
+        "flag/root_capture_cap_signal": 48,
+        "stage/RANKING_MISS": 120
+      },
+      "family/scope:reverse": {
+        "denominator": 120,
+        "flag/limited": 120,
+        "flag/root_capture_cap_signal": 116,
+        "stage/CORRECT_ACCEPTED": 106,
+        "stage/RETENTION_OR_VALIDATION_MISS": 14
+      },
+      "family/shared:nested": {
+        "denominator": 120,
+        "flag/limited": 120,
+        "flag/root_capture_cap_signal": 4,
+        "stage/CORRECT_ACCEPTED": 6,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 112,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 2
+      },
+      "family/shared:sequence": {
+        "denominator": 120,
+        "flag/limited": 120,
+        "flag/root_capture_cap_signal": 120,
+        "stage/CORRECT_ACCEPTED": 68,
+        "stage/RETENTION_OR_VALIDATION_MISS": 4,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 48
+      },
+      "family/syntax_construction": {
+        "denominator": 400,
+        "flag/limited": 183,
+        "stage/CORRECT_ACCEPTED": 205,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 9,
+        "stage/RANKING_MISS": 61,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 125
+      },
+      "length/00-12": {
+        "denominator": 1651,
+        "flag/limited": 967,
+        "flag/root_capture_cap_signal": 33,
+        "stage/CORRECT_ACCEPTED": 944,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 24,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 29,
+        "stage/RANKING_MISS": 222,
+        "stage/RETENTION_OR_VALIDATION_MISS": 2,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 430
+      },
+      "length/13-24": {
+        "denominator": 2113,
+        "flag/limited": 2089,
+        "flag/root_capture_cap_signal": 1834,
+        "stage/CORRECT_ACCEPTED": 650,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 5,
+        "stage/RANKING_MISS": 173,
+        "stage/RETENTION_OR_VALIDATION_MISS": 112,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1173
+      },
+      "length/25-48": {
+        "denominator": 240,
+        "flag/limited": 240,
+        "flag/root_capture_cap_signal": 4,
+        "stage/CORRECT_ACCEPTED": 6,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 232,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 2
+      },
+      "operator/and": {
+        "denominator": 357,
+        "flag/limited": 352,
+        "flag/root_capture_cap_signal": 200,
+        "stage/CORRECT_ACCEPTED": 40,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 120,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/RANKING_MISS": 15,
+        "stage/RETENTION_OR_VALIDATION_MISS": 11,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 170
+      },
+      "operator/cause": {
+        "denominator": 348,
+        "flag/limited": 345,
+        "flag/root_capture_cap_signal": 310,
+        "stage/CORRECT_ACCEPTED": 142,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/RANKING_MISS": 13,
+        "stage/RETENTION_OR_VALIDATION_MISS": 23,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 169
+      },
+      "operator/conditional": {
+        "denominator": 593,
+        "flag/limited": 592,
+        "flag/root_capture_cap_signal": 319,
+        "stage/CORRECT_ACCEPTED": 44,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 232,
+        "stage/RANKING_MISS": 18,
+        "stage/RETENTION_OR_VALIDATION_MISS": 12,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 287
+      },
+      "operator/contrast": {
+        "denominator": 241,
+        "flag/limited": 236,
+        "flag/root_capture_cap_signal": 200,
+        "stage/CORRECT_ACCEPTED": 39,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/RANKING_MISS": 14,
+        "stage/RETENTION_OR_VALIDATION_MISS": 14,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 173
+      },
+      "operator/flat": {
+        "denominator": 1604,
+        "flag/limited": 920,
+        "flag/root_capture_cap_signal": 12,
+        "stage/CORRECT_ACCEPTED": 940,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 24,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 29,
+        "stage/RANKING_MISS": 182,
+        "stage/RETENTION_OR_VALIDATION_MISS": 2,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 427
+      },
+      "operator/necessary_condition": {
+        "denominator": 120,
+        "flag/limited": 120,
+        "flag/root_capture_cap_signal": 120,
+        "stage/CORRECT_ACCEPTED": 106,
+        "stage/RETENTION_OR_VALIDATION_MISS": 14
+      },
+      "operator/negation": {
+        "denominator": 120,
+        "flag/limited": 120,
+        "flag/root_capture_cap_signal": 120,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 120
+      },
+      "operator/not": {
+        "denominator": 345,
+        "flag/limited": 345,
+        "flag/root_capture_cap_signal": 324,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 345
+      },
+      "operator/or": {
+        "denominator": 280,
+        "flag/limited": 278,
+        "flag/root_capture_cap_signal": 243,
+        "stage/CORRECT_ACCEPTED": 80,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/RANKING_MISS": 17,
+        "stage/RETENTION_OR_VALIDATION_MISS": 9,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 173
+      },
+      "operator/overlap": {
+        "denominator": 221,
+        "flag/limited": 217,
+        "flag/root_capture_cap_signal": 183,
+        "stage/CORRECT_ACCEPTED": 35,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/RANKING_MISS": 16,
+        "stage/RETENTION_OR_VALIDATION_MISS": 11,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 158
+      },
+      "operator/quote": {
+        "denominator": 120,
+        "flag/limited": 116,
+        "flag/root_capture_cap_signal": 48,
+        "stage/RANKING_MISS": 120
+      },
+      "operator/reported": {
+        "denominator": 120,
+        "flag/limited": 116,
+        "flag/root_capture_cap_signal": 48,
+        "stage/RANKING_MISS": 120
+      },
+      "operator/sequence": {
+        "denominator": 240,
+        "flag/limited": 240,
+        "flag/root_capture_cap_signal": 124,
+        "stage/CORRECT_ACCEPTED": 74,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 112,
+        "stage/RETENTION_OR_VALIDATION_MISS": 4,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 50
+      },
+      "operator/temporal_order": {
+        "denominator": 120,
+        "flag/limited": 120,
+        "flag/root_capture_cap_signal": 116,
+        "stage/CORRECT_ACCEPTED": 106,
+        "stage/RETENTION_OR_VALIDATION_MISS": 14
+      },
+      "predicate/buy": {
+        "denominator": 1594,
+        "flag/limited": 1545,
+        "flag/root_capture_cap_signal": 1062,
+        "stage/CORRECT_ACCEPTED": 675,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 232,
+        "stage/RANKING_MISS": 53,
+        "stage/RETENTION_OR_VALIDATION_MISS": 75,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 559
+      },
+      "predicate/drink": {
+        "denominator": 663,
+        "flag/limited": 480,
+        "flag/root_capture_cap_signal": 279,
+        "stage/CORRECT_ACCEPTED": 238,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 425
+      },
+      "predicate/eat": {
+        "denominator": 725,
+        "flag/limited": 536,
+        "flag/root_capture_cap_signal": 366,
+        "stage/CORRECT_ACCEPTED": 318,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 4,
+        "stage/RETENTION_OR_VALIDATION_MISS": 13,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 390
+      },
+      "predicate/give": {
+        "denominator": 480,
+        "flag/limited": 472,
+        "flag/root_capture_cap_signal": 124,
+        "stage/CORRECT_ACCEPTED": 194,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 232,
+        "stage/RETENTION_OR_VALIDATION_MISS": 4,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 50
+      },
+      "predicate/place": {
+        "denominator": 120,
+        "flag/limited": 66,
+        "stage/CORRECT_ACCEPTED": 81,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 24,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 9,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "predicate/see": {
+        "denominator": 1550,
+        "flag/limited": 1467,
+        "flag/root_capture_cap_signal": 988,
+        "stage/CORRECT_ACCEPTED": 324,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 232,
+        "stage/RANKING_MISS": 370,
+        "stage/RETENTION_OR_VALIDATION_MISS": 84,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 540
+      },
+      "predicate/take": {
+        "denominator": 701,
+        "flag/limited": 669,
+        "flag/root_capture_cap_signal": 482,
+        "stage/CORRECT_ACCEPTED": 191,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 21,
+        "stage/RANKING_MISS": 40,
+        "stage/RETENTION_OR_VALIDATION_MISS": 39,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 410
+      },
+      "predicate/wash": {
+        "denominator": 691,
+        "flag/limited": 561,
+        "flag/root_capture_cap_signal": 385,
+        "stage/CORRECT_ACCEPTED": 245,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 5,
+        "stage/RANKING_MISS": 25,
+        "stage/RETENTION_OR_VALIDATION_MISS": 11,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 405
+      },
+      "reference_depth/1": {
+        "denominator": 1604,
+        "flag/limited": 920,
+        "flag/root_capture_cap_signal": 12,
+        "stage/CORRECT_ACCEPTED": 940,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 24,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 29,
+        "stage/RANKING_MISS": 182,
+        "stage/RETENTION_OR_VALIDATION_MISS": 2,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 427
+      },
+      "reference_depth/2": {
+        "denominator": 1575,
+        "flag/limited": 1555,
+        "flag/root_capture_cap_signal": 1363,
+        "stage/CORRECT_ACCEPTED": 654,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 5,
+        "stage/RANKING_MISS": 93,
+        "stage/RETENTION_OR_VALIDATION_MISS": 112,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 711
+      },
+      "reference_depth/3": {
+        "denominator": 825,
+        "flag/limited": 821,
+        "flag/root_capture_cap_signal": 496,
+        "stage/CORRECT_ACCEPTED": 6,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 232,
+        "stage/RANKING_MISS": 120,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 467
+      },
+      "route/b": {
+        "denominator": 4004,
+        "flag/limited": 3296,
+        "flag/root_capture_cap_signal": 1871,
+        "stage/CORRECT_ACCEPTED": 1600,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 256,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 34,
+        "stage/RANKING_MISS": 395,
+        "stage/RETENTION_OR_VALIDATION_MISS": 114,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1605
+      },
+      "source/prior_controlled": {
+        "denominator": 1270,
+        "flag/limited": 1199,
+        "flag/root_capture_cap_signal": 684,
+        "stage/CORRECT_ACCEPTED": 663,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 256,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 9,
+        "stage/RANKING_MISS": 120,
+        "stage/RETENTION_OR_VALIDATION_MISS": 46,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 176
+      },
+      "source/prior_main_development": {
+        "denominator": 2734,
+        "flag/limited": 2097,
+        "flag/root_capture_cap_signal": 1187,
+        "stage/CORRECT_ACCEPTED": 937,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 25,
+        "stage/RANKING_MISS": 275,
+        "stage/RETENTION_OR_VALIDATION_MISS": 68,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1429
+      },
+      "split/calibration": {
+        "denominator": 668,
+        "flag/limited": 538,
+        "flag/root_capture_cap_signal": 195,
+        "stage/CORRECT_ACCEPTED": 201,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 144,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 14,
+        "stage/RANKING_MISS": 72,
+        "stage/RETENTION_OR_VALIDATION_MISS": 12,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 225
+      },
+      "split/fit": {
+        "denominator": 2935,
+        "flag/limited": 2362,
+        "flag/root_capture_cap_signal": 1320,
+        "stage/CORRECT_ACCEPTED": 1214,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 112,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 19,
+        "stage/RANKING_MISS": 309,
+        "stage/RETENTION_OR_VALIDATION_MISS": 74,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1207
+      },
+      "split/tune": {
+        "denominator": 401,
+        "flag/limited": 396,
+        "flag/root_capture_cap_signal": 356,
+        "stage/CORRECT_ACCEPTED": 185,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/RANKING_MISS": 14,
+        "stage/RETENTION_OR_VALIDATION_MISS": 28,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 173
+      }
+    },
+    "development/W1/strict": {
+      "configuration/b/768/16": {
+        "denominator": 4004,
+        "flag/limited": 3296,
+        "flag/root_capture_cap_signal": 1873,
+        "stage/CORRECT_ACCEPTED": 1914,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 256,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 171,
+        "stage/RANKING_MISS": 61,
+        "stage/RETENTION_OR_VALIDATION_MISS": 26,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1576
+      },
+      "construction/active": {
+        "denominator": 208,
+        "flag/limited": 172,
+        "flag/root_capture_cap_signal": 108,
+        "stage/CORRECT_ACCEPTED": 105,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 14,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 1,
+        "stage/RETENTION_OR_VALIDATION_MISS": 2,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 83
+      },
+      "construction/disposal": {
+        "denominator": 45,
+        "flag/limited": 33,
+        "stage/CORRECT_ACCEPTED": 22,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 14,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 2,
+        "stage/RANKING_MISS": 2,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 5
+      },
+      "construction/double-object": {
+        "denominator": 88,
+        "flag/limited": 87,
+        "flag/root_capture_cap_signal": 61,
+        "stage/CORRECT_ACCEPTED": 37,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 7,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/RETENTION_OR_VALIDATION_MISS": 2,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 41
+      },
+      "construction/ellipsis": {
+        "denominator": 13,
+        "flag/limited": 13,
+        "flag/root_capture_cap_signal": 13,
+        "stage/CORRECT_ACCEPTED": 10,
+        "stage/RETENTION_OR_VALIDATION_MISS": 2,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "construction/ellipsis-recipient": {
+        "denominator": 7,
+        "flag/limited": 7,
+        "flag/root_capture_cap_signal": 7,
+        "stage/CORRECT_ACCEPTED": 4,
+        "stage/RETENTION_OR_VALIDATION_MISS": 2,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "construction/topic-question": {
+        "denominator": 10,
+        "flag/limited": 3,
+        "stage/CORRECT_ACCEPTED": 6,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/RANKING_MISS": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 2
+      },
+      "construction/unobserved": {
+        "denominator": 3770,
+        "flag/limited": 3109,
+        "flag/root_capture_cap_signal": 1765,
+        "stage/CORRECT_ACCEPTED": 1791,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 242,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 167,
+        "stage/RANKING_MISS": 58,
+        "stage/RETENTION_OR_VALIDATION_MISS": 24,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1488
+      },
+      "family/complex_logic": {
+        "denominator": 1400,
+        "flag/limited": 1380,
+        "flag/root_capture_cap_signal": 1175,
+        "stage/CORRECT_ACCEPTED": 328,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 44,
+        "stage/RANKING_MISS": 7,
+        "stage/RETENTION_OR_VALIDATION_MISS": 19,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1002
+      },
+      "family/flat:active": {
+        "denominator": 30,
+        "flag/limited": 25,
+        "stage/CORRECT_ACCEPTED": 27,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3
+      },
+      "family/flat:disposal": {
+        "denominator": 120,
+        "flag/limited": 112,
+        "stage/CORRECT_ACCEPTED": 102,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 18
+      },
+      "family/flat:location": {
+        "denominator": 120,
+        "flag/limited": 66,
+        "stage/CORRECT_ACCEPTED": 72,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 24,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 18,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "family/nested:binary": {
+        "denominator": 120,
+        "flag/limited": 120,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 120
+      },
+      "family/nested:negation": {
+        "denominator": 120,
+        "flag/limited": 120,
+        "flag/root_capture_cap_signal": 120,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 120
+      },
+      "family/predicate_roles": {
+        "denominator": 934,
+        "flag/limited": 534,
+        "flag/root_capture_cap_signal": 12,
+        "stage/CORRECT_ACCEPTED": 578,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 21,
+        "stage/RANKING_MISS": 39,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 296
+      },
+      "family/scope:alternative": {
+        "denominator": 40,
+        "flag/limited": 40,
+        "flag/root_capture_cap_signal": 40,
+        "stage/CORRECT_ACCEPTED": 40
+      },
+      "family/scope:before": {
+        "denominator": 120,
+        "flag/limited": 120,
+        "flag/root_capture_cap_signal": 116,
+        "stage/CORRECT_ACCEPTED": 100,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 20
+      },
+      "family/scope:necessity": {
+        "denominator": 120,
+        "flag/limited": 120,
+        "flag/root_capture_cap_signal": 120,
+        "stage/CORRECT_ACCEPTED": 100,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 20
+      },
+      "family/scope:quote": {
+        "denominator": 120,
+        "flag/limited": 116,
+        "flag/root_capture_cap_signal": 50,
+        "stage/CORRECT_ACCEPTED": 120
+      },
+      "family/scope:reverse": {
+        "denominator": 120,
+        "flag/limited": 120,
+        "flag/root_capture_cap_signal": 116,
+        "stage/CORRECT_ACCEPTED": 100,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 20
+      },
+      "family/shared:nested": {
+        "denominator": 120,
+        "flag/limited": 120,
+        "flag/root_capture_cap_signal": 4,
+        "stage/CORRECT_ACCEPTED": 8,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 112
+      },
+      "family/shared:sequence": {
+        "denominator": 120,
+        "flag/limited": 120,
+        "flag/root_capture_cap_signal": 120,
+        "stage/CORRECT_ACCEPTED": 86,
+        "stage/RETENTION_OR_VALIDATION_MISS": 7,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 27
+      },
+      "family/syntax_construction": {
+        "denominator": 400,
+        "flag/limited": 183,
+        "stage/CORRECT_ACCEPTED": 253,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 7,
+        "stage/RANKING_MISS": 15,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 125
+      },
+      "length/00-12": {
+        "denominator": 1651,
+        "flag/limited": 967,
+        "flag/root_capture_cap_signal": 34,
+        "stage/CORRECT_ACCEPTED": 1074,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 24,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 69,
+        "stage/RANKING_MISS": 54,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 430
+      },
+      "length/13-24": {
+        "denominator": 2113,
+        "flag/limited": 2089,
+        "flag/root_capture_cap_signal": 1835,
+        "stage/CORRECT_ACCEPTED": 832,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 102,
+        "stage/RANKING_MISS": 7,
+        "stage/RETENTION_OR_VALIDATION_MISS": 26,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1146
+      },
+      "length/25-48": {
+        "denominator": 240,
+        "flag/limited": 240,
+        "flag/root_capture_cap_signal": 4,
+        "stage/CORRECT_ACCEPTED": 8,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 232
+      },
+      "operator/and": {
+        "denominator": 357,
+        "flag/limited": 352,
+        "flag/root_capture_cap_signal": 200,
+        "stage/CORRECT_ACCEPTED": 57,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 120,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 9,
+        "stage/RANKING_MISS": 1,
+        "stage/RETENTION_OR_VALIDATION_MISS": 2,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 168
+      },
+      "operator/cause": {
+        "denominator": 348,
+        "flag/limited": 345,
+        "flag/root_capture_cap_signal": 310,
+        "stage/CORRECT_ACCEPTED": 150,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 26,
+        "stage/RETENTION_OR_VALIDATION_MISS": 4,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 168
+      },
+      "operator/conditional": {
+        "denominator": 593,
+        "flag/limited": 592,
+        "flag/root_capture_cap_signal": 319,
+        "stage/CORRECT_ACCEPTED": 64,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 232,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 8,
+        "stage/RANKING_MISS": 2,
+        "stage/RETENTION_OR_VALIDATION_MISS": 3,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 284
+      },
+      "operator/contrast": {
+        "denominator": 241,
+        "flag/limited": 236,
+        "flag/root_capture_cap_signal": 200,
+        "stage/CORRECT_ACCEPTED": 57,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 7,
+        "stage/RANKING_MISS": 1,
+        "stage/RETENTION_OR_VALIDATION_MISS": 3,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 173
+      },
+      "operator/flat": {
+        "denominator": 1604,
+        "flag/limited": 920,
+        "flag/root_capture_cap_signal": 12,
+        "stage/CORRECT_ACCEPTED": 1032,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 24,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 67,
+        "stage/RANKING_MISS": 54,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 427
+      },
+      "operator/necessary_condition": {
+        "denominator": 120,
+        "flag/limited": 120,
+        "flag/root_capture_cap_signal": 120,
+        "stage/CORRECT_ACCEPTED": 100,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 20
+      },
+      "operator/negation": {
+        "denominator": 120,
+        "flag/limited": 120,
+        "flag/root_capture_cap_signal": 120,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 120
+      },
+      "operator/not": {
+        "denominator": 345,
+        "flag/limited": 345,
+        "flag/root_capture_cap_signal": 324,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 345
+      },
+      "operator/or": {
+        "denominator": 280,
+        "flag/limited": 278,
+        "flag/root_capture_cap_signal": 243,
+        "stage/CORRECT_ACCEPTED": 97,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 7,
+        "stage/RANKING_MISS": 2,
+        "stage/RETENTION_OR_VALIDATION_MISS": 3,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 171
+      },
+      "operator/overlap": {
+        "denominator": 221,
+        "flag/limited": 217,
+        "flag/root_capture_cap_signal": 183,
+        "stage/CORRECT_ACCEPTED": 51,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 7,
+        "stage/RANKING_MISS": 1,
+        "stage/RETENTION_OR_VALIDATION_MISS": 4,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 158
+      },
+      "operator/quote": {
+        "denominator": 120,
+        "flag/limited": 116,
+        "flag/root_capture_cap_signal": 50,
+        "stage/CORRECT_ACCEPTED": 120
+      },
+      "operator/reported": {
+        "denominator": 120,
+        "flag/limited": 116,
+        "flag/root_capture_cap_signal": 50,
+        "stage/CORRECT_ACCEPTED": 120
+      },
+      "operator/sequence": {
+        "denominator": 240,
+        "flag/limited": 240,
+        "flag/root_capture_cap_signal": 124,
+        "stage/CORRECT_ACCEPTED": 94,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 112,
+        "stage/RETENTION_OR_VALIDATION_MISS": 7,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 27
+      },
+      "operator/temporal_order": {
+        "denominator": 120,
+        "flag/limited": 120,
+        "flag/root_capture_cap_signal": 116,
+        "stage/CORRECT_ACCEPTED": 100,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 20
+      },
+      "predicate/buy": {
+        "denominator": 1594,
+        "flag/limited": 1545,
+        "flag/root_capture_cap_signal": 1062,
+        "stage/CORRECT_ACCEPTED": 744,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 232,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 63,
+        "stage/RETENTION_OR_VALIDATION_MISS": 15,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 540
+      },
+      "predicate/drink": {
+        "denominator": 663,
+        "flag/limited": 480,
+        "flag/root_capture_cap_signal": 279,
+        "stage/CORRECT_ACCEPTED": 229,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 9,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 425
+      },
+      "predicate/eat": {
+        "denominator": 725,
+        "flag/limited": 536,
+        "flag/root_capture_cap_signal": 366,
+        "stage/CORRECT_ACCEPTED": 331,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 394
+      },
+      "predicate/give": {
+        "denominator": 480,
+        "flag/limited": 472,
+        "flag/root_capture_cap_signal": 124,
+        "stage/CORRECT_ACCEPTED": 196,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 232,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 18,
+        "stage/RETENTION_OR_VALIDATION_MISS": 7,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 27
+      },
+      "predicate/place": {
+        "denominator": 120,
+        "flag/limited": 66,
+        "stage/CORRECT_ACCEPTED": 72,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 24,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 18,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "predicate/see": {
+        "denominator": 1550,
+        "flag/limited": 1467,
+        "flag/root_capture_cap_signal": 990,
+        "stage/CORRECT_ACCEPTED": 659,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 232,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 74,
+        "stage/RANKING_MISS": 33,
+        "stage/RETENTION_OR_VALIDATION_MISS": 19,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 533
+      },
+      "predicate/take": {
+        "denominator": 701,
+        "flag/limited": 669,
+        "flag/root_capture_cap_signal": 482,
+        "stage/CORRECT_ACCEPTED": 220,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 63,
+        "stage/RANKING_MISS": 7,
+        "stage/RETENTION_OR_VALIDATION_MISS": 11,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 400
+      },
+      "predicate/wash": {
+        "denominator": 691,
+        "flag/limited": 561,
+        "flag/root_capture_cap_signal": 385,
+        "stage/CORRECT_ACCEPTED": 233,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 30,
+        "stage/RANKING_MISS": 28,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 400
+      },
+      "reference_depth/1": {
+        "denominator": 1604,
+        "flag/limited": 920,
+        "flag/root_capture_cap_signal": 12,
+        "stage/CORRECT_ACCEPTED": 1032,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 24,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 67,
+        "stage/RANKING_MISS": 54,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 427
+      },
+      "reference_depth/2": {
+        "denominator": 1575,
+        "flag/limited": 1555,
+        "flag/root_capture_cap_signal": 1363,
+        "stage/CORRECT_ACCEPTED": 754,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 104,
+        "stage/RANKING_MISS": 7,
+        "stage/RETENTION_OR_VALIDATION_MISS": 26,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 684
+      },
+      "reference_depth/3": {
+        "denominator": 825,
+        "flag/limited": 821,
+        "flag/root_capture_cap_signal": 498,
+        "stage/CORRECT_ACCEPTED": 128,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 232,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 465
+      },
+      "route/b": {
+        "denominator": 4004,
+        "flag/limited": 3296,
+        "flag/root_capture_cap_signal": 1873,
+        "stage/CORRECT_ACCEPTED": 1914,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 256,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 171,
+        "stage/RANKING_MISS": 61,
+        "stage/RETENTION_OR_VALIDATION_MISS": 26,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1576
+      },
+      "source/prior_controlled": {
+        "denominator": 1270,
+        "flag/limited": 1199,
+        "flag/root_capture_cap_signal": 686,
+        "stage/CORRECT_ACCEPTED": 755,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 256,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 99,
+        "stage/RETENTION_OR_VALIDATION_MISS": 7,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 153
+      },
+      "source/prior_main_development": {
+        "denominator": 2734,
+        "flag/limited": 2097,
+        "flag/root_capture_cap_signal": 1187,
+        "stage/CORRECT_ACCEPTED": 1159,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 72,
+        "stage/RANKING_MISS": 61,
+        "stage/RETENTION_OR_VALIDATION_MISS": 19,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1423
+      },
+      "split/calibration": {
+        "denominator": 668,
+        "flag/limited": 538,
+        "flag/root_capture_cap_signal": 195,
+        "stage/CORRECT_ACCEPTED": 255,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 144,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 32,
+        "stage/RANKING_MISS": 10,
+        "stage/RETENTION_OR_VALIDATION_MISS": 3,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 224
+      },
+      "split/fit": {
+        "denominator": 2935,
+        "flag/limited": 2362,
+        "flag/root_capture_cap_signal": 1322,
+        "stage/CORRECT_ACCEPTED": 1462,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 112,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 112,
+        "stage/RANKING_MISS": 50,
+        "stage/RETENTION_OR_VALIDATION_MISS": 20,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1179
+      },
+      "split/tune": {
+        "denominator": 401,
+        "flag/limited": 396,
+        "flag/root_capture_cap_signal": 356,
+        "stage/CORRECT_ACCEPTED": 197,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 27,
+        "stage/RANKING_MISS": 1,
+        "stage/RETENTION_OR_VALIDATION_MISS": 3,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 173
+      }
+    },
+    "historical_custody/SL01/strict": {
+      "configuration/b/2048/16": {
+        "denominator": 770,
+        "flag/limited": 56,
+        "stage/CORRECT_ACCEPTED": 27,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 717,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 10,
+        "stage/RANKING_MISS": 5,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 11
+      },
+      "construction/unobserved": {
+        "denominator": 770,
+        "flag/limited": 56,
+        "stage/CORRECT_ACCEPTED": 27,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 717,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 10,
+        "stage/RANKING_MISS": 5,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 11
+      },
+      "family/event/form-00": {
+        "denominator": 22,
+        "flag/limited": 2,
+        "stage/CORRECT_ACCEPTED": 4,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 11,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 3,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "family/event/form-01": {
+        "denominator": 22,
+        "stage/CORRECT_ACCEPTED": 9,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 10,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3
+      },
+      "family/event/form-02": {
+        "denominator": 22,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 22
+      },
+      "family/event/form-03": {
+        "denominator": 22,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 22
+      },
+      "family/event/form-04": {
+        "denominator": 22,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 22
+      },
+      "family/event/form-05": {
+        "denominator": 22,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 22
+      },
+      "family/event/form-06": {
+        "denominator": 22,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 22
+      },
+      "family/event/form-07": {
+        "denominator": 22,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 22
+      },
+      "family/event/form-08": {
+        "denominator": 22,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 22
+      },
+      "family/event/form-09": {
+        "denominator": 22,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 22
+      },
+      "family/event/form-10": {
+        "denominator": 22,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "family/event/form-12": {
+        "denominator": 22,
+        "flag/limited": 3,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 13,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 9
+      },
+      "family/event/form-13": {
+        "denominator": 22,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 22
+      },
+      "family/event/form-14": {
+        "denominator": 22,
+        "flag/limited": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 22
+      },
+      "family/scope/addition": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/choice": {
+        "denominator": 21,
+        "flag/limited": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/concession": {
+        "denominator": 21,
+        "flag/limited": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/concession-modal": {
+        "denominator": 21,
+        "flag/limited": 3,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/disjunction": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/following": {
+        "denominator": 21,
+        "flag/limited": 5,
+        "stage/CORRECT_ACCEPTED": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 18,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1
+      },
+      "family/scope/forward-cause": {
+        "denominator": 21,
+        "flag/limited": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/goal-condition": {
+        "denominator": 21,
+        "flag/limited": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/if-leading": {
+        "denominator": 21,
+        "flag/limited": 3,
+        "stage/CORRECT_ACCEPTED": 4,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 15,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/RANKING_MISS": 1
+      },
+      "family/scope/if-trailing": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/independent": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/inferred-opposition": {
+        "denominator": 21,
+        "flag/limited": 19,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/necessity": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/negated-alternative": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/prior": {
+        "denominator": 21,
+        "flag/limited": 5,
+        "stage/CORRECT_ACCEPTED": 3,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 15,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 2,
+        "stage/RANKING_MISS": 1
+      },
+      "family/scope/purpose": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/reverse-cause": {
+        "denominator": 21,
+        "flag/limited": 3,
+        "stage/CORRECT_ACCEPTED": 3,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 18
+      },
+      "family/scope/sequence": {
+        "denominator": 21,
+        "flag/limited": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/simultaneous": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/sufficiency": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/time-negation": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/unless": {
+        "denominator": 21,
+        "flag/limited": 5,
+        "stage/CORRECT_ACCEPTED": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 19
+      },
+      "length/00-12": {
+        "denominator": 260,
+        "flag/limited": 6,
+        "stage/CORRECT_ACCEPTED": 13,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 228,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 6,
+        "stage/RANKING_MISS": 3,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 10
+      },
+      "length/13-24": {
+        "denominator": 483,
+        "flag/limited": 31,
+        "stage/CORRECT_ACCEPTED": 14,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 462,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 4,
+        "stage/RANKING_MISS": 2,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "length/25-48": {
+        "denominator": 27,
+        "flag/limited": 19,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 27
+      },
+      "operator/and": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "operator/cause": {
+        "denominator": 42,
+        "flag/limited": 4,
+        "stage/CORRECT_ACCEPTED": 3,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 39
+      },
+      "operator/concession": {
+        "denominator": 21,
+        "flag/limited": 3,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "operator/conditional": {
+        "denominator": 42,
+        "flag/limited": 4,
+        "stage/CORRECT_ACCEPTED": 4,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 36,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/RANKING_MISS": 1
+      },
+      "operator/contrast": {
+        "denominator": 63,
+        "flag/limited": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 63
+      },
+      "operator/flat": {
+        "denominator": 308,
+        "flag/limited": 6,
+        "stage/CORRECT_ACCEPTED": 13,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 275,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 6,
+        "stage/RANKING_MISS": 3,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 11
+      },
+      "operator/necessary": {
+        "denominator": 21,
+        "flag/limited": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "operator/necessary_condition": {
+        "denominator": 42,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 42
+      },
+      "operator/negation": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "operator/not_actual": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "operator/or": {
+        "denominator": 42,
+        "flag/limited": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 42
+      },
+      "operator/possible": {
+        "denominator": 63,
+        "flag/limited": 19,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 63
+      },
+      "operator/purpose": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "operator/sequence": {
+        "denominator": 21,
+        "flag/limited": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "operator/simultaneous": {
+        "denominator": 42,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 42
+      },
+      "operator/sufficient_condition": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "operator/temporal_order": {
+        "denominator": 63,
+        "flag/limited": 10,
+        "stage/CORRECT_ACCEPTED": 5,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 54,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+        "stage/RANKING_MISS": 1
+      },
+      "operator/unless": {
+        "denominator": 21,
+        "flag/limited": 5,
+        "stage/CORRECT_ACCEPTED": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 19
+      },
+      "predicate/approve": {
+        "denominator": 48,
+        "flag/limited": 6,
+        "stage/CORRECT_ACCEPTED": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 46
+      },
+      "predicate/buy": {
+        "denominator": 53,
+        "flag/limited": 5,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 52
+      },
+      "predicate/carry": {
+        "denominator": 50,
+        "flag/limited": 6,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 48,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1
+      },
+      "predicate/check": {
+        "denominator": 55,
+        "flag/limited": 1,
+        "stage/CORRECT_ACCEPTED": 4,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 50,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "predicate/close": {
+        "denominator": 52,
+        "flag/limited": 3,
+        "stage/CORRECT_ACCEPTED": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 48,
+        "stage/RANKING_MISS": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "predicate/copy": {
+        "denominator": 68,
+        "flag/limited": 4,
+        "stage/CORRECT_ACCEPTED": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 63,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3
+      },
+      "predicate/count": {
+        "denominator": 65,
+        "flag/limited": 5,
+        "stage/CORRECT_ACCEPTED": 5,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 59,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "predicate/cut-food": {
+        "denominator": 56,
+        "flag/limited": 6,
+        "stage/CORRECT_ACCEPTED": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 53,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "predicate/cut-material": {
+        "denominator": 56,
+        "flag/limited": 4,
+        "stage/CORRECT_ACCEPTED": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 51,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 2,
+        "stage/RANKING_MISS": 1
+      },
+      "predicate/delete": {
+        "denominator": 55,
+        "flag/limited": 4,
+        "stage/CORRECT_ACCEPTED": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 51,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "predicate/destroy": {
+        "denominator": 63,
+        "flag/limited": 4,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 63
+      },
+      "predicate/draw": {
+        "denominator": 47,
+        "flag/limited": 4,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 44,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "predicate/drink": {
+        "denominator": 65,
+        "flag/limited": 7,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 63,
+        "stage/RANKING_MISS": 2
+      },
+      "predicate/edit": {
+        "denominator": 52,
+        "flag/limited": 3,
+        "stage/CORRECT_ACCEPTED": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 49,
+        "stage/RANKING_MISS": 1
+      },
+      "predicate/manufacture": {
+        "denominator": 64,
+        "flag/limited": 5,
+        "stage/CORRECT_ACCEPTED": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 62
+      },
+      "predicate/print": {
+        "denominator": 54,
+        "flag/limited": 3,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 52,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "predicate/read": {
+        "denominator": 56,
+        "flag/limited": 4,
+        "stage/CORRECT_ACCEPTED": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 51,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 3
+      },
+      "predicate/repair": {
+        "denominator": 50,
+        "flag/limited": 2,
+        "stage/CORRECT_ACCEPTED": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 47,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "predicate/return-item": {
+        "denominator": 52,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 3,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 47,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/RANKING_MISS": 1
+      },
+      "predicate/take": {
+        "denominator": 58,
+        "flag/limited": 10,
+        "stage/CORRECT_ACCEPTED": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 52,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/RANKING_MISS": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 2
+      },
+      "predicate/wash": {
+        "denominator": 51,
+        "flag/limited": 2,
+        "stage/CORRECT_ACCEPTED": 3,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 47,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "predicate/wipe": {
+        "denominator": 62,
+        "flag/limited": 2,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 61
+      },
+      "reference_depth/1": {
+        "denominator": 308,
+        "flag/limited": 6,
+        "stage/CORRECT_ACCEPTED": 13,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 275,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 6,
+        "stage/RANKING_MISS": 3,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 11
+      },
+      "reference_depth/2": {
+        "denominator": 336,
+        "flag/limited": 30,
+        "stage/CORRECT_ACCEPTED": 14,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 316,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 4,
+        "stage/RANKING_MISS": 2
+      },
+      "reference_depth/3": {
+        "denominator": 126,
+        "flag/limited": 20,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 126
+      },
+      "route/b": {
+        "denominator": 770,
+        "flag/limited": 56,
+        "stage/CORRECT_ACCEPTED": 27,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 717,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 10,
+        "stage/RANKING_MISS": 5,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 11
+      },
+      "source/teacher_controlled": {
+        "denominator": 770,
+        "flag/limited": 56,
+        "stage/CORRECT_ACCEPTED": 27,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 717,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 10,
+        "stage/RANKING_MISS": 5,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 11
+      },
+      "split/historical_diagnostic": {
+        "denominator": 770,
+        "flag/limited": 56,
+        "stage/CORRECT_ACCEPTED": 27,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 717,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 10,
+        "stage/RANKING_MISS": 5,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 11
+      }
+    },
+    "historical_custody/SL01/structure_only": {
+      "configuration/b/2048/16": {
+        "denominator": 63,
+        "flag/limited": 18,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 57,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "construction/unobserved": {
+        "denominator": 63,
+        "flag/limited": 18,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 57,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "family/scope/denied-cause": {
+        "denominator": 21,
+        "flag/limited": 14,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/quotation": {
+        "denominator": 21,
+        "flag/limited": 4,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 15,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "family/scope/quoted-conditional": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "length/13-24": {
+        "denominator": 36,
+        "flag/limited": 15,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 32,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 4
+      },
+      "length/25-48": {
+        "denominator": 27,
+        "flag/limited": 3,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 25,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 2
+      },
+      "operator/and": {
+        "denominator": 42,
+        "flag/limited": 18,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 36,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "operator/cause": {
+        "denominator": 21,
+        "flag/limited": 14,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "operator/conditional": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "operator/negation": {
+        "denominator": 21,
+        "flag/limited": 14,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "operator/quote": {
+        "denominator": 42,
+        "flag/limited": 4,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 36,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "operator/reported": {
+        "denominator": 42,
+        "flag/limited": 4,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 36,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "predicate/approve": {
+        "denominator": 5,
+        "flag/limited": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 4,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "predicate/buy": {
+        "denominator": 3,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 3
+      },
+      "predicate/carry": {
+        "denominator": 3,
+        "flag/limited": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 3
+      },
+      "predicate/check": {
+        "denominator": 7,
+        "flag/limited": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 6,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "predicate/close": {
+        "denominator": 3,
+        "flag/limited": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 3
+      },
+      "predicate/copy": {
+        "denominator": 8,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 7,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "predicate/count": {
+        "denominator": 4,
+        "flag/limited": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 4
+      },
+      "predicate/cut-food": {
+        "denominator": 4,
+        "flag/limited": 3,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 4
+      },
+      "predicate/cut-material": {
+        "denominator": 5,
+        "flag/limited": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 5
+      },
+      "predicate/delete": {
+        "denominator": 7,
+        "flag/limited": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 7
+      },
+      "predicate/destroy": {
+        "denominator": 2,
+        "flag/limited": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 2
+      },
+      "predicate/draw": {
+        "denominator": 6,
+        "flag/limited": 3,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 6
+      },
+      "predicate/drink": {
+        "denominator": 6,
+        "flag/limited": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 6
+      },
+      "predicate/edit": {
+        "denominator": 3,
+        "flag/limited": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 3
+      },
+      "predicate/manufacture": {
+        "denominator": 4,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 4
+      },
+      "predicate/print": {
+        "denominator": 4,
+        "flag/limited": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 4
+      },
+      "predicate/read": {
+        "denominator": 5,
+        "flag/limited": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 4,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "predicate/repair": {
+        "denominator": 7,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 7
+      },
+      "predicate/return-item": {
+        "denominator": 4,
+        "flag/limited": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 4
+      },
+      "predicate/take": {
+        "denominator": 4,
+        "flag/limited": 3,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 3,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "predicate/wash": {
+        "denominator": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 2
+      },
+      "predicate/wipe": {
+        "denominator": 9,
+        "flag/limited": 4,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 8,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "reference_depth/4": {
+        "denominator": 63,
+        "flag/limited": 18,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 57,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "route/b": {
+        "denominator": 63,
+        "flag/limited": 18,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 57,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "source/teacher_controlled": {
+        "denominator": 63,
+        "flag/limited": 18,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 57,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "split/historical_diagnostic": {
+        "denominator": 63,
+        "flag/limited": 18,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 57,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      }
+    },
+    "historical_custody/SS02/strict": {
+      "configuration/b/2048/16": {
+        "denominator": 770,
+        "flag/limited": 56,
+        "stage/CORRECT_ACCEPTED": 30,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 717,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 6,
+        "stage/RANKING_MISS": 6,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 11
+      },
+      "construction/unobserved": {
+        "denominator": 770,
+        "flag/limited": 56,
+        "stage/CORRECT_ACCEPTED": 30,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 717,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 6,
+        "stage/RANKING_MISS": 6,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 11
+      },
+      "family/event/form-00": {
+        "denominator": 22,
+        "flag/limited": 2,
+        "stage/CORRECT_ACCEPTED": 4,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 11,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 2,
+        "stage/RANKING_MISS": 4,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "family/event/form-01": {
+        "denominator": 22,
+        "stage/CORRECT_ACCEPTED": 12,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 10
+      },
+      "family/event/form-02": {
+        "denominator": 22,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 22
+      },
+      "family/event/form-03": {
+        "denominator": 22,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 22
+      },
+      "family/event/form-04": {
+        "denominator": 22,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 22
+      },
+      "family/event/form-05": {
+        "denominator": 22,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 22
+      },
+      "family/event/form-06": {
+        "denominator": 22,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 22
+      },
+      "family/event/form-07": {
+        "denominator": 22,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 22
+      },
+      "family/event/form-08": {
+        "denominator": 22,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 22
+      },
+      "family/event/form-09": {
+        "denominator": 22,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 22
+      },
+      "family/event/form-10": {
+        "denominator": 22,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "family/event/form-12": {
+        "denominator": 22,
+        "flag/limited": 3,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 13,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 9
+      },
+      "family/event/form-13": {
+        "denominator": 22,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 22
+      },
+      "family/event/form-14": {
+        "denominator": 22,
+        "flag/limited": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 22
+      },
+      "family/scope/addition": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/choice": {
+        "denominator": 21,
+        "flag/limited": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/concession": {
+        "denominator": 21,
+        "flag/limited": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/concession-modal": {
+        "denominator": 21,
+        "flag/limited": 3,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/disjunction": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/following": {
+        "denominator": 21,
+        "flag/limited": 5,
+        "stage/CORRECT_ACCEPTED": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 18,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1
+      },
+      "family/scope/forward-cause": {
+        "denominator": 21,
+        "flag/limited": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/goal-condition": {
+        "denominator": 21,
+        "flag/limited": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/if-leading": {
+        "denominator": 21,
+        "flag/limited": 3,
+        "stage/CORRECT_ACCEPTED": 4,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 15,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/RANKING_MISS": 1
+      },
+      "family/scope/if-trailing": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/independent": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/inferred-opposition": {
+        "denominator": 21,
+        "flag/limited": 19,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/necessity": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/negated-alternative": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/prior": {
+        "denominator": 21,
+        "flag/limited": 5,
+        "stage/CORRECT_ACCEPTED": 4,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 15,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/RANKING_MISS": 1
+      },
+      "family/scope/purpose": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/reverse-cause": {
+        "denominator": 21,
+        "flag/limited": 3,
+        "stage/CORRECT_ACCEPTED": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 18,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1
+      },
+      "family/scope/sequence": {
+        "denominator": 21,
+        "flag/limited": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/simultaneous": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/sufficiency": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/time-negation": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/unless": {
+        "denominator": 21,
+        "flag/limited": 5,
+        "stage/CORRECT_ACCEPTED": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 19
+      },
+      "length/00-12": {
+        "denominator": 260,
+        "flag/limited": 6,
+        "stage/CORRECT_ACCEPTED": 16,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 228,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 2,
+        "stage/RANKING_MISS": 4,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 10
+      },
+      "length/13-24": {
+        "denominator": 483,
+        "flag/limited": 31,
+        "stage/CORRECT_ACCEPTED": 14,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 462,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 4,
+        "stage/RANKING_MISS": 2,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "length/25-48": {
+        "denominator": 27,
+        "flag/limited": 19,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 27
+      },
+      "operator/and": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "operator/cause": {
+        "denominator": 42,
+        "flag/limited": 4,
+        "stage/CORRECT_ACCEPTED": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 39,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1
+      },
+      "operator/concession": {
+        "denominator": 21,
+        "flag/limited": 3,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "operator/conditional": {
+        "denominator": 42,
+        "flag/limited": 4,
+        "stage/CORRECT_ACCEPTED": 4,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 36,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/RANKING_MISS": 1
+      },
+      "operator/contrast": {
+        "denominator": 63,
+        "flag/limited": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 63
+      },
+      "operator/flat": {
+        "denominator": 308,
+        "flag/limited": 6,
+        "stage/CORRECT_ACCEPTED": 16,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 275,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 2,
+        "stage/RANKING_MISS": 4,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 11
+      },
+      "operator/necessary": {
+        "denominator": 21,
+        "flag/limited": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "operator/necessary_condition": {
+        "denominator": 42,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 42
+      },
+      "operator/negation": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "operator/not_actual": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "operator/or": {
+        "denominator": 42,
+        "flag/limited": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 42
+      },
+      "operator/possible": {
+        "denominator": 63,
+        "flag/limited": 19,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 63
+      },
+      "operator/purpose": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "operator/sequence": {
+        "denominator": 21,
+        "flag/limited": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "operator/simultaneous": {
+        "denominator": 42,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 42
+      },
+      "operator/sufficient_condition": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "operator/temporal_order": {
+        "denominator": 63,
+        "flag/limited": 10,
+        "stage/CORRECT_ACCEPTED": 6,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 54,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 2,
+        "stage/RANKING_MISS": 1
+      },
+      "operator/unless": {
+        "denominator": 21,
+        "flag/limited": 5,
+        "stage/CORRECT_ACCEPTED": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 19
+      },
+      "predicate/approve": {
+        "denominator": 48,
+        "flag/limited": 6,
+        "stage/CORRECT_ACCEPTED": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 46
+      },
+      "predicate/buy": {
+        "denominator": 53,
+        "flag/limited": 5,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 52
+      },
+      "predicate/carry": {
+        "denominator": 50,
+        "flag/limited": 6,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 48,
+        "stage/RANKING_MISS": 1
+      },
+      "predicate/check": {
+        "denominator": 55,
+        "flag/limited": 1,
+        "stage/CORRECT_ACCEPTED": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 50,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 2,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "predicate/close": {
+        "denominator": 52,
+        "flag/limited": 3,
+        "stage/CORRECT_ACCEPTED": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 48,
+        "stage/RANKING_MISS": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "predicate/copy": {
+        "denominator": 68,
+        "flag/limited": 4,
+        "stage/CORRECT_ACCEPTED": 3,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 63,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 2
+      },
+      "predicate/count": {
+        "denominator": 65,
+        "flag/limited": 5,
+        "stage/CORRECT_ACCEPTED": 3,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 59,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 2,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "predicate/cut-food": {
+        "denominator": 56,
+        "flag/limited": 6,
+        "stage/CORRECT_ACCEPTED": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 53,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "predicate/cut-material": {
+        "denominator": 56,
+        "flag/limited": 4,
+        "stage/CORRECT_ACCEPTED": 4,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 51,
+        "stage/RANKING_MISS": 1
+      },
+      "predicate/delete": {
+        "denominator": 55,
+        "flag/limited": 4,
+        "stage/CORRECT_ACCEPTED": 3,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 51,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "predicate/destroy": {
+        "denominator": 63,
+        "flag/limited": 4,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 63
+      },
+      "predicate/draw": {
+        "denominator": 47,
+        "flag/limited": 4,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 44,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "predicate/drink": {
+        "denominator": 65,
+        "flag/limited": 7,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 63,
+        "stage/RANKING_MISS": 2
+      },
+      "predicate/edit": {
+        "denominator": 52,
+        "flag/limited": 3,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 49,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/RANKING_MISS": 1
+      },
+      "predicate/manufacture": {
+        "denominator": 64,
+        "flag/limited": 5,
+        "stage/CORRECT_ACCEPTED": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 62
+      },
+      "predicate/print": {
+        "denominator": 54,
+        "flag/limited": 3,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 52,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "predicate/read": {
+        "denominator": 56,
+        "flag/limited": 4,
+        "stage/CORRECT_ACCEPTED": 5,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 51
+      },
+      "predicate/repair": {
+        "denominator": 50,
+        "flag/limited": 2,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 47,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "predicate/return-item": {
+        "denominator": 52,
+        "flag/limited": 16,
+        "stage/CORRECT_ACCEPTED": 3,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 47,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 1,
+        "stage/RANKING_MISS": 1
+      },
+      "predicate/take": {
+        "denominator": 58,
+        "flag/limited": 10,
+        "stage/CORRECT_ACCEPTED": 3,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 52,
+        "stage/RANKING_MISS": 1,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 2
+      },
+      "predicate/wash": {
+        "denominator": 51,
+        "flag/limited": 2,
+        "stage/CORRECT_ACCEPTED": 3,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 47,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "predicate/wipe": {
+        "denominator": 62,
+        "flag/limited": 2,
+        "stage/CORRECT_ACCEPTED": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 61
+      },
+      "reference_depth/1": {
+        "denominator": 308,
+        "flag/limited": 6,
+        "stage/CORRECT_ACCEPTED": 16,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 275,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 2,
+        "stage/RANKING_MISS": 4,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 11
+      },
+      "reference_depth/2": {
+        "denominator": 336,
+        "flag/limited": 30,
+        "stage/CORRECT_ACCEPTED": 14,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 316,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 4,
+        "stage/RANKING_MISS": 2
+      },
+      "reference_depth/3": {
+        "denominator": 126,
+        "flag/limited": 20,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 126
+      },
+      "route/b": {
+        "denominator": 770,
+        "flag/limited": 56,
+        "stage/CORRECT_ACCEPTED": 30,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 717,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 6,
+        "stage/RANKING_MISS": 6,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 11
+      },
+      "source/teacher_controlled": {
+        "denominator": 770,
+        "flag/limited": 56,
+        "stage/CORRECT_ACCEPTED": 30,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 717,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 6,
+        "stage/RANKING_MISS": 6,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 11
+      },
+      "split/historical_diagnostic": {
+        "denominator": 770,
+        "flag/limited": 56,
+        "stage/CORRECT_ACCEPTED": 30,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 717,
+        "stage/FIRST_CORRECT_NOT_ACCEPTED": 6,
+        "stage/RANKING_MISS": 6,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 11
+      }
+    },
+    "historical_custody/SS02/structure_only": {
+      "configuration/b/2048/16": {
+        "denominator": 63,
+        "flag/limited": 18,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 57,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "construction/unobserved": {
+        "denominator": 63,
+        "flag/limited": 18,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 57,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "family/scope/denied-cause": {
+        "denominator": 21,
+        "flag/limited": 14,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "family/scope/quotation": {
+        "denominator": 21,
+        "flag/limited": 4,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 15,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "family/scope/quoted-conditional": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "length/13-24": {
+        "denominator": 36,
+        "flag/limited": 15,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 32,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 4
+      },
+      "length/25-48": {
+        "denominator": 27,
+        "flag/limited": 3,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 25,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 2
+      },
+      "operator/and": {
+        "denominator": 42,
+        "flag/limited": 18,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 36,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "operator/cause": {
+        "denominator": 21,
+        "flag/limited": 14,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "operator/conditional": {
+        "denominator": 21,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "operator/negation": {
+        "denominator": 21,
+        "flag/limited": 14,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 21
+      },
+      "operator/quote": {
+        "denominator": 42,
+        "flag/limited": 4,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 36,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "operator/reported": {
+        "denominator": 42,
+        "flag/limited": 4,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 36,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "predicate/approve": {
+        "denominator": 5,
+        "flag/limited": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 4,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "predicate/buy": {
+        "denominator": 3,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 3
+      },
+      "predicate/carry": {
+        "denominator": 3,
+        "flag/limited": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 3
+      },
+      "predicate/check": {
+        "denominator": 7,
+        "flag/limited": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 6,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "predicate/close": {
+        "denominator": 3,
+        "flag/limited": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 3
+      },
+      "predicate/copy": {
+        "denominator": 8,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 7,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "predicate/count": {
+        "denominator": 4,
+        "flag/limited": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 4
+      },
+      "predicate/cut-food": {
+        "denominator": 4,
+        "flag/limited": 3,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 4
+      },
+      "predicate/cut-material": {
+        "denominator": 5,
+        "flag/limited": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 5
+      },
+      "predicate/delete": {
+        "denominator": 7,
+        "flag/limited": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 7
+      },
+      "predicate/destroy": {
+        "denominator": 2,
+        "flag/limited": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 2
+      },
+      "predicate/draw": {
+        "denominator": 6,
+        "flag/limited": 3,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 6
+      },
+      "predicate/drink": {
+        "denominator": 6,
+        "flag/limited": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 6
+      },
+      "predicate/edit": {
+        "denominator": 3,
+        "flag/limited": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 3
+      },
+      "predicate/manufacture": {
+        "denominator": 4,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 4
+      },
+      "predicate/print": {
+        "denominator": 4,
+        "flag/limited": 1,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 4
+      },
+      "predicate/read": {
+        "denominator": 5,
+        "flag/limited": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 4,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "predicate/repair": {
+        "denominator": 7,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 7
+      },
+      "predicate/return-item": {
+        "denominator": 4,
+        "flag/limited": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 4
+      },
+      "predicate/take": {
+        "denominator": 4,
+        "flag/limited": 3,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 3,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "predicate/wash": {
+        "denominator": 2,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 2
+      },
+      "predicate/wipe": {
+        "denominator": 9,
+        "flag/limited": 4,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 8,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1
+      },
+      "reference_depth/4": {
+        "denominator": 63,
+        "flag/limited": 18,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 57,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "route/b": {
+        "denominator": 63,
+        "flag/limited": 18,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 57,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "source/teacher_controlled": {
+        "denominator": 63,
+        "flag/limited": 18,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 57,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      },
+      "split/historical_diagnostic": {
+        "denominator": 63,
+        "flag/limited": 18,
+        "stage/EMPTY_OBSERVED_ROOT_POOL": 57,
+        "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+      }
+    }
+  },
+  "structural_only_facets": {
+    "historical_custody/SL01": {
+      "operators": {
+        "extra": 6,
+        "f1": 0.11594202898550725,
+        "gold": 189,
+        "matched": 12,
+        "missing": 177,
+        "observed": 18
+      },
+      "predicates": {
+        "extra": 0,
+        "f1": 0.1509433962264151,
+        "gold": 147,
+        "matched": 12,
+        "missing": 135,
+        "observed": 12
+      },
+      "role_values": {
+        "extra": 4,
+        "f1": 0.1375,
+        "gold": 294,
+        "matched": 22,
+        "missing": 272,
+        "observed": 26
+      },
+      "roles": {
+        "extra": 2,
+        "f1": 0.15,
+        "gold": 294,
+        "matched": 24,
+        "missing": 270,
+        "observed": 26
+      }
+    },
+    "historical_custody/SS02": {
+      "operators": {
+        "extra": 6,
+        "f1": 0.11594202898550725,
+        "gold": 189,
+        "matched": 12,
+        "missing": 177,
+        "observed": 18
+      },
+      "predicates": {
+        "extra": 0,
+        "f1": 0.1509433962264151,
+        "gold": 147,
+        "matched": 12,
+        "missing": 135,
+        "observed": 12
+      },
+      "role_values": {
+        "extra": 4,
+        "f1": 0.1375,
+        "gold": 294,
+        "matched": 22,
+        "missing": 272,
+        "observed": 26
+      },
+      "roles": {
+        "extra": 2,
+        "f1": 0.15,
+        "gold": 294,
+        "matched": 24,
+        "missing": 270,
+        "observed": 26
+      }
+    }
+  },
+  "totals": {
+    "challenge/R05_ONLY/historical_17": {
+      "accepted": 17,
+      "accepted_correct": 1,
+      "accepted_wrong": 16,
+      "any_anchor_span_recorded/None": 1,
+      "cause/UNLOCALIZED": 16,
+      "denominator": 17,
+      "expected_predicate_any_path_seen_in_root/True": 1,
+      "expected_predicate_at_reference_path_seen_in_root/True": 1,
+      "feature_collision_eligible": 0,
+      "feature_collision_hit": 0,
+      "generated": 1,
+      "limited": 16,
+      "local_layout/NOT_CAPTURED": 17,
+      "missing_correct_root/any_anchor_span_recorded/None": 16,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/True": 16,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/True": 16,
+      "retained": 1,
+      "stage/CORRECT_ACCEPTED": 1,
+      "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16,
+      "top1": 1
+    },
+    "challenge/R05_ONLY/strict": {
+      "accepted": 137,
+      "accepted_correct": 21,
+      "accepted_wrong": 116,
+      "any_anchor_span_recorded/None": 51,
+      "cause/UNLOCALIZED": 579,
+      "denominator": 600,
+      "expected_predicate_any_path_seen_in_root/True": 51,
+      "expected_predicate_at_reference_path_seen_in_root/True": 51,
+      "feature_collision_eligible": 0,
+      "feature_collision_hit": 0,
+      "generated": 51,
+      "limited": 579,
+      "local_layout/NOT_CAPTURED": 600,
+      "missing_correct_root/any_anchor_span_recorded/None": 549,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/True": 549,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/True": 549,
+      "retained": 32,
+      "stage/CORRECT_ACCEPTED": 21,
+      "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+      "stage/RANKING_MISS": 8,
+      "stage/RETENTION_OR_VALIDATION_MISS": 19,
+      "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 549,
+      "top1": 24
+    },
+    "challenge/SL01/historical_17": {
+      "accepted": 17,
+      "accepted_correct": 1,
+      "accepted_wrong": 16,
+      "any_anchor_span_recorded/None": 1,
+      "cause/UNLOCALIZED": 16,
+      "denominator": 17,
+      "expected_predicate_any_path_seen_in_root/True": 1,
+      "expected_predicate_at_reference_path_seen_in_root/True": 1,
+      "feature_collision_eligible": 0,
+      "feature_collision_hit": 0,
+      "generated": 1,
+      "limited": 16,
+      "local_layout/NOT_CAPTURED": 17,
+      "missing_correct_root/any_anchor_span_recorded/None": 16,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/True": 16,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/True": 16,
+      "retained": 1,
+      "stage/CORRECT_ACCEPTED": 1,
+      "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16,
+      "top1": 1
+    },
+    "challenge/SL01/strict": {
+      "accepted": 195,
+      "accepted_correct": 28,
+      "accepted_wrong": 167,
+      "any_anchor_span_recorded/None": 55,
+      "cause/UNLOCALIZED": 572,
+      "denominator": 600,
+      "expected_predicate_any_path_seen_in_root/True": 55,
+      "expected_predicate_at_reference_path_seen_in_root/True": 55,
+      "feature_collision_eligible": 0,
+      "feature_collision_hit": 0,
+      "generated": 55,
+      "limited": 579,
+      "local_layout/NOT_CAPTURED": 600,
+      "missing_correct_root/any_anchor_span_recorded/None": 545,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/True": 545,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/True": 545,
+      "retained": 37,
+      "stage/CORRECT_ACCEPTED": 28,
+      "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+      "stage/RANKING_MISS": 6,
+      "stage/RETENTION_OR_VALIDATION_MISS": 18,
+      "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 545,
+      "top1": 31
+    },
+    "challenge/SS02/historical_17": {
+      "accepted": 17,
+      "accepted_correct": 1,
+      "accepted_wrong": 16,
+      "any_anchor_span_recorded/None": 1,
+      "cause/UNLOCALIZED": 16,
+      "denominator": 17,
+      "expected_predicate_any_path_seen_in_root/True": 1,
+      "expected_predicate_at_reference_path_seen_in_root/True": 1,
+      "feature_collision_eligible": 0,
+      "feature_collision_hit": 0,
+      "generated": 1,
+      "limited": 16,
+      "local_layout/NOT_CAPTURED": 17,
+      "missing_correct_root/any_anchor_span_recorded/None": 16,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/True": 16,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/True": 16,
+      "retained": 1,
+      "stage/CORRECT_ACCEPTED": 1,
+      "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16,
+      "top1": 1
+    },
+    "challenge/SS02/strict": {
+      "accepted": 131,
+      "accepted_correct": 19,
+      "accepted_wrong": 112,
+      "any_anchor_span_recorded/None": 51,
+      "cause/UNLOCALIZED": 581,
+      "denominator": 600,
+      "expected_predicate_any_path_seen_in_root/True": 51,
+      "expected_predicate_at_reference_path_seen_in_root/True": 51,
+      "feature_collision_eligible": 0,
+      "feature_collision_hit": 0,
+      "generated": 51,
+      "limited": 579,
+      "local_layout/NOT_CAPTURED": 600,
+      "missing_correct_root/any_anchor_span_recorded/None": 549,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/True": 549,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/True": 549,
+      "retained": 29,
+      "stage/CORRECT_ACCEPTED": 19,
+      "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+      "stage/RANKING_MISS": 7,
+      "stage/RETENTION_OR_VALIDATION_MISS": 22,
+      "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 549,
+      "top1": 22
+    },
+    "challenge/W1_ONLY/historical_17": {
+      "accepted": 17,
+      "accepted_correct": 1,
+      "accepted_wrong": 16,
+      "any_anchor_span_recorded/None": 1,
+      "cause/UNLOCALIZED": 16,
+      "denominator": 17,
+      "expected_predicate_any_path_seen_in_root/True": 1,
+      "expected_predicate_at_reference_path_seen_in_root/True": 1,
+      "feature_collision_eligible": 0,
+      "feature_collision_hit": 0,
+      "generated": 1,
+      "limited": 16,
+      "local_layout/NOT_CAPTURED": 17,
+      "missing_correct_root/any_anchor_span_recorded/None": 16,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/True": 16,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/True": 16,
+      "retained": 1,
+      "stage/CORRECT_ACCEPTED": 1,
+      "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 16,
+      "top1": 1
+    },
+    "challenge/W1_ONLY/strict": {
+      "accepted": 195,
+      "accepted_correct": 26,
+      "accepted_wrong": 169,
+      "any_anchor_span_recorded/None": 55,
+      "cause/UNLOCALIZED": 574,
+      "denominator": 600,
+      "expected_predicate_any_path_seen_in_root/True": 55,
+      "expected_predicate_at_reference_path_seen_in_root/True": 55,
+      "feature_collision_eligible": 0,
+      "feature_collision_hit": 0,
+      "generated": 55,
+      "limited": 579,
+      "local_layout/NOT_CAPTURED": 600,
+      "missing_correct_root/any_anchor_span_recorded/None": 545,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/True": 545,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/True": 545,
+      "retained": 34,
+      "stage/CORRECT_ACCEPTED": 26,
+      "stage/FIRST_CORRECT_NOT_ACCEPTED": 3,
+      "stage/RANKING_MISS": 5,
+      "stage/RETENTION_OR_VALIDATION_MISS": 21,
+      "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 545,
+      "top1": 29
+    },
+    "development/W0/strict": {
+      "accepted": 3314,
+      "accepted_correct": 1600,
+      "accepted_wrong": 1714,
+      "any_anchor_span_recorded/None": 2143,
+      "cause/UNLOCALIZED": 2404,
+      "denominator": 4004,
+      "expected_predicate_any_path_seen_in_root/True": 2143,
+      "expected_predicate_at_reference_path_seen_in_root/True": 2143,
+      "feature_collision_eligible": 395,
+      "feature_collision_hit": 0,
+      "generated": 2143,
+      "limited": 3296,
+      "local_layout/NOT_CAPTURED": 4004,
+      "missing_correct_root/any_anchor_span_recorded/None": 1861,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/False": 256,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/True": 1605,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/False": 256,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/True": 1605,
+      "retained": 2029,
+      "root_capture_cap_signal": 1871,
+      "stage/CORRECT_ACCEPTED": 1600,
+      "stage/EMPTY_OBSERVED_ROOT_POOL": 256,
+      "stage/FIRST_CORRECT_NOT_ACCEPTED": 34,
+      "stage/RANKING_MISS": 395,
+      "stage/RETENTION_OR_VALIDATION_MISS": 114,
+      "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1605,
+      "top1": 1634
+    },
+    "development/W1/strict": {
+      "accepted": 3144,
+      "accepted_correct": 1914,
+      "accepted_wrong": 1230,
+      "any_anchor_span_recorded/None": 2172,
+      "cause/UNLOCALIZED": 2090,
+      "denominator": 4004,
+      "expected_predicate_any_path_seen_in_root/True": 2172,
+      "expected_predicate_at_reference_path_seen_in_root/True": 2172,
+      "feature_collision_eligible": 61,
+      "feature_collision_hit": 0,
+      "generated": 2172,
+      "joint_role_assignment_seen/None": 9,
+      "joint_role_assignment_seen/True": 76,
+      "limited": 3296,
+      "local_layout/ALIGNED_VALUE_PROJECTION": 96,
+      "local_layout/ALIGNMENT_UNVERIFIED": 129,
+      "local_layout/NOT_CAPTURED": 3768,
+      "local_layout/NO_ALIGNED_VALUES": 9,
+      "local_layout/NO_EXPECTED_FRAME_IN_CAPTURED_LAYOUTS": 2,
+      "missing_correct_root/any_anchor_span_recorded/None": 1832,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/False": 256,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/True": 1576,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/False": 256,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/True": 1576,
+      "missing_correct_root/joint_role_assignment_seen/False": 20,
+      "retained": 2146,
+      "root_capture_cap_signal": 1873,
+      "stage/CORRECT_ACCEPTED": 1914,
+      "stage/EMPTY_OBSERVED_ROOT_POOL": 256,
+      "stage/FIRST_CORRECT_NOT_ACCEPTED": 171,
+      "stage/RANKING_MISS": 61,
+      "stage/RETENTION_OR_VALIDATION_MISS": 26,
+      "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 1576,
+      "top1": 2085
+    },
+    "historical_custody/SL01/strict": {
+      "accepted": 33,
+      "accepted_correct": 27,
+      "accepted_wrong": 6,
+      "any_anchor_span_recorded/True": 42,
+      "cause/UNLOCALIZED": 743,
+      "denominator": 770,
+      "expected_predicate_any_path_seen_in_root/True": 42,
+      "expected_predicate_at_reference_path_seen_in_root/True": 42,
+      "feature_collision_eligible": 0,
+      "feature_collision_hit": 0,
+      "generated": 42,
+      "limited": 56,
+      "local_layout/NOT_CAPTURED": 770,
+      "missing_correct_root/any_anchor_span_recorded/True": 728,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/False": 724,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/True": 4,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/False": 726,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/True": 2,
+      "retained": 42,
+      "stage/CORRECT_ACCEPTED": 27,
+      "stage/EMPTY_OBSERVED_ROOT_POOL": 717,
+      "stage/FIRST_CORRECT_NOT_ACCEPTED": 10,
+      "stage/RANKING_MISS": 5,
+      "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 11,
+      "top1": 37
+    },
+    "historical_custody/SL01/structure_only": {
+      "accepted": 4,
+      "accepted_wrong": 4,
+      "cause/UNLOCALIZED": 63,
+      "denominator": 63,
+      "feature_collision_eligible": 0,
+      "feature_collision_hit": 0,
+      "limited": 18,
+      "local_layout/NOT_CAPTURED": 63,
+      "missing_correct_root/any_anchor_span_recorded/True": 63,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/False": 57,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/True": 6,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/False": 57,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/True": 6,
+      "stage/EMPTY_OBSERVED_ROOT_POOL": 57,
+      "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+    },
+    "historical_custody/SS02/strict": {
+      "accepted": 36,
+      "accepted_correct": 30,
+      "accepted_wrong": 6,
+      "any_anchor_span_recorded/True": 42,
+      "cause/UNLOCALIZED": 740,
+      "denominator": 770,
+      "expected_predicate_any_path_seen_in_root/True": 42,
+      "expected_predicate_at_reference_path_seen_in_root/True": 42,
+      "feature_collision_eligible": 0,
+      "feature_collision_hit": 0,
+      "generated": 42,
+      "limited": 56,
+      "local_layout/NOT_CAPTURED": 770,
+      "missing_correct_root/any_anchor_span_recorded/True": 728,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/False": 724,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/True": 4,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/False": 726,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/True": 2,
+      "retained": 42,
+      "stage/CORRECT_ACCEPTED": 30,
+      "stage/EMPTY_OBSERVED_ROOT_POOL": 717,
+      "stage/FIRST_CORRECT_NOT_ACCEPTED": 6,
+      "stage/RANKING_MISS": 6,
+      "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 11,
+      "top1": 36
+    },
+    "historical_custody/SS02/structure_only": {
+      "accepted": 4,
+      "accepted_wrong": 4,
+      "cause/UNLOCALIZED": 63,
+      "denominator": 63,
+      "feature_collision_eligible": 0,
+      "feature_collision_hit": 0,
+      "limited": 18,
+      "local_layout/NOT_CAPTURED": 63,
+      "missing_correct_root/any_anchor_span_recorded/True": 63,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/False": 57,
+      "missing_correct_root/expected_predicate_any_path_seen_in_root/True": 6,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/False": 57,
+      "missing_correct_root/expected_predicate_at_reference_path_seen_in_root/True": 6,
+      "stage/EMPTY_OBSERVED_ROOT_POOL": 57,
+      "stage/WRONG_ONLY_OBSERVED_ROOT_POOL": 6
+    }
+  }
+}

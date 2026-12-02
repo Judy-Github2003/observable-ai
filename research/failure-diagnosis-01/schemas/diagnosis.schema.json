@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FDA private per-unit census input",
+  "type": "object",
+  "required": [
+    "cohort",
+    "arm",
+    "metric",
+    "unit",
+    "split",
+    "case_id",
+    "turn",
+    "stage",
+    "evidence"
+  ],
+  "properties": {
+    "cohort": {
+      "type": "string",
+      "minLength": 1
+    },
+    "arm": {
+      "type": "string",
+      "minLength": 1
+    },
+    "metric": {
+      "type": "string",
+      "minLength": 1
+    },
+    "unit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "split": {
+      "type": "string",
+      "minLength": 1
+    },
+    "case_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "turn": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "stage": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "primary_cause": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "supported_causes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "visibility_flags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "target_pass": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "accepted_correct": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "accepted_wrong": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    }
+  }
+}

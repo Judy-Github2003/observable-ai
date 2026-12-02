@@ -1,0 +1,453 @@
+{
+  "conversion": {
+    "source": "AS-SRL",
+    "publisher_version": "000c985a968580588176e383dd4767c2d7b2b2ab",
+    "license_pin_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "old_screen_exact_reproduction": {
+      "as_srl_candidates": 466,
+      "unmapped_predicate": 860,
+      "unmapped_role": 7,
+      "native_role_unaligned": 1,
+      "local_units": 7,
+      "role_labels": 14
+    },
+    "raw_split_audit": {
+      "train": {
+        "counts": {
+          "sentences": 7500,
+          "repeated_native_ids": 0,
+          "predicate_occurrences": 12613,
+          "native_anchor_aligned": 12613,
+          "arguments": 22536,
+          "arguments_on_mapped_form": 351,
+          "predicate_form_has_teacher_contract": 163,
+          "native_argument_span_aligned": 22536,
+          "aligned_anchor_with_teacher_contract": 163,
+          "native_role_label_mapped": 271,
+          "role_span_side_compatible": 243,
+          "sentences_with_projectable_roles": 149,
+          "mapped_role_span_side_incompatible": 28
+        },
+        "dataset_sha256": "9914f7bd5f00a1e1bb37ffed0278bf76585b2d28dfe6ebe99fa9b095affdfd8a",
+        "surface_forms": 3361,
+        "unconverted_form_count": 3352,
+        "most_frequent_unconverted": [
+          [
+            "是",
+            593
+          ],
+          [
+            "有",
+            308
+          ],
+          [
+            "会",
+            174
+          ],
+          [
+            "为",
+            141
+          ],
+          [
+            "要",
+            128
+          ],
+          [
+            "进行",
+            93
+          ],
+          [
+            "没有",
+            93
+          ],
+          [
+            "称",
+            89
+          ],
+          [
+            "到",
+            84
+          ],
+          [
+            "表示",
+            80
+          ],
+          [
+            "可以",
+            77
+          ],
+          [
+            "说",
+            74
+          ]
+        ],
+        "distinct_native_frame_ids_explicit": null,
+        "occurrences_with_explicit_native_frame_id": 0,
+        "native_role_tags": {
+          "ARG0": 6152,
+          "ARG1": 8528,
+          "ARG2": 890,
+          "ARG3": 24,
+          "ARG4": 1,
+          "ARGM-ADV": 4201,
+          "ARGM-BNF": 48,
+          "ARGM-CND": 2,
+          "ARGM-DIR": 75,
+          "ARGM-DIS": 634,
+          "ARGM-EXT": 100,
+          "ARGM-FRQ": 7,
+          "ARGM-LOC": 582,
+          "ARGM-MNR": 233,
+          "ARGM-PRP": 84,
+          "ARGM-TMP": 950,
+          "ARGM-TPC": 25
+        },
+        "membership_sha256": "a148b8b324e0879363dbd993eda4075f3080d8a968c9364988904acc8528b0fd",
+        "projection_prompts_sha256": "a0e0f6f7adb77c67aacecd9cd435de15c396d2cc6e9348b7119ddce7a16e997e",
+        "actual_local_replay": {
+          "replayed_sentences": 149,
+          "capture_cap_inputs": 0,
+          "search_or_lexical_limit_inputs": 67,
+          "occurrences_with_projectable_roles": 150,
+          "anchors_same_position_and_identity_observed": 150,
+          "projectable_roles": 243,
+          "NO_ALIGNED_LAYOUT_OBSERVED": 223,
+          "matching_role_span_in_selected_assignment_observed": 8,
+          "NO_MATCH_OBSERVED_BOUNDED": 12,
+          "MATCH_OBSERVED": 8
+        },
+        "role_evidence_sha256": "65491b9ea46174dad53dd3ca9ca8563a344a0f8b86ac6ea879c8d91251b4e7c3",
+        "parser_receipt": {
+          "run": "native-train",
+          "cases": 149,
+          "turns": 149,
+          "capture_rows": 149,
+          "historical_trace": true,
+          "knowledge": true,
+          "cap": 7000,
+          "stage_counts": {
+            "input": 149,
+            "predicate": 816,
+            "lexical": 15491,
+            "span": 821,
+            "work": 297,
+            "selection": 149,
+            "span_pool": 719,
+            "construction": 53,
+            "argument": 53,
+            "search": 14,
+            "binding": 681,
+            "constraints": 53,
+            "root_pre_forest": 32,
+            "root_before_beam": 48,
+            "root_pre_validation": 32,
+            "validation": 32,
+            "scoring": 32
+          },
+          "capture_dropped_events": {},
+          "limited_recorders_by_stage": {
+            "lexical": 64,
+            "search": 7,
+            "binding": 3,
+            "span": 5
+          },
+          "route": "b",
+          "budget": 2048,
+          "runtime_commit": "4124ac5a6c02c5b6a6d704c931a602df9872c003",
+          "verified_runtime_files": 53,
+          "runtime_sha256": "27ceeb1efe34c5e3d218bdd7584b6acd980ccaf87ad925d9e13d89dfb1714add",
+          "input_sha256": "a0e0f6f7adb77c67aacecd9cd435de15c396d2cc6e9348b7119ddce7a16e997e",
+          "assets": {
+            "source": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991",
+            "overlay": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f",
+            "context_overlay": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675",
+            "weights": "afeada9ed78b3333da880ef1b454d524354f2c0c17a95af3aa80b3873afcec79"
+          },
+          "sample_per_turn_group": 0,
+          "paired_equal_cases": null,
+          "paired_changed_cases": null,
+          "protected_private_mismatches": false,
+          "timing": {
+            "full": {
+              "count": 149,
+              "p50_ms": 5.820499998662854,
+              "p95_ms": 19.9267999996664,
+              "total_ms": 1217.7128000039374,
+              "turns_per_second": 122.36054347093848
+            }
+          },
+          "capture_utf8_bytes": 14485881,
+          "capture_gzip_bytes": 1393902,
+          "answer_sha256": "1cb484695ef71d67dc1e862ee9aaf9f3b3585d945bf00484f26c2059ac16604c",
+          "capture_sha256": "6471dc9ed21be129508e869c8346fe551698ba9f041c89e6fd3835ae66777d50",
+          "socket_events": {},
+          "host_offline_mode": "CPython audit hook",
+          "seconds": 1.6873878999977023,
+          "rss_bytes": 45789184,
+          "process_peak_rss_bytes": 56107008
+        }
+      },
+      "dev": {
+        "counts": {
+          "sentences": 500,
+          "repeated_native_ids": 0,
+          "predicate_occurrences": 868,
+          "native_anchor_aligned": 868,
+          "arguments": 1471,
+          "arguments_on_mapped_form": 22,
+          "predicate_form_has_teacher_contract": 8,
+          "native_argument_span_aligned": 1471,
+          "aligned_anchor_with_teacher_contract": 8,
+          "native_role_label_mapped": 15,
+          "role_span_side_compatible": 14,
+          "sentences_with_projectable_roles": 7,
+          "mapped_role_span_side_incompatible": 1
+        },
+        "dataset_sha256": "5795b6b92c8ae89fc5aca39ad144e212b4fe9fcf8b60fbd1ba68884b19ae5bef",
+        "surface_forms": 570,
+        "unconverted_form_count": 564,
+        "most_frequent_unconverted": null,
+        "distinct_native_frame_ids_explicit": null,
+        "occurrences_with_explicit_native_frame_id": 0,
+        "native_role_tags": {
+          "ARG0": 425,
+          "ARG1": 546,
+          "ARG2": 56,
+          "ARG3": 1,
+          "ARGM-ADV": 278,
+          "ARGM-BNF": 6,
+          "ARGM-DIR": 1,
+          "ARGM-DIS": 37,
+          "ARGM-EXT": 6,
+          "ARGM-LOC": 34,
+          "ARGM-MNR": 14,
+          "ARGM-PRP": 2,
+          "ARGM-TMP": 63,
+          "ARGM-TPC": 2
+        },
+        "membership_sha256": "6c59a980520458496befc676c13ff5ea517b513172a68ce7f1e532966f4ae827",
+        "projection_prompts_sha256": "381761f7fe505e2691ad5838d7a63d3be349bac263426122b8a1d5fe2d1f308f",
+        "actual_local_replay": {
+          "replayed_sentences": 7,
+          "capture_cap_inputs": 0,
+          "search_or_lexical_limit_inputs": 3,
+          "occurrences_with_projectable_roles": 7,
+          "anchors_same_position_and_identity_observed": 7,
+          "projectable_roles": 14,
+          "NO_ALIGNED_LAYOUT_OBSERVED": 11,
+          "matching_role_span_in_selected_assignment_observed": 1,
+          "MATCH_OBSERVED": 1,
+          "ROLE_DOMAIN_NOT_CAPTURED": 1,
+          "NO_MATCH_OBSERVED_BOUNDED": 1
+        },
+        "role_evidence_sha256": "588830eca1a264a86db9cd669c51a07f3a4591dddd9909dbbacc32c9aedf53ac",
+        "parser_receipt": {
+          "run": "native-dev",
+          "cases": 7,
+          "turns": 7,
+          "capture_rows": 7,
+          "historical_trace": true,
+          "knowledge": true,
+          "cap": 7000,
+          "stage_counts": {
+            "input": 7,
+            "predicate": 43,
+            "lexical": 937,
+            "span": 42,
+            "work": 14,
+            "selection": 7,
+            "construction": 3,
+            "argument": 3,
+            "binding": 16,
+            "constraints": 3,
+            "span_pool": 13
+          },
+          "capture_dropped_events": {},
+          "limited_recorders_by_stage": {
+            "search": 1,
+            "lexical": 2
+          },
+          "route": "b",
+          "budget": 2048,
+          "runtime_commit": "4124ac5a6c02c5b6a6d704c931a602df9872c003",
+          "verified_runtime_files": 53,
+          "runtime_sha256": "27ceeb1efe34c5e3d218bdd7584b6acd980ccaf87ad925d9e13d89dfb1714add",
+          "input_sha256": "381761f7fe505e2691ad5838d7a63d3be349bac263426122b8a1d5fe2d1f308f",
+          "assets": {
+            "source": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991",
+            "overlay": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f",
+            "context_overlay": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675",
+            "weights": "afeada9ed78b3333da880ef1b454d524354f2c0c17a95af3aa80b3873afcec79"
+          },
+          "sample_per_turn_group": 0,
+          "paired_equal_cases": null,
+          "paired_changed_cases": null,
+          "protected_private_mismatches": false,
+          "timing": {
+            "full": {
+              "count": 7,
+              "p50_ms": 9.58360000004177,
+              "p95_ms": 27.53130000201054,
+              "total_ms": 86.35030000004917,
+              "turns_per_second": 81.06514974465652
+            }
+          },
+          "capture_utf8_bytes": 633062,
+          "capture_gzip_bytes": 65049,
+          "answer_sha256": "97aa0ec350119d06ced89689763ebc21571fe0c3ded5e9b4023ea0062fb6543c",
+          "capture_sha256": "c06492a3df474190c8e368b8fef7516371e235484e524b995e177e56c14b50ca",
+          "socket_events": {},
+          "host_offline_mode": "CPython audit hook",
+          "seconds": 0.1104897000004712,
+          "rss_bytes": 33742848,
+          "process_peak_rss_bytes": 38109184
+        }
+      },
+      "test": {
+        "counts": {
+          "sentences": 1000,
+          "repeated_native_ids": 0,
+          "predicate_occurrences": 1701,
+          "native_anchor_aligned": 1701,
+          "arguments": 3106,
+          "arguments_on_mapped_form": 44,
+          "predicate_form_has_teacher_contract": 16,
+          "native_argument_span_aligned": 3106,
+          "aligned_anchor_with_teacher_contract": 16,
+          "native_role_label_mapped": 32,
+          "role_span_side_compatible": 28,
+          "sentences_with_projectable_roles": 14,
+          "mapped_role_span_side_incompatible": 4
+        },
+        "dataset_sha256": "f2fcc6caaf781655fb5455e5ed99106f227d11d48b84532cd6ed378b159f1a76",
+        "surface_forms": 965,
+        "unconverted_form_count": 958,
+        "most_frequent_unconverted": null,
+        "distinct_native_frame_ids_explicit": null,
+        "occurrences_with_explicit_native_frame_id": 0,
+        "native_role_tags": {
+          "ARG0": 892,
+          "ARG1": 1135,
+          "ARG2": 106,
+          "ARG3": 1,
+          "ARGM-ADV": 581,
+          "ARGM-BNF": 9,
+          "ARGM-DIR": 15,
+          "ARGM-DIS": 83,
+          "ARGM-EXT": 8,
+          "ARGM-FRQ": 2,
+          "ARGM-LOC": 80,
+          "ARGM-MNR": 39,
+          "ARGM-PRP": 9,
+          "ARGM-TMP": 143,
+          "ARGM-TPC": 3
+        },
+        "membership_sha256": "45413752545c34afe2c153b7369d6be79cbdd23910d0a7e3e02d1ed8d8a900e5",
+        "projection_prompts_sha256": "9877dc435a68c743e1fb77799d54b6ca6c61efb8beca26581b22068f2d5d4225",
+        "actual_local_replay": {
+          "replayed_sentences": 14,
+          "capture_cap_inputs": 0,
+          "search_or_lexical_limit_inputs": 2,
+          "occurrences_with_projectable_roles": 14,
+          "anchors_same_position_and_identity_observed": 14,
+          "projectable_roles": 28,
+          "NO_ALIGNED_LAYOUT_OBSERVED": 26,
+          "matching_role_span_in_selected_assignment_observed": 1,
+          "MATCH_OBSERVED": 1,
+          "ROLE_DOMAIN_NOT_CAPTURED": 1
+        },
+        "role_evidence_sha256": "d2d0e1bffd1e7162641fd3a38425689616e89ac659dbe36dacc5a4af7e3600ba",
+        "parser_receipt": {
+          "run": "native-test",
+          "cases": 14,
+          "turns": 14,
+          "capture_rows": 14,
+          "historical_trace": true,
+          "knowledge": true,
+          "cap": 7000,
+          "stage_counts": {
+            "input": 14,
+            "predicate": 70,
+            "lexical": 1136,
+            "span": 70,
+            "work": 28,
+            "selection": 14,
+            "construction": 1,
+            "argument": 1,
+            "binding": 6,
+            "constraints": 1,
+            "span_pool": 6
+          },
+          "capture_dropped_events": {},
+          "limited_recorders_by_stage": {
+            "lexical": 2
+          },
+          "route": "b",
+          "budget": 2048,
+          "runtime_commit": "4124ac5a6c02c5b6a6d704c931a602df9872c003",
+          "verified_runtime_files": 53,
+          "runtime_sha256": "27ceeb1efe34c5e3d218bdd7584b6acd980ccaf87ad925d9e13d89dfb1714add",
+          "input_sha256": "9877dc435a68c743e1fb77799d54b6ca6c61efb8beca26581b22068f2d5d4225",
+          "assets": {
+            "source": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991",
+            "overlay": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f",
+            "context_overlay": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675",
+            "weights": "afeada9ed78b3333da880ef1b454d524354f2c0c17a95af3aa80b3873afcec79"
+          },
+          "sample_per_turn_group": 0,
+          "paired_equal_cases": null,
+          "paired_changed_cases": null,
+          "protected_private_mismatches": false,
+          "timing": {
+            "full": {
+              "count": 14,
+              "p50_ms": 7.4995499999204185,
+              "p95_ms": 26.496599999518367,
+              "total_ms": 133.79079998776433,
+              "turns_per_second": 104.6409768181396
+            }
+          },
+          "capture_utf8_bytes": 818602,
+          "capture_gzip_bytes": 96098,
+          "answer_sha256": "983350f5a93ef652a52b74ae42fcc40fea1a0ae794f2abcfda157997823be6ec",
+          "capture_sha256": "ec2b61382bd918120dac8806b630443ae4075294c21fdedb0cc20954a5f47777",
+          "socket_events": {},
+          "host_offline_mode": "CPython audit hook",
+          "seconds": 0.16721409999809111,
+          "rss_bytes": 34594816,
+          "process_peak_rss_bytes": 38072320
+        }
+      }
+    },
+    "teacher_contracts": 9,
+    "fit_or_injection_performed": false,
+    "scope": "split-preserving audit; raw spans, surface mappings, and role-side projection are distinct units"
+  },
+  "handoff": {
+    "counts": {
+      "different_native_occurrences": 68,
+      "complete_local_baseline": 0,
+      "literal_valid_complete_treatment": 0,
+      "swapped_reaches_target": 0,
+      "paired_rescued": 0,
+      "restore_sham_equal": 68,
+      "all_typed_roles_have_grounded_candidate": 0,
+      "some_typed_roles_have_grounded_candidate": 9,
+      "all_role_spans_have_nominal_candidate": 2,
+      "any_treatment_assignment": 2,
+      "any_independently_valid_complete_treatment": 0
+    },
+    "source_split": "train",
+    "arms_per_unit": 5,
+    "verified_hashes": true,
+    "activated_frame_contracts": 9,
+    "declared_frame_contracts": 9,
+    "socket_events": {},
+    "worker_separate_from_labels_and_comparator": true,
+    "seconds": 10.783650899997156,
+    "private_membership_sha256": "41f105336ec618a7dc9000adcb05a428aab0a56d4ddab0cad7e738b60bca4f09",
+    "worker_inputs_sha256": "904d98202b558dec54ab19a6e9b686d8a97608889c0ca0963dcd99afcd2eed4b",
+    "worker_outputs_sha256": "63aa2b089b5d33af7aa03ee56780b76d034036d422dbcf7459eb70fbd8fa8b97",
+    "interpretation": "Local typed argument handoff only. The read-only binder and validator create the output. No sentence-level coverage or ability claims."
+  }
+}
