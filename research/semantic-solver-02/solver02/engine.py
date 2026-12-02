@@ -2,10 +2,12 @@
 from contextvars import ContextVar
 from dataclasses import asdict
 from time import perf_counter
+from math import tanh
 
 from scvc02.engine import canonical
 from solver01.engine import SolverEngine
 from .scoring import DEFAULT_WEIGHTS, MIN_MARGIN, MIN_SCORE, choose, identity, measure, score, valid_weights
+from .search import GradedAnalysis, GradedRecoveryAnalysis
 
 MODES = ("legacy-rank", "rank", "graded", "learned", "memory-only", "hybrid")
 RANK_ONLY = frozenset(("legacy-rank", "rank", "memory-only"))
@@ -22,6 +24,45 @@ class GradedEngine(SolverEngine):
         self.min_score = min_score
         self._request = ContextVar("graded_request")
         self.upstream_weights = {"role": 1.0, "lexical": .4, "open": 1.15, "construction": .5}
+        self.analysis_type = GradedAnalysis
+        self.recovery_type = GradedRecoveryAnalysis
+
+    def _work(self, args, forest):
+        if self.mode in RANK_ONLY:
+            return super()._work(args, forest)
+        return self.analysis_type(*args, forest=forest)
+
+    def _record_recovery(self, works, surface, budget, context, trace, diagnostic, beam, forest):
+        if self.mode in RANK_ONLY:
+            return super()._record_recovery(works, surface, budget, context, trace, diagnostic, beam, forest)
+        if any(row.complete and not row.uncertain for work in works
+               for row in work.clause(0, len(surface))):
+            return
+        remaining = min(384, budget - sum(work.used for work in works))
+        if remaining >= 32 and any(work.route == "b" for work in works):
+            work = self.recovery_type(self, surface, "b", remaining, context or {}, trace,
+                                      beam, diagnostic, forest=forest)
+            work.lane = "inherited-b-recovery"
+            works.append(work)
+
+    def _ranked(self, works, normalized, text):
+        rows = super()._ranked(works, normalized, text)
+        if self.mode in RANK_ONLY or "root-order" in self.disabled:
+            return rows
+        def priority(row):
+            local = self._local(row["graph"], works)[0]
+            size = max(1, len(canonical(row["graph"])) // 110)
+            thin = .15 if row["uncertain"] else 0.
+            return -((local or 0.) + .42 * tanh(row["score"] / (6 * size)) - thin), canonical(row["graph"])
+        return sorted(rows, key=priority)
+
+    @staticmethod
+    def _local(graph, works):
+        key = canonical(graph)
+        options = [work.local_scores[key] for work in works if key in work.local_scores]
+        supported = [work._aggregate(graph, key) for work in works]
+        value = max((value for value, count in supported if count), default=None)
+        return value, options
 
     def _retain_roots(self, rows, forest, works, surface):
         context = self._request.get()
@@ -50,11 +91,9 @@ class GradedEngine(SolverEngine):
             # changing or redefining the frozen Candidate payload.
             ranked = []
             for row, assessment, witness in alternatives:
-                key = canonical(row["graph"])
                 own_work = [work for work in works if work.route == witness["route"]
                             and work.lane == witness["lane"] and hasattr(work, "local_scores")]
-                local_options = [work.local_scores[key] for work in own_work if key in work.local_scores]
-                local = max((entry["recursive_score"] for entry in local_options), default=None)
+                local, local_options = self._local(row["graph"], own_work)
                 measures, features, hard, complete = measure(row, assessment, local,
                                                               "normalization" not in self.disabled)
                 if hard and self.mode != "legacy-rank":
