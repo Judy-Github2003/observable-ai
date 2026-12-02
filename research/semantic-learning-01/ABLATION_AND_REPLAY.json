@@ -1,0 +1,21 @@
+{
+  "fixed_knowledge_off_on_and_restore": "evidence/KVA_FIXED_W1.json",
+  "frozen_four_arm_seal": "evidence/SEALED_SCORES.json",
+  "full_development_root_only": "evidence/W1_ROOT_ONLY_ABLATION.json",
+  "historical_session_targets": [
+    "evidence/SL01_HISTORICAL_ss02.json",
+    "evidence/SL01_HISTORICAL_ss01.json",
+    "evidence/SL01_HISTORICAL39_DIAGNOSTIC.json"
+  ],
+  "history_four_arm": "evidence/SL01_HISTORICAL600_B2048.json",
+  "kernel_network_cli": "evidence/R06_OFFLINE_RUNTIME.json",
+  "knowledge_qa": "evidence/KVA_QA_W1.json",
+  "knowledge_refit": "evidence/KVA_REFIT_W1.json",
+  "location_wh_and_guard_removals": "evidence/R05_CONTRACT_REPLAY.json",
+  "performance": [
+    "evidence/SL01_PERFORMANCE_baseline.json",
+    "evidence/SL01_PERFORMANCE_candidate.json"
+  ],
+  "reference_source_free_smoke": "evidence/REFERENCE_LIVE.json",
+  "weight_free_restore_and_each_stage": "evidence/R07_STAGE_DIAGNOSTICS.json"
+}

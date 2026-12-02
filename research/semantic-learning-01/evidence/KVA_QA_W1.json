@@ -1,0 +1,821 @@
+{
+  "predeclared": {
+    "protocol": "SL01-KVA-QA-DEVELOPMENT-v1",
+    "cases": 28,
+    "groups": 14,
+    "origins": {
+      "teacher_controlled": 28
+    },
+    "modes": {
+      "unknown": 18,
+      "last_location": 8,
+      "unknown_or_alternatives": 2
+    },
+    "prompt_sha256": "b1125ca2d1fbff463a78b8e8ee15cbbd0229fa558ed44e43ed81bca319a67b1a",
+    "label_sha256": "dae3368c9c5cbd6fe02a5838b5df713d7e9a4d3abb8e73f1b8097abbc2553df8"
+  },
+  "parsed_dialogue_requests": 896,
+  "runtime_scope": "Same W1, SS02 knowledge pipeline and B/768 as primary KVA. SL01 contracts are disabled.",
+  "disposition": "Only previously authored open contract-development material. Distinct from the primary 100 and all sealed identities.",
+  "warning": "Eight answerable QA samples in four developmental families; absence of measured effect does not establish that a source is unimportant.",
+  "attribution": {
+    "by_mode:unknown": {
+      "empty": 1.0,
+      "full": 1.0,
+      "gain": 0.0,
+      "shapley": {
+        "HowNet": 0.0,
+        "COW": 0.0,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.0
+      },
+      "leave_one_out": {
+        "HowNet": 0.0,
+        "COW": 0.0,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.0
+      },
+      "standalone": {
+        "HowNet": 0.0,
+        "COW": 0.0,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.0
+      },
+      "interaction": {
+        "HowNet × COW": 0.0,
+        "HowNet × AS-SRL": 0.0,
+        "HowNet × scope-contracts": 0.0,
+        "HowNet × SS02-construction": 0.0,
+        "COW × AS-SRL": 0.0,
+        "COW × scope-contracts": 0.0,
+        "COW × SS02-construction": 0.0,
+        "AS-SRL × scope-contracts": 0.0,
+        "AS-SRL × SS02-construction": 0.0,
+        "scope-contracts × SS02-construction": 0.0
+      },
+      "cases": 18,
+      "independent_resampling_groups": 9,
+      "paired_cluster_bootstrap95": {
+        "HowNet": [
+          0.0,
+          0.0
+        ],
+        "COW": [
+          0.0,
+          0.0
+        ],
+        "AS-SRL": [
+          0.0,
+          0.0
+        ],
+        "scope-contracts": [
+          0.0,
+          0.0
+        ],
+        "SS02-construction": [
+          0.0,
+          0.0
+        ],
+        "full_minus_empty": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "all": {
+      "empty": 0.7142857142857143,
+      "full": 0.7142857142857143,
+      "gain": 0.0,
+      "shapley": {
+        "HowNet": 0.0,
+        "COW": 0.0,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.0
+      },
+      "leave_one_out": {
+        "HowNet": 0.0,
+        "COW": 0.0,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.0
+      },
+      "standalone": {
+        "HowNet": 0.0,
+        "COW": 0.0,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.0
+      },
+      "interaction": {
+        "HowNet × COW": 0.0,
+        "HowNet × AS-SRL": 0.0,
+        "HowNet × scope-contracts": 0.0,
+        "HowNet × SS02-construction": 0.0,
+        "COW × AS-SRL": 0.0,
+        "COW × scope-contracts": 0.0,
+        "COW × SS02-construction": 0.0,
+        "AS-SRL × scope-contracts": 0.0,
+        "AS-SRL × SS02-construction": 0.0,
+        "scope-contracts × SS02-construction": 0.0
+      },
+      "cases": 28,
+      "independent_resampling_groups": 14,
+      "paired_cluster_bootstrap95": {
+        "HowNet": [
+          0.0,
+          0.0
+        ],
+        "COW": [
+          0.0,
+          0.0
+        ],
+        "AS-SRL": [
+          0.0,
+          0.0
+        ],
+        "scope-contracts": [
+          0.0,
+          0.0
+        ],
+        "SS02-construction": [
+          0.0,
+          0.0
+        ],
+        "full_minus_empty": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "search_limited": {
+      "empty": 0.0,
+      "full": 0.6785714285714286,
+      "gain": 0.6785714285714286,
+      "shapley": {
+        "HowNet": 0.44642857142857145,
+        "COW": 0.23214285714285718,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.0
+      },
+      "leave_one_out": {
+        "HowNet": 0.28571428571428575,
+        "COW": 0.07142857142857151,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.0
+      },
+      "standalone": {
+        "HowNet": 0.6071428571428571,
+        "COW": 0.39285714285714285,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.0
+      },
+      "interaction": {
+        "HowNet × COW": -0.32142857142857134,
+        "HowNet × AS-SRL": 0.0,
+        "HowNet × scope-contracts": 0.0,
+        "HowNet × SS02-construction": 0.0,
+        "COW × AS-SRL": 0.0,
+        "COW × scope-contracts": 0.0,
+        "COW × SS02-construction": 0.0,
+        "AS-SRL × scope-contracts": 0.0,
+        "AS-SRL × SS02-construction": 0.0,
+        "scope-contracts × SS02-construction": 0.0
+      },
+      "cases": 28,
+      "independent_resampling_groups": 14,
+      "paired_cluster_bootstrap95": {
+        "HowNet": [
+          0.2857142857142857,
+          0.6071428571428571
+        ],
+        "COW": [
+          0.10714285714285714,
+          0.35714285714285715
+        ],
+        "AS-SRL": [
+          0.0,
+          0.0
+        ],
+        "scope-contracts": [
+          0.0,
+          0.0
+        ],
+        "SS02-construction": [
+          0.0,
+          0.0
+        ],
+        "full_minus_empty": [
+          0.5,
+          0.8571428571428571
+        ]
+      }
+    },
+    "memory_hypotheses": {
+      "empty": 0.0,
+      "full": 0.0,
+      "gain": 0.0,
+      "shapley": {
+        "HowNet": 0.0,
+        "COW": 0.0,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.0
+      },
+      "leave_one_out": {
+        "HowNet": 0.0,
+        "COW": 0.0,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.0
+      },
+      "standalone": {
+        "HowNet": 0.0,
+        "COW": 0.0,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.0
+      },
+      "interaction": {
+        "HowNet × COW": 0.0,
+        "HowNet × AS-SRL": 0.0,
+        "HowNet × scope-contracts": 0.0,
+        "HowNet × SS02-construction": 0.0,
+        "COW × AS-SRL": 0.0,
+        "COW × scope-contracts": 0.0,
+        "COW × SS02-construction": 0.0,
+        "AS-SRL × scope-contracts": 0.0,
+        "AS-SRL × SS02-construction": 0.0,
+        "scope-contracts × SS02-construction": 0.0
+      },
+      "cases": 28,
+      "independent_resampling_groups": 14,
+      "paired_cluster_bootstrap95": {
+        "HowNet": [
+          0.0,
+          0.0
+        ],
+        "COW": [
+          0.0,
+          0.0
+        ],
+        "AS-SRL": [
+          0.0,
+          0.0
+        ],
+        "scope-contracts": [
+          0.0,
+          0.0
+        ],
+        "SS02-construction": [
+          0.0,
+          0.0
+        ],
+        "full_minus_empty": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "by_mode:last_location": {
+      "empty": 0.0,
+      "full": 0.0,
+      "gain": 0.0,
+      "shapley": {
+        "HowNet": 0.0,
+        "COW": 0.0,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.0
+      },
+      "leave_one_out": {
+        "HowNet": 0.0,
+        "COW": 0.0,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.0
+      },
+      "standalone": {
+        "HowNet": 0.0,
+        "COW": 0.0,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.0
+      },
+      "interaction": {
+        "HowNet × COW": 0.0,
+        "HowNet × AS-SRL": 0.0,
+        "HowNet × scope-contracts": 0.0,
+        "HowNet × SS02-construction": 0.0,
+        "COW × AS-SRL": 0.0,
+        "COW × scope-contracts": 0.0,
+        "COW × SS02-construction": 0.0,
+        "AS-SRL × scope-contracts": 0.0,
+        "AS-SRL × SS02-construction": 0.0,
+        "scope-contracts × SS02-construction": 0.0
+      },
+      "cases": 8,
+      "independent_resampling_groups": 4,
+      "paired_cluster_bootstrap95": {
+        "HowNet": [
+          0.0,
+          0.0
+        ],
+        "COW": [
+          0.0,
+          0.0
+        ],
+        "AS-SRL": [
+          0.0,
+          0.0
+        ],
+        "scope-contracts": [
+          0.0,
+          0.0
+        ],
+        "SS02-construction": [
+          0.0,
+          0.0
+        ],
+        "full_minus_empty": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "by_mode:unknown_or_alternatives": {
+      "empty": 1.0,
+      "full": 1.0,
+      "gain": 0.0,
+      "shapley": {
+        "HowNet": 0.0,
+        "COW": 0.0,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.0
+      },
+      "leave_one_out": {
+        "HowNet": 0.0,
+        "COW": 0.0,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.0
+      },
+      "standalone": {
+        "HowNet": 0.0,
+        "COW": 0.0,
+        "AS-SRL": 0.0,
+        "scope-contracts": 0.0,
+        "SS02-construction": 0.0
+      },
+      "interaction": {
+        "HowNet × COW": 0.0,
+        "HowNet × AS-SRL": 0.0,
+        "HowNet × scope-contracts": 0.0,
+        "HowNet × SS02-construction": 0.0,
+        "COW × AS-SRL": 0.0,
+        "COW × scope-contracts": 0.0,
+        "COW × SS02-construction": 0.0,
+        "AS-SRL × scope-contracts": 0.0,
+        "AS-SRL × SS02-construction": 0.0,
+        "scope-contracts × SS02-construction": 0.0
+      },
+      "cases": 2,
+      "independent_resampling_groups": 1,
+      "paired_cluster_bootstrap95": {
+        "HowNet": [
+          0.0,
+          0.0
+        ],
+        "COW": [
+          0.0,
+          0.0
+        ],
+        "AS-SRL": [
+          0.0,
+          0.0
+        ],
+        "scope-contracts": [
+          0.0,
+          0.0
+        ],
+        "SS02-construction": [
+          0.0,
+          0.0
+        ],
+        "full_minus_empty": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "coalitions": [
+    {
+      "mask": 0,
+      "active": [],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 1,
+      "active": [
+        "HowNet"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 2,
+      "active": [
+        "COW"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 3,
+      "active": [
+        "COW",
+        "HowNet"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 4,
+      "active": [
+        "AS-SRL"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 5,
+      "active": [
+        "AS-SRL",
+        "HowNet"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 6,
+      "active": [
+        "AS-SRL",
+        "COW"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 7,
+      "active": [
+        "AS-SRL",
+        "COW",
+        "HowNet"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 8,
+      "active": [
+        "scope-contracts"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 9,
+      "active": [
+        "HowNet",
+        "scope-contracts"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 10,
+      "active": [
+        "COW",
+        "scope-contracts"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 11,
+      "active": [
+        "COW",
+        "HowNet",
+        "scope-contracts"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 12,
+      "active": [
+        "AS-SRL",
+        "scope-contracts"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 13,
+      "active": [
+        "AS-SRL",
+        "HowNet",
+        "scope-contracts"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 14,
+      "active": [
+        "AS-SRL",
+        "COW",
+        "scope-contracts"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 15,
+      "active": [
+        "AS-SRL",
+        "COW",
+        "HowNet",
+        "scope-contracts"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 16,
+      "active": [
+        "SS02-construction"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 17,
+      "active": [
+        "HowNet",
+        "SS02-construction"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 18,
+      "active": [
+        "COW",
+        "SS02-construction"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 19,
+      "active": [
+        "COW",
+        "HowNet",
+        "SS02-construction"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 20,
+      "active": [
+        "AS-SRL",
+        "SS02-construction"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 21,
+      "active": [
+        "AS-SRL",
+        "HowNet",
+        "SS02-construction"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 22,
+      "active": [
+        "AS-SRL",
+        "COW",
+        "SS02-construction"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 23,
+      "active": [
+        "AS-SRL",
+        "COW",
+        "HowNet",
+        "SS02-construction"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 24,
+      "active": [
+        "SS02-construction",
+        "scope-contracts"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 25,
+      "active": [
+        "HowNet",
+        "SS02-construction",
+        "scope-contracts"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 26,
+      "active": [
+        "COW",
+        "SS02-construction",
+        "scope-contracts"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 27,
+      "active": [
+        "COW",
+        "HowNet",
+        "SS02-construction",
+        "scope-contracts"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 28,
+      "active": [
+        "AS-SRL",
+        "SS02-construction",
+        "scope-contracts"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 29,
+      "active": [
+        "AS-SRL",
+        "HowNet",
+        "SS02-construction",
+        "scope-contracts"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 30,
+      "active": [
+        "AS-SRL",
+        "COW",
+        "SS02-construction",
+        "scope-contracts"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    },
+    {
+      "mask": 31,
+      "active": [
+        "AS-SRL",
+        "COW",
+        "HowNet",
+        "SS02-construction",
+        "scope-contracts"
+      ],
+      "adjudicated_final_answer": {
+        "correct_unknown": 18,
+        "unanswered_positive": 8,
+        "correct_set_or_unknown": 2
+      }
+    }
+  ],
+  "elapsed_s": 10.28373720000127
+}

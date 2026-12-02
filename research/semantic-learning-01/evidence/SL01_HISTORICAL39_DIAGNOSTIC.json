@@ -1,0 +1,22 @@
+{
+  "scope": "SS01 exposed historical39, diagnostic by case-paired frozen receipts",
+  "input_sha256": "2db30d2d1ec62bdd67c51bffad98d52952f13daf3753f03f16e969d6ebd93e61",
+  "reference_sha256": "a4d8d7e3de5dae8e965fe36d0dc14554d0ec403c1bb1403cca0b27a7f6d399d4",
+  "baseline_predictions_sha256": "4b8810d004f0eafa9b801732e08fd3608da90144bf62bea96f4166b63d24c95d",
+  "candidate_predictions_sha256": "ca1226ed2a28595ce01c7cbead3a56a59fb18eb45bd102346a56cc059c491e6e",
+  "literal_transition_counts": {
+    "unknown→wrong": 16,
+    "correct→correct": 17,
+    "unknown→unknown": 6
+  },
+  "wrong_answer_statuses": {
+    "OBSERVED_CONSENSUS": 10,
+    "PREFERRED_CONDITIONAL": 6
+  },
+  "wrong_answer_diagnostics": {
+    "no_normalized_surface_overlap": 16,
+    "explicit_repair_cues_in_preceding_turn": 16,
+    "unchanged_revision_in_preceding_turn": 16,
+    "all_answer_support_from_first_turn": 16
+  }
+}

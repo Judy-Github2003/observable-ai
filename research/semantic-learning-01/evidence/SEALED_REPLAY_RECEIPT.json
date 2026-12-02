@@ -1,0 +1,141 @@
+{
+  "sealed_item_ids_screened": 1242,
+  "sealed_unique_turns_screened": 1834,
+  "exact_text_and_id_audit": "PASS",
+  "scope": "Read JSON keys and leaves. Exact IDs/whole text plus embedded surface strings of 12 or more characters. No claim of general sensitive-data certification.",
+  "public_aggregate_sha256": {
+    "PUBLIC_CUSTODY.json": "dec47acdbf0509a0d27af2910fa70c784bb9d05cfdb7fd4da0a691de47b6611a",
+    "SEALED_SCORES.json": "f2a21737b205e0aef066bba8be14692204c3f88995d99b4adb55e2da4a2f2a67",
+    "SEALED_PAIRED.json": "11b330baba44939d3bc478fa4a36b784847fdeca0a1e2d1193670b4edc16915a",
+    "SEALED_FAILURE_STAGES.json": "94d4426b8bb4c213401310574c821bf48cfd8740c8d20ec7a089239ca8d93b27",
+    "KVA_REFIT_W1.json": "c96b8207ae248e81c6a563c90c6bfa87e581b1baad3e9e38255e9f46fe16fd32",
+    "KVA_QA_W1.json": "b85ef878a13f4dbc0b086497de7063c15534a12d3b88bae784f39123cdb5e6a0"
+  },
+  "prediction_runs": {
+    "ss02": {
+      "runtime_commit": "0d9d49a5ccd496ed7506dea767534c54096de4ae",
+      "input_sha256": "749bb3192c6492c4158c2bbd029365229d5d37f8ae58102be7df664280f008d5",
+      "checkpoint_sha256": null,
+      "assets": {
+        "source": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991",
+        "overlay": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f",
+        "context_overlay": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675"
+      },
+      "runner_receipt": {
+        "arm": "baseline",
+        "route": "b",
+        "budget": 2048,
+        "cases": 1242,
+        "turns": 1834,
+        "statuses": {
+          "PREFERRED": 41,
+          "UNKNOWN": 1710,
+          "PARTIAL": 66,
+          "AMBIGUOUS": 17
+        },
+        "seconds": 8.13438959999985,
+        "input_sha256": "749bb3192c6492c4158c2bbd029365229d5d37f8ae58102be7df664280f008d5",
+        "answer_sha256": "7b8b5df3647e5f813dddabecc4d3ba7218368cc41d651faa0c4f0748707eb716",
+        "weights_sha256": null,
+        "network_events": {},
+        "trace": true,
+        "machine_isolation": "Python socket audit; host process"
+      },
+      "receipt_sha256": "d54104f3c66b57a8c9eb14453fb10ce1232d42e096929285d9d307ab46e1c83e"
+    },
+    "sl01": {
+      "runtime_commit": "4124ac5a6c02c5b6a6d704c931a602df9872c003",
+      "input_sha256": "749bb3192c6492c4158c2bbd029365229d5d37f8ae58102be7df664280f008d5",
+      "checkpoint_sha256": "afeada9ed78b3333da880ef1b454d524354f2c0c17a95af3aa80b3873afcec79",
+      "assets": {
+        "source": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991",
+        "overlay": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f",
+        "context_overlay": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675"
+      },
+      "runner_receipt": {
+        "arm": "candidate",
+        "route": "b",
+        "budget": 2048,
+        "cases": 1242,
+        "turns": 1834,
+        "statuses": {
+          "PREFERRED": 38,
+          "UNKNOWN": 1710,
+          "PARTIAL": 74,
+          "AMBIGUOUS": 12
+        },
+        "seconds": 17.706665799998518,
+        "input_sha256": "749bb3192c6492c4158c2bbd029365229d5d37f8ae58102be7df664280f008d5",
+        "answer_sha256": "d0160c5d312a7ca32883100aed3bc742c922add8c82b568a67129c3ec65f7835",
+        "weights_sha256": "afeada9ed78b3333da880ef1b454d524354f2c0c17a95af3aa80b3873afcec79",
+        "network_events": {},
+        "trace": true,
+        "machine_isolation": "Python socket audit; host process"
+      },
+      "receipt_sha256": "d620cf417755be19b06c71ceec77b176a3ef98ec1cac727f24fee90ab2ee3a36"
+    },
+    "weights_only": {
+      "runtime_commit": "4124ac5a6c02c5b6a6d704c931a602df9872c003",
+      "input_sha256": "749bb3192c6492c4158c2bbd029365229d5d37f8ae58102be7df664280f008d5",
+      "checkpoint_sha256": "afeada9ed78b3333da880ef1b454d524354f2c0c17a95af3aa80b3873afcec79",
+      "assets": {
+        "source": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991",
+        "overlay": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f",
+        "context_overlay": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675"
+      },
+      "runner_receipt": {
+        "arm": "training-only",
+        "route": "b",
+        "budget": 2048,
+        "cases": 1242,
+        "turns": 1834,
+        "statuses": {
+          "PREFERRED": 38,
+          "UNKNOWN": 1710,
+          "PARTIAL": 74,
+          "AMBIGUOUS": 12
+        },
+        "seconds": 17.71789650000028,
+        "input_sha256": "749bb3192c6492c4158c2bbd029365229d5d37f8ae58102be7df664280f008d5",
+        "answer_sha256": "02ed5ad0c83f38ed1e54154e7f0eefde3ba6cab90b699fa99b0ce298936d861d",
+        "weights_sha256": "afeada9ed78b3333da880ef1b454d524354f2c0c17a95af3aa80b3873afcec79",
+        "network_events": {},
+        "trace": true,
+        "machine_isolation": "Python socket audit; host process"
+      },
+      "receipt_sha256": "cff5054081681a985b3c6eb8d05c0963e5e7f7f29007673e6e3e1dda4da6a10e"
+    },
+    "contracts_only": {
+      "runtime_commit": "4124ac5a6c02c5b6a6d704c931a602df9872c003",
+      "input_sha256": "749bb3192c6492c4158c2bbd029365229d5d37f8ae58102be7df664280f008d5",
+      "checkpoint_sha256": null,
+      "assets": {
+        "source": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991",
+        "overlay": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f",
+        "context_overlay": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675"
+      },
+      "runner_receipt": {
+        "arm": "contracts-only",
+        "route": "b",
+        "budget": 2048,
+        "cases": 1242,
+        "turns": 1834,
+        "statuses": {
+          "PREFERRED": 41,
+          "UNKNOWN": 1710,
+          "PARTIAL": 66,
+          "AMBIGUOUS": 17
+        },
+        "seconds": 16.990660500001468,
+        "input_sha256": "749bb3192c6492c4158c2bbd029365229d5d37f8ae58102be7df664280f008d5",
+        "answer_sha256": "996d32ca16f55d63b2f3777aac2986e2de89c6cd0fb73783dd1ac1ff163c9b8c",
+        "weights_sha256": null,
+        "network_events": {},
+        "trace": true,
+        "machine_isolation": "Python socket audit; host process"
+      },
+      "receipt_sha256": "6fcb0ee1c01aad6089597b9f22d5c0edb0df706cb4aa5f91634d96c110e96fe6"
+    }
+  },
+  "concurrency_note": "Three SL01 prediction arms ran concurrently after the baseline. These observed elapsed times include tracing and contention. Higher-confidence latency comes from the separate matched performance evaluator."
+}

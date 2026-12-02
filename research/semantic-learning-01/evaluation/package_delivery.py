@@ -152,6 +152,15 @@ def collect(repo, sync=None):
     if scorer.keys() != set(scorer_paths):
         raise ValueError("frozen evaluator dependency is absent")
     files.update(scorer)
+    history_paths = tuple(SS02 + "/evaluation/" + name for name in
+                          ("metrics.py", "replay.py", "score_frozen.py", "memory_probes.py"))
+    history_paths += tuple(SS02 + "/evidence/" + name for name in
+                           ("LEGACY17_FROZEN_A7.json", "FINAL_old745_A7.json",
+                            "R06_MEMORY_FROZEN_WEIGHTS.json", "SEALED_RESULT_AGGREGATE_FINAL.json"))
+    history = dict(committed_files(repo, SS02_HEAD, *history_paths))
+    if history.keys() != set(history_paths):
+        raise ValueError("frozen historical evaluator or aggregate is absent")
+    files.update(history)
     if sync is not None:
         files[RECEIPT] = json_bytes(sync)
         files["SYNC_RECEIPT.md"] = (
@@ -175,6 +184,7 @@ def collect(repo, sync=None):
         "scvc02_runtime_files": len(runtime),
         "scv2_evaluator_commit": V2_HEAD,
         "scv2_evaluator_files": len(scorer),
+        "ss02_historical_evaluator_and_aggregate_files": len(history),
         "publication_receipt": "VERIFIED" if sync is not None else "NOT_SUPPLIED",
         "files_sha256": {name: sha(data) for name, data in sorted(files.items())},
     }
