@@ -1,0 +1,105 @@
+test_functional_comparison_checks_known_fields (test_census.CensusCases.test_functional_comparison_checks_known_fields) ... ok
+test_observation_absence_does_not_turn_into_cause (test_census.CensusCases.test_observation_absence_does_not_turn_into_cause) ... ok
+test_scope_direction_is_not_alias_equivalence (test_census.CensusCases.test_scope_direction_is_not_alias_equivalence) ... ok
+test_top_rank_and_corresponding_adoption_have_distinct_labels (test_census.CensusCases.test_top_rank_and_corresponding_adoption_have_distinct_labels) ... ok
+test_bundled_schema_positive_and_missing_property (test_core.EvidenceTest.test_bundled_schema_positive_and_missing_property) ... ok
+test_causal_requires_held_controls (test_core.EvidenceTest.test_causal_requires_held_controls) ... ok
+test_dangling_input_duplicate_and_tampered_content (test_core.EvidenceTest.test_dangling_input_duplicate_and_tampered_content) ... ok
+test_dropped_edge_and_event (test_core.EvidenceTest.test_dropped_edge_and_event) ... ok
+test_file_sha_and_registered_replay (test_core.EvidenceTest.test_file_sha_and_registered_replay) ... ok
+test_forward_backward_and_minimal_frontier (test_core.EvidenceTest.test_forward_backward_and_minimal_frontier) ... ok
+test_join_across_processes_and_cache_source (test_core.EvidenceTest.test_join_across_processes_and_cache_source) ... ok
+test_no_rewrite_or_backward_time (test_core.EvidenceTest.test_no_rewrite_or_backward_time) ... ok
+test_scope_termination_reference_and_negative_match (test_core.EvidenceTest.test_scope_termination_reference_and_negative_match) ... ok
+test_source_span_surrogate_and_composition (test_core.EvidenceTest.test_source_span_surrogate_and_composition) ... ok
+test_version_and_context_pin (test_core.EvidenceTest.test_version_and_context_pin) ... ok
+test_only_selected_engine_mapping_changes (test_knowledge.SourceBoundary.test_only_selected_engine_mapping_changes) ... ok
+test_primary_key_requires_source_and_kind (test_knowledge.SourceBoundary.test_primary_key_requires_source_and_kind) ... ok
+test_withholding_one_witness_keeps_neighbor_and_frozen_values (test_knowledge.SourceBoundary.test_withholding_one_witness_keeps_neighbor_and_frozen_values) ... ok
+test_candidate_from_other_layout_is_not_interchangeable (test_learning.TargetIntegrity.test_candidate_from_other_layout_is_not_interchangeable) ... ok
+test_capture_must_be_after_filter (test_learning.TargetIntegrity.test_capture_must_be_after_filter) ... ok
+test_full_overt_span_matches_one_occurrence (test_learning.TargetIntegrity.test_full_overt_span_matches_one_occurrence) ... ok
+test_changed_runtime_object_creates_new_version (test_semantic.SemanticTraceTests.test_changed_runtime_object_creates_new_version) ... ok
+test_equal_values_from_distinct_calls_keep_distinct_occurrences (test_semantic.SemanticTraceTests.test_equal_values_from_distinct_calls_keep_distinct_occurrences) ... ok
+test_prediction_rejects_local_reference_fields (test_semantic.SemanticTraceTests.test_prediction_rejects_local_reference_fields) ... ok
+test_private_views_preserve_shape_and_surface_limits (test_semantic.SemanticTraceTests.test_private_views_preserve_shape_and_surface_limits) ... ok
+test_unicode_offsets_include_skipped_original_positions (test_semantic.SemanticTraceTests.test_unicode_offsets_include_skipped_original_positions) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.076s
+
+OK
+
+{
+  "status": "PASS",
+  "suites": [
+    {
+      "exit": 0,
+      "log_sha256": "997acfdcba50406d8b5dad3a17e8bcdfe1bf8bb4717a203e2c49e8dd55147bfb",
+      "skipped": 0,
+      "suite": "semantic-conversion-02",
+      "tests": 46
+    },
+    {
+      "exit": 0,
+      "log_sha256": "b06bd243b709ce186167194b3c14746389caa4fd107a95676ce2df171e335d21",
+      "skipped": 0,
+      "suite": "semantic-solver-01",
+      "tests": 69
+    },
+    {
+      "exit": 0,
+      "log_sha256": "a85711bc6182b5d11a85ffb1098b987743fb4e3e0c88f70883520040dd2d1c1d",
+      "skipped": 0,
+      "suite": "semantic-solver-02",
+      "tests": 60
+    },
+    {
+      "exit": 0,
+      "log_sha256": "5012dea9e9b772fc5708666726cd19e69466c37eee0b3457ee38f88f69658fc7",
+      "skipped": 0,
+      "suite": "semantic-learning-01",
+      "tests": 62
+    },
+    {
+      "exit": 0,
+      "log_sha256": "282d94da03ce161dd08f484c6a88510978684d46dd065535153a9b38894e5975",
+      "skipped": 0,
+      "suite": "failure-diagnosis-01",
+      "tests": 65
+    },
+    {
+      "exit": 0,
+      "log_sha256": "1d8a8cc8d9d2701478fe7389c219f12baf5f9f8d1c485ccf4ebc114f3a290117",
+      "skipped": 0,
+      "suite": "semantic-learning-02",
+      "tests": 67
+    }
+  ],
+  "suites_executed": 6,
+  "tests_passed": 369
+}
+
+{
+  "runs": 1,
+  "nodes": 71,
+  "events": 16,
+  "edges": 148,
+  "scopes": 2,
+  "sha256": "16842e62b65d9912c72b777cdf6f8ddf3c63e50e2178d1ea7c105be312022169",
+  "evidence_gaps": {
+    "scope/incomplete_capture": 1
+  },
+  "bundled_schema_validated": true
+}
+
+{
+  "runs": 10,
+  "nodes": 84,
+  "events": 54,
+  "edges": 132,
+  "scopes": 10,
+  "sha256": "1e5279172116245956a8a6ae9274326b673a08f9611a9274a11bf2ccd8c22386",
+  "evidence_gaps": {},
+  "bundled_schema_validated": true
+}

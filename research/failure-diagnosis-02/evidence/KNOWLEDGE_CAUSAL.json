@@ -1,0 +1,185 @@
+{
+  "task": "FDA-02",
+  "cohort": "one attested AS-SRL train witness; one authored probe with controls",
+  "recompiled_overlay_sha256": "cb568d8d2e7642471aab8248ef3269f02a828fe061cb88293793957415ee8413",
+  "recompiled_overlay_matches_original": true,
+  "original_train_sha256": "9914f7bd5f00a1e1bb37ffed0278bf76585b2d28dfe6ebe99fa9b095affdfd8a",
+  "license_file_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+  "exact_native_alignment": true,
+  "sql_plan": [
+    "SEARCH knowledge USING PRIMARY KEY (id=?)"
+  ],
+  "sql_exact_lookup_hits": 1,
+  "sql_miss_control": 0,
+  "private_evidence_sha256": "dedf8f837ee01f3860f1fab5676256bd092c7b7ddc617b08cf21f8140c35add6",
+  "outcomes": {
+    "baseline": {
+      "anchor_hits": 1,
+      "loaded_mapping": true,
+      "source_calls": 4,
+      "retained": 4,
+      "witness_used": true,
+      "all_selected_witnesses": 8
+    },
+    "treatment_unmapped": {
+      "anchor_hits": 1,
+      "loaded_mapping": false,
+      "source_calls": 0,
+      "retained": 0,
+      "witness_used": false,
+      "all_selected_witnesses": 0
+    },
+    "sham": {
+      "anchor_hits": 1,
+      "loaded_mapping": true,
+      "source_calls": 4,
+      "retained": 4,
+      "witness_used": true,
+      "all_selected_witnesses": 8
+    },
+    "restore": {
+      "anchor_hits": 1,
+      "loaded_mapping": true,
+      "source_calls": 4,
+      "retained": 4,
+      "witness_used": true,
+      "all_selected_witnesses": 8
+    },
+    "inactive_sham": {
+      "anchor_hits": 1,
+      "loaded_mapping": false,
+      "source_calls": 0,
+      "retained": 0,
+      "witness_used": false,
+      "all_selected_witnesses": 0
+    },
+    "inactive_restore": {
+      "anchor_hits": 1,
+      "loaded_mapping": false,
+      "source_calls": 0,
+      "retained": 0,
+      "witness_used": false,
+      "all_selected_witnesses": 0
+    },
+    "wrong_mapping": {
+      "anchor_hits": 1,
+      "loaded_mapping": true,
+      "source_calls": 0,
+      "retained": 0,
+      "witness_used": false,
+      "all_selected_witnesses": 0
+    },
+    "withhold_witness": {
+      "anchor_hits": 1,
+      "loaded_mapping": true,
+      "source_calls": 4,
+      "retained": 4,
+      "witness_used": false,
+      "all_selected_witnesses": 0
+    },
+    "scope_negative": {
+      "anchor_hits": 1,
+      "loaded_mapping": true,
+      "source_calls": 0,
+      "retained": 0,
+      "witness_used": false,
+      "all_selected_witnesses": 0
+    }
+  },
+  "fda_v1_removal": {
+    "status": "TARGET_HARMED",
+    "factors": [
+      "mapping_removed"
+    ],
+    "loss_reduction": -1.0,
+    "causal_claim": false,
+    "evidence_grade": "PAIRED_RESTORED_SHAM",
+    "interpretation": "observed effect of this intervention within frozen case; not unique root cause",
+    "receipt_refs": [
+      "FDA02:B1:baseline",
+      "FDA02:B1:treatment_unmapped",
+      "FDA02:B1:restore",
+      "FDA02:B1:sham"
+    ]
+  },
+  "fda_v1_activation": {
+    "status": "TARGET_RESCUED",
+    "factors": [
+      "mapping_activated"
+    ],
+    "loss_reduction": 1.0,
+    "causal_claim": false,
+    "evidence_grade": "PAIRED_RESTORED_SHAM",
+    "interpretation": "observed effect of this intervention within frozen case; not unique root cause",
+    "receipt_refs": [
+      "FDA02:B1:treatment_unmapped",
+      "FDA02:B1:baseline",
+      "FDA02:B1:inactive_restore",
+      "FDA02:B1:inactive_sham"
+    ]
+  },
+  "fda_v2_activation": {
+    "grade": "CAUSAL_LOCAL",
+    "cause": "KNOWLEDGE_NOT_ACTIVATED",
+    "target": "At least one emitted and retained exact position-frame candidate in the authored probe.",
+    "limit": "valid only under this intervention",
+    "failures": [],
+    "trials": [
+      {
+        "label": "baseline",
+        "invariant_sha256": "5cce1d3dbe754b74f08a4f7a5a5384de0084b6f2933cfe1f9e6d6bccf62edda0",
+        "output_sha256": "281ba12154c9dd64af97ccd0fcd4dc0c4429025b0e4c3d772fd4811113b330c4",
+        "evidence_ref": "FDA02:B1:treatment_unmapped",
+        "target": false,
+        "safe": true
+      },
+      {
+        "label": "treatment",
+        "invariant_sha256": "5cce1d3dbe754b74f08a4f7a5a5384de0084b6f2933cfe1f9e6d6bccf62edda0",
+        "output_sha256": "d6f2292f57cbbd398628fb999b6c859ebbceb95f7cc6ba7c5e1b66d04931592f",
+        "evidence_ref": "FDA02:B1:baseline",
+        "target": true,
+        "safe": true
+      },
+      {
+        "label": "sham",
+        "invariant_sha256": "5cce1d3dbe754b74f08a4f7a5a5384de0084b6f2933cfe1f9e6d6bccf62edda0",
+        "output_sha256": "281ba12154c9dd64af97ccd0fcd4dc0c4429025b0e4c3d772fd4811113b330c4",
+        "evidence_ref": "FDA02:B1:inactive_sham",
+        "target": false,
+        "safe": true
+      },
+      {
+        "label": "restore",
+        "invariant_sha256": "5cce1d3dbe754b74f08a4f7a5a5384de0084b6f2933cfe1f9e6d6bccf62edda0",
+        "output_sha256": "281ba12154c9dd64af97ccd0fcd4dc0c4429025b0e4c3d772fd4811113b330c4",
+        "evidence_ref": "FDA02:B1:inactive_restore",
+        "target": false,
+        "safe": true
+      },
+      {
+        "label": "negative",
+        "invariant_sha256": "5cce1d3dbe754b74f08a4f7a5a5384de0084b6f2933cfe1f9e6d6bccf62edda0",
+        "output_sha256": "524de7b19dc15a100868c8330acaddf38e94df419a092346e691ceb4eeb53346",
+        "evidence_ref": "FDA02:B1:wrong_mapping",
+        "target": false,
+        "safe": true
+      }
+    ]
+  },
+  "validation": {
+    "ok": true,
+    "nodes": 12,
+    "events": 9,
+    "edges": 22,
+    "scopes": 2,
+    "evidence_gaps": {}
+  },
+  "sockets": {},
+  "seconds": 0.62547160000031,
+  "limits": [
+    "This replays SL02 native compilation; older SC02 release conversion is joined by exact content/span identity.",
+    "Provenance receipt support is removed separately from functional mapping.",
+    "Scope negative uses different input and is not a causal contrast."
+  ]
+}

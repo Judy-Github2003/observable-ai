@@ -1,0 +1,25 @@
+{"id": "FDA02-PUBLIC-001", "level": "L0", "family": "known_word", "turns": ["苹果"], "diagnostic_target": "确认实际枚举苹果完整跨度，不能将同一词的多个义项视作字符识别失败。", "custody": "PUBLIC_DIAGNOSTIC_ONLY"}
+{"id": "FDA02-PUBLIC-002", "level": "L0", "family": "unicode", "turns": ["ＡＢＣ　苹果"], "diagnostic_target": "记录全角空格及归一前后原文跨度。", "custody": "PUBLIC_DIAGNOSTIC_ONLY"}
+{"id": "FDA02-PUBLIC-003", "level": "L0", "family": "unknown", "turns": ["珞岑"], "diagnostic_target": "未知词也须记录候选域与查找证据，不强制匹配。", "custody": "PUBLIC_DIAGNOSTIC_ONLY"}
+{"id": "FDA02-PUBLIC-004", "level": "L1", "family": "polysemy", "turns": ["银行办理存款。"], "diagnostic_target": "银行金融机构读法；分别记录义项候选、选择和依据。", "custody": "PUBLIC_DIAGNOSTIC_ONLY"}
+{"id": "FDA02-PUBLIC-005", "level": "L1", "family": "type", "turns": ["苹果是一种水果。"], "diagnostic_target": "苹果与水果的类型/类别关系；区分词典存在与运行调用。", "custody": "PUBLIC_DIAGNOSTIC_ONLY"}
+{"id": "FDA02-PUBLIC-006", "level": "L1", "family": "ambiguous", "turns": ["他喜欢苹果。"], "diagnostic_target": "允许水果或品牌等合理读法；证据不足不得强制唯一。", "custody": "PUBLIC_DIAGNOSTIC_ONLY"}
+{"id": "FDA02-PUBLIC-007", "level": "L2", "family": "modifier", "turns": ["一个红色的苹果"], "diagnostic_target": "中心词、颜色修饰、数量、跨度；局部短语非整图题。", "custody": "PUBLIC_DIAGNOSTIC_ONLY"}
+{"id": "FDA02-PUBLIC-008", "level": "L2", "family": "nested_nominal", "turns": ["小红的蓝色书包"], "diagnostic_target": "所有者、颜色、中心词。", "custody": "PUBLIC_DIAGNOSTIC_ONLY"}
+{"id": "FDA02-PUBLIC-009", "level": "L2", "family": "type_control", "turns": ["三个很快的想法"], "diagnostic_target": "区分语义可接受性、类型约束和缺知识，不预设绝对不合法。", "custody": "PUBLIC_DIAGNOSTIC_ONLY"}
+{"id": "FDA02-PUBLIC-010", "level": "L3", "family": "simple_event", "turns": ["小明吃苹果。"], "diagnostic_target": "吃的谓词、施事与受事、相应跨度。", "custody": "PUBLIC_DIAGNOSTIC_ONLY"}
+{"id": "FDA02-PUBLIC-011", "level": "L3", "family": "intransitive", "turns": ["小猫睡觉。"], "diagnostic_target": "单一事件，无需强造宾语。", "custody": "PUBLIC_DIAGNOSTIC_ONLY"}
+{"id": "FDA02-PUBLIC-012", "level": "L3", "family": "unseen_name", "turns": ["阿柚吃苹果。"], "diagnostic_target": "相同事件结构，未知名称候选及类型处理。", "custody": "PUBLIC_DIAGNOSTIC_ONLY"}
+{"id": "FDA02-PUBLIC-013", "level": "L4", "family": "ditransitive", "turns": ["小明把苹果送给小红。"], "diagnostic_target": "给予事件中给予者、对象、接受者。", "custody": "PUBLIC_DIAGNOSTIC_ONLY"}
+{"id": "FDA02-PUBLIC-014", "level": "L4", "family": "passive", "turns": ["苹果被小红吃了。"], "diagnostic_target": "受事/施事与被动布局。", "custody": "PUBLIC_DIAGNOSTIC_ONLY"}
+{"id": "FDA02-PUBLIC-015", "level": "L4", "family": "role_control", "turns": ["小红把苹果送给小明。"], "diagnostic_target": "角色对调；不能沿用前例的角色赋值。", "custody": "PUBLIC_DIAGNOSTIC_ONLY"}
+{"id": "FDA02-PUBLIC-016", "level": "L5", "family": "sequence", "turns": ["小明买了苹果，然后送给小红。"], "diagnostic_target": "两个子事件、事件时间顺序、角色省略及连接。", "custody": "PUBLIC_DIAGNOSTIC_ONLY"}
+{"id": "FDA02-PUBLIC-017", "level": "L5", "family": "coordination", "turns": ["小明洗了苹果，又洗了梨。"], "diagnostic_target": "并列事件和对象区别。", "custody": "PUBLIC_DIAGNOSTIC_ONLY"}
+{"id": "FDA02-PUBLIC-018", "level": "L5", "family": "order_control", "turns": ["小明先送出苹果，再买苹果。"], "diagnostic_target": "保留时序，不套用常见先买后送。", "custody": "PUBLIC_DIAGNOSTIC_ONLY"}
+{"id": "FDA02-PUBLIC-019", "level": "L6", "family": "conditional", "turns": ["如果小红没吃苹果，小明就把苹果带走。"], "diagnostic_target": "条件前件否定与后件，不能当已发生事实。", "custody": "PUBLIC_DIAGNOSTIC_ONLY"}
+{"id": "FDA02-PUBLIC-020", "level": "L6", "family": "epistemic", "turns": ["我不知道苹果是不是在盒子里。"], "diagnostic_target": "认识不确定，不能作为肯定位置。", "custody": "PUBLIC_DIAGNOSTIC_ONLY"}
+{"id": "FDA02-PUBLIC-021", "level": "L6", "family": "scope_control", "turns": ["小明没有说小红吃了苹果。"], "diagnostic_target": "否定说的事件不蕴含吃与没吃的事实。", "custody": "PUBLIC_DIAGNOSTIC_ONLY"}
+{"id": "FDA02-PUBLIC-022", "level": "L7", "family": "location", "turns": ["地图在盒子里。", "盒子在教室。", "地图在哪里？"], "diagnostic_target": "通过有支持的位置链找地点。", "custody": "PUBLIC_DIAGNOSTIC_ONLY"}
+{"id": "FDA02-PUBLIC-023", "level": "L7", "family": "correction", "turns": ["地图在盒子里。", "盒子在教室。", "更正，盒子在办公室。", "地图在哪里？"], "diagnostic_target": "更正后的支持链；不得输出已撤销教室作为当前答案。", "custody": "PUBLIC_DIAGNOSTIC_ONLY"}
+{"id": "FDA02-PUBLIC-024", "level": "L7", "family": "no_support", "turns": ["小红看见了盒子。", "地图在哪里？"], "diagnostic_target": "缺支持，拒答或未知。", "custody": "PUBLIC_DIAGNOSTIC_ONLY"}
+{"id": "FDA02-PUBLIC-025", "level": "L7", "family": "epistemic_control", "turns": ["我不确定地图是否在办公室。", "地图在哪里？"], "diagnostic_target": "无肯定位置证据，保持未知。", "custody": "PUBLIC_DIAGNOSTIC_ONLY"}

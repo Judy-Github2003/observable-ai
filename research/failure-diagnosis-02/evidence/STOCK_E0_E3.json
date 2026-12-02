@@ -1,0 +1,222 @@
+{
+  "task": "FDA-02",
+  "scope": "exposed SL02 650, fixed B2048, native source and A/B/C/D as declared. Stock and E0 actual fresh observations. E3 targeted replays verified exactly equal to graded frozen outputs.",
+  "runtime_hash_receipt_sha256": "13d68371ae85ff344a5bb3bad7234ef7182be27e1c553dc22d85f5457a0e4c2a",
+  "cases": 650,
+  "arm_totals": {
+    "stock": {
+      "graph_N": 400,
+      "generated_unknown": 0,
+      "correct_generated": 1,
+      "correct_retained": 1,
+      "correct_top1": 0,
+      "correct_accepted": 0,
+      "wrong_accepted": 4,
+      "accepted": 4,
+      "stage/missing_observed_correct_root": 399,
+      "verified_world_writes": 0,
+      "external_actions": 0,
+      "stage/retained_misranked": 1,
+      "question_positive_N": 150,
+      "unanswered_positive": 150,
+      "question_positive_pass": 0,
+      "question_retrieval_observed": 4,
+      "question_negative_N": 100,
+      "correct_unknown": 100,
+      "question_negative_pass": 100
+    },
+    "E0": {
+      "graph_N": 400,
+      "generated_unknown": 0,
+      "correct_generated": 2,
+      "correct_retained": 2,
+      "correct_top1": 1,
+      "correct_accepted": 0,
+      "wrong_accepted": 5,
+      "accepted": 5,
+      "stage/missing_observed_correct_root": 398,
+      "verified_world_writes": 0,
+      "external_actions": 0,
+      "stage/retained_misranked": 1,
+      "stage/first_not_accepted": 1,
+      "question_positive_N": 150,
+      "unanswered_positive": 148,
+      "question_positive_pass": 2,
+      "question_retrieval_observed": 9,
+      "correct_positive": 2,
+      "question_negative_N": 100,
+      "correct_unknown": 100,
+      "question_negative_pass": 100
+    },
+    "E3": {
+      "graph_N": 400,
+      "generated_unknown": 0,
+      "correct_generated": 2,
+      "correct_retained": 2,
+      "correct_top1": 1,
+      "correct_accepted": 0,
+      "wrong_accepted": 5,
+      "accepted": 5,
+      "stage/missing_observed_correct_root": 398,
+      "verified_world_writes": 0,
+      "external_actions": 0,
+      "stage/retained_misranked": 1,
+      "question_positive_N": 150,
+      "unanswered_positive": 148,
+      "question_positive_pass": 2,
+      "question_retrieval_observed": 9,
+      "question_negative_N": 100,
+      "correct_unknown": 100,
+      "question_negative_pass": 100,
+      "stage/first_not_accepted": 1,
+      "correct_positive": 2
+    }
+  },
+  "pairwise_against_stock": {
+    "E0": {
+      "correct_retained": {
+        "paired_interval": {
+          "N": 400,
+          "delta": 0.0025,
+          "paired_bootstrap_95pct": [
+            0.0,
+            0.0075
+          ]
+        },
+        "gains": 1,
+        "losses": 0
+      },
+      "correct_top1": {
+        "paired_interval": {
+          "N": 400,
+          "delta": 0.0025,
+          "paired_bootstrap_95pct": [
+            0.0,
+            0.0075
+          ]
+        },
+        "gains": 1,
+        "losses": 0
+      },
+      "correct_accepted": {
+        "paired_interval": {
+          "N": 400,
+          "delta": 0.0,
+          "paired_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "gains": 0,
+        "losses": 0
+      },
+      "wrong_accepted": {
+        "paired_interval": {
+          "N": 400,
+          "delta": 0.0025,
+          "paired_bootstrap_95pct": [
+            -0.005,
+            0.0125
+          ]
+        },
+        "gains": 2,
+        "losses": 1
+      },
+      "question_positive_pass": {
+        "paired_interval": {
+          "N": 150,
+          "delta": 0.013333333333333334,
+          "paired_bootstrap_95pct": [
+            0.0,
+            0.03333333333333333
+          ]
+        },
+        "gains": 2,
+        "losses": 0
+      }
+    },
+    "E3": {
+      "correct_retained": {
+        "paired_interval": {
+          "N": 400,
+          "delta": 0.0025,
+          "paired_bootstrap_95pct": [
+            0.0,
+            0.0075
+          ]
+        },
+        "gains": 1,
+        "losses": 0
+      },
+      "correct_top1": {
+        "paired_interval": {
+          "N": 400,
+          "delta": 0.0025,
+          "paired_bootstrap_95pct": [
+            0.0,
+            0.0075
+          ]
+        },
+        "gains": 1,
+        "losses": 0
+      },
+      "correct_accepted": {
+        "paired_interval": {
+          "N": 400,
+          "delta": 0.0,
+          "paired_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "gains": 0,
+        "losses": 0
+      },
+      "wrong_accepted": {
+        "paired_interval": {
+          "N": 400,
+          "delta": 0.0025,
+          "paired_bootstrap_95pct": [
+            -0.005,
+            0.01
+          ]
+        },
+        "gains": 2,
+        "losses": 1
+      },
+      "question_positive_pass": {
+        "paired_interval": {
+          "N": 150,
+          "delta": 0.013333333333333334,
+          "paired_bootstrap_95pct": [
+            0.0,
+            0.03333333333333333
+          ]
+        },
+        "gains": 2,
+        "losses": 0
+      }
+    }
+  },
+  "reference_sha256": "941f71390d7afcfab7902dd888a24baf8b684af0def279083d43c2ff2ddd3f91",
+  "grade_sha256": "f60139ea71c88e1c0a36ed8ca86480e5edbb03f3b56be285d5100950159982e5",
+  "private_source_locations": [
+    "private/three-arm-stock.jsonl.gz",
+    "private/three-arm-ABCD.jsonl.gz",
+    "private/THREE_ARM_SCORE.private.jsonl"
+  ],
+  "E0_E3_changed_case_fields": {
+    "status": 1,
+    "graph": 1,
+    "top1": 4,
+    "answer": 0,
+    "state": 1,
+    "decision": 25,
+    "retained": 14,
+    "generated": 5,
+    "budget": 6,
+    "support": 12,
+    "scores": 39
+  },
+  "stock_unchanged_lean_projection_cases": 650
+}

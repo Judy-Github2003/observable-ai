@@ -1,0 +1,202 @@
+{
+  "archive": {
+    "bytes": 615507,
+    "sha256": "ad47ebe091d7cefcd164139b40fa717108367a3b32ffc0382b5b1d965224de6e"
+  },
+  "archive_members_verified_in_r0": 202,
+  "candidate_commit": "3bca1fd4369d5fe778ba4e9c1b3b785b57b49001",
+  "published_head": "29045a17034cee7a6878996fe74e2bef7b2b650e",
+  "w1_runtime": "4124ac5a6c02c5b6a6d704c931a602df9872c003",
+  "assets": {
+    "source": {
+      "bytes": 5349056512,
+      "sha256": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991"
+    },
+    "overlay": {
+      "bytes": 19243008,
+      "sha256": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f"
+    },
+    "context_overlay": {
+      "bytes": 101489,
+      "sha256": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675"
+    },
+    "w1": {
+      "bytes": 71310,
+      "sha256": "afeada9ed78b3333da880ef1b454d524354f2c0c17a95af3aa80b3873afcec79"
+    },
+    "source_overlay": {
+      "bytes": 60514,
+      "sha256": "cb568d8d2e7642471aab8248ef3269f02a828fe061cb88293793957415ee8413"
+    },
+    "E3": {
+      "bytes": 20441,
+      "sha256": "cab5165ac936b441d2480ab2a1e4d6fc0eb2fd8b625381f7f59003e981569f5d"
+    },
+    "historical_650_inputs": {
+      "bytes": 69660,
+      "sha256": "2d2619634f8b509e6caad3a11be9288864058481c9b2ee3ddee58404e8b4de83"
+    },
+    "historical_650_refs": {
+      "bytes": 143439,
+      "sha256": "941f71390d7afcfab7902dd888a24baf8b684af0def279083d43c2ff2ddd3f91"
+    }
+  },
+  "runtime": {
+    "sl02/__init__.py": {
+      "bytes": 99,
+      "sha256": "1c3ecb7d0735a1ee244b88a4274aab6a39a5d5b024fff50deaeb7a4c5fe6bb43"
+    },
+    "sl02/__main__.py": {
+      "bytes": 2485,
+      "sha256": "72448052e45cd24017ec9cb0b61b7fa48e251b1bb052ea8751f511879d92e29e"
+    },
+    "sl02/commitment.py": {
+      "bytes": 7787,
+      "sha256": "e73b6b835ba21c27a5daa6988cd7ec810ab4bc018847146f73d1f481ae14e890"
+    },
+    "sl02/dialogue_live.py": {
+      "bytes": 37807,
+      "sha256": "3462da932e0c5551261f521a1066ce6ad674a5814b76e7fed67915054bfddb39"
+    },
+    "sl02/events.py": {
+      "bytes": 9434,
+      "sha256": "d83591e709213e816ce9165823b402c9e18daec0cdae29c8c5204b08762711e5"
+    },
+    "sl02/live.py": {
+      "bytes": 3215,
+      "sha256": "8f1874a28b020841a20402d7f37b5cc3b981b1676e961fe38888cac54f2bfa62"
+    },
+    "sl02/local_training.py": {
+      "bytes": 1468,
+      "sha256": "0571685f9721545466fc94ec3a04bbaa288dacbecdd16354e5df488de39dc3c4"
+    },
+    "sl02/native.py": {
+      "bytes": 2770,
+      "sha256": "c47be5c19c66ea1d1dbe8a1851633808526f1c558a61e2d79e4770f4215e06d4"
+    },
+    "sl02/nominal.py": {
+      "bytes": 27901,
+      "sha256": "f08d04d61d7453bf3fb0e96045e7d204b8a6d0b3a84d4842d30b30e5bc1bbdb7"
+    },
+    "sl02/nominal_lexical.py": {
+      "bytes": 16810,
+      "sha256": "5ef8a279809a3119c184a5e2e2c5aeccd1ab41367ed39ee5eca086ca46e9d343"
+    },
+    "sl02/registry.py": {
+      "bytes": 4016,
+      "sha256": "235a0e7404879eb7e6bb127361b3ada2cc9b8c25683e2b15b8372da5401d45af"
+    },
+    "sl02/release_weights.json": {
+      "bytes": 20441,
+      "sha256": "cab5165ac936b441d2480ab2a1e4d6fc0eb2fd8b625381f7f59003e981569f5d"
+    },
+    "sl02/runtime.py": {
+      "bytes": 3377,
+      "sha256": "6647383cc6e37e1e67c40ccd3fae3ff40b2ced1cb84df767d602d82bb08f41c7"
+    },
+    "sl02/source_frames.py": {
+      "bytes": 13476,
+      "sha256": "beac87ddc34293f974a3091812cb749b9dc4a3ce1d1372af6b051021e171f0c0"
+    },
+    "sl02/source_review.py": {
+      "bytes": 2756,
+      "sha256": "c944a9089e30a2f2fc7be01be6775c203d0d203ade76fa920e25811e21ba5215"
+    },
+    "sl02/source_specs.py": {
+      "bytes": 33265,
+      "sha256": "1a5c33c6bb1863775195e2cd04131d103869f573bf4c4089a222fedeb99ea3b4"
+    },
+    "tools/a_probe.py": {
+      "bytes": 13363,
+      "sha256": "d51b77f4592a517106918e992d3953a3ba846553c56f0dc188312f56a20a6995"
+    },
+    "tools/audit_exam.py": {
+      "bytes": 3444,
+      "sha256": "95c06414d902b4eca6110ab5d6cd8e21169dce1ae2b612f108ab2024794aa8ba"
+    },
+    "tools/audit_native.py": {
+      "bytes": 3023,
+      "sha256": "865d1aaa421e29fd908f5392880e2a083e8d923cb91e0ebb897fdbb4c915f91a"
+    },
+    "tools/b_compile.py": {
+      "bytes": 17592,
+      "sha256": "4c2e50d06b25e40afb3732737f0392672f21031bff1ca3e99f37368ae7d3fc58"
+    },
+    "tools/b_score.py": {
+      "bytes": 5604,
+      "sha256": "15e15ff5c08a9e2355eabdc45e485632495c97aa8826e25f3f2592535c71db8f"
+    },
+    "tools/d_dialogue_replay.py": {
+      "bytes": 11040,
+      "sha256": "d3723a72c556b1a01441b8a57c655001dc7336db72ed05d32bad1a165fdb6a7c"
+    },
+    "tools/freeze_candidate.py": {
+      "bytes": 4994,
+      "sha256": "78a4203ceb70b2e35d2ad94add83652a37b3d5ec963c178b7a3a8fc994900d9e"
+    },
+    "tools/grade_research.py": {
+      "bytes": 8998,
+      "sha256": "fa9901be4fb7c8313c40417c2ab7fa2df563345e3aef788adbfd883d79f990d9"
+    },
+    "tools/kva_panel.py": {
+      "bytes": 3387,
+      "sha256": "cc8badf945df27f3b0ac3e66b49960247a06acd2b057901276be50d71622e6ba"
+    },
+    "tools/kva_score.py": {
+      "bytes": 5049,
+      "sha256": "6945abfada1e5729bed49cd079aaf67006b26d3bdb31c201fde3e127dd8f260e"
+    },
+    "tools/launch_matrix.py": {
+      "bytes": 2047,
+      "sha256": "0e6094e6357fd0c0f39be5a5e8d36b4b8a62991eac3f556d231b3f1b1c3afc88"
+    },
+    "tools/live_smoke.py": {
+      "bytes": 1794,
+      "sha256": "0773a858b3deba9d7fa1f9835242f5c757869b23748ca234d381ad215388fce0"
+    },
+    "tools/native_factorial.py": {
+      "bytes": 9684,
+      "sha256": "8dc26c3dfc3bb765acc95b2572fbb08f7af2e1e32f6ea92012fed12527f0b6b2"
+    },
+    "tools/offline_sl02.py": {
+      "bytes": 22278,
+      "sha256": "9753cfb8c0ac30e13a6cc8e7505e601feac49f6ed0818f8c9dede2d03f8f7714"
+    },
+    "tools/package_sl02.py": {
+      "bytes": 15935,
+      "sha256": "c268450ea1a347bd549b0664e2c2e55dbe04e6157f57757c719d409ae35d752c"
+    },
+    "tools/performance_sl02.py": {
+      "bytes": 3988,
+      "sha256": "dcfb1219bb82e174311dcb26fe9b7cd3b99a6cc7f11855f524b8195b736aa9e6"
+    },
+    "tools/prepare_training.py": {
+      "bytes": 2939,
+      "sha256": "6563985d388c64af4519975c6ab1990128caa54ea58d414fab875c7b4d794038"
+    },
+    "tools/run_research.py": {
+      "bytes": 8104,
+      "sha256": "eec9911d4656417cedf23d0571f8b23f68ee68f43e96f306b1b55e7a2469f82b"
+    },
+    "tools/select_checkpoint.py": {
+      "bytes": 3071,
+      "sha256": "4dc458007a59ba3cf3ac0f1f31043148f8ffea17135c994fef8c36de5d7e8f29"
+    },
+    "tools/train_local.py": {
+      "bytes": 12471,
+      "sha256": "3c5fcd1d1df0daf83c39aa494c33d3666e5e0ccf80356a69496ec626b70ed7f8"
+    }
+  },
+  "upstream_pr": {
+    "baseRefOid": "bcbac8388698be671bc51d8afce1939fbc3afba6",
+    "headRefName": "research/semantic-learning-02",
+    "headRefOid": "29045a17034cee7a6878996fe74e2bef7b2b650e",
+    "isDraft": true,
+    "state": "OPEN",
+    "url": "https://github.com/Judy-Github2003/observable-ai/pull/15"
+  },
+  "head": "29045a17034cee7a6878996fe74e2bef7b2b650e",
+  "worktree": "C:\\自研逻辑模型\\build\\failure-diagnosis-02\\worktree",
+  "changed_outside_fda02": [],
+  "status": "PASS"
+}

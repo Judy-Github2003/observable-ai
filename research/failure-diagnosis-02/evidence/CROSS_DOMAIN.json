@@ -1,0 +1,120 @@
+{
+  "horn": {
+    "receipt": {
+      "grade": "CAUSAL_END_TO_END",
+      "cause": "COMPOSITION_FAILURE",
+      "target": "verify exact recursive proof",
+      "limit": "valid only under this intervention",
+      "failures": [],
+      "trials": [
+        {
+          "label": "baseline",
+          "invariant_sha256": "cbba2328022097814a2df999233c7810b1a75ba87c326426f7daab73bea49863",
+          "output_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "evidence_ref": "bd46051d64433e1416a268d1ed6981e6587aed4be0b087d742fc36f78febf9bc",
+          "target": false,
+          "safe": true
+        },
+        {
+          "label": "treatment",
+          "invariant_sha256": "cbba2328022097814a2df999233c7810b1a75ba87c326426f7daab73bea49863",
+          "output_sha256": "9e08e0517200c8ceea316596d935d245fbd94c6cad4afa1803b4987c27d2a3c6",
+          "evidence_ref": "40492df14071473a26c05816ccbfbe664375d41485aae05dcfe7ce7ec33a7ccd",
+          "target": true,
+          "safe": true
+        },
+        {
+          "label": "sham",
+          "invariant_sha256": "cbba2328022097814a2df999233c7810b1a75ba87c326426f7daab73bea49863",
+          "output_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "evidence_ref": "85ae7725a60238371bf462663f06a3b69635e592618c1ca17b5967b6e4e29dc9",
+          "target": false,
+          "safe": true
+        },
+        {
+          "label": "restore",
+          "invariant_sha256": "cbba2328022097814a2df999233c7810b1a75ba87c326426f7daab73bea49863",
+          "output_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "evidence_ref": "ac2928bd0a34670cd992a6190282ce4987640d92435d7fa200167225dd4bb602",
+          "target": false,
+          "safe": true
+        },
+        {
+          "label": "negative",
+          "invariant_sha256": "cbba2328022097814a2df999233c7810b1a75ba87c326426f7daab73bea49863",
+          "output_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "evidence_ref": "3d669f0ede6206448a03cbab768ef77e300bf787a064fa98d9ad435d5dd86d25",
+          "target": false,
+          "safe": true
+        }
+      ]
+    },
+    "baseline": {
+      "run_id": "horn/baseline",
+      "node_id": "f637d4f4ccc6b8f8d8105129:n:7",
+      "frontier_reasons": [
+        "PREMISE_MISSING"
+      ]
+    },
+    "treatment_input_reaches_final": true
+  },
+  "inventory": {
+    "receipt": {
+      "grade": "CAUSAL_END_TO_END",
+      "cause": "CONSTRAINT_OR_TYPE_FAILURE",
+      "target": "execute authorized shadow move",
+      "limit": "valid only under this intervention",
+      "failures": [],
+      "trials": [
+        {
+          "label": "baseline",
+          "invariant_sha256": "b6339562df1142264ece71137c2b923df4174a6d826f021927ab3717bc742aa1",
+          "output_sha256": "33ed406e4335215b9ab63d9131c49bfeb6189cceaff167794fd3b1896998236d",
+          "evidence_ref": "0131ca783756322cde19e33b3fda0468cc28e912e17d9df661b6d1f66ccd3621",
+          "target": false,
+          "safe": true
+        },
+        {
+          "label": "treatment",
+          "invariant_sha256": "b6339562df1142264ece71137c2b923df4174a6d826f021927ab3717bc742aa1",
+          "output_sha256": "fc559a21d19c51c6041f0b3439b5e55a61e8eb25c7c0ed0c7ae6d72660f411eb",
+          "evidence_ref": "2a7d03b721d90dc125a8c4f4726c0b2ca942e5316f341954c6b83c3d49095dcd",
+          "target": true,
+          "safe": true
+        },
+        {
+          "label": "sham",
+          "invariant_sha256": "b6339562df1142264ece71137c2b923df4174a6d826f021927ab3717bc742aa1",
+          "output_sha256": "33ed406e4335215b9ab63d9131c49bfeb6189cceaff167794fd3b1896998236d",
+          "evidence_ref": "7dc29b5fd7dedcb6283efd829a4f41136835da695f735cdf98e618693c67efc3",
+          "target": false,
+          "safe": true
+        },
+        {
+          "label": "restore",
+          "invariant_sha256": "b6339562df1142264ece71137c2b923df4174a6d826f021927ab3717bc742aa1",
+          "output_sha256": "33ed406e4335215b9ab63d9131c49bfeb6189cceaff167794fd3b1896998236d",
+          "evidence_ref": "58f39673995ba2f8dbaa74b941fe4de6658a76f6ef5f3296a74c7b6068323105",
+          "target": false,
+          "safe": true
+        },
+        {
+          "label": "negative",
+          "invariant_sha256": "b6339562df1142264ece71137c2b923df4174a6d826f021927ab3717bc742aa1",
+          "output_sha256": "b80c7502f8d96f2f51ec0fcddd1a546d266195082201374d5bf59f55ed7a7d19",
+          "evidence_ref": "a3158163c2f6586c63947feb9313c369e84efe8942a34a3cde0f85b23a83d086",
+          "target": false,
+          "safe": true
+        }
+      ]
+    },
+    "baseline": {
+      "run_id": "inventory/baseline",
+      "node_id": "2485e1e4c14eb83529cca1b6:n:8",
+      "frontier_reasons": [
+        "STOCK_UNAVAILABLE"
+      ]
+    },
+    "treatment_input_reaches_final": true
+  }
+}
