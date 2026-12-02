@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+private/
+*.jsonl
+*.sqlite*
+*.zip
+*.conllu
+*.wav

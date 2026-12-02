@@ -1,0 +1,247 @@
+[
+  {
+    "resource_id": "CROSSWOZ",
+    "official_url": "https://github.com/thu-coai/CrossWOZ",
+    "access_status": "DOWNLOAD_NOW",
+    "retrieval_time": "2026-12-01T18:24:22+08:00",
+    "result": "DOWNLOADED",
+    "files": [
+      {
+        "path": "private/downloads/CROSSWOZ/LICENSE",
+        "bytes": 11357,
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      },
+      {
+        "path": "private/downloads/CROSSWOZ/test.json.zip",
+        "bytes": 1367462,
+        "sha256": "e57703894995211bba8638f130dc7df81e8992b71f3c05c10022ad23d6ca5310"
+      },
+      {
+        "path": "private/downloads/CROSSWOZ/train.json.zip",
+        "bytes": 13624132,
+        "sha256": "b81f6a0845011bb4593d21dd58e2d76af4dd5d52e300ecc68cb8dee17ccc3cf8"
+      },
+      {
+        "path": "private/downloads/CROSSWOZ/val.json.zip",
+        "bytes": 1368203,
+        "sha256": "b2b717990f6f0a1c98daaf5dc465e61d42f7de69c0d31e88e674275b1f34c94c"
+      }
+    ],
+    "command_or_route": "Upstream HTTPS raw files pinned to recorded commits, verified against independent publisher Git blob IDs and by SHA-256. Ran tools/dialogue_acquire.py and tools/dialogue_audit.py. Local-only assets, safe-name artifact hashes public.",
+    "error": null,
+    "rights_note": "Raw: Apache-2.0 conditions and notices apply to the authorized text/annotation components; kept local during SR02. Derived: Apache-2.0 notice and change obligations apply to adapted covered material; third-party rights checked separately; only aggregates published."
+  },
+  {
+    "resource_id": "HKCANCOR",
+    "official_url": "https://github.com/fcbond/hkcancor",
+    "access_status": "DOWNLOAD_NOW",
+    "retrieval_time": "2026-12-01T18:24:22+08:00",
+    "result": "DOWNLOADED",
+    "files": [
+      {
+        "path": "private/downloads/HKCANCOR/LICENSE",
+        "bytes": 15037,
+        "sha256": "ca2b19c8e224511f96187a44139da2d33a8cf9ff9d4695b584de7cc8c964638e"
+      },
+      {
+        "path": "private/downloads/HKCANCOR/README",
+        "bytes": 1143,
+        "sha256": "60334b481a86ca025bb5eb76138d5e533dd95909a9a757ad371788cf806fc5bf"
+      },
+      {
+        "path": "private/downloads/HKCANCOR/hkcancor-utf8.zip",
+        "bytes": 961514,
+        "sha256": "09223963b8756254e15353cad843f8a4b0cbc4b9223dc8a8fa27fb1cf846057e"
+      }
+    ],
+    "command_or_route": "Upstream HTTPS raw files pinned to recorded commits, verified against independent publisher Git blob IDs and by SHA-256. Ran tools/dialogue_acquire.py and tools/dialogue_audit.py. Local-only assets, safe-name artifact hashes public.",
+    "error": null,
+    "rights_note": "Raw: Covered transcripts require attribution; raw and all audio remain outside the result. Derived: Covered adaptations require attribution and change notice; local privacy-filtered projection, aggregates only published."
+  },
+  {
+    "resource_id": "AS-SRL",
+    "official_url": "https://github.com/fangfang123gh/SpeechSRL",
+    "access_status": "DOWNLOAD_NOW",
+    "retrieval_time": "2026-12-01T18:24:22+08:00",
+    "result": "DOWNLOADED",
+    "files": [
+      {
+        "path": "private/downloads/AS-SRL/LICENSE",
+        "bytes": 11357,
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      },
+      {
+        "path": "private/downloads/AS-SRL/aishell_srl_dev_data_audio.json",
+        "bytes": 230697,
+        "sha256": "5795b6b92c8ae89fc5aca39ad144e212b4fe9fcf8b60fbd1ba68884b19ae5bef"
+      },
+      {
+        "path": "private/downloads/AS-SRL/aishell_srl_test_data_audio.json",
+        "bytes": 490282,
+        "sha256": "f2fcc6caaf781655fb5455e5ed99106f227d11d48b84532cd6ed378b159f1a76"
+      },
+      {
+        "path": "private/downloads/AS-SRL/aishell_srl_train_data_audio.json",
+        "bytes": 3615073,
+        "sha256": "9914f7bd5f00a1e1bb37ffed0278bf76585b2d28dfe6ebe99fa9b095affdfd8a"
+      }
+    ],
+    "command_or_route": "Upstream HTTPS raw files pinned to recorded commits, verified against independent publisher Git blob IDs and by SHA-256. Ran tools/dialogue_acquire.py and tools/dialogue_audit.py. Local-only assets, safe-name artifact hashes public.",
+    "error": null,
+    "rights_note": "Raw: Apache-2.0 conditions and notices apply to the authorized text/annotation components; kept local during SR02. Derived: Apache-2.0 notice and change obligations apply to adapted covered material; third-party rights checked separately; only aggregates published."
+  },
+  {
+    "resource_id": "KDCONV",
+    "official_url": "https://github.com/thu-coai/KdConv",
+    "access_status": "RIGHTS_UNKNOWN",
+    "retrieval_time": "2026-12-01T18:24:22+08:00",
+    "result": "BLOCKED",
+    "files": [],
+    "command_or_route": "Contact the corresponding authors listed in the ACL paper. Request written terms for dialogue-only files, authored turn annotations and originating KG/prose separately.",
+    "error": "No independent grant located for the underlying knowledge/text and dataset. Public repository visibility alone did not establish permission.",
+    "rights_note": "Raw: No redistribution verified. Derived: No redistribution verified."
+  },
+  {
+    "resource_id": "NEWSDIALOGUES",
+    "official_url": "https://github.com/SihengLi99/NewsDialogues",
+    "access_status": "RIGHTS_UNKNOWN",
+    "retrieval_time": "2026-12-01T18:24:22+08:00",
+    "result": "BLOCKED",
+    "files": [],
+    "command_or_route": "Ask the corresponding authors for a text-license schedule, article-source policy and an independently cleared transcript/annotation-only release.",
+    "error": "Underlying news article and extracted text terms not documented separately from the code MIT license.",
+    "rights_note": "Raw: No redistribution verified. Derived: No redistribution verified."
+  },
+  {
+    "resource_id": "REALTALK-CN",
+    "official_url": "https://huggingface.co/datasets/BAAI/RealTalk-CN",
+    "access_status": "USER_APPROVAL_REQUIRED",
+    "retrieval_time": "2026-12-01T18:24:22+08:00",
+    "result": "BLOCKED",
+    "files": [],
+    "command_or_route": "Log into the official dataset page, read the displayed gate, explicitly approve the requested contact/account sharing yourself, then use the Files tab. Prefer the author-listed text/annotation components.",
+    "error": "The official author repository directs download to the account-information gate. No gate consent was given.",
+    "rights_note": "Raw: Subject to gate terms, attribution, noncommercial use, share-alike and speaker privacy. Derived: Noncommercial adaptations subject to attribution and share-alike, residual speaker privacy and any accepted access conditions."
+  },
+  {
+    "resource_id": "SINICA-TMC",
+    "official_url": "https://tmc.ling.sinica.edu.tw/corpus_list_ch/",
+    "access_status": "SEARCH_ONLY",
+    "retrieval_time": "2026-12-01T18:24:22+08:00",
+    "result": "BLOCKED",
+    "files": [],
+    "command_or_route": "Inspect publisher concordance for individual access; request an authorized bulk/TMC release from ILAS with proposed split, text-only needs, and publication plan. MCDC8 has its own ACLCLP route.",
+    "error": "No publisher bulk download or release grant for the entire TMC catalog was verified.",
+    "rights_note": "Raw: No redistribution verified. Derived: No redistribution verified."
+  },
+  {
+    "resource_id": "SINICA-MCDC8",
+    "official_url": "https://www.aclclp.org.tw/use_mat_c.php#mcdc",
+    "access_status": "REQUEST_PERMISSION",
+    "retrieval_time": "2026-12-01T18:24:22+08:00",
+    "result": "BLOCKED",
+    "files": [],
+    "command_or_route": "Open ACLCLP Chinese MCDC entry, download its own agreement, obtain institutional research-use proof and sign three copies. Confirm fee and eligibility with ACLCLP before mailing the application.",
+    "error": "Academic eligibility, application and cost require participant authorization.",
+    "rights_note": "Raw: No redistribution verified. Derived: No redistribution verified."
+  },
+  {
+    "resource_id": "SINICA-SOCIOPHONETIC",
+    "official_url": "https://tmc.ling.sinica.edu.tw/corpus_list_en/",
+    "access_status": "REQUEST_PERMISSION",
+    "retrieval_time": "2026-12-01T18:24:22+08:00",
+    "result": "BLOCKED",
+    "files": [],
+    "command_or_route": "Contact ILAS through the institutional project portal. Ask about interview text, controlled access, consent and citation policy separately from TMC/MCDC8.",
+    "error": "Publisher catalog is descriptive and no bulk research license verified.",
+    "rights_note": "Raw: No redistribution verified. Derived: No redistribution verified."
+  },
+  {
+    "resource_id": "MAGICDATA-RAMC",
+    "official_url": "https://www.openslr.org/123/",
+    "access_status": "DOWNLOAD_NOW",
+    "retrieval_time": "2026-12-01T18:24:22+08:00",
+    "result": "BLOCKED",
+    "files": [],
+    "command_or_route": "Official OpenSLR HEAD and bounded Range reads at trmal and ELDA. Both offer the single gzip including recordings. No text-only package in inspected official releases.",
+    "error": "Both 1 MiB probes timed out after about 10 seconds with HTTP 206 and 367,887 / 415,887 bytes received respectively. At best observed rate, 15,470,673,657 bytes imply roughly 103 hours. No full asset, no usable partial artifact and no checksum claimed.",
+    "rights_note": "Raw: Unmodified covered material only under attribution, noncommercial and privacy conditions. Derived: Shared adaptations prohibited by ND; no projected rows or raw files retained."
+  },
+  {
+    "resource_id": "CHILDES-MANDARIN",
+    "official_url": "https://talkbank.org/childes/access/Chinese/",
+    "access_status": "REGISTER_AND_DOWNLOAD",
+    "retrieval_time": "2026-12-01T18:24:22+08:00",
+    "result": "BLOCKED",
+    "files": [],
+    "command_or_route": "Use TalkBank green Login button, select New User, confirm your email, read the Ground Rules and open the named corpus transcript link after login. Review corpus-specific conditions before downloading media.",
+    "error": "Official access policy explicitly requires registration for transcripts and media.",
+    "rights_note": "Raw: Noncommercial attribution/share-alike for covered transcripts; case-by-case permission for web redistribution of media; local-only and confidentiality restrictions for identifiable content. Derived: Noncommercial attribution/share-alike for covered adaptation; corpus-specific/identification rules still apply."
+  },
+  {
+    "resource_id": "LLSCC",
+    "official_url": "https://www.lancaster.ac.uk/fass/projects/corpus/LLSCC/index.htm",
+    "access_status": "DO_NOT_USE_UNDER_CURRENT_TERMS",
+    "retrieval_time": "2026-12-01T18:24:22+08:00",
+    "result": "BLOCKED",
+    "files": [],
+    "command_or_route": "Only publisher-authorized separate subset, if any. Request written scope and rights from UCREL/UCLA authors, especially for scripted TV, film and edited monologues.",
+    "error": "Official release restriction makes corpus bulk access ineligible for current use.",
+    "rights_note": "Raw: No redistribution verified. Derived: No redistribution verified."
+  },
+  {
+    "resource_id": "NCCU-MANDARIN-CABANK",
+    "official_url": "https://talkbank.org/ca/access/TaiwanMandarin.html",
+    "access_status": "REGISTER_AND_DOWNLOAD",
+    "retrieval_time": "2026-12-01T18:24:22+08:00",
+    "result": "BLOCKED",
+    "files": [],
+    "command_or_route": "Use TalkBank green Login button, select New User, confirm your email, read the Ground Rules and open the named corpus transcript link after login. Review corpus-specific conditions before downloading media.",
+    "error": "Current CABank policy requires registration for transcripts and media.",
+    "rights_note": "Raw: Noncommercial attribution/share-alike for covered transcripts; case-by-case permission for web redistribution of media; local-only and confidentiality restrictions for identifiable content. Derived: Noncommercial attribution/share-alike for covered adaptation; corpus-specific/identification rules still apply."
+  },
+  {
+    "resource_id": "MUCGEC",
+    "official_url": "https://github.com/SUDA-LA/CGECData",
+    "access_status": "REQUEST_PERMISSION",
+    "retrieval_time": "2026-12-01T18:24:22+08:00",
+    "result": "BLOCKED",
+    "files": [],
+    "command_or_route": "Verify affiliation and intended use under current agreement. If unaffiliated, ask listed corresponding author for written permission and language governing the original texts, then obtain the official M2 file. NaSGEC Media/Thesis require separate signed forms.",
+    "error": "Manufacturer data-sharing agreement is independent of repository MIT code terms and restricts research eligibility.",
+    "rights_note": "Raw: Institution-internal with authorization; agreement prohibits resource dissemination to third parties. Derived: Authors retain own adaptation rights only insofar as underlying text rights and agreement are respected; verify any rights-containing export."
+  },
+  {
+    "resource_id": "AISHELL-4",
+    "official_url": "https://www.openslr.org/111/",
+    "access_status": "DOWNLOAD_NOW",
+    "retrieval_time": "2026-12-01T18:24:22+08:00",
+    "result": "BLOCKED",
+    "files": [],
+    "command_or_route": "HEAD tested three catalog-listed mirrors of /resources/111/test.tar.gz. ELDA official range probe 0-1048575 had a 10 second cap. No separate text-only file in inspected official source. Ask for transcript-only package to avoid recording transfer.",
+    "error": "Trmal and ELDA HTTP 200 report 5,241,010,904 test archive bytes; CN HEAD HTTP 405. ELDA range HTTP 206 timed out after 10 seconds with 431,888 bytes, about 33.7 hours extrapolated for the test set alone. No partial artifact retained.",
+    "rights_note": "Raw: Attribution/share-alike obligations and speaker privacy apply; no audio redistributed. Derived: Attribution/share-alike apply to covered adaptations; no derived transcript reuse yet."
+  },
+  {
+    "resource_id": "CS-DIALOGUE",
+    "official_url": "https://huggingface.co/datasets/BAAI/CS-Dialogue",
+    "access_status": "DOWNLOAD_NOW",
+    "retrieval_time": "2026-12-01T18:24:22+08:00",
+    "result": "BLOCKED",
+    "files": [],
+    "command_or_route": "Direct GET of https://huggingface.co/datasets/BAAI/CS-Dialogue/resolve/a84770fcdf14072252373a0227321227eaac7dc7/data/index/short_wav/{train,dev,test}/text with curl --http1.1 --max-time 12. Publisher MD5 train a176f5d9968ef8ad37953c38c1207014; dev a7216b8e73847bd8141ade1cbc247903; test 62f962ea461b329e286a8b30280ece32. Voice and per-speaker metadata excluded.",
+    "error": "All three pinned direct GETs timed out at connection with HTTP 000, curl (28), 0 bytes. Unpinned official and www dev HEAD routes also timed out after eight seconds. A publisher text-only route is explicitly available but inaccessible from this local connection.",
+    "rights_note": "Raw: Only under CC BY-NC-SA attribution and voice/privacy conditions; speaker information unused. Derived: CC BY-NC-SA for covered adaptations; anonymization is not a claim that transcripts are re-identification-proof."
+  },
+  {
+    "resource_id": "SENIORTALK",
+    "official_url": "https://huggingface.co/datasets/evan0617/seniortalk",
+    "access_status": "REQUEST_PERMISSION",
+    "retrieval_time": "2026-12-01T18:24:22+08:00",
+    "result": "BLOCKED",
+    "files": [],
+    "command_or_route": "Ask official authors via their linked project for the controlling declaration, correct authorization route, and a text-only manifest. Verify declared dialogue count against the raw files when authorized.",
+    "error": "Conflicting data-license declarations and incomplete access instructions. No speaker or voice files downloaded.",
+    "rights_note": "Raw: No redistribution verified. Derived: No redistribution verified."
+  }
+]

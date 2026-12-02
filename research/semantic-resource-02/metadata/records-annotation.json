@@ -1,0 +1,1075 @@
+[
+  {
+    "resource_id": "SEMEVAL-2016-TASK9",
+    "title": "SemEval-2016 Task 9 Chinese Semantic Dependency Parsing",
+    "resource_type": "SEMANTIC_DEPENDENCY",
+    "official_url": "https://alt.qcri.org/semeval2016/task9/",
+    "language_profiles": [
+      "普通话书面新闻",
+      "教材",
+      "口语化句"
+    ],
+    "reported_scope": {
+      "NEWS": 10068,
+      "TEXTBOOKS_task_and_paper_prose": 14793,
+      "TEXTBOOKS_paper_table2": [
+        10817,
+        1546,
+        3096
+      ],
+      "TEXTBOOKS_repository_readme": [
+        10754,
+        1535,
+        3073
+      ]
+    },
+    "annotation_focus": [
+      "语义依存有向无环图",
+      "多头词节点",
+      "语义弧标签"
+    ],
+    "access_status": "REQUEST_PERMISSION",
+    "rights_status": "UNKNOWN",
+    "local_status": "NOT_PRESENT",
+    "decision": "P1_REQUEST",
+    "rights": {
+      "data_license": "组织者宣布发布，未检出授权条款。",
+      "annotation_license": "未检出仓库或评测活动适用的许可。",
+      "code_license": "发布仓库根树无 LICENSE。",
+      "redistribution_raw": "未确认，原始内容留在受控本机。",
+      "redistribution_derived": "本轮仅发布书目与聚合统计。"
+    },
+    "notes": [
+      "任务页与论文正文报 14,793；论文表 2 合计 15,459；发布仓库 README 合计 15,362。NEWS 三方均为 10,068。未读取或统计正式语料行，原因是数据权利未明。",
+      "已核对官方 Git 根树 921da4871874b9aa2adea3ab6b9b2c754ea78a16 的路径、blob 字节及对象 ID。新闻含前置 Chinese PropBank 6.01 来源，部分教材、新闻原文和标注权利应分别核准。",
+      "向任务组织者确认精确 release、分文件样本数、正文与标注的许可、以及 CPB/教材上游权益，再按获批范围使用唯一来源。"
+    ],
+    "overlap": [
+      "潜在的 CPB/CTB 上游重叠。未核验句级交集。"
+    ],
+    "annotation_quality": {
+      "reported_design": "人工语义依存标注与官方评测。"
+    }
+  },
+  {
+    "resource_id": "GCDT",
+    "title": "Georgetown Chinese Discourse Treebank",
+    "resource_type": "DISCOURSE_TREEBANK",
+    "official_url": "https://github.com/logan-siyao-peng/GCDT",
+    "language_profiles": [
+      "普通话学术文本",
+      "传记",
+      "访谈",
+      "新闻",
+      "指导文"
+    ],
+    "reported_scope": {
+      "documents": 50,
+      "tokens": 62905,
+      "edus": 9717,
+      "genres": 5
+    },
+    "annotation_focus": [
+      "RST EDU 边界",
+      "核心地位",
+      "修辞关系",
+      "文档元数据",
+      "派生的句法辅助视图"
+    ],
+    "access_status": "DOWNLOAD_NOW",
+    "rights_status": "CLEAR_FOR_LOCAL_RESEARCH",
+    "local_status": "PRESENT_HASH_VERIFIED",
+    "decision": "P0_ACQUIRE",
+    "rights": {
+      "data_license": "论文说明 CC-BY（未注明版本，保留逐文来源）",
+      "annotation_license": "论文说明 CC-BY（未注明版本），同一声明包含标注指南",
+      "code_license": "Apache-2.0（仓库代码）",
+      "redistribution_raw": "核对逐文署名及原站级条款后按适用 CC-BY 履行义务。本轮原文和标注仅本机。",
+      "redistribution_derived": "派生标注和图含可维护署名、版本、源文链接及适用上游限制。",
+      "model_license": null
+    },
+    "notes": [
+      "按 6846a7e 提交，正文 XML、原生 RS3、CoNLL-U 相同 50 个文档 ID。另有 5 份复标，派生、自动翻译和训练工具目录不再累计为新增人工样本。",
+      "双标五份为论文 IAA，正式源中有 1 份正文 XML 首行无法严格解析，已独立读取其同 ID RS3 与 CoNLL-U，保留原 bytes。"
+    ],
+    "version": "6846a7e21a3a91f29e1376fe4a0f27c4810f2f51",
+    "doi_or_catalog_id": "10.18653/v1/2022.aacl-short.47",
+    "actual_local_scope": {
+      "regular_archive_members": 807,
+      "uncompressed_bytes": 35036352,
+      "canonical_totals": {
+        "documents": 50,
+        "edus": 9717,
+        "sentences": 2692,
+        "syntactic_tokens": 62905
+      },
+      "exact_distinct_conllu_sentences": 2660,
+      "counts_by_split": {
+        "train": {
+          "documents": 40,
+          "edus": 7480,
+          "sentences": 2026,
+          "syntactic_tokens": 47639
+        },
+        "dev": {
+          "documents": 5,
+          "edus": 1145,
+          "sentences": 331,
+          "syntactic_tokens": 7619
+        },
+        "test": {
+          "documents": 5,
+          "edus": 1092,
+          "sentences": 335,
+          "syntactic_tokens": 7647
+        }
+      },
+      "documents_by_genre": {
+        "academic": 10,
+        "bio": 10,
+        "interview": 10,
+        "news": 10,
+        "whow": 10
+      },
+      "rs3_relations_by_native_label": {
+        "adversative-antithesis": 78,
+        "adversative-concession": 208,
+        "adversative-contrast": 412,
+        "attribution-negative": 29,
+        "attribution-positive": 551,
+        "causal-cause": 238,
+        "causal-result": 123,
+        "context-background": 350,
+        "context-circumstance": 350,
+        "contingency-condition": 228,
+        "elaboration-additional": 551,
+        "elaboration-attribute": 992,
+        "evaluation-comment": 136,
+        "explanation-evidence": 522,
+        "explanation-justify": 120,
+        "explanation-motivation": 35,
+        "joint-disjunction": 92,
+        "joint-list": 2808,
+        "joint-other": 595,
+        "joint-sequence": 647,
+        "mode-manner": 75,
+        "mode-means": 132,
+        "organization-heading": 225,
+        "organization-phatic": 33,
+        "organization-preparation": 288,
+        "purpose-attribute": 26,
+        "purpose-goal": 193,
+        "restatement-partial": 164,
+        "restatement-repetition": 40,
+        "same-unit": 2375,
+        "span": 5705,
+        "topic-question": 57,
+        "topic-solutionhood": 1
+      },
+      "second_annotation_documents": 5,
+      "strict_xml_parse_failures": [
+        {
+          "document_id": "gcdt_bio_bernoulli",
+          "line": 1,
+          "column": 275
+        }
+      ]
+    },
+    "files": [
+      {
+        "path": "private/downloads/GCDT/GCDT-6846a7e21a3a.zip",
+        "bytes": 15593442,
+        "sha256": "df0d64f36dccd8b119093b4710b0e8053d1f1dbeaba3056f131e3c2d9360c435"
+      }
+    ],
+    "annotation_quality": {
+      "human_rst": true,
+      "derived_syntax": "CoNLL-U 辅助层含自动句法，非人工 UD 金标准",
+      "edus_word_agreement": 0.974,
+      "edus_kappa": 0.89,
+      "parseval_span_nuclearity_relation": [
+        84.27,
+        66.15,
+        57.77
+      ]
+    },
+    "local_path": "private/downloads/GCDT"
+  },
+  {
+    "resource_id": "CFSP-2024",
+    "title": "第 2 届汉语框架语义解析评测（CCL 2024）",
+    "resource_type": "FRAME_CORPUS",
+    "official_url": "https://github.com/SXUCFN/The-2nd-Chinese-Frame-Semantic-Parsing",
+    "language_profiles": [
+      "普通话书面语",
+      "新闻"
+    ],
+    "reported_scope": {
+      "evaluation_annotated_examples": 22000,
+      "frames_approx": 695
+    },
+    "annotation_focus": [
+      "框架识别",
+      "助元识别与角色",
+      "词项或构式框架触发"
+    ],
+    "access_status": "USER_APPROVAL_REQUIRED",
+    "rights_status": "NONCOMMERCIAL_ONLY",
+    "local_status": "NOT_PRESENT",
+    "decision": "P1_REQUEST",
+    "rights": {
+      "data_license": "CC BY-NC 4.0（官方评测仓库），非营利科学研究。",
+      "annotation_license": "官方数据集条款为 CC BY-NC 4.0，具体切分用途和上游仍须核准。",
+      "code_license": "未核验独立代码许可。",
+      "redistribution_raw": "基础许可含非商业分享及归属条件，竞赛获取、原文及切分另受实际条款限制。",
+      "redistribution_derived": "在非商业和署名范围内核对上游条款，并保留验证集与测试集的竞赛使用限制。",
+      "access_agreement": "https://github.com/SXUCFN/The-2nd-Chinese-Frame-Semantic-Parsing"
+    },
+    "notes": [
+      "官方 README 要求天池账户、参赛实名，以及邮件报名表后取得数据解压密码，2024 窗口已结束。向山西大学主办方请求 archive 与离线科研授权，保留只用于评测的划分约束。",
+      "CFN 1.0 文档小样已存在，未发现正式比赛 release。候选与 CFSP 2025 同框架家族，切分重叠须靠目标跨度和官方文档/句号核对。"
+    ],
+    "version": "CCL2024",
+    "annotation_quality": {
+      "released_design": "人工框架目标与句内角色跨距，保留构式目标及测试表述。"
+    }
+  },
+  {
+    "resource_id": "CFSP-2025",
+    "title": "第 3 届汉语框架语义解析评测（CCL 2025）",
+    "resource_type": "FRAME_CORPUS",
+    "official_url": "https://tianchi.aliyun.com/competition/entrance/532338",
+    "language_profiles": [
+      "普通话书面语",
+      "新闻"
+    ],
+    "reported_scope": {
+      "evaluation_annotated_examples": 22000,
+      "frames": 703,
+      "new_nested_sentences": 690,
+      "nested_role_types": 101,
+      "sentences_train_dev_test_a_test_b": [
+        10700,
+        2300,
+        4400,
+        4600
+      ],
+      "nested_train_dev_test_a_test_b": [
+        423,
+        52,
+        81,
+        134
+      ]
+    },
+    "annotation_focus": [
+      "框架与助元",
+      "嵌套角色",
+      "词或构式激活"
+    ],
+    "access_status": "REGISTER_AND_DOWNLOAD",
+    "rights_status": "UNKNOWN",
+    "local_status": "NOT_PRESENT",
+    "decision": "P1_REQUEST",
+    "rights": {
+      "data_license": "天池比赛专用入口，具体数据条款待核验。",
+      "annotation_license": "正式发布标注权利待主办方确认。",
+      "code_license": null,
+      "redistribution_raw": "未确认，原始内容留在受控本机。",
+      "redistribution_derived": "本轮仅发布书目与聚合统计。",
+      "access_agreement": "https://tianchi.aliyun.com/competition/entrance/532338"
+    },
+    "notes": [
+      "官方天池说明 A/B 榜保留长期训练，数据页提示登录。由负责人登录检查最新版比赛协议，再向山西大学论文通讯作者李茹及主办方确认科研范围与具体版本。作者任务仓库 https://github.com/SXUNLP/The-3nd-Chinese-Frame-Semantic-Parsing。",
+      "既有 CFN 1.0 小样与正式评测语料分开，2024/2025 有版本沿袭，未知具体句级复用。"
+    ],
+    "version": "2025 / CFN 2.2",
+    "annotation_quality": {
+      "nested_roles": "在同一句内标注不同跨度的嵌套角色，论文报告 690 句。"
+    }
+  },
+  {
+    "resource_id": "YI-A-WEI-B",
+    "title": "面向“以A为B”构式语义场景的汉语框架识别数据集",
+    "resource_type": "FRAME_CORPUS",
+    "official_url": "https://aclanthology.org/2024.ccl-1.63/",
+    "language_profiles": [
+      "现代汉语新闻"
+    ],
+    "reported_scope": {
+      "examples": 23849,
+      "frames": 141
+    },
+    "annotation_focus": [
+      "条件成分与构式触发",
+      "框架识别"
+    ],
+    "access_status": "REQUEST_PERMISSION",
+    "rights_status": "UNKNOWN",
+    "local_status": "NOT_PRESENT",
+    "decision": "P1_REQUEST",
+    "rights": {
+      "data_license": null,
+      "annotation_license": null,
+      "code_license": null,
+      "redistribution_raw": "未确认，原始内容留在受控本机。",
+      "redistribution_derived": "本轮仅发布书目与聚合统计。"
+    },
+    "notes": [
+      "新闻来源为《人民日报》2020。联系山西大学论文通讯作者李茹索取完整版本、构式标注规范、分割和对原文的本机科研许可。",
+      "论文公开版的许可覆盖论文，未核验数据版本与上游新闻再分发权。"
+    ],
+    "annotation_quality": {
+      "reported_design": "构式场景区分并匹配框架。"
+    }
+  },
+  {
+    "resource_id": "CPB3",
+    "title": "Chinese PropBank 3.0",
+    "resource_type": "SRL_CORPUS",
+    "official_url": "https://catalog.ldc.upenn.edu/LDC2013T13",
+    "language_profiles": [
+      "普通话",
+      "CTB7 文本"
+    ],
+    "reported_scope": {
+      "verbal_propositions": 173206,
+      "nominal_propositions": 14525,
+      "verbal_framesets": 26467,
+      "nominal_framesets": 1528
+    },
+    "annotation_focus": [
+      "谓词框架",
+      "动词和名词论元"
+    ],
+    "access_status": "REQUEST_PERMISSION",
+    "rights_status": "RESTRICTED_AGREEMENT",
+    "local_status": "NOT_PRESENT",
+    "decision": "P1_REQUEST",
+    "rights": {
+      "data_license": "LDC 产品用户协议",
+      "annotation_license": "LDC 产品用户协议",
+      "code_license": null,
+      "redistribution_raw": "受适用产品协议限制，正文和标注留在授权范围内。",
+      "redistribution_derived": "申请时单列派生材料、公开评测与再分发拟用范围。",
+      "access_agreement": "https://www.ldc.upenn.edu/language-resources/data/obtaining"
+    },
+    "notes": [
+      "本机有历史 CPB 1.0 XML 预览及 NLP-IR，未发现正式 CPB3。正文底本 CTB 7.0 另按 LDC2010T07 核准。",
+      "登录或注册 LDC，选择产品，按机构会员状态检查适用价格与产品用户协议。由负责人核准条款和费用后，使用 LDC Web Download。"
+    ],
+    "doi_or_catalog_id": "LDC2013T13",
+    "annotation_quality": {
+      "reported_design": "述词实例标注、配套述词 frame 文件，官方提供指南。"
+    },
+    "overlap": [
+      "CPB3 对 CTB7 文件关联，上游历史版本与 CTB9 相关。"
+    ]
+  },
+  {
+    "resource_id": "CAMR2",
+    "title": "Chinese Abstract Meaning Representation 2.0",
+    "resource_type": "SEMANTIC_GRAPH",
+    "official_url": "https://catalog.ldc.upenn.edu/LDC2021T13",
+    "language_profiles": [
+      "普通话新闻",
+      "论坛",
+      "博客"
+    ],
+    "reported_scope": {
+      "sentences": 20078,
+      "three_parallel_views": 3
+    },
+    "annotation_focus": [
+      "概念与关系图",
+      "词图对齐",
+      "并列的语法依存"
+    ],
+    "access_status": "REQUEST_PERMISSION",
+    "rights_status": "RESTRICTED_AGREEMENT",
+    "local_status": "NOT_PRESENT",
+    "decision": "P1_REQUEST",
+    "rights": {
+      "data_license": "LDC 产品用户协议",
+      "annotation_license": "LDC 产品用户协议",
+      "code_license": null,
+      "redistribution_raw": "受适用产品协议限制，正文和标注留在授权范围内。",
+      "redistribution_derived": "申请时单列派生材料、公开评测与再分发拟用范围。",
+      "access_agreement": "https://www.ldc.upenn.edu/language-resources/data/obtaining"
+    },
+    "notes": [
+      "官方目录列 CTB8 底本。三种视图为同一语料 ID；CAMR1 及后续任务公开样例单独核验，均不计为本机 CAMR2。",
+      "登录或注册 LDC，选择产品，按机构会员状态检查适用价格与产品用户协议。由负责人核准条款和费用后，使用 LDC Web Download。"
+    ],
+    "doi_or_catalog_id": "LDC2021T13",
+    "annotation_quality": {
+      "reported_design": "人工 CAMR 与图/词关系对齐，传统 AMR 和句法依存转换另列。"
+    },
+    "overlap": [
+      "与 CTB8 同源。20078 是句数，不能乘以三种格式。"
+    ]
+  },
+  {
+    "resource_id": "CTB9",
+    "title": "Chinese Treebank 9.0",
+    "resource_type": "TREEBANK",
+    "official_url": "https://catalog.ldc.upenn.edu/LDC2016T13",
+    "language_profiles": [
+      "新闻",
+      "广播",
+      "论坛",
+      "网志",
+      "聊天",
+      "电话会话"
+    ],
+    "reported_scope": {
+      "files": 3726,
+      "sentences": 132076,
+      "words": 2084387,
+      "characters": 3247331
+    },
+    "annotation_focus": [
+      "切词",
+      "POS",
+      "Penn 括号成分句法"
+    ],
+    "access_status": "REQUEST_PERMISSION",
+    "rights_status": "RESTRICTED_AGREEMENT",
+    "local_status": "NOT_PRESENT",
+    "decision": "P1_REQUEST",
+    "rights": {
+      "data_license": "LDC 产品用户协议",
+      "annotation_license": "LDC 产品用户协议",
+      "code_license": null,
+      "redistribution_raw": "受适用产品协议限制，正文和标注留在授权范围内。",
+      "redistribution_derived": "申请时单列派生材料、公开评测与再分发拟用范围。",
+      "access_agreement": "https://www.ldc.upenn.edu/language-resources/data/obtaining"
+    },
+    "notes": [
+      "四套导出视图共享正文。许可页面列多个原创新闻机构与版权方，正式版未获取。",
+      "登录或注册 LDC，选择产品，按机构会员状态检查适用价格与产品用户协议。由负责人核准条款和费用后，使用 LDC Web Download。"
+    ],
+    "doi_or_catalog_id": "LDC2016T13",
+    "annotation_quality": {
+      "validation": "LDC 报告自动校验并人工检查。"
+    },
+    "overlap": [
+      "前代 CTB 是 CAMR、CPB、CDTB 的底本之一。正式比对需要双边合规文档 ID。"
+    ]
+  },
+  {
+    "resource_id": "SPS-TREEBANK",
+    "title": "Chinese Sentence Pattern Structure Treebank",
+    "resource_type": "TREEBANK",
+    "official_url": "https://catalog.ldc.upenn.edu/LDC2025T06",
+    "language_profiles": [
+      "现代汉语及古汉语",
+      "散文",
+      "小说",
+      "论著"
+    ],
+    "reported_scope": {
+      "sentences": 5016,
+      "tokens_overview": 119627,
+      "characters_table": 119267,
+      "chapters": 27,
+      "books": 6
+    },
+    "annotation_focus": [
+      "动态词词义与结构方式",
+      "小句成分",
+      "复句和句群的逻辑关系"
+    ],
+    "access_status": "REQUEST_PERMISSION",
+    "rights_status": "RESTRICTED_AGREEMENT",
+    "local_status": "NOT_PRESENT",
+    "decision": "P1_REQUEST",
+    "rights": {
+      "data_license": "LDC 产品用户协议",
+      "annotation_license": "LDC 产品用户协议",
+      "code_license": null,
+      "redistribution_raw": "受适用产品协议限制，正文和标注留在授权范围内。",
+      "redistribution_derived": "申请时单列派生材料、公开评测与再分发拟用范围。",
+      "access_agreement": "https://www.ldc.upenn.edu/language-resources/data/obtaining"
+    },
+    "notes": [
+      "目录区分概览 tokens 119627 和来源表 characters 119267，非同一统计单位。项目源文涵盖文学和古籍，不推定书目所有作品同样许可。",
+      "登录或注册 LDC，选择产品，按机构会员状态检查适用价格与产品用户协议。由负责人核准条款和费用后，使用 LDC Web Download。"
+    ],
+    "doi_or_catalog_id": "LDC2025T06",
+    "annotation_quality": {
+      "validation": "三层标注 UTF-8 XML，目录报告自动校验并人工检查。"
+    }
+  },
+  {
+    "resource_id": "FIE2025",
+    "title": "中文叙实性推理评测 2025",
+    "resource_type": "FRAME_CORPUS",
+    "official_url": "https://github.com/UM-FAH-Yuan/FIE2025",
+    "language_profiles": [
+      "普通话原创句",
+      "自然语料 CCL"
+    ],
+    "reported_scope": {
+      "total_items": 2988,
+      "human_written": 845,
+      "from_CCL_corpus": 2143
+    },
+    "annotation_focus": [
+      "补句命题真值",
+      "说者承诺",
+      "事实性与上下文"
+    ],
+    "access_status": "USER_APPROVAL_REQUIRED",
+    "rights_status": "RESTRICTED_AGREEMENT",
+    "local_status": "PARTIAL",
+    "decision": "P1_REQUEST",
+    "rights": {
+      "data_license": "自定义数据使用许可 v3，限参赛者和高校、科研机构科研，不商业。",
+      "annotation_license": "数据文件及标注按 2025-01-23 正式数据许可。",
+      "code_license": "官方根目录未发现许可证。",
+      "redistribution_raw": "参赛队受限于团队访问和禁止外传。拟科研使用受主体资格、许可原文和组织方授权约束。",
+      "redistribution_derived": "论文与材料注明来源与组织方报告。对来源语料、补句与重用金标需另核准。",
+      "access_agreement": "https://github.com/UM-FAH-Yuan/FIE2025/tree/be35affa8096250c4933ffcf8c9546cfa1cf758c/Agreement%20%26%20License"
+    },
+    "notes": [
+      "天池入口 https://tianchi.aliyun.com/competition/entrance/532342/introduction；正式测试集仅在七天比赛窗口开放。联系澳门大学组织方确认项目是否符合科研机构准入及测试金标范围，分开明确自然语料和手工题。",
+      "已核验官方 2025-01-23 v3 两份条款。数据使用许可限定参赛者及高校、科研机构科研，禁商业。许可要求传播时附许可并要求受众同意，参赛协议另外限制团队内访问，禁止外传。",
+      "论文许可与数据文件分立。评测采用 T、F、U 三分。"
+    ],
+    "version": "2025-01-23 条款 / be35affa8096250c4933ffcf8c9546cfa1cf758c",
+    "actual_local_scope": {
+      "license_documents": 2,
+      "corpus_downloaded": false
+    },
+    "annotation_quality": {
+      "reported_procedure": "三位语言学标注员独立标注并讨论，金标按多数决定。"
+    },
+    "files": [
+      {
+        "path": "private/downloads/FIE2025/data-license-v3.pdf",
+        "bytes": 115335,
+        "sha256": "3173c6e92577880c91cfb2bbb10b752dd81daca3bd8700acb3a99352f3d8d4a5"
+      },
+      {
+        "path": "private/downloads/FIE2025/competition-agreement-v3.pdf",
+        "bytes": 267883,
+        "sha256": "38203c46708512ba9384cb1d51c7ce6780b896a2e58df26869462824f04ade05"
+      }
+    ]
+  },
+  {
+    "resource_id": "CHINESE-PARATAXIS-GRAPH",
+    "title": "中文意合图解析评测 CCL24-Eval Task 2",
+    "resource_type": "SEMANTIC_GRAPH",
+    "official_url": "https://github.com/gertrude95/Chinese-Parataxis-Graph-Parsing",
+    "language_profiles": [
+      "国际中文教育阅读材料",
+      "新闻"
+    ],
+    "reported_scope": {
+      "sentences": 5000,
+      "train": 2000,
+      "dev": 1000,
+      "test": 1000,
+      "blind": 1000,
+      "ctb8_news": 3246,
+      "bcc_chinese_education": 1754
+    },
+    "annotation_focus": [
+      "单根有向事件图",
+      "事件实体属性",
+      "语义关系"
+    ],
+    "access_status": "REQUEST_PERMISSION",
+    "rights_status": "UNKNOWN",
+    "local_status": "NOT_PRESENT",
+    "decision": "P1_REQUEST",
+    "rights": {
+      "data_license": "组织者发布，含 CTB8 和 BCC，授权待确认。",
+      "annotation_license": "未见独立标注许可。",
+      "code_license": "官方仓库未检出 LICENSE 档。",
+      "redistribution_raw": "未确认，原始内容留在受控本机。",
+      "redistribution_derived": "本轮仅发布书目与聚合统计。"
+    },
+    "notes": [
+      "主办方论文 §3 有 5,000 标注、官方仓库 HEAD 已核验。向组织方确认可提供的三套 JSON 和盲测、标注授权及 CTB8/BCC 上游条件。",
+      "评测数据句级意合图框架，与理论所支持的跨句完整层次概念分开。"
+    ],
+    "version": "61f9fb8dd8ea71abe368d5e1a9abe21d31b91fd1",
+    "annotation_quality": {
+      "reported_review": "8 名具有语言学背景的研究生进行并复审，争议由专家检查。"
+    },
+    "overlap": [
+      "CTB8 新闻 3246 条，BCC 国际中文教育 1754 条，仅来源级关系。"
+    ]
+  },
+  {
+    "resource_id": "CDTB-0.5",
+    "title": "Chinese Discourse TreeBank 0.5",
+    "resource_type": "DISCOURSE_TREEBANK",
+    "official_url": "https://catalog.ldc.upenn.edu/LDC2014T21",
+    "language_profiles": [
+      "普通话书面新闻",
+      "新华社"
+    ],
+    "reported_scope": {
+      "words_approx": 73000,
+      "relations_approx": 5500,
+      "pipe_columns": 27
+    },
+    "annotation_focus": [
+      "PDTB 篇章连接关系",
+      "论元跨度",
+      "显式与隐式关系"
+    ],
+    "access_status": "REQUEST_PERMISSION",
+    "rights_status": "RESTRICTED_AGREEMENT",
+    "local_status": "NOT_PRESENT",
+    "decision": "P1_REQUEST",
+    "rights": {
+      "data_license": "LDC 产品用户协议",
+      "annotation_license": "LDC 产品用户协议",
+      "code_license": null,
+      "redistribution_raw": "受适用产品协议限制，正文和标注留在授权范围内。",
+      "redistribution_derived": "申请时单列派生材料、公开评测与再分发拟用范围。",
+      "access_agreement": "https://www.ldc.upenn.edu/language-resources/data/obtaining"
+    },
+    "notes": [
+      "目录注明 CTB 8.0 新华社子集。获取时保留官方 27 字段中的空列，按已标文档区分实际关系数。",
+      "登录或注册 LDC，选择产品，按机构会员状态检查适用价格与产品用户协议。由负责人核准条款和费用后，使用 LDC Web Download。"
+    ],
+    "doi_or_catalog_id": "LDC2014T21",
+    "overlap": [
+      "CTB8 新华社子集，需合法文档 ID 做与 CAMR/CPG 的交集。"
+    ]
+  },
+  {
+    "resource_id": "CONLL2016-CHINESE-DISCOURSE",
+    "title": "CoNLL-2016 Chinese Discourse Shared Task",
+    "resource_type": "DISCOURSE_TREEBANK",
+    "official_url": "https://www.cs.brandeis.edu/~clp/conll16st/rules.html",
+    "language_profiles": [
+      "普通话新闻"
+    ],
+    "reported_scope": {
+      "reported_basis": "CDTB 0.5 和赛事增标文本"
+    },
+    "annotation_focus": [
+      "篇章关系",
+      "论元",
+      "新增盲测"
+    ],
+    "access_status": "REQUEST_PERMISSION",
+    "rights_status": "UNKNOWN",
+    "local_status": "NOT_PRESENT",
+    "decision": "P1_REQUEST",
+    "rights": {
+      "data_license": null,
+      "annotation_license": null,
+      "code_license": null,
+      "redistribution_raw": "未确认，原始内容留在受控本机。",
+      "redistribution_derived": "本轮仅发布书目与聚合统计。"
+    },
+    "notes": [
+      "向 CoNLL-2016 主办方确认历史参与的数据协议与复用资格，并核查是否需要原始 CDTB/CTB LDC 权利。"
+    ],
+    "overlap": [
+      "与 CDTB 0.5 有已知版本继承，实际比赛三份切分独立维护。"
+    ]
+  },
+  {
+    "resource_id": "ONTONOTES5-CHINESE",
+    "title": "OntoNotes 5.0 中文部分",
+    "resource_type": "TREEBANK",
+    "official_url": "https://catalog.ldc.upenn.edu/LDC2013T19",
+    "language_profiles": [
+      "普通话新闻",
+      "广播",
+      "网络"
+    ],
+    "reported_scope": {
+      "Chinese_coreference_derived_paper_documents": 1729,
+      "Chinese_coreference_derived_paper_mentions": 143620,
+      "Chinese_recoverable_zero_pronouns_derived_paper": 17129
+    },
+    "annotation_focus": [
+      "成分句法",
+      "词义",
+      "谓词论元",
+      "共指",
+      "零指代"
+    ],
+    "access_status": "REQUEST_PERMISSION",
+    "rights_status": "RESTRICTED_AGREEMENT",
+    "local_status": "NOT_PRESENT",
+    "decision": "P1_REQUEST",
+    "rights": {
+      "data_license": "LDC 产品用户协议",
+      "annotation_license": "LDC 产品用户协议",
+      "code_license": null,
+      "redistribution_raw": "受适用产品协议限制，正文和标注留在授权范围内。",
+      "redistribution_derived": "申请时单列派生材料、公开评测与再分发拟用范围。",
+      "access_agreement": "https://www.ldc.upenn.edu/language-resources/data/obtaining"
+    },
+    "notes": [
+      "具体计数来自研究论文的中文共指衍生口径，官方产品包含三种语言多个层次，复核应逐 layer 与文件清单进行。",
+      "登录或注册 LDC，选择产品，按机构会员状态检查适用价格与产品用户协议。由负责人核准条款和费用后，使用 LDC Web Download。"
+    ],
+    "doi_or_catalog_id": "LDC2013T19",
+    "overlap": [
+      "CoNLL-2012 中文共指任务采用 OntoNotes 原数据，保留原版授权链。"
+    ]
+  },
+  {
+    "resource_id": "WSC-ZA",
+    "title": "Chinese Winograd-Style Zero Anaphora Benchmark",
+    "resource_type": "TREEBANK",
+    "official_url": "https://www.mdpi.com/2073-8994/18/1/47",
+    "language_profiles": [
+      "普通话受控句"
+    ],
+    "reported_scope": {
+      "sentences": 240,
+      "minimal_pairs": 120
+    },
+    "annotation_focus": [
+      "零形回指",
+      "受控最小对",
+      "两个候选实体"
+    ],
+    "access_status": "REQUEST_PERMISSION",
+    "rights_status": "UNKNOWN",
+    "local_status": "NOT_PRESENT",
+    "decision": "P1_REQUEST",
+    "rights": {
+      "data_license": null,
+      "annotation_license": null,
+      "code_license": null,
+      "redistribution_raw": "未确认，原始内容留在受控本机。",
+      "redistribution_derived": "本轮仅发布书目与聚合统计。"
+    },
+    "notes": [
+      "作者转换 New Chinese Collection of Winograd Schemas 的 284 句，手审排除 44 句。按文末数据声明询问作者实际文件和上游改编许可。"
+    ],
+    "annotation_quality": {
+      "reported_design": "成对样例中改变消歧线索、保持候选及结构，适合最小差异对照。"
+    }
+  },
+  {
+    "resource_id": "MCDTB",
+    "title": "Chinese Macro Discourse TreeBank",
+    "resource_type": "DISCOURSE_TREEBANK",
+    "official_url": "https://aclanthology.org/C18-1296/",
+    "language_profiles": [
+      "普通话新闻"
+    ],
+    "reported_scope": {
+      "documents": 720
+    },
+    "annotation_focus": [
+      "宏观篇章结构",
+      "主题",
+      "RST-like 核心性与修辞关系"
+    ],
+    "access_status": "REQUEST_PERMISSION",
+    "rights_status": "UNKNOWN",
+    "local_status": "NOT_PRESENT",
+    "decision": "P1_REQUEST",
+    "rights": {
+      "data_license": "使用 CTB8 源新闻，Figshare 页面许可不能单独证明上游授权。",
+      "annotation_license": "发布页面显示 CC BY 4.0，须核实适用到具体标注附件。",
+      "code_license": null,
+      "redistribution_raw": "未确认，原始内容留在受控本机。",
+      "redistribution_derived": "本轮仅发布书目与聚合统计。"
+    },
+    "notes": [
+      "论文指向的 https://figshare.com/s/250474dba44e4161b040 显示私有共享与 CC BY 4.0。混合 CTB8 新闻，需作者确认附件是否仅含作者的标注层，否则先取得 CTB8 正文使用条件。"
+    ],
+    "annotation_quality": {
+      "reported": "独立标注与核对，论文报告多项 κ 大于 0.6。"
+    }
+  },
+  {
+    "resource_id": "CHINESE-DIMLEX",
+    "title": "Chinese DiMLex Discourse Connective Lexicon",
+    "resource_type": "LEXICON",
+    "official_url": "https://github.com/discourse-lab/chinese-dimlex",
+    "language_profiles": [
+      "普通话书面语"
+    ],
+    "reported_scope": {
+      "connectives": 226
+    },
+    "annotation_focus": [
+      "连接词",
+      "词形变体",
+      "PDTB3 语义与 POS"
+    ],
+    "access_status": "REQUEST_PERMISSION",
+    "rights_status": "UNKNOWN",
+    "local_status": "NOT_PRESENT",
+    "decision": "P1_REQUEST",
+    "rights": {
+      "data_license": null,
+      "annotation_license": null,
+      "code_license": null,
+      "redistribution_raw": "未确认，原始内容留在受控本机。",
+      "redistribution_derived": "本轮仅发布书目与聚合统计。"
+    },
+    "notes": [
+      "作者机构元数据列 226 连接词。仓库许可说明提到 German connective lexicon，请作者单独确认中文 XML 与引用例句的适用许可。"
+    ],
+    "overlap": [
+      "可在取得文件后按连接词规范化键与 COW、HowNet 对齐。"
+    ]
+  },
+  {
+    "resource_id": "RST-ZH-ES",
+    "title": "RST Spanish-Chinese Treebank",
+    "resource_type": "DISCOURSE_TREEBANK",
+    "official_url": "https://live.european-language-grid.eu/catalogue/corpus/12965",
+    "language_profiles": [
+      "中文",
+      "西班牙语平行专业文本"
+    ],
+    "reported_scope": {
+      "reported_parallel_texts": 100
+    },
+    "annotation_focus": [
+      "双语篇章 RST",
+      "跨语言对齐"
+    ],
+    "access_status": "SEARCH_ONLY",
+    "rights_status": "UNKNOWN",
+    "local_status": "NOT_PRESENT",
+    "decision": "P2_MONITOR",
+    "rights": {
+      "data_license": "ELG 免费使用标记，完整发布与原文条件待确认。",
+      "annotation_license": null,
+      "code_license": null,
+      "redistribution_raw": "未确认，原始内容留在受控本机。",
+      "redistribution_derived": "本轮仅发布书目与聚合统计。"
+    },
+    "notes": [
+      "ELG 列可免费使用。出版者主页连接未响应，待确认可下载 release、词源文档与再分发范围。"
+    ],
+    "annotation_quality": {
+      "rst": "人工 RST，词性自动标注。"
+    }
+  },
+  {
+    "resource_id": "DUEE",
+    "title": "百度 DuEE 中文文档事件抽取资源",
+    "resource_type": "SRL_CORPUS",
+    "official_url": "https://nlp.baidu.com/homepage/researchIntro/dataSet",
+    "language_profiles": [
+      "简体中文新闻"
+    ],
+    "reported_scope": {
+      "sentences_approx": 17000,
+      "events_approx": 20000,
+      "event_types": 65
+    },
+    "annotation_focus": [
+      "事件触发及论元",
+      "领域事件模式"
+    ],
+    "access_status": "REQUEST_PERMISSION",
+    "rights_status": "UNKNOWN",
+    "local_status": "NOT_PRESENT",
+    "decision": "P1_REQUEST",
+    "rights": {
+      "data_license": null,
+      "annotation_license": null,
+      "code_license": null,
+      "redistribution_raw": "未确认，原始内容留在受控本机。",
+      "redistribution_derived": "本轮仅发布书目与聚合统计。"
+    },
+    "notes": [
+      "从百度项目页进入对应竞赛版，核查专用条款、上游文本、Gold 标注和开放的范围。DuEE、DuEE-Fin 版本分开。Paddle 工程代码许可不等于竞赛语料许可。"
+    ]
+  },
+  {
+    "resource_id": "DOCFEE",
+    "title": "DocFEE Document-Level Chinese Financial Event Extraction",
+    "resource_type": "SRL_CORPUS",
+    "official_url": "https://doi.org/10.6084/m9.figshare.28632464.v3",
+    "language_profiles": [
+      "普通话上市公司财报和公告"
+    ],
+    "reported_scope": {
+      "documents_reported": 19044,
+      "event_types": 9,
+      "role_types": 38
+    },
+    "annotation_focus": [
+      "篇章级事件实例",
+      "事件论元",
+      "多事件多角色"
+    ],
+    "access_status": "DOWNLOAD_NOW",
+    "rights_status": "CLEAR_FOR_LOCAL_RESEARCH",
+    "local_status": "PRESENT_HASH_VERIFIED",
+    "decision": "P0_ACQUIRE",
+    "rights": {
+      "data_license": "CC BY 4.0（作者 Figshare 数据 v3）",
+      "annotation_license": "数据采集条目为 CC BY 4.0，正文公告版权须逐源确认。",
+      "code_license": "作者仓库没有根目录 LICENSE。",
+      "redistribution_raw": "数据作者规定署名，底层公告权益仍须核对。本轮只保留本机版本。",
+      "redistribution_derived": "本轮仅发布书目与聚合统计。",
+      "model_license": null
+    },
+    "notes": [
+      "Figshare 数据 v3 CC BY 4.0。作者仓库提交归档包含两份正式语料，逐文件字节与 Figshare v3 声明的 MD5 一致。三份非语料附档未到货，Figshare 官方端点返回 HTTP 403。",
+      "团队以人工、规则和 LLM 协作构建数据。论文验证中的人工参考子集与下载测试切分的逐项对应未核验。训练与测试分别有 14,148、200 行缺少 native doc_id，分析保留各切分局部行标识。"
+    ],
+    "version": "Figshare v3",
+    "doi_or_catalog_id": "10.6084/m9.figshare.28632464.v3",
+    "actual_local_scope": {
+      "matched_figshare_archive_corpus_files": [
+        {
+          "file": "test.jsonl",
+          "bytes": 3419393,
+          "figshare_file_id": 53129888,
+          "md5": "0d3023765b97fa1ac8b920e2c8a8bde2"
+        },
+        {
+          "file": "train.jsonl",
+          "bytes": 107610160,
+          "figshare_file_id": 53129894,
+          "md5": "bdead34ccc0a55581d811ee15a79ba4a"
+        }
+      ],
+      "unacquired_non_corpus_figshare_files": [
+        "README.pdf",
+        "sample.json",
+        "schema.json"
+      ],
+      "counts_by_split": {
+        "test": {
+          "documents": 800,
+          "repeated_native_document_ids": 0,
+          "document_characters": 1269630,
+          "events": 1236,
+          "eventless_documents": 0,
+          "multi_event_documents": 222,
+          "event_role_fields": 4317,
+          "missing_native_document_ids": 200,
+          "events_by_native_type": {
+            "破产清算": 195,
+            "股东减持": 345,
+            "股东增持": 173,
+            "股权冻结": 144,
+            "股权质押": 151,
+            "重大安全事故": 56,
+            "重大对外赔付": 24,
+            "重大资产损失": 92,
+            "高层死亡": 56
+          }
+        },
+        "train": {
+          "documents": 18244,
+          "repeated_native_document_ids": 0,
+          "document_characters": 42098355,
+          "events": 34239,
+          "eventless_documents": 0,
+          "multi_event_documents": 8498,
+          "event_role_fields": 124572,
+          "missing_native_document_ids": 14148,
+          "events_by_native_type": {
+            "破产清算": 4417,
+            "股东减持": 15362,
+            "股东增持": 2256,
+            "股权冻结": 2244,
+            "股权质押": 5181,
+            "重大安全事故": 665,
+            "重大对外赔付": 792,
+            "重大资产损失": 2813,
+            "高层死亡": 509
+          }
+        }
+      },
+      "unique_native_document_ids": 4696,
+      "roles_by_native_type": {
+        "破产清算": [
+          "公司名称",
+          "公司行业",
+          "公告时间",
+          "受理法院",
+          "裁定时间"
+        ],
+        "股东减持": [
+          "减持开始日期",
+          "减持的股东",
+          "减持金额"
+        ],
+        "股东增持": [
+          "增持开始日期",
+          "增持的股东",
+          "增持金额"
+        ],
+        "股权冻结": [
+          "冻结开始日期",
+          "冻结结束日期",
+          "冻结金额",
+          "被冻结股东"
+        ],
+        "股权质押": [
+          "接收方",
+          "质押开始日期",
+          "质押方",
+          "质押结束日期",
+          "质押金额"
+        ],
+        "重大安全事故": [
+          "伤亡人数",
+          "公司名称",
+          "公告时间",
+          "其他影响",
+          "损失金额"
+        ],
+        "重大对外赔付": [
+          "公司名称",
+          "公告时间",
+          "赔付对象",
+          "赔付金额"
+        ],
+        "重大资产损失": [
+          "公司名称",
+          "公告时间",
+          "其他损失",
+          "损失金额"
+        ],
+        "高层死亡": [
+          "公司名称",
+          "死亡/失联时间",
+          "死亡年龄",
+          "高层人员",
+          "高层职务"
+        ]
+      },
+      "unique_named_roles": 30,
+      "regular_archive_members": 21,
+      "regular_extracted_files_including_corpus": 23,
+      "uncompressed_bytes_including_corpus": 141446904,
+      "overlap_unit": "native financial document, not a single sentence"
+    },
+    "annotation_quality": {
+      "reported_pipeline": "人机协作与大规模自动标注",
+      "reported_agreement_kappa": 0.78,
+      "reported_agreement_scope": "500 个抽样由 HAC-Ann 三个自动实例独立标注，论文验证口径"
+    },
+    "files": [
+      {
+        "path": "private/downloads/DOCFEE/codeload-ea50c0fb3aa0.zip",
+        "bytes": 30268544,
+        "sha256": "b0f9ad79ffe79b2a3b181b132e787d6c60dc781eb63023cd28aa7568bbbae53e"
+      },
+      {
+        "path": "private/downloads/DOCFEE/figshare-v3-metadata.json",
+        "bytes": 6030,
+        "sha256": "c35a6ea209886970e707bd82128498a8415832c9ed4037f30a0cf4f1f44175ea"
+      }
+    ]
+  }
+]

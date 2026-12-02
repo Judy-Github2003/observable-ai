@@ -1,0 +1,226 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Semantic Resource Discovery Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "resource_id",
+    "title",
+    "resource_type",
+    "official_url",
+    "language_profiles",
+    "reported_scope",
+    "annotation_focus",
+    "access_status",
+    "rights_status",
+    "local_status",
+    "decision"
+  ],
+  "properties": {
+    "resource_id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "resource_type": {
+      "enum": [
+        "LEXICON",
+        "WSD_CORPUS",
+        "GRAMMAR_KB",
+        "TREEBANK",
+        "SEMANTIC_DEPENDENCY",
+        "SRL_CORPUS",
+        "FRAME_CORPUS",
+        "SEMANTIC_GRAPH",
+        "DISCOURSE_TREEBANK",
+        "DIALOGUE_CORPUS",
+        "SPOKEN_CORPUS",
+        "LEARNER_CORPUS",
+        "PAPER",
+        "TOOL"
+      ]
+    },
+    "authors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "organization": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "official_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "doi_or_catalog_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "retrieved_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "language_profiles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "reported_scope": {
+      "type": "object"
+    },
+    "actual_local_scope": {
+      "type": "object"
+    },
+    "annotation_focus": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "annotation_quality": {
+      "type": "object"
+    },
+    "rights": {
+      "type": "object",
+      "required": [
+        "code_license",
+        "data_license",
+        "annotation_license",
+        "redistribution_raw",
+        "redistribution_derived"
+      ],
+      "properties": {
+        "code_license": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "data_license": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "annotation_license": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "access_agreement": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "redistribution_raw": {
+          "type": "string"
+        },
+        "redistribution_derived": {
+          "type": "string"
+        }
+      }
+    },
+    "access_status": {
+      "enum": [
+        "DOWNLOAD_NOW",
+        "REGISTER_AND_DOWNLOAD",
+        "USER_APPROVAL_REQUIRED",
+        "REQUEST_PERMISSION",
+        "SEARCH_ONLY",
+        "LOCAL_ALREADY_PRESENT",
+        "DO_NOT_USE_UNDER_CURRENT_TERMS",
+        "RIGHTS_UNKNOWN"
+      ]
+    },
+    "rights_status": {
+      "enum": [
+        "CLEAR_FOR_LOCAL_RESEARCH",
+        "CLEAR_FOR_PUBLIC_REUSE",
+        "NONCOMMERCIAL_ONLY",
+        "NO_DERIVATIVES",
+        "PERSONAL_ACADEMIC_ONLY",
+        "RESTRICTED_AGREEMENT",
+        "UNKNOWN"
+      ]
+    },
+    "local_status": {
+      "enum": [
+        "NOT_PRESENT",
+        "PRESENT_HASH_VERIFIED",
+        "PRESENT_HASH_MISMATCH",
+        "PARTIAL",
+        "NOT_CHECKED"
+      ]
+    },
+    "local_path": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "sha256"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "bytes": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "overlap": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "decision": {
+      "enum": [
+        "P0_ACQUIRE",
+        "P1_REQUEST",
+        "P2_MONITOR",
+        "EXCLUDE",
+        "REUSE_LOCAL"
+      ]
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}
