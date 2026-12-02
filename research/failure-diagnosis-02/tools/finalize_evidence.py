@@ -86,7 +86,7 @@ def main():
             {"round": "R2", "status": "PARTIAL", "result": "Four real chain witnesses. Legacy release creation and general SQL to final missing.", "evidence": "COVERAGE_MATRIX.json"},
             {"round": "R3", "status": "PARTIAL", "result": "B1–B7 real interventions or scoped evaluator probes. B3 83 blocked alignment cases.", "evidence": "CAUSAL_RECEIPTS.jsonl"},
             {"round": "R4", "status": "PARTIAL", "result": "640 paired diagnostic items and finite local training. Same-example gradients recovered, no transfer observed after isolated update.", "evidence": "LEARNABILITY_FUNNEL.json"},
-            {"round": "R5", "status": "PARTIAL", "result": "Publication and ZIP are separately attested in sync and clean extraction sidecars.", "evidence": "GATES.json"},
+            {"round": "R5", "status": "PARTIAL", "result": "Publication and ZIP are separately attested. The first clean-extraction attempt failed because embedded Windows Python reported a directory as sys.executable. The package launcher now uses a verified executable on PATH; updated clean replay passed.", "evidence": "GATES.json"},
         ],
     })
     save(ev / "GATES.json", {"final_status": "PARTIAL", "console_lifecycle": "REVIEW after recorded finish",

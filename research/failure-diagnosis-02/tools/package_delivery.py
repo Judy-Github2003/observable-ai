@@ -2,6 +2,7 @@
 from argparse import ArgumentParser
 from hashlib import sha256
 from pathlib import Path, PurePosixPath
+from shutil import which
 from tempfile import TemporaryDirectory
 from zipfile import ZIP_DEFLATED, ZipFile
 import json
@@ -106,6 +107,10 @@ def git_files(repo, commit):
 
 
 def clean_replay(files, outside):
+    # Embedded Windows Python may report its installation directory as sys.executable.
+    launcher = sys.executable if Path(sys.executable).is_file() else which("python") or which("python3")
+    if launcher is None:
+        raise RuntimeError("no usable Python launcher for the separate clean process")
     with TemporaryDirectory(prefix="fda02-replay-", dir=outside) as handle:
         directory = Path(handle)
         for name, payload in files.items():
@@ -122,7 +127,7 @@ def clean_replay(files, outside):
         env.pop("PYTHONPATH", None)
 
         def run(*cmd):
-            result = subprocess.run([sys.executable, "-B", "-X", "utf8", *map(str, cmd)], cwd=directory, env=env,
+            result = subprocess.run([launcher, "-B", "-X", "utf8", *map(str, cmd)], cwd=directory, env=env,
                                     capture_output=True, timeout=180, check=False)
             if result.returncode:
                 raise RuntimeError(result.stderr.decode("utf-8", errors="replace")[-5000:])

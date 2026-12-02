@@ -36,7 +36,7 @@
     {
       "round": "R5",
       "status": "PARTIAL",
-      "result": "Publication and ZIP are separately attested in sync and clean extraction sidecars.",
+      "result": "Publication and ZIP are separately attested. The first clean-extraction attempt failed because embedded Windows Python reported a directory as sys.executable. The package launcher now uses a verified executable on PATH; updated clean replay passed.",
       "evidence": "GATES.json"
     }
   ]
