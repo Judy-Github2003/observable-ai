@@ -1,0 +1,112 @@
+{
+  "stock": {
+    "data": {
+      "arm": "stock",
+      "budget": 2048,
+      "route": "b",
+      "cohort_sha256": "401e49040b2f7f12acc42380a4207e6655c73a89cb8f9251f9c1a3529d306888",
+      "warm_requests": 110,
+      "warm_p50_p95_p99_ms": [
+        115.7744999982242,
+        678.372300000774,
+        817.9682000009052
+      ],
+      "first_pass_p50_p95_p99_ms": [
+        285.4692000000796,
+        741.4072999999917,
+        766.5639000006195
+      ],
+      "init_ms": 822.9423000011593,
+      "peak_process_rss_bytes": 97595392,
+      "raw_asset_queries": {
+        "parent": 238,
+        "overlay": 573
+      },
+      "work": {
+        "generator_work": 111555,
+        "budget_exhausted": 30,
+        "binding_calls": 665,
+        "binding_expansions": 12470,
+        "structural_rejections": 0,
+        "unvisited_frontier": 7660,
+        "binding_limited": 520,
+        "scored_bindings": 13375,
+        "soft_type_conflicts": 2485,
+        "local_factors": 9455,
+        "independent_validator_cache_hits": 265,
+        "child_alternatives_not_materialized_for_debug": 5730,
+        "accepted": 45,
+        "shared_searches": 495,
+        "csp_nodes": 495,
+        "csp_checks": 0
+      },
+      "deterministic": true,
+      "socket_attempts": {},
+      "assets": {
+        "source": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991",
+        "overlay": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f",
+        "context_overlay": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675",
+        "w1": "afeada9ed78b3333da880ef1b454d524354f2c0c17a95af3aa80b3873afcec79"
+      },
+      "runtime": "4124ac5a6c02c5b6a6d704c931a602df9872c003",
+      "weights_sha256": null,
+      "warm_output_sha256": "0dfe478ce7e50be96e5132078d638d944553b9fb78872179f50fa0e589a2783a"
+    },
+    "private_receipt_sha256": "a52033485298deb2fff435779b046b5ce0102f57c4d40ce165a90bf16bb34003"
+  },
+  "ABCD": {
+    "data": {
+      "arm": "ABCD",
+      "budget": 2048,
+      "route": "b",
+      "cohort_sha256": "401e49040b2f7f12acc42380a4207e6655c73a89cb8f9251f9c1a3529d306888",
+      "warm_requests": 110,
+      "warm_p50_p95_p99_ms": [
+        68.59970000004978,
+        201.52760000200942,
+        227.21050000109244
+      ],
+      "first_pass_p50_p95_p99_ms": [
+        58.366199998999946,
+        258.6379999993369,
+        268.17229999869596
+      ],
+      "init_ms": 323.3153000001039,
+      "peak_process_rss_bytes": 97095680,
+      "raw_asset_queries": {
+        "parent": 232,
+        "overlay": 563
+      },
+      "work": {
+        "generator_work": 112725,
+        "budget_exhausted": 30,
+        "binding_calls": 1025,
+        "binding_expansions": 14385,
+        "structural_rejections": 0,
+        "unvisited_frontier": 7900,
+        "scored_bindings": 14200,
+        "soft_type_conflicts": 3935,
+        "binding_limited": 525,
+        "local_factors": 9370,
+        "independent_validator_cache_hits": 175,
+        "child_alternatives_not_materialized_for_debug": 5690,
+        "accepted": 55,
+        "shared_searches": 570,
+        "csp_nodes": 570,
+        "csp_checks": 0
+      },
+      "deterministic": true,
+      "socket_attempts": {},
+      "assets": {
+        "source": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991",
+        "overlay": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f",
+        "context_overlay": "b5468b77c991b138a8654ed170713ae8109df8380577a406aa9456ccb684d675",
+        "w1": "afeada9ed78b3333da880ef1b454d524354f2c0c17a95af3aa80b3873afcec79"
+      },
+      "runtime": "4124ac5a6c02c5b6a6d704c931a602df9872c003",
+      "weights_sha256": "cab5165ac936b441d2480ab2a1e4d6fc0eb2fd8b625381f7f59003e981569f5d",
+      "warm_output_sha256": "12d7dfffa61e22fe367bcd77cff63ec7a3a251d2427bc611cf2f3bdde2aee640"
+    },
+    "private_receipt_sha256": "d150e8e7fe3a34cc0018e311a4d49a9f02a37b6564e4d3bc8f46e5f1606f8b63"
+  }
+}

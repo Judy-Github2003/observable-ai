@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "suites": [
+    {
+      "exit": 0,
+      "log_sha256": "d253d7026d394f07f50e923eb863fb37e847399e9cd3eeafb94ea2036c1b5118",
+      "skipped": 0,
+      "suite": "semantic-conversion-02",
+      "tests": 46
+    },
+    {
+      "exit": 0,
+      "log_sha256": "b9d73b6684bc4989f5945795b20a8d8080dc3620b1876402137eb49347741d63",
+      "skipped": 0,
+      "suite": "semantic-solver-01",
+      "tests": 69
+    },
+    {
+      "exit": 0,
+      "log_sha256": "51387c23ee26aa04cd899a4876912133eb33dc96ce5fea2ad1a3f7db1477014e",
+      "skipped": 0,
+      "suite": "semantic-solver-02",
+      "tests": 60
+    },
+    {
+      "exit": 0,
+      "log_sha256": "cecc7cd69e8f19b9cd5197fc7f66ba0994409514c54ef3c13801fcff565e7e6e",
+      "skipped": 0,
+      "suite": "semantic-learning-01",
+      "tests": 62
+    },
+    {
+      "exit": 0,
+      "log_sha256": "9679df710643b71c7e6c2e7080ad0c92c89aef8bb91bbc7f5c75624e506d854c",
+      "skipped": 0,
+      "suite": "failure-diagnosis-01",
+      "tests": 65
+    },
+    {
+      "exit": 0,
+      "log_sha256": "67a26842619af40fa403d48e5413e6df09643970f6ec2dffaff9653e384971ab",
+      "skipped": 0,
+      "suite": "semantic-learning-02",
+      "tests": 67
+    }
+  ],
+  "suites_executed": 6,
+  "tests_passed": 369
+}

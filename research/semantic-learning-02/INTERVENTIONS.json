@@ -1,0 +1,159 @@
+{
+  "native_68_actual_factorial": {
+    "source": "FDA 68 native training-split occurrences",
+    "occurrences": 68,
+    "cells": 8,
+    "exact_valid_complete_by_factor": {
+      "": 0,
+      "layout": 0,
+      "lexeme": 0,
+      "type": 0,
+      "layout,lexeme": 0,
+      "layout,type": 1,
+      "lexeme,type": 18,
+      "layout,lexeme,type": 44
+    },
+    "wrong_pass": 0,
+    "restored_equal": 68,
+    "joint_rescued": 44,
+    "attempted_socket": {},
+    "wall_seconds": 1.1557226000004448,
+    "stages_by_factor": {
+      "": {
+        "generated": 0,
+        "raw_exact": 0,
+        "complete": 0
+      },
+      "layout": {
+        "generated": 17,
+        "raw_exact": 5,
+        "complete": 1
+      },
+      "lexeme": {
+        "generated": 36,
+        "raw_exact": 27,
+        "complete": 26
+      },
+      "type": {
+        "generated": 0,
+        "raw_exact": 0,
+        "complete": 0
+      },
+      "layout,lexeme": {
+        "generated": 150,
+        "raw_exact": 120,
+        "complete": 61
+      },
+      "layout,type": {
+        "generated": 17,
+        "raw_exact": 5,
+        "complete": 1
+      },
+      "lexeme,type": {
+        "generated": 36,
+        "raw_exact": 27,
+        "complete": 26
+      },
+      "layout,lexeme,type": {
+        "generated": 150,
+        "raw_exact": 120,
+        "complete": 61
+      }
+    },
+    "validation_issues_by_factor": {
+      "": {},
+      "layout": {
+        "ROLE_TYPE_MISMATCH": 34
+      },
+      "lexeme": {
+        "ROLE_TYPE_MISMATCH": 69
+      },
+      "type": {},
+      "layout,lexeme": {
+        "ROLE_TYPE_MISMATCH": 280
+      },
+      "layout,type": {
+        "ROLE_TYPE_MISMATCH": 12
+      },
+      "lexeme,type": {
+        "ROLE_TYPE_MISMATCH": 6
+      },
+      "layout,lexeme,type": {
+        "ROLE_TYPE_MISMATCH": 26
+      }
+    },
+    "work_units": 748,
+    "receipt_sha256": "c3e5f41bd3a0c911047fba184f403d06594aa0ea3e388dd7de3f46add1922b85",
+    "scope": "gold-derived typed span oracle only; per-role lexical and type support also applied when no layout oracle, local graph only"
+  },
+  "native_validation_first_failure": "evidence/R00_NATIVE_FIRST_FAILURE.json",
+  "a_source_on_off_restore": "evidence/A_NOMINAL_AGGREGATE.json",
+  "d_pressure_and_restore": "evidence/D_COMMITMENT_AGGREGATE.json",
+  "kva": {
+    "sizes": {
+      "graph": 180,
+      "dial": 48
+    },
+    "restored": {
+      "NO_TARGET_CHANGE": 226,
+      "TARGET_RESCUED": 2
+    },
+    "stock": {
+      "graph_N": 180,
+      "generated_unknown": 0,
+      "correct_generated": 112,
+      "correct_retained": 86,
+      "correct_top1": 64,
+      "correct_accepted": 26,
+      "wrong_accepted": 76,
+      "accepted": 102,
+      "stage/missing_observed_correct_root": 68,
+      "verified_world_writes": 0,
+      "external_actions": 0,
+      "stage/accepted": 26,
+      "stage/retained_misranked": 22,
+      "stage/first_not_accepted": 38,
+      "stage/generated_not_retained": 26,
+      "question_positive_N": 24,
+      "unanswered_positive": 24,
+      "question_positive_pass": 0,
+      "question_retrieval_observed": 0,
+      "question_negative_N": 24,
+      "correct_unknown": 24,
+      "question_negative_pass": 24
+    },
+    "ABCD": {
+      "graph_N": 180,
+      "generated_unknown": 0,
+      "correct_generated": 117,
+      "correct_retained": 91,
+      "correct_top1": 68,
+      "correct_accepted": 26,
+      "wrong_accepted": 71,
+      "accepted": 97,
+      "stage/missing_observed_correct_root": 63,
+      "verified_world_writes": 0,
+      "external_actions": 0,
+      "stage/accepted": 26,
+      "stage/retained_misranked": 23,
+      "stage/first_not_accepted": 42,
+      "stage/generated_not_retained": 26,
+      "question_positive_N": 24,
+      "unanswered_positive": 22,
+      "question_positive_pass": 2,
+      "question_retrieval_observed": 3,
+      "question_negative_N": 24,
+      "correct_unknown": 24,
+      "question_negative_pass": 24,
+      "correct_positive": 2
+    }
+  },
+  "weight_ablation": "evidence/FIT_ABLATION.json",
+  "cohorts": {
+    "targeted_development_graph_failures_distinct": 156,
+    "targeted_official_train_native_occurrences": 68,
+    "targeted_graph_positive_controls": 24,
+    "historical_dialogue_in_kva": 48
+  },
+  "scope": "Source slot diagnostics, independent code-switch interventions and source ablation are scoped reports. Full oracle graphs never enter normal prediction."
+}
