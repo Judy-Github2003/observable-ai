@@ -1,0 +1,23 @@
+[
+  {
+    "source_id": "RISAWOZ-NLU",
+    "version": "EMNLP2020-1e2d3be",
+    "path": "build/semantic-content-02/private/extra-sources/RISAWOZ/task1-data-NLU.zip",
+    "sha256": "d632acf91cdd91e14e3c5da7ea6874557cb527d4ccc73037660243b1b0614d46",
+    "bytes": 10295447,
+    "data_license": "CC BY-NC 4.0 (original author release)",
+    "code_license": "MIT (original repository)",
+    "raw_and_derived": "LOCAL_ONLY",
+    "license_evidence": "https://github.com/terryqj0107/RiSAWOZ/blob/1e2d3be2b25a0540519db1664a172d85ddd62b29/README.md#data-license",
+    "paper": "https://aclanthology.org/2020.emnlp-main.67/",
+    "original_readme_sha256": "8c6f9c2511220cd8750cf96de9cbd639f191fb41847d1818f17adafa3e0a899f",
+    "original_code_license_sha256": "04241b2c1cecef7b8e8d6a8671ed5950e194eebd82688448ce03a9bc64e7b88d",
+    "verified_native_train_turns": 134580,
+    "eligible_unique_observations": 86666,
+    "excluded_folded_overlap_or_empty": 30807,
+    "excluded_contact_like": 4394,
+    "excluded_repeated_claims": 12617,
+    "duplicate_basis": "normalized utterance plus native intent/domain/slot/value signature",
+    "staged_raw_zip_in_public": false
+  }
+]

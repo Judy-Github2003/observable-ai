@@ -1,0 +1,48 @@
+{
+  "initial_duplicate_attempt": {
+    "outcome": "QUARANTINED",
+    "rows_consumed": 50000,
+    "distinct_semantic_assertions_within_prefix": 32035,
+    "included_in_final": 0,
+    "private_snapshot": "build/semantic-content-02/private/pre-dedup.sqlite",
+    "fix": "Canonical Chinese form, POS and stable typed KDML definition tree; checked earlier semantic identities."
+  },
+  "relation_attempt_one": {
+    "outcome": "ROLLED_BACK",
+    "batch_id": "SC02-REL-0004",
+    "error": "sqlite3.OperationalError: database is locked",
+    "recovered_action": "Read owner IDs from the exact 50,000 record checkpoint, independently SHA-verified."
+  },
+  "windows_launcher": {
+    "error": "PermissionError [WinError 5] for LibreOffice private Python executable",
+    "recovered_action": "Resolve and launch the installed host Python wrapper"
+  },
+  "offline_stage": {
+    "verified_dialogue_count": 8,
+    "runs": [
+      {
+        "outcome": "REJECTED_RUNTIME_SCAN",
+        "cause": "unnecessary build-time source scraper copied"
+      },
+      {
+        "outcome": "NO_WINDOWS_MOUNT",
+        "cause": "Frozen WSL image intentionally lacks mounted project"
+      },
+      {
+        "outcome": "PASS",
+        "attempt": "first-offline-r3",
+        "condition": "binary staging to immutable chroot, no network route"
+      }
+    ]
+  },
+  "private_checkpoints": {
+    "pre-dedup.sqlite": {
+      "bytes": 265928704,
+      "sha256": "e6ee274e5bbaa16c40ee338a390c7af2e3246938828b3203e9c97f33894990d4"
+    },
+    "first-verified.sqlite": {
+      "bytes": 265965568,
+      "sha256": "e0a2ae28b4c91e323c4568d13528299f1e2c60553bf29eb6d02751c799206754"
+    }
+  }
+}

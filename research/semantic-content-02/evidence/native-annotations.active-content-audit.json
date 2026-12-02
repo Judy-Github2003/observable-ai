@@ -1,0 +1,73 @@
+{
+  "activated_records_audited": 5130,
+  "source_semantic_fidelity_failures": 0,
+  "typed_ir_failures": 0,
+  "strata": [
+    {
+      "source": "AS-SRL",
+      "kind": "PREDICATE_OCCURRENCE",
+      "selected": 570,
+      "activated_population": 12611
+    },
+    {
+      "source": "AS-SRL",
+      "kind": "ARGUMENT_BINDING",
+      "selected": 570,
+      "activated_population": 22535
+    },
+    {
+      "source": "AS-SRL",
+      "kind": "SENTENCE_SEMANTIC_VIEW",
+      "selected": 570,
+      "activated_population": 3741
+    },
+    {
+      "source": "DOCFEE",
+      "kind": "EVENT_INSTANCE",
+      "selected": 570,
+      "activated_population": 32473
+    },
+    {
+      "source": "DOCFEE",
+      "kind": "EVENT_ARGUMENT",
+      "selected": 570,
+      "activated_population": 102998
+    },
+    {
+      "source": "GCDT",
+      "kind": "DISCOURSE_EDU",
+      "selected": 570,
+      "activated_population": 7480
+    },
+    {
+      "source": "GCDT",
+      "kind": "DISCOURSE_RELATION",
+      "selected": 570,
+      "activated_population": 6687
+    },
+    {
+      "source": "CROSSWOZ",
+      "kind": "DIALOGUE_ACT",
+      "selected": 570,
+      "activated_population": 33122
+    },
+    {
+      "source": "CROSSWOZ",
+      "kind": "DIALOGUE_STATE_UPDATE",
+      "selected": 570,
+      "activated_population": 21878
+    }
+  ],
+  "group_scope": "original training memberships only",
+  "methods": "read ACTIVE snapshot bodies; stable hashed-ID strata; independently compare raw native semantic fields, offsets and SHA; interpret typed IR and check dependency targets",
+  "batch_fingerprints": {
+    "SC02-DIALOGUE-0001": "bd118b137b3b75f55e94d4e5798f7fa7b7c8bee1a9f915a2cd6eff3f99c460ac",
+    "SC02-DIALOGUE-0002": "4ec4188c8d0bd0fe1076f6bcde7a819824f8ecd8c6eeae49e004d322d031e72a",
+    "SC02-EVENT-0001": "59253eb186d98fa222ea3bd7fb8bab44a24cfdda3ba03169345c514b5a843828",
+    "SC02-EVENT-0002": "8f30aa553f43e4635af6c047a721d327fbaf702320f0535cb3e960c74483cff7",
+    "SC02-EVENT-0003": "a2b22d04560a81fb29d0b789e213e68ebe7c0040ff306b52d5a87fd8fc08c212",
+    "SC02-PRED-0001": "8a614719b2afeff27d5644da7b1adace159130b78f69a60446410ee6bb044c90",
+    "SC02-SENT-0001": "7f62caaf77acdd14249165cd218a3faf24c7550e1cf7f3f6615b0c581f7b28d8"
+  },
+  "elapsed_seconds": 22.616
+}

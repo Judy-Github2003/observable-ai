@@ -1,0 +1,26 @@
+{
+  "method": "seeded per-partition sample; independent raw block, marker and scope comparison",
+  "counts": {
+    "train": {
+      "sampled": 120,
+      "distinct_group_count": 30,
+      "boundary_types": {
+        "full-stop": 89,
+        "question-mark": 30,
+        "exclamation-mark": 1
+      },
+      "population": 3233
+    },
+    "holdout": {
+      "sampled": 120,
+      "distinct_group_count": 18,
+      "boundary_types": {
+        "full-stop": 91,
+        "question-mark": 28,
+        "exclamation-mark": 1
+      },
+      "population": 1324
+    }
+  },
+  "issues": 0
+}
