@@ -27,6 +27,8 @@ PROBES = {
     "quotation": (("“盒子在教室。”", BOX), None),
     "command": (("请把苹果放进盒子。", LOCATION), None),
     "uncorrected_conflict": ((SECOND, "盒子在办公室。", BOX), None),
+    "anchored_denial": ((SECOND, "盒子没有在教室。", BOX), None),
+    "unrelated_denial": ((SECOND, "盒子没有在办公室。", BOX), "教室"),
     "unknown_owner": (("这本书很重。", "这本书是谁的？"), None),
     "independent_negative": (("盒子在教室，而且苹果没有在办公室。", BOX), "教室"),
     "explicit_different_target": ((FIRST, SECOND, "不对，另一个盒子在办公室。", LOCATION), "盒子，进而在教室"),

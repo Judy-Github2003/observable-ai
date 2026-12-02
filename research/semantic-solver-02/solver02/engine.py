@@ -1,6 +1,8 @@
 """Codex, 2026-12-02. Graded interpretation over the live SS01 proposal paths."""
 from contextvars import ContextVar
 from dataclasses import asdict
+from json import loads
+from pathlib import Path
 from time import perf_counter
 from math import tanh
 
@@ -16,14 +18,18 @@ RANK_ONLY = frozenset(("legacy-rank", "rank", "memory-only"))
 
 
 class GradedEngine(SolverEngine):
-    def __init__(self, *args, mode="hybrid", weights=None, min_margin=MIN_MARGIN, min_score=MIN_SCORE, **kwargs):
+    def __init__(self, *args, mode="hybrid", weights=None, min_margin=None, min_score=None, **kwargs):
         if mode not in MODES:
             raise ValueError("unsupported semantic research arm")
         super().__init__(*args, **kwargs)
         self.mode = mode
-        self.weights = valid_weights(DEFAULT_WEIGHTS if weights is None else weights)
-        self.min_margin = min_margin
-        self.min_score = min_score
+        config_path = Path(__file__).with_name("weights.json")
+        config = loads(config_path.read_bytes()) if mode == "hybrid" and config_path.is_file() else {}
+        self.weights = valid_weights(config.get("weights",DEFAULT_WEIGHTS) if weights is None else weights)
+        self.min_margin = config.get("min_margin",MIN_MARGIN) if min_margin is None else min_margin
+        self.min_score = config.get("min_score",MIN_SCORE) if min_score is None else min_score
+        if self.min_margin < 0:
+            raise ValueError("margin must be nonnegative")
         self._request = ContextVar("graded_request")
         self.upstream_weights = {"role": 1.0, "lexical": .4, "open": 1.15, "construction": .5}
         self.analysis_type = GradedAnalysis
@@ -40,6 +46,12 @@ class GradedEngine(SolverEngine):
         if self.mode in RANK_ONLY:
             return super()._work(args, forest)
         return self.analysis_type(*args, forest=forest)
+
+    def _capacity(self, beam, budget):
+        inherited = super()._capacity(beam, budget)
+        if self.mode == "hybrid" and "compact-search" not in self.disabled:
+            return max(beam, min(inherited, 24))
+        return inherited
 
     def session(self, route="joint", budget=2048):
         if self.mode not in {"memory-only", "hybrid"} or "graded-memory" in self.disabled:
@@ -82,17 +94,44 @@ class GradedEngine(SolverEngine):
     def _retain_roots(self, rows, forest, works, surface):
         context = self._request.get()
         context["works"] = works
-        return super()._retain_roots(rows, forest, works, surface)
+        if self.mode != "hybrid" or "fragment-compaction" in self.disabled:
+            return super()._retain_roots(rows, forest, works, surface)
+        # Child proposals have already competed inside the generators. Roots
+        # still intern their nested nodes. Only materialized debug copies of
+        # child alternatives are omitted by this independent storage budget.
+        fragments = [work.fragments for work in works]
+        context["unmaterialized_fragments"] = 0
+        try:
+            for work, original in zip(works, fragments):
+                limit = 48
+                compact = []
+                for span, batch in original:
+                    selected = batch[:limit]
+                    if selected:
+                        compact.append((span,selected))
+                    limit -= len(selected)
+                    context["unmaterialized_fragments"] += len(batch) - len(selected)
+                work.fragments = compact
+            return super()._retain_roots(rows, forest, works, surface)
+        finally:
+            for work, original in zip(works,fragments):
+                work.fragments = original
 
     def _validate(self, row, surface, observations):
         context = self._request.get()
         rows = []
         for derivation in row["derivations"]:
             evidence = derivation["evidence"]
-            view = self.validator.validate(row["graph"], evidence, text=surface,
-                                           construction=derivation["construction"],
-                                           witnesses=observations.for_graph(row["graph"], evidence,
-                                                                          self.frame_contract) if observations else None)
+            key = (row.get("forest_id") or canonical(row["graph"]), tuple(evidence), derivation["construction"])
+            view = context["validation_cache"].get(key)
+            if view is None or "validation-cache" in self.disabled:
+                view = self.validator.validate(row["graph"], evidence, text=surface,
+                                               construction=derivation["construction"],
+                                               witnesses=observations.for_graph(row["graph"], evidence,
+                                                                              self.frame_contract) if observations else None)
+                context["validation_cache"][key] = view
+            else:
+                context["validation_hits"] += 1
             rows.append((dict(row, evidence=evidence, construction=derivation["construction"],
                               uncertain=derivation["uncertain"]), view, derivation))
         assessment = min((view for _, view, _ in rows), key=lambda v: (not v.valid, not v.complete, len(v.issues)))
@@ -110,7 +149,7 @@ class GradedEngine(SolverEngine):
                             and work.lane == witness["lane"] and hasattr(work, "local_scores")]
                 local, local_options = self._local(row["graph"], own_work)
                 measures, features, hard, complete = measure(row, assessment, local,
-                                                              "normalization" not in self.disabled)
+                                                              "normalization" not in self.disabled, verbose)
                 if hard and self.mode != "legacy-rank":
                     continue
                 actual = (row["score"] + 1000 * bool(row["complete"])
@@ -147,7 +186,8 @@ class GradedEngine(SolverEngine):
     def parse(self, text, route="joint", budget=2048, context=None, trace=False, *, beam=16,
               display=12, diagnostic=False):
         start = perf_counter()
-        received = {"rows": [], "works": ()}
+        received = {"rows": [], "works": (), "verbose": trace or diagnostic,
+                    "validation_cache": {}, "validation_hits": 0, "unmaterialized_fragments": 0}
         token = self._request.set(received)
         try:
             parsed = super().parse(text, route, budget, context, trace,
@@ -169,4 +209,9 @@ class GradedEngine(SolverEngine):
                       interpretations=ranked, candidates=ranked[:display],
                       bindings=graph.get("roles", {}) if graph else {})
         parsed["trace"].update(strict_reference_status=strict_status, elapsed_ms=(perf_counter() - start) * 1000)
+        parsed["trace"]["work_storage"] = {
+            "independent_validator_cache_hits":received["validation_hits"],
+            "child_alternatives_not_materialized_for_debug":received["unmaterialized_fragments"],
+            "retention_width":self._capacity(beam,budget),
+        }
         return parsed

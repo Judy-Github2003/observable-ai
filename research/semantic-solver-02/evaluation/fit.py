@@ -9,7 +9,7 @@ from random import Random
 
 from replay import digest, records
 from loss import loss
-from solver02.scoring import DEFAULT_WEIGHTS, MIN_MARGIN, MIN_SCORE, score
+from solver02.scoring import DEFAULT_WEIGHTS, MIN_MARGIN, MIN_SCORE, score, walk
 
 NAMES = tuple(DEFAULT_WEIGHTS)
 SEED = "ss02-development-v1"
@@ -69,7 +69,7 @@ def dot(weights, row):
     return sum(a*b for a,b in zip(weights,row))
 
 
-def fit(corpus, epochs=24):
+def fit(corpus, epochs=24, trust_radius=None):
     pairs = tuple(pairs_for(corpus))
     if not pairs:
         raise ValueError("no supervised feature differences found")
@@ -87,7 +87,9 @@ def fit(corpus, epochs=24):
             alignment = max(-50.,min(50.,dot(weights,vector)))
             gradient = importance/(1.+exp(alignment))
             for i,value in enumerate(vector):
-                weights[i] = max(0.,min(12.,weights[i]+.15*(gradient*value - .035*(weights[i]-original[i])/count)))
+                lower = 0. if trust_radius is None else max(0.,original[i]-trust_radius)
+                upper = 12. if trust_radius is None else min(12.,original[i]+trust_radius)
+                weights[i] = max(lower,min(upper,weights[i]+.15*(gradient*value - .035*(weights[i]-original[i])/count)))
         objective = sum(s*log1p(exp(max(-50.,min(50.,-dot(weights,v))))) for v,s in pairs)/scale
         history.append({"epoch":epoch+1,"pairwise_loss":objective})
     return dict(zip(NAMES,weights)),history,count
@@ -112,7 +114,7 @@ def performance(cases, weights, threshold, margin):
         tot["loss_sum"] += result["loss"]
         layers[part + ":missing"].update(result["omissions"])
         layers[part + ":extra"].update(result["commissions"])
-        if value >= threshold and difference >= margin:
+        if value >= threshold and difference >= margin and result["supports_full_shape"]:
             tot["accepted"] += 1
             tot["accepted_right"] += result["exact"]
         if part == "calibration":
@@ -127,7 +129,7 @@ def tune(corpus, weights):
     compare = []
     tune_rows = [row for row in corpus if row[2] == "tune"]
     for threshold in (-1.,-.2,.35,.75,1.0,1.5,2.0):
-        for margin in (.0,.04,.10,.18,.25,.4):
+        for margin in (.001,.012,.025,.04,.10,.18,.25,.4):
             metrics = performance(tune_rows,weights,threshold,margin)[0]["tune"]
             coverage = metrics["accepted"]/max(1,metrics["total"])
             if coverage < .42:
@@ -168,7 +170,13 @@ def load_training(sources):
             seen.add(ident)
             seen_text.add(form)
             cluster = family(ref)
-            options = [(item["features"], loss(gold,item["graph"])) for item in recorded["turns"][0]["training"]]
+            options = []
+            for item in recorded["turns"][0]["training"]:
+                graph = item["graph"]
+                verdict = loss(gold, graph)
+                verdict["supports_full_shape"] = graph.get("kind") in {"event","operator"} and all(
+                    not node.get("missing_roles") for _,node in walk(graph))
+                options.append((item["features"],verdict))
             merged.append((ident,cluster,partition(cluster),tuple(options)))
             added += 1
         receipts.append({"input":digest(input_path),"reference":digest(ref_path),
@@ -183,9 +191,10 @@ def cli():
                    metavar=("INPUT","REFERENCE","CANDIDATES"))
     p.add_argument("--weights",type=Path,required=True)
     p.add_argument("--report",type=Path,required=True)
+    p.add_argument("--trust-radius",type=float,default=.24)
     args=p.parse_args()
     corpus,inputs=load_training(args.bundle)
-    weights,history,count=fit(corpus)
+    weights,history,count=fit(corpus,trust_radius=args.trust_radius)
     threshold,margin,tune_result=tune(corpus,weights)
     before,b0,before_layers,_=performance(corpus,DEFAULT_WEIGHTS,MIN_SCORE,MIN_MARGIN)
     after,b1,after_layers,cal_groups=performance(corpus,weights,threshold,margin)
@@ -196,6 +205,7 @@ def cli():
     config={"weights":weights,"min_score":threshold,"min_margin":margin}
     result={"method":"nonnegative clipped pairwise logistic; path-aware loss; group-separated",
             "feature_order":NAMES,"seed":SEED,"supervised_pairs":count,"epochs":history,
+            "trust_radius":args.trust_radius,
             "development_assets":inputs,"before":before,"after":after,"separate_layers_before":before_layers,
             "separate_layers_after":after_layers,"initial":DEFAULT_WEIGHTS,"fitted":config,
             "groups_by_split":{k:len(v) for k,v in group_partitions.items()},"tuning_rule":tune_result,

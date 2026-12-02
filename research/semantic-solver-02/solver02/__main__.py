@@ -11,7 +11,7 @@ def main():
     cli = ArgumentParser(description=__doc__)
     cli.add_argument("text", nargs="+")
     cli.add_argument("--route", choices=("a", "b", "joint"), default="b")
-    cli.add_argument("--mode", choices=(*MODES, "strict"), default="rank")
+    cli.add_argument("--mode", choices=(*MODES, "strict"), default="hybrid")
     cli.add_argument("--budget", type=int, default=2048)
     cli.add_argument("--weights", type=Path)
     cli.add_argument("--source", type=Path)

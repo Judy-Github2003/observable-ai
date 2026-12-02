@@ -1,0 +1,352 @@
+{
+  "method": "nonnegative clipped pairwise logistic; path-aware loss; group-separated",
+  "feature_order": [
+    "lexical",
+    "syntax",
+    "predicate",
+    "roles",
+    "scope",
+    "evidence",
+    "context",
+    "open",
+    "prior",
+    "local",
+    "unknown"
+  ],
+  "seed": "ss02-development-v1",
+  "supervised_pairs": 51256,
+  "epochs": [
+    {
+      "epoch": 1,
+      "pairwise_loss": 0.266837704403622
+    },
+    {
+      "epoch": 2,
+      "pairwise_loss": 0.2668410244064185
+    },
+    {
+      "epoch": 3,
+      "pairwise_loss": 0.26683761541404954
+    },
+    {
+      "epoch": 4,
+      "pairwise_loss": 0.2668368453523684
+    },
+    {
+      "epoch": 5,
+      "pairwise_loss": 0.266881600301185
+    },
+    {
+      "epoch": 6,
+      "pairwise_loss": 0.2668402806224878
+    },
+    {
+      "epoch": 7,
+      "pairwise_loss": 0.2668368227296705
+    },
+    {
+      "epoch": 8,
+      "pairwise_loss": 0.26683715549954146
+    },
+    {
+      "epoch": 9,
+      "pairwise_loss": 0.2668376047356502
+    },
+    {
+      "epoch": 10,
+      "pairwise_loss": 0.2668364359294411
+    },
+    {
+      "epoch": 11,
+      "pairwise_loss": 0.26683708925599847
+    },
+    {
+      "epoch": 12,
+      "pairwise_loss": 0.266847403220879
+    },
+    {
+      "epoch": 13,
+      "pairwise_loss": 0.26683740563465047
+    },
+    {
+      "epoch": 14,
+      "pairwise_loss": 0.26684290604732924
+    },
+    {
+      "epoch": 15,
+      "pairwise_loss": 0.26684418001944976
+    },
+    {
+      "epoch": 16,
+      "pairwise_loss": 0.2668459399740494
+    },
+    {
+      "epoch": 17,
+      "pairwise_loss": 0.2668425662778983
+    },
+    {
+      "epoch": 18,
+      "pairwise_loss": 0.2668645149676488
+    },
+    {
+      "epoch": 19,
+      "pairwise_loss": 0.26684280016346507
+    },
+    {
+      "epoch": 20,
+      "pairwise_loss": 0.26683780620601716
+    },
+    {
+      "epoch": 21,
+      "pairwise_loss": 0.26687146686179647
+    },
+    {
+      "epoch": 22,
+      "pairwise_loss": 0.2668362009821616
+    },
+    {
+      "epoch": 23,
+      "pairwise_loss": 0.26683555039852885
+    },
+    {
+      "epoch": 24,
+      "pairwise_loss": 0.2668820848884371
+    }
+  ],
+  "trust_radius": 0.24,
+  "development_assets": [
+    {
+      "input": "fde1de0a925c36d01c2e51b901b7c73c9cace72f8ff03a20fb1e8de3d37d7cdb",
+      "reference": "46f4f398f1685df18651d88406e8b95120a63fbad65497f9fcda744bd1b421e0",
+      "candidates": "02d7778eb0877d4f26da6b8b217c57ac2e22c5ad4125918627697780766af5b4",
+      "joined_graph_targets": 1270,
+      "exact_normalized_duplicates_removed": 0
+    },
+    {
+      "input": "87bf6b8470c16fb25c7dae2ea7abe591a979c0d1e64da1198fae454e3742ae0e",
+      "reference": "5dc16f65c1dcd3e62c574526aca094d53444939af8911a283ae657d5b63dd567",
+      "candidates": "986fa9d95a3a3c55126b11e344705a3cd80e13b46c63293dcb5f26d27f3779d6",
+      "joined_graph_targets": 2734,
+      "exact_normalized_duplicates_removed": 0
+    }
+  ],
+  "before": {
+    "fit": {
+      "total": 3072,
+      "exact_top1": 1414,
+      "oracle": 1717,
+      "loss_sum": 695.989131594815,
+      "accepted": 938,
+      "accepted_right": 572,
+      "missing_candidate": 24
+    },
+    "calibration": {
+      "total": 425,
+      "exact_top1": 326,
+      "oracle": 356,
+      "loss_sum": 40.88358238857325,
+      "accepted": 71,
+      "accepted_right": 41
+    },
+    "tune": {
+      "total": 507,
+      "exact_top1": 160,
+      "oracle": 293,
+      "loss_sum": 180.1642226307485,
+      "accepted": 103,
+      "accepted_right": 2
+    }
+  },
+  "after": {
+    "fit": {
+      "total": 3072,
+      "exact_top1": 1414,
+      "oracle": 1717,
+      "loss_sum": 693.3224649281482,
+      "accepted": 2775,
+      "accepted_right": 1352,
+      "missing_candidate": 24
+    },
+    "calibration": {
+      "total": 425,
+      "exact_top1": 326,
+      "oracle": 356,
+      "loss_sum": 40.88358238857325,
+      "accepted": 333,
+      "accepted_right": 308
+    },
+    "tune": {
+      "total": 507,
+      "exact_top1": 160,
+      "oracle": 293,
+      "loss_sum": 180.1642226307485,
+      "accepted": 437,
+      "accepted_right": 158
+    }
+  },
+  "separate_layers_before": {
+    "fit:missing": {
+      "role": 748,
+      "mention": 120,
+      "value": 1830,
+      "scope": 653,
+      "predicate": 631
+    },
+    "fit:extra": {
+      "role": 1043,
+      "predicate": 751,
+      "value": 2005,
+      "scope": 476
+    },
+    "calibration:missing": {
+      "value": 220,
+      "role": 28,
+      "scope": 8,
+      "predicate": 12
+    },
+    "calibration:extra": {
+      "value": 239,
+      "role": 47,
+      "scope": 8,
+      "predicate": 12
+    },
+    "tune:missing": {
+      "value": 367,
+      "role": 220,
+      "predicate": 239,
+      "scope": 52
+    },
+    "tune:extra": {
+      "value": 371,
+      "role": 224,
+      "predicate": 239,
+      "scope": 40
+    }
+  },
+  "separate_layers_after": {
+    "fit:missing": {
+      "role": 748,
+      "mention": 120,
+      "value": 1822,
+      "scope": 653,
+      "predicate": 631
+    },
+    "fit:extra": {
+      "role": 1035,
+      "predicate": 751,
+      "value": 1989,
+      "scope": 476
+    },
+    "calibration:missing": {
+      "value": 220,
+      "role": 28,
+      "scope": 8,
+      "predicate": 12
+    },
+    "calibration:extra": {
+      "value": 239,
+      "role": 47,
+      "scope": 8,
+      "predicate": 12
+    },
+    "tune:missing": {
+      "value": 367,
+      "role": 220,
+      "predicate": 239,
+      "scope": 52
+    },
+    "tune:extra": {
+      "value": 371,
+      "role": 224,
+      "predicate": 239,
+      "scope": 40
+    }
+  },
+  "initial": {
+    "lexical": 0.35,
+    "syntax": 0.52,
+    "predicate": 0.25,
+    "roles": 1.25,
+    "scope": 1.15,
+    "evidence": 0.85,
+    "context": 0.4,
+    "open": 1.2,
+    "prior": 3.1,
+    "local": 1.0,
+    "unknown": 0.6
+  },
+  "fitted": {
+    "weights": {
+      "lexical": 0.5899798357571099,
+      "syntax": 0.2800000983299365,
+      "predicate": 0.010004436232870931,
+      "roles": 1.49,
+      "scope": 1.39,
+      "evidence": 0.85,
+      "context": 0.6399999754175121,
+      "open": 1.267800086441549,
+      "prior": 3.34,
+      "local": 1.2352787115514798,
+      "unknown": 0.6
+    },
+    "min_score": 2.0,
+    "min_margin": 0.025
+  },
+  "groups_by_split": {
+    "fit": 23,
+    "calibration": 4,
+    "tune": 3
+  },
+  "tuning_rule": "fixed_tune_coverage_floor_0.42",
+  "calibration": {
+    "raw_group_bins": {
+      "gap<0.5/score>=1.5": {
+        "total": 87,
+        "right": 78
+      },
+      "gap<0.15/score>=1.5": {
+        "total": 297,
+        "right": 230
+      },
+      "gap>=0.5/score>=1.5": {
+        "total": 35,
+        "right": 18
+      },
+      "gap>=0.5/score<1.5": {
+        "total": 5,
+        "right": 0
+      },
+      "gap<0.5/score<1.5": {
+        "total": 1,
+        "right": false
+      }
+    },
+    "original_bins": {
+      "gap<0.5/score>=1.5": {
+        "total": 87,
+        "right": 78
+      },
+      "gap<0.15/score>=1.5": {
+        "total": 297,
+        "right": 230
+      },
+      "gap>=0.5/score>=1.5": {
+        "total": 35,
+        "right": 18
+      },
+      "gap>=0.5/score<1.5": {
+        "total": 4,
+        "right": 0
+      },
+      "gap<0.5/score<1.5": {
+        "total": 2,
+        "right": 0
+      }
+    },
+    "groups": 4,
+    "brier": null,
+    "ece": null,
+    "probability_export": false,
+    "scope": "group-held development raw score reliability; no probability model"
+  }
+}

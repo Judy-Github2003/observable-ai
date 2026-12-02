@@ -75,6 +75,7 @@ class Claim:
     evidence: tuple[str, ...]
     dependencies: tuple[str, ...]
     authority: str = AUTHORITY
+    polarity: str = "positive"
 
     @property
     def slot(self):
@@ -220,14 +221,17 @@ def _attested(row, frame):
 def _parts(graph, surface, row, path=()):
     """Read only positive, scoped clauses with disjoint licensed operands."""
     if graph.get("kind") == "event":
-        yield graph, surface, path, False
+        yield graph, surface, path, "affirmative"
         return
     op, children = graph.get("operator"), graph.get("args", ())
     if op == "correction" and len(children) == 1 and children[0].get("kind") == "event" and not path:
         clean = surface.rstrip("。！？!")
         begin = correction_prefix(clean, 0, len(clean))
         if begin is not None and "T:explicit-correction" in row.get("evidence", ()):
-            yield children[0], surface[begin:], ("args", 0), True
+            yield children[0], surface[begin:], ("args", 0), "correction"
+        return
+    if op in {"negation", "not_actual"} and len(children) == 1 and children[0].get("kind") == "event":
+        yield children[0], surface, (*path, "args", 0), "denial"
         return
     if op not in FACTIVE_JOIN or len(children) != 2 or surface.startswith(SCOPE_HEADS):
         return
@@ -294,10 +298,11 @@ def _append_assertion(world, frame, event, surface, path, correction, row, turn,
                       evidence, tuple(sorted({p.introduced_at for p in (subject, value)
                                               if p.introduced_at != turn})))
         if correction:
-            old = tuple(c for c in claims if c.slot == claim.slot)
+            old = tuple(c for c in claims if c.slot == claim.slot
+                        and (c.polarity == "positive" or c.value == claim.value))
             if relation != LOCATION or not old:
                 return world, {"path": path, "outcome": "NO_EXACT_PRIOR_SLOT_FOR_CORRECTION"}
-            claims = tuple(c for c in claims if c.slot != claim.slot)
+            claims = tuple(c for c in claims if c not in old)
         claims += (claim,)
     elif correction:
         return world, {"path": path, "outcome": "CORRECTION_ROLE_UNBOUND", "bindings": reasons}
@@ -319,15 +324,44 @@ def _append_assertion(world, frame, event, surface, path, correction, row, turn,
                    "assertion": asdict(assertion)}
 
 
+def _append_denial(world, frame, event, surface, path, row, turn, candidate):
+    """Store a signed counterclaim only for an overt, unmodalized location denial."""
+    anchor = "|".join(re.escape(form) for form in frame.forms if form)
+    cues = tuple(cue for cue in NONFACTIVE_CUES if cue not in {"没有", "并不", "未曾", "不曾"})
+    if (frame.effect != "located" or not _attested(row, frame)
+            or surface.startswith(SCOPE_HEADS) or set(surface) & QUOTE_MARKS
+            or any(cue in surface for cue in (*cues, *FUTURE, "说", "称", "表示", "转述"))
+            or not anchor or not re.search(r"(?:并不|并没有|没有|未曾|不曾|不|没|未)(?:" + anchor + r")", surface)
+            or not _slots(row, event, path, ("theme", "location"))):
+        return world, {"path": path, "outcome": "DENIAL_NOT_LOCALLY_LICENSED"}
+    # A denial from an ambiguous bare description must not affect all of
+    # its possible antecedents. Bind the subject in this same world only.
+    bound, reasons = _bind(event, path, frame, world, row, turn, surface, correction=True)
+    if not {"theme", "location"} <= set(bound):
+        return world, {"path": path, "outcome": "DENIAL_TARGET_NOT_ANCHORED", "bindings": reasons}
+    subject, value = bound["theme"], bound["location"]
+    claim = Claim(LOCATION, subject.identity, value.identity, _time(surface, event), frame.key,
+                  turn, candidate, tuple(sorted(set(row["evidence"]))),
+                  tuple(sorted({m.introduced_at for m in (subject, value) if m.introduced_at != turn})),
+                  polarity="negative")
+    mentions = {m.identity: m for m in world.mentions}
+    mentions.update((m.identity, m) for m in (subject, value))
+    return replace(world, claims=(*world.claims, claim), mentions=tuple(mentions.values())), {
+        "path": path, "outcome": "RECORDED_DENIAL", "claim": asdict(claim), "bindings": reasons
+    }
+
+
 def _locate(world, subject, *, max_depth=8):
     path, evidence, visited = [], [], {subject}
     for _ in range(max_depth + 1):
-        edges = [c for c in world.claims if c.slot == (LOCATION, subject, "")]
+        edges = [c for c in world.claims if c.slot == (LOCATION, subject, "") and c.polarity == "positive"]
         targets = {c.value for c in edges}
         if not targets:
             return tuple(path), tuple(evidence), "END"
-        if len(targets) != 1:
-            return tuple(sorted(targets)), tuple(evidence + edges), "CONFLICT"
+        denials = [c for c in world.claims if c.slot == (LOCATION, subject, "")
+                   and c.polarity == "negative" and c.value in targets]
+        if len(targets) != 1 or denials:
+            return tuple(sorted(targets)), tuple(evidence + edges + denials), "CONFLICT"
         target, = targets
         if target in visited or len(path) == max_depth:
             return (), tuple(evidence + edges), "CYCLE_OR_DEPTH_LIMIT"
@@ -375,6 +409,12 @@ def _answer_from(world, frame, event, variables, time):
         if assertion.predicate != frame.key or assertion.time != time:
             continue
         observed = dict(assertion.roles)
+        if frame.effect == "located" and any(
+            c.relation == LOCATION and c.polarity == "negative" and c.time == time
+            and c.subject == observed.get("theme") and c.value == observed.get("location")
+            for c in world.claims
+        ):
+            continue
         if any(observed.get(k) != v for k, v in bound.items()) or any(v not in observed for v in variables):
             continue
         values.add("、".join(names[observed[v]] for v in variables) if variables else "是")
@@ -445,14 +485,19 @@ class GradedSession:
                                  score=world.score + _score(row))
                 outcomes = []
                 if not (surface.rstrip("。!！").endswith(("？", "吗", "么")) or surface.startswith(SCOPE_HEADS)):
-                    for event, span, path, correction in _parts(row["graph"], surface, row):
+                    for event, span, path, assertion_kind in _parts(row["graph"], surface, row):
+                        correction = assertion_kind == "correction"
                         if explicit_repair and not correction:
                             continue
                         frame = self.engine.frame_contract(event.get("predicate"))
                         if frame is None:
                             continue
-                        branch, note = _append_assertion(branch, frame, event, span, path, correction,
-                                                         row, record.identity, candidate)
+                        if assertion_kind == "denial":
+                            branch, note = _append_denial(branch, frame, event, span, path, row,
+                                                          record.identity, candidate)
+                        else:
+                            branch, note = _append_assertion(branch, frame, event, span, path, correction,
+                                                             row, record.identity, candidate)
                         outcomes.append(note)
                 receipt = {"world": world.choices, "candidate": candidate, "asserted_paths": outcomes}
                 pending.append((branch, receipt))
@@ -485,7 +530,7 @@ class GradedSession:
     def _state_key(world):
         # Keep authoritative utterance links while grouping alternate
         # derivations whose actual memory consequences are identical.
-        claims = frozenset((c.slot, c.value, c.assertion, c.turn) for c in world.claims)
+        claims = frozenset((c.slot, c.value, c.assertion, c.turn, c.polarity) for c in world.claims)
         events = frozenset((a.predicate, a.roles, a.time, a.turn) for a in world.assertions)
         return claims, events, frozenset(world.mentions)
 

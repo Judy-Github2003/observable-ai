@@ -115,6 +115,8 @@ def diverse_rank(candidates, capacity):
     """Reserve part of each bounded beam for different scope or frame layouts."""
     if len(candidates) <= capacity:
         return candidates
+    if capacity == 1:
+        return candidates[:1]
     leading = list(candidates[:max(1, capacity * 2 // 3)])
     selected = {key for key, _ in leading}
     families = {graph_family(row.graph) for _, row in leading}

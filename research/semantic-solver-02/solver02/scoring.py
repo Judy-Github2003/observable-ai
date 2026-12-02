@@ -58,7 +58,7 @@ def walk(graph, path=()):
         yield from walk(child, (*path, "roles", role))
 
 
-def measure(row, assessment, local=None, normalized=True):
+def measure(row, assessment, local=None, normalized=True, trace=False):
     """One independent derivation. Repeated witnesses do not buy additional votes."""
     issues = assessment.issues
     hard = tuple(issue.code for issue in issues if hard_issue(issue.code))
@@ -118,8 +118,9 @@ def measure(row, assessment, local=None, normalized=True):
             measures[feature.name] = measures.get(feature.name, 0.) + feature.value / denominators.get(feature.name, 1)
     shape = bool(graph.get("kind") in {"event", "operator"}
                  and not any(issue.code in OPEN for issue in issues))
-    return measures, tuple(replace(feature, normalizer=denominators.get(feature.name, 1.))
-                           for feature in rows), hard, shape
+    factors = tuple(replace(feature, normalizer=denominators.get(feature.name, 1.))
+                    for feature in rows) if trace else ()
+    return measures, factors, hard, shape
 
 
 def valid_weights(weights):
@@ -144,8 +145,8 @@ def choose(ranked, strict_status, strict_graph, *, limited, min_margin=MIN_MARGI
     proven = best is not None and strict_status == "RESOLVED" and best["graph"] == strict_graph
     ambiguous = gap is not None and gap < min_margin
     complete = bool(best and best["complete"])
-    usable = bool(best and complete and best["score"] >= min_score and (not ambiguous or proven))
-    status = ("PROVEN" if proven else "UNKNOWN" if best is None else "AMBIGUOUS" if ambiguous else
+    usable = bool(proven or best and complete and best["score"] >= min_score and not ambiguous)
+    status = ("PROVEN" if proven else ("PARTIAL" if limited else "UNKNOWN") if best is None else "AMBIGUOUS" if ambiguous else
               "PREFERRED" if usable else "PARTIAL")
     return {"status": status, "accepted": usable, "margin": gap, "search_limited": limited,
             "proof": strict_status, "shape": "complete" if complete else "partial" if best else "unknown",

@@ -288,6 +288,31 @@ class RealParserProjectionTests(unittest.TestCase):
         session.turn("盒子在教室。")
         self.assertIsNone(session.turn("苹果在哪里？")["answer"])
 
+    def test_anchored_denial_blocks_only_the_contradicted_chain(self):
+        session = GradedSession(GradedEngine(mode="hybrid"), route="b")
+        for text in ("小红把苹果放进盒子。", "盒子在教室。", "盒子没有在教室。"):
+            session.turn(text)
+        answer = session.turn("苹果在哪里？")
+        self.assertIsNone(answer["answer"])
+        self.assertEqual(answer["state"]["answer_status"], "AMBIGUOUS")
+        world, = session.worlds
+        self.assertEqual([claim.polarity for claim in world.claims], ["positive", "positive", "negative"])
+        session.retract("turn-000003")
+        self.assertEqual(session.turn("苹果在哪里？")["answer"], "盒子，进而在教室")
+        session.restore("turn-000003")
+        self.assertIsNone(session.turn("苹果在哪里？")["answer"])
+
+    def test_unrelated_denial_preserves_supported_location(self):
+        session = GradedSession(GradedEngine(mode="hybrid"), route="b")
+        for text in ("盒子在教室。", "盒子没有在办公室。"):
+            session.turn(text)
+        self.assertEqual(session.turn("盒子在哪里？")["answer"], "教室")
+
+    def test_first_location_denial_has_no_positive_effect(self):
+        session = GradedSession(GradedEngine(mode="hybrid"), route="b")
+        session.turn("盒子没有在教室。")
+        self.assertEqual(session.worlds[0].claims, ())
+
     def test_new_graded_runtime_consumes_supported_partial_interpretations(self):
         session = GradedSession(GradedEngine(mode="hybrid"), route="b")
         for text in ("小红把苹果放进盒子。", "盒子在教室。"):
