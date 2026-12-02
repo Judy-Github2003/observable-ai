@@ -11,8 +11,10 @@ from .coverage import certify
 from .binding import DelayedBindings
 from .decision import decide
 from .derive import derive
+from .native_frames import SourceFrameMixin
 from .recursive import RecursiveScopes
-from .validator import GraphValidator
+from .validator import GraphValidator, Validation
+from .witnesses import ObservedWitnesses
 
 STAGES = ("proof", "forest", "csp", "recursive", "native")
 
@@ -56,10 +58,10 @@ class ObservedAnalysis(RecursiveScopes, DelayedBindings, Analysis):
                 "possible_nominal_omissions": sorted(self.nominal_saturation)}
 
 
-class SolverEngine(Engine):
+class SolverEngine(SourceFrameMixin, Engine):
     """Opt-in engine. The frozen engine and production routing stay outside this class."""
-    def __init__(self, *args, stage="proof", shadow=False, **kwargs):
-        super().__init__(*args, **kwargs)
+    def __init__(self, *args, stage="native", shadow=False, **kwargs):
+        super().__init__(*args, native_frames=stage == "native", **kwargs)
         if stage not in STAGES:
             raise ValueError("unsupported solver stage")
         self.stage = stage
@@ -139,7 +141,9 @@ class SolverEngine(Engine):
         ]
         rows = self._ranked(works, normalized, surface)
         rows = self._retain_roots(rows, forest, works, surface)
-        assessments = [self._validate(row, surface) for row in rows]
+        branches = [work.report() for work in works]
+        observations = ObservedWitnesses(surface, branches) if trace else None
+        assessments = [self._validate(row, surface, observations) for row in rows]
         incomplete = any(work.exhausted or work.pruning for work in works)
         incomplete = incomplete or (forest is not None and forest.truncated)
         covered = certify(surface, works, rows, not incomplete, context)
@@ -156,7 +160,7 @@ class SolverEngine(Engine):
                   "budget_exhausted": any(w.exhausted for w in works),
                   "ranked_count": len(rows), "solver_mode": self.stage, "shadow": self.shadow,
                   "coverage": covered.record(), "solver_reason": reason, "proof_status": decision_status,
-                  "branches": [work.report() for work in works]}
+                  "branches": branches}
         if forest is not None:
             detail["forest"] = forest.snapshot()
         if diagnostic:
@@ -184,9 +188,14 @@ class SolverEngine(Engine):
                 forest.note_omission(omission["reason"], route=work.route, span=omission["span"])
         return forest.ranked(span)
 
-    def _validate(self, row, surface):
+    def _validate(self, row, surface, observations):
+        if "validator" in self.disabled:
+            return Validation(True, row["complete"], (), ())
         # Two routes must not turn incompatible evidence sets into a proof.
         views = [self.validator.validate(row["graph"], witness["evidence"], text=surface,
-                                         construction=witness["construction"])
+                                         construction=witness["construction"],
+                                         witnesses=(observations.for_graph(row["graph"], witness["evidence"],
+                                                                           self.frame_contract)
+                                                    if observations else None))
                  for witness in row["derivations"]]
         return min(views, key=lambda v: (not v.valid, not v.complete, len(v.issues)))

@@ -2,7 +2,7 @@
 import argparse
 import json
 
-from .engine import SolverEngine
+from .engine import STAGES, SolverEngine
 
 
 def main():
@@ -13,9 +13,11 @@ def main():
     parser.add_argument("--source")
     parser.add_argument("--overlay")
     parser.add_argument("--context-overlay")
+    parser.add_argument("--stage", choices=STAGES, default="native")
     parser.add_argument("--trace", action="store_true")
     args = parser.parse_args()
-    engine = SolverEngine(args.source, overlay=args.overlay, context_overlay=args.context_overlay)
+    engine = SolverEngine(args.source, overlay=args.overlay, context_overlay=args.context_overlay,
+                          stage=args.stage)
     try:
         session = engine.session(args.route, args.budget)
         for text in args.text:

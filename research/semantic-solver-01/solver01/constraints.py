@@ -156,10 +156,10 @@ def solve(domains, constraints, *, max_nodes=128, max_checks=8192,
                 for rule in constraints:
                     if not check(rule, ids):
                         reasons.setdefault(("terminal_conflict", rule.code), None)
-                        log("terminal_conflict", rule=rule.code, assignment=ids)
+                        log("terminal_conflict", rule=rule.code, assignment=tuple(ids.items()))
                         return
             solutions.append({var: choices[var][i] for var, i in ids.items()})
-            log("solution", assignment=ids)
+            log("solution", assignment=tuple(ids.items()))
             return
         var = min(remaining, key=lambda v: (len(current[v]), positions[v]))
         for candidate in current[var]:

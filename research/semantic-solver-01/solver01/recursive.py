@@ -2,11 +2,12 @@
 from dataclasses import dataclass
 from itertools import product
 
-from scvc02.composition import bind_slot, open_slots
-from scvc02.engine import Candidate, canonical, operator
+from scvc02.composition import bind_slot, control_subject, open_slots
+from scvc02.engine import Candidate, Nominal, canonical, operator
 from scvc02.scope import ScopeProposal, proposals, top_offsets
 
 from .constraints import Constraint, solve
+from .native_frames import NATIVE_PIVOTAL
 
 BASE = "OA:SS01:SCOPE:"
 SUBJECT = frozenset(("agent", "actor", "holder", "experiencer", "mover", "speaker"))
@@ -43,7 +44,27 @@ def additional_scopes(text, lo, hi):
         if not text.startswith(family.head, lo, hi):
             continue
         head_end = lo + len(family.head)
-        for point in top_offsets(text, head_end + 1, hi):
+        offsets = tuple(top_offsets(text, head_end + 1, hi))
+        pause = next((i for i in offsets if text[i] == "，"), None)
+        if pause is not None:
+            left = _trim(text, head_end, pause)
+            right = _trim(text, pause + 1, hi)
+            if left[0] < left[1] and right[0] < right[1]:
+                for point in offsets:
+                    if point < right[0]:
+                        continue
+                    tail = next((cue for cue in family.tails if text.startswith(cue, point, hi)), None)
+                    if tail is None:
+                        continue
+                    if point == right[0]:
+                        right = _trim(text, point + len(tail), hi)
+                    if right[0] < right[1]:
+                        yield ScopeProposal(family.operation, left, right, family.source_key,
+                                            BASE + family.name, False, 3,
+                                            ((lo, head_end), (pause, pause + 1)))
+                    break
+            continue
+        for point in offsets:
             for cue in family.tails:
                 if not text.startswith(cue, point, hi):
                     continue
@@ -102,6 +123,67 @@ def share_arguments(left, right, accepts, budget, propagate=True):
 
 class RecursiveScopes:
     """Compose objects returned by child searches and retain exact marker spans."""
+    def pre(self, lo, end):
+        options = super().pre(lo, end)
+        if not self.engine.use_recursion:
+            return options
+        for boundary, effects in tuple(options):
+            for cue in ("便", "则", "仍旧"):
+                if boundary - len(cue) > lo and self.text[boundary - len(cue):boundary] == cue:
+                    options.append((boundary - len(cue), ("adverb:就", *effects)))
+        return options
+
+    def complements(self, lo, hi):
+        yield from super().complements(lo, hi)
+        if not self.engine.use_recursion:
+            return
+        for start, end, frame in self.frame_anchors(lo, hi):
+            if frame.key not in NATIVE_PIVOTAL or not lo < start < end < hi:
+                continue
+            for left, polarity in self.pre(lo, start):
+                for pivot in range(end + 1, hi):
+                    if not self.tick("native_pivotal_span"):
+                        return
+                    for speaker, recipient in product(self.nominal(lo, left), self.nominal(end, pivot)):
+                        if (not speaker.certain or not recipient.certain
+                                or not frame.roles[0].accepts(speaker.graph)
+                                or not frame.roles[1].accepts(recipient.graph)):
+                            continue
+                        for clause in self.local_control_complement(pivot, hi):
+                            action = control_subject(clause.graph, recipient.graph, self.accepts_embedded)
+                            if action is None or clause.uncertain:
+                                continue
+                            witness = BASE + "pivotal-controller:" + frame.key
+                            value = Nominal(action, clause.score, (*clause.evidence, witness))
+                            candidate = self.finish(frame, {0: speaker, 1: recipient, 2: value},
+                                                    "pivotal", None, polarity, (start, end))
+                            if candidate:
+                                self.note("native_pivotal", spans=((lo, left), (end, pivot), (pivot, hi)),
+                                          role="recipient", frame=frame.key, evidence=witness)
+                                yield candidate
+
+    def local_control_complement(self, lo, hi):
+        if not self.context.get("subjects"):
+            return self.clause(lo, hi)
+        # The overt controller binds the embedded subject locally. A separate
+        # cache prevents an outer subject from pre-filling that embedded slot.
+        remaining = self.budget - self.used
+        if remaining <= 0:
+            self.exhausted = True
+            return ()
+        context = {key: value for key, value in self.context.items() if key != "subjects"}
+        child = type(self)(self.engine, self.text, self.route, remaining, context,
+                           self.verbose, self.beam, self.diagnostic, forest=self.forest)
+        result = child.clause(lo, hi)
+        self.used += child.used
+        self.operations.update({key: self.operations[key] + value for key, value in child.operations.items()})
+        self.csp.update(child.csp)
+        self.exhausted |= child.exhausted
+        self.pruning.extend(child.pruning)
+        self.note("local_controller_scope", span=(lo, hi), used=child.used,
+                  suppressed="outer_dialogue_subject", operations=child.report())
+        return result
+
     def paired(self, lo, hi):
         if not self.engine.use_recursion or "scope-constraints" in self.engine.disabled:
             yield from super().paired(lo, hi)

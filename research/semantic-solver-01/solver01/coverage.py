@@ -39,6 +39,6 @@ def certify(text, works, rows, exhaustive, context):
     if any(getattr(work, "nominal_saturation", ()) for work in works):
         return Coverage(None, False, "NOMINAL_ALTERNATIVE_BOUND_REACHED", exhaustive)
     signatures = {item.key for work in works for _, _, item in work.frame_anchors(0, len(text))}
-    if not signatures or any(not work.engine.frames_by_key.get(frame) for work in works for frame in signatures):
+    if not signatures or any(not work.engine.frame_contract(frame) for work in works for frame in signatures):
         return Coverage(None, False, "UNREVIEWED_ATOMIC_FRAME_OR_SOURCE_COMPETITION", exhaustive)
     return Coverage("flat-atomic-event-layouts/v1", True, "OVERT_FRAME_AND_ROLE_LAYOUTS", exhaustive)

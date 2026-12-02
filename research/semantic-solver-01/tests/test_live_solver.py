@@ -1,4 +1,5 @@
 """Codex, 2026-12-02. Live SCVC02 adapter and semantics regressions."""
+import json
 import unittest
 
 from solver01.engine import SolverEngine
@@ -24,20 +25,20 @@ class Integration(unittest.TestCase):
         self.assertEqual({row["graph"]["operator"] for row in answer["candidates"][:2]}, {"and", "conditional"})
 
     def test_new_overt_trigger_creates_an_attested_root_in_both_arms(self):
-        # The explicit correlative precedes the consequent subject in this profile.
-        text = "一旦小王买了书，便小李看见了书"
+        text = "一旦小王买了书，小李便看见了书"
         for route in ("a", "b"):
             with self.subTest(route=route):
                 solver = SolverEngine(stage="recursive")
                 answer = solver.parse(text, route=route, trace=True)
-                self.assertEqual(answer["status"], "RESOLVED")
+                self.assertEqual(answer["status"], "PARTIAL")
                 self.assertEqual(answer["graph"]["operator"], "conditional")
+                self.assertEqual(answer["graph"]["args"][1]["roles"]["experiencer"]["name"], "小李")
                 proof = answer["trace"]["proof"]
                 self.assertTrue(all(key in proof["steps"] for row in proof["steps"].values()
                                     for key in row["premises"]))
                 self.assertIn("scoped_composition_contract", {item["rule"] for item in proof["steps"].values()})
                 disabled = SolverEngine(stage="recursive", disabled=("recursion",))
-                self.assertNotEqual(disabled.parse(text, route=route)["status"], "RESOLVED")
+                self.assertIsNone(disabled.parse(text, route=route)["graph"])
 
     def test_discourse_search_shares_only_supported_roles(self):
         engine = SolverEngine(stage="recursive")
@@ -46,6 +47,7 @@ class Integration(unittest.TestCase):
         self.assertEqual(answer["graph"]["args"][1]["roles"]["theme"]["name"], "书")
         search = answer["trace"]["branches"][0]["csp"]
         self.assertGreater(search["shared_searches"], 0)
+        json.dumps(answer, ensure_ascii=False)
 
     def test_negated_prior_does_not_supply_a_confirmed_actor(self):
         engine = SolverEngine(stage="recursive")

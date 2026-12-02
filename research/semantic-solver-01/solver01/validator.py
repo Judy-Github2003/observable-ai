@@ -204,7 +204,7 @@ class _ValidationRun:
         refs = frozenset(frame.evidence)
         if not refs or not refs & self.evidence:
             self.issue("MISSING_FRAME_EVIDENCE", path, frame.key)
-        if frame.evidence and frame.evidence[0].startswith("OA:SCVC02:MAP:"):
+        if frame.evidence and frame.evidence[0].startswith(("OA:SCVC02:MAP:", "OA:SS01:MAP:")):
             if frame.evidence[0] not in self.evidence or not refs.intersection(frame.evidence[1:]) & self.evidence:
                 self.issue("MISSING_NATIVE_FRAME_WITNESS", path, frame.key)
         roles = node.get("roles")
