@@ -28,6 +28,8 @@ class ObservedAnalysis(RecursiveScopes, DelayedBindings, Analysis):
         self.pruning = []
         self.csp = Counter()
         self.justifications = {}
+        self.fragments = []
+        self.lane = "primary"
         self.slot_domains = lru_cache(None)(self.slot_domains)
 
     def nominal(self, lo, hi):
@@ -47,15 +49,18 @@ class ObservedAnalysis(RecursiveScopes, DelayedBindings, Analysis):
             self.pruning.append({"span": [lo, hi], "route": self.route, "discarded": dropped,
                                  "reason": "SPAN_RETENTION_CAPACITY", "capacity": self.beam})
         if self.forest is not None and (lo, hi) != (0, len(self.text)):
-            for row in rows:
-                self.forest.add(row.graph, route=self.route, span=(lo, hi), construction=row.construction,
-                                evidence=row.evidence, score=row.score, complete=row.complete,
-                                uncertain=row.uncertain)
+            self.fragments.append(((lo, hi), rows))
         return rows
 
     def report(self):
-        return {**super().report(), "pruning": self.pruning,
+        return {**super().report(), "pruning": self.pruning, "generation_lane": self.lane,
                 "possible_nominal_omissions": sorted(self.nominal_saturation)}
+
+
+class RecoveryAnalysis(ObservedAnalysis):
+    """A bounded second B generator, with the same validator and decision gate."""
+    def constraint(self, lo, hi):
+        yield from Analysis.constraint(self, lo, hi)
 
 
 class SolverEngine(SourceFrameMixin, Engine):
@@ -96,20 +101,20 @@ class SolverEngine(SourceFrameMixin, Engine):
                 if text.startswith("请"):
                     g = operator("imperative", g)
                 entry = paths.setdefault(canonical(g), [])
-                entry.append((replace(item, graph=g), work.justifications.get(canonical(item.graph))))
+                entry.append((replace(item, graph=g), work.justifications.get(canonical(item.graph)), work.lane))
         rows = []
         for family in paths.values():
-            leader = max((row for row, _ in family), key=lambda row: (row.complete, row.score))
-            evidence = sorted({e for row, _ in family for e in row.evidence})
-            routes = sorted({row.route for row, _ in family})
+            leader = max((row for row, _, _ in family), key=lambda row: (row.complete, row.score))
+            evidence = sorted({e for row, _, _ in family for e in row.evidence})
+            routes = sorted({row.route for row, _, _ in family})
             rows.append({"graph": leader.graph, "routes": routes, "evidence": evidence,
                          "construction": leader.construction, "complete": leader.complete,
                          "score": leader.score + int(len(routes) == 2), "uncertain": leader.uncertain,
                          "derivations": [{"route": row.route, "evidence": row.evidence,
                                           "construction": row.construction, "complete": row.complete,
                                           "uncertain": row.uncertain,
-                                          "premises": (canonical(proof),) if proof else ()}
-                                         for row, proof in family]})
+                                          "premises": (canonical(proof),) if proof else (), "lane": lane}
+                                         for row, proof, lane in family]})
         return sorted(rows, key=lambda row: (-row["complete"], -row["score"], canonical(row["graph"])))
 
     def parse(self, text, route="joint", budget=2048, context=None, trace=False,
@@ -140,6 +145,10 @@ class SolverEngine(SourceFrameMixin, Engine):
             for arm in routes
         ]
         rows = self._ranked(works, normalized, surface)
+        if self.stage == "native" and "recovery" not in self.disabled and self.use_csp:
+            self._record_recovery(works, surface, budget, context, trace, diagnostic, beam, forest)
+            if len(works) > len(routes):
+                rows = self._ranked(works, normalized, surface)
         rows = self._retain_roots(rows, forest, works, surface)
         branches = [work.report() for work in works]
         observations = ObservedWitnesses(surface, branches) if trace else None
@@ -182,11 +191,29 @@ class SolverEngine(SourceFrameMixin, Engine):
             for witness in row["derivations"]:
                 forest.add(row["graph"], route=witness["route"], span=span, construction=witness["construction"],
                            evidence=witness["evidence"], score=row["score"], complete=witness["complete"],
-                           uncertain=witness["uncertain"], premises=witness["premises"])
+                           uncertain=witness["uncertain"], premises=witness["premises"], lane=witness["lane"])
         for work in works:
+            for fragment_span, fragments in work.fragments:
+                for fragment in fragments:
+                    forest.add(fragment.graph, route=work.route, span=fragment_span,
+                               construction=fragment.construction, evidence=fragment.evidence,
+                               score=fragment.score, complete=fragment.complete, uncertain=fragment.uncertain,
+                               lane=work.lane)
             for omission in work.pruning:
                 forest.note_omission(omission["reason"], route=work.route, span=omission["span"])
         return forest.ranked(span)
+
+    def _record_recovery(self, works, surface, budget, context, trace, diagnostic, beam, forest):
+        if any(row.complete and not row.uncertain for work in works
+               for row in work.clause(0, len(surface))):
+            return
+        remaining = min(384, budget - sum(work.used for work in works))
+        if remaining < 32 or not any(work.route == "b" for work in works):
+            return
+        work = RecoveryAnalysis(self, surface, "b", remaining, context or {}, trace,
+                                beam, diagnostic, forest=forest)
+        work.lane = "inherited-b-recovery"
+        works.append(work)
 
     def _validate(self, row, surface, observations):
         if "validator" in self.disabled:

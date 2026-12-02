@@ -20,6 +20,7 @@ class Derivation:
     score: int
     complete: bool
     uncertain: bool
+    lane: str
 
 
 @dataclass(slots=True)
@@ -31,7 +32,7 @@ class PackedAlternative:
     @property
     def leader(self):
         return min(self.derivations, key=lambda d: (
-            not d.complete, d.uncertain, -d.score, d.route, d.construction, d.evidence, d.premises
+            not d.complete, d.uncertain, -d.score, d.route, d.construction, d.evidence, d.premises, d.lane
         ))
 
 
@@ -108,7 +109,7 @@ class PackedForest:
         self.truncated |= incomplete
 
     def add(self, graph, *, route, span, construction, evidence=(), score=0,
-            complete=False, uncertain=False, premises=()):
+            complete=False, uncertain=False, premises=(), lane="primary"):
         span = tuple(span)
         if len(span) != 2 or not 0 <= span[0] < span[1]:
             raise ValueError("packing requires a nonempty normalized span")
@@ -128,7 +129,7 @@ class PackedForest:
         bucket = self._buckets.get(span, {})
         packed = bucket.get(ref.identity)
         derivation = Derivation(route, construction, tuple(sorted(set(evidence))), tuple(premises),
-                                score, complete, uncertain)
+                                score, complete, uncertain, lane)
         if packed is not None:
             packed.derivations.setdefault(derivation, None)
             self._duplicates += 1

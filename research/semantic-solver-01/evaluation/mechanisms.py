@@ -37,6 +37,7 @@ VARIANTS = {
     "old-retention": ("retention",), "no-csp": ("csp",), "no-propagation": ("type-propagation",),
     "no-role-filter": ("role-constraints",), "no-scope-search": ("scope-constraints",),
     "no-recursion": ("recursion",), "no-native": ("native-typed-frames",),
+    "no-recovery": ("recovery",),
 }
 
 

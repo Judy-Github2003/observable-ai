@@ -32,7 +32,8 @@ def derive(text, rows, validations, coverage, status, reason):
                 premises.append(step("scoped_composition_contract", operands,
                                      {k: v for k, v in value.items() if k != "operands"}, refs))
             parents.append(step("route_proposal", (input_id, *premises),
-                                {"route": derivation["route"], "construction": derivation["construction"]}, refs))
+                                {"route": derivation["route"], "construction": derivation["construction"],
+                                 "lane": derivation.get("lane", "primary")}, refs))
         if not parents:
             parents = [input_id]
         expanded = step("semantic_composition", parents, {

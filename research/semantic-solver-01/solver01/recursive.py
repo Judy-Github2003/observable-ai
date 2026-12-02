@@ -180,6 +180,7 @@ class RecursiveScopes:
         self.csp.update(child.csp)
         self.exhausted |= child.exhausted
         self.pruning.extend(child.pruning)
+        self.fragments.extend(child.fragments)
         self.note("local_controller_scope", span=(lo, hi), used=child.used,
                   suppressed="outer_dialogue_subject", operations=child.report())
         return result
