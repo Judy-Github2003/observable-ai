@@ -1,6 +1,6 @@
 """Codex, 2026-12-02. Deterministic request-level derivation records."""
 from hashlib import sha256
-from json import dumps
+from json import dumps, loads
 
 
 def stable(value):
@@ -20,10 +20,19 @@ def derive(text, rows, validations, coverage, status, reason):
     input_id = step("normalized_input", (), {"span": [0, len(text)], "text": text})
     validator_ids = []
     for row, validation in zip(rows, validations):
-        parents = [step("route_proposal", (input_id,), {"route": arm,
-                          "derivation": derivation}, derivation.get("evidence", ()))
-                   for derivation in row.get("derivations", ())
-                   for arm in (derivation.get("route"),)]
+        parents = []
+        for derivation in row.get("derivations", ()):
+            refs = derivation.get("evidence", ())
+            premises = []
+            for encoded in derivation.get("premises", ()):
+                value = loads(encoded)
+                operands = [step("operand_candidate", (input_id,),
+                                 {"span": span, "graph": loads(graph), "route": derivation["route"]})
+                            for span, graph in zip(value["operand_spans"], value["operands"])]
+                premises.append(step("scoped_composition_contract", operands,
+                                     {k: v for k, v in value.items() if k != "operands"}, refs))
+            parents.append(step("route_proposal", (input_id, *premises),
+                                {"route": derivation["route"], "construction": derivation["construction"]}, refs))
         if not parents:
             parents = [input_id]
         expanded = step("semantic_composition", parents, {

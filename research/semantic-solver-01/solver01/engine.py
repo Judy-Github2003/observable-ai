@@ -11,12 +11,13 @@ from .coverage import certify
 from .binding import DelayedBindings
 from .decision import decide
 from .derive import derive
+from .recursive import RecursiveScopes
 from .validator import GraphValidator
 
 STAGES = ("proof", "forest", "csp", "recursive", "native")
 
 
-class ObservedAnalysis(DelayedBindings, Analysis):
+class ObservedAnalysis(RecursiveScopes, DelayedBindings, Analysis):
     """Observe SCVC02's real memoized span operations without changing their meaning."""
     def __init__(self, *args, forest=None, **kwargs):
         super().__init__(*args, **kwargs)
@@ -24,6 +25,7 @@ class ObservedAnalysis(DelayedBindings, Analysis):
         self.nominal_saturation = set()
         self.pruning = []
         self.csp = Counter()
+        self.justifications = {}
         self.slot_domains = lru_cache(None)(self.slot_domains)
 
     def nominal(self, lo, hi):
@@ -63,6 +65,7 @@ class SolverEngine(Engine):
         self.stage = stage
         self.shadow = shadow
         self.use_csp = stage in {"csp", "recursive", "native"} and "csp" not in self.disabled
+        self.use_recursion = stage in {"recursive", "native"} and "recursion" not in self.disabled
         self.validator = GraphValidator(self.frame_contract)
 
     def _forest(self):
@@ -91,19 +94,20 @@ class SolverEngine(Engine):
                 if text.startswith("请"):
                     g = operator("imperative", g)
                 entry = paths.setdefault(canonical(g), [])
-                entry.append(replace(item, graph=g))
+                entry.append((replace(item, graph=g), work.justifications.get(canonical(item.graph))))
         rows = []
         for family in paths.values():
-            leader = max(family, key=lambda row: (row.complete, row.score))
-            evidence = sorted({e for row in family for e in row.evidence})
-            routes = sorted({row.route for row in family})
+            leader = max((row for row, _ in family), key=lambda row: (row.complete, row.score))
+            evidence = sorted({e for row, _ in family for e in row.evidence})
+            routes = sorted({row.route for row, _ in family})
             rows.append({"graph": leader.graph, "routes": routes, "evidence": evidence,
                          "construction": leader.construction, "complete": leader.complete,
                          "score": leader.score + int(len(routes) == 2), "uncertain": leader.uncertain,
                          "derivations": [{"route": row.route, "evidence": row.evidence,
                                           "construction": row.construction, "complete": row.complete,
                                           "uncertain": row.uncertain,
-                                          "premises": ()} for row in family]})
+                                          "premises": (canonical(proof),) if proof else ()}
+                                         for row, proof in family]})
         return sorted(rows, key=lambda row: (-row["complete"], -row["score"], canonical(row["graph"])))
 
     def parse(self, text, route="joint", budget=2048, context=None, trace=False,

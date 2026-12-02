@@ -22,7 +22,8 @@ def decide(records, validations, coverage):
     if len(complete) > 1:
         return "AMBIGUOUS", None, "MULTIPLE_VALID_COMPLETE_GRAPHS"
     if (len(complete) == 1 and coverage.complete and coverage.search_exhaustive
-            and all(view.complete or not view.valid for view in validations)):
+            and all((view.complete and not row["uncertain"]) or not view.valid
+                    for row, view in zip(records, validations))):
         return "RESOLVED", complete[0]["graph"], "UNIQUE_IN_CERTIFIED_FAMILY"
     if supported or not coverage.search_exhaustive:
         graph = (complete or supported)[0]["graph"] if supported else None

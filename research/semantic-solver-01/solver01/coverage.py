@@ -4,18 +4,25 @@ A proof is scoped to explicit atomic layouts on an unmodified, closed lexical
 inventory. Unknown or source-dependent segmentation remains open.
 """
 from scvc02.engine import LAYOUTS, QUESTION
-from scvc02.scope import CONTRACTS
+from scvc02.scope import proposals
 
 from .decision import Coverage
+from .recursive import additional_scopes
 
-_FREE_CUES = frozenset(cue for rule in CONTRACTS for cue in (*rule.heads, *rule.pivots)
-                       if cue and cue not in {"，", "；"})
-_SETTINGS = {"T:question-variable", "T:speech-participant"}
 _CERTIFIED_LAYOUTS = {spec.key for spec in LAYOUTS} - {"ellipsis", "ellipsis-recipient", "topic-question"}
 
 
 def certify(text, works, rows, exhaustive, context):
-    open_scope = set("。；？！“”") & set(text) or any(cue in text for cue in _FREE_CUES)
+    roots = tuple(additional_scopes(text, 0, len(text)))
+    if len(roots) == 1 and not context and rows and all(
+        row["graph"].get("operator") == roots[0].operator
+        and roots[0].contract_id in row["evidence"]
+        and all(child.get("kind") == "event" for child in row["graph"].get("args", ()))
+        for row in rows
+    ):
+        return Coverage("overt-correlative-atomic-operands/v1", True,
+                        "LEXICALIZED_OPERATOR_AND_TWO_ATOMIC_OPERANDS", exhaustive)
+    open_scope = set("。；？！“”") & set(text) or bool(proposals(text, 0, len(text)))
     if context or not text or open_scope or any(cue in text for cue in QUESTION):
         return Coverage(None, False, "OUTSIDE_ATOMIC_SURFACE_CONTRACT", exhaustive)
     if not rows or not all(
