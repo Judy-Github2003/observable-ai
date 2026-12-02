@@ -1,0 +1,134 @@
+[
+  {
+    "path": "README.md",
+    "type": "blob",
+    "size": 2056,
+    "sha": "3b7c688ab7f3efa3d20ff73848e12be44f15c5af"
+  },
+  {
+    "path": "conll2flat.py",
+    "type": "blob",
+    "size": 1281,
+    "sha": "1ab071681ecddf18e4742a10da28be940539e9c8"
+  },
+  {
+    "path": "evaluate.py",
+    "type": "blob",
+    "size": 14393,
+    "sha": "3f856b07f6fbc1d96bbcc4e3d2dc4dbc2578fc38"
+  },
+  {
+    "path": "flat",
+    "type": "tree",
+    "size": null,
+    "sha": "4b7c7e32f224b50c3ac2c43c702a6057518bbfc7"
+  },
+  {
+    "path": "flat/test",
+    "type": "tree",
+    "size": null,
+    "sha": "0617e800cfa59c01ee1ab5bedab84c9793864419"
+  },
+  {
+    "path": "flat/test/news.test.flat.txt",
+    "type": "blob",
+    "size": 1340651,
+    "sha": "3df6aa20d72a3a1d7b90a338e021c14fa5e03b88"
+  },
+  {
+    "path": "flat/test/text.test.flat.txt",
+    "type": "blob",
+    "size": 1344685,
+    "sha": "234ab7280849faabef748d6572843002c48ff49c"
+  },
+  {
+    "path": "flat/train",
+    "type": "tree",
+    "size": null,
+    "sha": "c88e6578645cd6e1ec0ced002c9423d42995e887"
+  },
+  {
+    "path": "flat/train/news.train.flat.txt",
+    "type": "blob",
+    "size": 9840070,
+    "sha": "14d899ec1a82d7643a0c502fec8a87964648be63"
+  },
+  {
+    "path": "flat/train/text.train.flat.txt",
+    "type": "blob",
+    "size": 4765694,
+    "sha": "725f4f16f64a88bf2b5f7717248f57fa4d325239"
+  },
+  {
+    "path": "flat/validation",
+    "type": "tree",
+    "size": null,
+    "sha": "a1a97b450975af9b47b2c78f1b3e9a5211518d08"
+  },
+  {
+    "path": "flat/validation/news.valid.flat.txt",
+    "type": "blob",
+    "size": 610482,
+    "sha": "2d83c77d5b25f7a06b888a102202de958f2995a2"
+  },
+  {
+    "path": "flat/validation/text.valid.flat.txt",
+    "type": "blob",
+    "size": 681267,
+    "sha": "7da1846b7c815145f6a8abafa20a38e446a8bcbc"
+  },
+  {
+    "path": "test",
+    "type": "tree",
+    "size": null,
+    "sha": "abaa61911f9a61fa01e0cca51a0b3bf834e734b8"
+  },
+  {
+    "path": "test/news.test.conll",
+    "type": "blob",
+    "size": 1192371,
+    "sha": "f693cf2d4d10118c9120a6af440faf1a872fcb35"
+  },
+  {
+    "path": "test/text.test.conll",
+    "type": "blob",
+    "size": 1202218,
+    "sha": "c3572f5b71cbb70925cfb33dff81cec61edf0738"
+  },
+  {
+    "path": "train",
+    "type": "tree",
+    "size": null,
+    "sha": "35899dfab524ab4a29c56253a7001a3c0442cbbc"
+  },
+  {
+    "path": "train/news.train.conll",
+    "type": "blob",
+    "size": 8794862,
+    "sha": "3ad5ecda43faa6f598501f811d9e99cc145a5e6d"
+  },
+  {
+    "path": "train/text.train.conll",
+    "type": "blob",
+    "size": 4265542,
+    "sha": "564b93574e2db1a27eca4880c31129f116a1b084"
+  },
+  {
+    "path": "validation",
+    "type": "tree",
+    "size": null,
+    "sha": "f163930cc68219373f0795e5898ac99007126703"
+  },
+  {
+    "path": "validation/news.valid.conll",
+    "type": "blob",
+    "size": 543124,
+    "sha": "63c6fc61428c3e5fe28815231d71de254f44a32c"
+  },
+  {
+    "path": "validation/text.valid.conll",
+    "type": "blob",
+    "size": 609085,
+    "sha": "292f78046214da046384ee29d46cd6cb50c884c8"
+  }
+]

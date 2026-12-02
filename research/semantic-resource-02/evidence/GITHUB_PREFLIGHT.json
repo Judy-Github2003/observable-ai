@@ -1,0 +1,39 @@
+{
+  "repository": "Judy-Github2003/observable-ai",
+  "original_checkout": {
+    "branch": "codex/ol03-sw-closeout",
+    "head": "b9c1c820885a68ef0c29a8d9813219232841ac99",
+    "preexisting_tracked_modified": 6,
+    "preexisting_untracked": true
+  },
+  "previous_branch": "research/semantic-content-01",
+  "previous_local_sha": "da27421d33d2e751b2535d35a817614a0e02c7a1",
+  "previous_remote_sha": "da27421d33d2e751b2535d35a817614a0e02c7a1",
+  "pr": {
+    "number": 6,
+    "state": "OPEN",
+    "url": "https://github.com/Judy-Github2003/observable-ai/pull/6",
+    "headRefName": "research/semantic-content-01",
+    "headRefOid": "da27421d33d2e751b2535d35a817614a0e02c7a1",
+    "baseRefName": "research/semantic-foundation-01",
+    "baseRefOid": "428922d03f43174338900513cc67ee3e69ec15b2"
+  },
+  "new_branch": "research/semantic-resource-02",
+  "taskpack": {
+    "sha256": "2b9182b3ce0003a20b69f1a1b4aad5c45c2b37367874e1cafcf319be2ccd081f",
+    "crc_verified": true,
+    "listed_size_and_hash_matches": 15,
+    "manifest_self_excluded": true
+  },
+  "research_console": {
+    "preflight": "AUTHORIZED",
+    "workstate": "SYNCHRONIZED",
+    "patches_used": 0,
+    "patches_allowed": 1,
+    "events": [
+      "ev-1796119769016-349621",
+      "ev-1796119769022-83e5f7",
+      "ev-1796119769027-f49f65"
+    ]
+  }
+}

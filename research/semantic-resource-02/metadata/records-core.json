@@ -1,0 +1,1848 @@
+[
+  {
+    "access_status": "LOCAL_ALREADY_PRESENT",
+    "actual_local_scope": {
+      "kind_counts": {
+        "lexical_entry": 82660,
+        "lexical_sense": 105175,
+        "lexicon_metadata": 2,
+        "synset": 46189
+      },
+      "normalized_rows": 234026
+    },
+    "annotation_focus": [
+      "lexical_entry",
+      "lexical_sense",
+      "synset"
+    ],
+    "decision": "REUSE_LOCAL",
+    "files": [
+      {
+        "bytes": 2902528,
+        "path": "build/nlp-foundation-01/raw/lexical/cow-1.1.tar.xz",
+        "sha256": "93e9357dda50a38ce626904c2229479afa177df74d9c504aebfeba06ff2f241e"
+      },
+      {
+        "bytes": 377097971,
+        "path": "build/nlp-foundation-01/normalized/COW-1.1.jsonl",
+        "sha256": "17558fa34235d18892078158dac05c915cf9623510a5e2169f022dc176afbe79"
+      }
+    ],
+    "language_profiles": [
+      "zh",
+      "zh-Hant"
+    ],
+    "local_path": "build/nlp-foundation-01/raw/lexical/cow-1.1.tar.xz",
+    "local_status": "PRESENT_HASH_VERIFIED",
+    "notes": [
+      "本地 WN-LMF 原始数据库与规范化文件均核对；独立义项不按表面去重。固定版仍沿用本地发布包的原始声明。"
+    ],
+    "official_url": "https://bond-lab.github.io/cow/",
+    "reported_scope": {},
+    "resource_id": "COW-1.1",
+    "resource_type": "LEXICON",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": null,
+      "annotation_license": "COW 专用许可（软件和数据库），保留完整署名及免责声明",
+      "code_license": "COW 专用许可",
+      "data_license": "COW 专用许可（软件和数据库），保留完整署名及免责声明",
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "CLEAR_FOR_LOCAL_RESEARCH",
+    "title": "Chinese Open WordNet 1.1",
+    "version": "1.1"
+  },
+  {
+    "access_status": "LOCAL_ALREADY_PRESENT",
+    "actual_local_scope": {
+      "kind_counts": {
+        "sememe": 2540,
+        "sememe_relation": 3316,
+        "sememe_sense": 237974
+      },
+      "normalized_rows": 243830
+    },
+    "annotation_focus": [
+      "sense",
+      "sememe",
+      "role"
+    ],
+    "decision": "REUSE_LOCAL",
+    "files": [
+      {
+        "bytes": 74698239,
+        "path": "build/nlp-foundation-01/raw/lexical/resources.zip",
+        "sha256": "daaa31e2627e099e03ce15371f472c6f9ec5b3aac71a4e5e2ab5c4f4f38c44d4"
+      },
+      {
+        "bytes": 551161565,
+        "path": "build/nlp-foundation-01/normalized/HOWNET-OPEN.jsonl",
+        "sha256": "c8802e4220fd073fe449c5742007a4f6a7c86e362c0086d1c61cb8b09ab9d3e0"
+      }
+    ],
+    "language_profiles": [
+      "zh",
+      "en"
+    ],
+    "local_path": "build/nlp-foundation-01/raw/lexical/resources.zip",
+    "local_status": "PRESENT_HASH_VERIFIED",
+    "notes": [
+      "继续复用本机已冻结文件计算本地词形数，只公开聚合；不推导义项对齐。"
+    ],
+    "official_url": "https://github.com/thunlp/OpenHowNet",
+    "reported_scope": {},
+    "resource_id": "HOWNET-OPEN",
+    "resource_type": "LEXICON",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": null,
+      "annotation_license": "项目方邀请科研使用并要求引用；独立下载的词典原始载荷许可未明确",
+      "code_license": "MIT（API 代码）",
+      "data_license": "项目方邀请科研使用并要求引用；独立下载的词典原始载荷许可未明确",
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "CLEAR_FOR_LOCAL_RESEARCH",
+    "title": "OpenHowNet 核心词义与义原",
+    "version": "official-api-sha256-daaa31e2627e"
+  },
+  {
+    "access_status": "LOCAL_ALREADY_PRESENT",
+    "actual_local_scope": {
+      "kind_counts": {
+        "lexical_entry": 156584,
+        "lexical_sense": 206978,
+        "lexicon_metadata": 36,
+        "synset": 117659
+      },
+      "normalized_rows": 481257
+    },
+    "annotation_focus": [
+      "synset",
+      "lexical_sense"
+    ],
+    "decision": "REUSE_LOCAL",
+    "files": [
+      {
+        "bytes": 11288332,
+        "path": "build/nlp-foundation-01/raw/lexical/omw-en-2.0.tar.xz",
+        "sha256": "0e09dfb7f096bc3f10b9de68ffecf13839fa22ae46fd9b227cec890d204ca1dc"
+      },
+      {
+        "bytes": 974508932,
+        "path": "build/nlp-foundation-01/normalized/OMW-EN-2.0.jsonl",
+        "sha256": "cf1a799f6283efefeb9006fbf01ad0eb48fb75829f3957362d5741635d5c841e"
+      }
+    ],
+    "language_profiles": [
+      "en"
+    ],
+    "local_path": "build/nlp-foundation-01/raw/lexical/omw-en-2.0.tar.xz",
+    "local_status": "PRESENT_HASH_VERIFIED",
+    "notes": [
+      "English WordNet 词义映射参考，不能当作中文原生标注。"
+    ],
+    "official_url": "https://github.com/omwn/omw-data",
+    "reported_scope": {},
+    "resource_id": "OMW-EN-2.0",
+    "resource_type": "LEXICON",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": null,
+      "annotation_license": "WordNet License",
+      "code_license": null,
+      "data_license": "WordNet License",
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "CLEAR_FOR_LOCAL_RESEARCH",
+    "title": "Open Multilingual Wordnet English 2.0",
+    "version": "2.0"
+  },
+  {
+    "access_status": "LOCAL_ALREADY_PRESENT",
+    "actual_local_scope": {
+      "kind_counts": {
+        "archive_member_header": 8,
+        "exception_form": 5952,
+        "lemma_index": 155287,
+        "lexical_sense": 206941,
+        "lexicon_metadata": 45,
+        "synset": 117659
+      },
+      "normalized_rows": 485892
+    },
+    "annotation_focus": [
+      "synset",
+      "lexical_sense"
+    ],
+    "decision": "REUSE_LOCAL",
+    "files": [
+      {
+        "bytes": 11537239,
+        "path": "build/nlp-foundation-01/raw/lexical/WordNet-3.0.tar.gz",
+        "sha256": "640db279c949a88f61f851dd54ebbb22d003f8b90b85267042ef85a3781d3a52"
+      },
+      {
+        "bytes": 773324660,
+        "path": "build/nlp-foundation-01/normalized/PWN-3.0.jsonl",
+        "sha256": "f4a2dc8d2ca1407138a1c6acf3332eb94277077e3f644814e0a90ce09e475910"
+      }
+    ],
+    "language_profiles": [
+      "en"
+    ],
+    "local_path": "build/nlp-foundation-01/raw/lexical/WordNet-3.0.tar.gz",
+    "local_status": "PRESENT_HASH_VERIFIED",
+    "notes": [
+      "本机英文词义参照。"
+    ],
+    "official_url": "https://wordnet.princeton.edu/license-and-commercial-use",
+    "reported_scope": {},
+    "resource_id": "PWN-3.0",
+    "resource_type": "LEXICON",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": null,
+      "annotation_license": "WordNet License",
+      "code_license": "WordNet License",
+      "data_license": "WordNet License",
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "CLEAR_FOR_LOCAL_RESEARCH",
+    "title": "Princeton WordNet 3.0",
+    "version": "3.0"
+  },
+  {
+    "access_status": "LOCAL_ALREADY_PRESENT",
+    "actual_local_scope": {
+      "kind_counts": {
+        "archive_member_header": 8,
+        "exception_form": 5952,
+        "lemma_index": 155467,
+        "lexical_sense": 207235,
+        "synset": 117791
+      },
+      "normalized_rows": 486453
+    },
+    "annotation_focus": [
+      "synset",
+      "lexical_sense"
+    ],
+    "decision": "REUSE_LOCAL",
+    "files": [
+      {
+        "bytes": 16358468,
+        "path": "build/nlp-foundation-01/raw/lexical/wn3.1.dict.tar.gz",
+        "sha256": "3f7d8be8ef6ecc7167d39b10d66954ec734280b5bdcd57f7d9eafe429d11c22a"
+      },
+      {
+        "bytes": 767972022,
+        "path": "build/nlp-foundation-01/normalized/PWN-3.1.jsonl",
+        "sha256": "7790e95ca82754fc5b10e4b1aed849d2fac4cc3362cad90337fefb2f7a0f8cdd"
+      }
+    ],
+    "language_profiles": [
+      "en"
+    ],
+    "local_path": "build/nlp-foundation-01/raw/lexical/wn3.1.dict.tar.gz",
+    "local_status": "PRESENT_HASH_VERIFIED",
+    "notes": [
+      "与 3.0 保留版本区别。"
+    ],
+    "official_url": "https://wordnet.princeton.edu/license-and-commercial-use",
+    "reported_scope": {},
+    "resource_id": "PWN-3.1",
+    "resource_type": "LEXICON",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": null,
+      "annotation_license": "WordNet License",
+      "code_license": "WordNet License",
+      "data_license": "WordNet License",
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "CLEAR_FOR_LOCAL_RESEARCH",
+    "title": "Princeton WordNet 3.1",
+    "version": "3.1"
+  },
+  {
+    "access_status": "LOCAL_ALREADY_PRESENT",
+    "actual_local_scope": {
+      "files": 7,
+      "prior_projection_sentence_rows": 4997
+    },
+    "annotation_focus": [
+      "UD syntax",
+      "morphology"
+    ],
+    "decision": "REUSE_LOCAL",
+    "files": [
+      {
+        "bytes": 2524307,
+        "path": "build/semantic-foundation-01/private/raw/UD-GSDSIMP/repository.zip",
+        "sha256": "fd65570687cb27e90c0c6e5036160794fd32195c8fbc4e6b90733224100c2272"
+      },
+      {
+        "bytes": 202,
+        "path": "build/semantic-foundation-01/private/raw/UD-GSDSIMP/UD_Chinese-GSDSimp-9cec74a70258bd354327d40a8e9837d942d88f85/LICENSE.txt",
+        "sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79"
+      },
+      {
+        "bytes": 3105,
+        "path": "build/semantic-foundation-01/private/raw/UD-GSDSIMP/UD_Chinese-GSDSimp-9cec74a70258bd354327d40a8e9837d942d88f85/README.md",
+        "sha256": "02287bdf80282151d8ca7ef3c3f7a3c3b98609f7266f145e3e3dd0a05693abd3"
+      },
+      {
+        "bytes": 5996,
+        "path": "build/semantic-foundation-01/private/raw/UD-GSDSIMP/UD_Chinese-GSDSimp-9cec74a70258bd354327d40a8e9837d942d88f85/stats.xml",
+        "sha256": "f67d5eb3a8b43fca78a64a4f78d76ee7b3906b3a869fcba7ae77ade2c83c0f9e"
+      },
+      {
+        "bytes": 1195378,
+        "path": "build/semantic-foundation-01/private/raw/UD-GSDSIMP/UD_Chinese-GSDSimp-9cec74a70258bd354327d40a8e9837d942d88f85/zh_gsdsimp-ud-dev.conllu",
+        "sha256": "bd494a95dc3ba35005141daf44f35f51b5bc3497c6921fc2af419313e01857b1"
+      },
+      {
+        "bytes": 1136615,
+        "path": "build/semantic-foundation-01/private/raw/UD-GSDSIMP/UD_Chinese-GSDSimp-9cec74a70258bd354327d40a8e9837d942d88f85/zh_gsdsimp-ud-test.conllu",
+        "sha256": "5af5c5b74afb334f2d4f6e95e32764a22569c809726edaa2be59761616452f0b"
+      },
+      {
+        "bytes": 9321026,
+        "path": "build/semantic-foundation-01/private/raw/UD-GSDSIMP/UD_Chinese-GSDSimp-9cec74a70258bd354327d40a8e9837d942d88f85/zh_gsdsimp-ud-train.conllu",
+        "sha256": "afa9d230acde5173c779d9a1b270a1da0c2174df47fbc74151c4c9958d113d02"
+      }
+    ],
+    "language_profiles": [
+      "cmn-Hans"
+    ],
+    "local_path": "build/semantic-foundation-01/private/raw/UD-GSDSIMP/repository.zip",
+    "local_status": "PRESENT_HASH_VERIFIED",
+    "notes": [
+      "书面维基，繁转简的平行元数据保留"
+    ],
+    "official_url": "https://universaldependencies.org/treebanks/zh_gsdsimp/index.html",
+    "reported_scope": {},
+    "resource_id": "UD-GSDSIMP",
+    "resource_type": "TREEBANK",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": null,
+      "annotation_license": "CC BY-SA 4.0",
+      "code_license": null,
+      "data_license": "CC BY-SA 4.0",
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "CLEAR_FOR_PUBLIC_REUSE",
+    "title": "UD Chinese GSDSimp",
+    "version": "r2.19"
+  },
+  {
+    "access_status": "LOCAL_ALREADY_PRESENT",
+    "actual_local_scope": {
+      "files": 5,
+      "prior_projection_sentence_rows": 2291
+    },
+    "annotation_focus": [
+      "UD syntax",
+      "morphology"
+    ],
+    "decision": "REUSE_LOCAL",
+    "files": [
+      {
+        "bytes": 825944,
+        "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-BEGINNER/repository.zip",
+        "sha256": "05ca0aca9bdb5c54d92a3938218ffbd9459e8b079815f22c65c1a5bc124e6ce5"
+      },
+      {
+        "bytes": 801,
+        "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-BEGINNER/UD_Chinese-Beginner-1897cec0077a0a8cd20beec73a456c6ee92f4722/LICENSE.txt",
+        "sha256": "8e52de6d28cf096aa72b129e798ff61b716813fba109f78bb4d8b81fcdb8cd4e"
+      },
+      {
+        "bytes": 3709,
+        "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-BEGINNER/UD_Chinese-Beginner-1897cec0077a0a8cd20beec73a456c6ee92f4722/README.md",
+        "sha256": "455d56f6d509c2ef12e5c1195ab021292c0fdffa7a704f9a3202006c25389dc2"
+      },
+      {
+        "bytes": 5205,
+        "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-BEGINNER/UD_Chinese-Beginner-1897cec0077a0a8cd20beec73a456c6ee92f4722/stats.xml",
+        "sha256": "d633886b35b486871e720cffa9dc30f42169a30594ef3a0e205ebbe924e39ef4"
+      },
+      {
+        "bytes": 2399413,
+        "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-BEGINNER/UD_Chinese-Beginner-1897cec0077a0a8cd20beec73a456c6ee92f4722/zh_beginner-ud-test.conllu",
+        "sha256": "cf867de93fd211bf9de4b3bf059ff2734ae7b4c364f2849468a0f2b8b11b7489"
+      }
+    ],
+    "language_profiles": [
+      "cmn-Hans-teaching"
+    ],
+    "local_path": "build/semantic-foundation-01/private/raw/UD-CHINESE-BEGINNER/repository.zip",
+    "local_status": "PRESENT_HASH_VERIFIED",
+    "notes": [
+      "Chinese Grammar Wiki 分级教材"
+    ],
+    "official_url": "https://universaldependencies.org/treebanks/zh_beginner/index.html",
+    "reported_scope": {},
+    "resource_id": "UD-CHINESE-BEGINNER",
+    "resource_type": "TREEBANK",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": null,
+      "annotation_license": "CC BY-NC-SA 3.0",
+      "code_license": null,
+      "data_license": "CC BY-NC-SA 3.0",
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "NONCOMMERCIAL_ONLY",
+    "title": "UD Chinese Beginner",
+    "version": "r2.19"
+  },
+  {
+    "access_status": "LOCAL_ALREADY_PRESENT",
+    "actual_local_scope": {
+      "files": 5,
+      "prior_projection_sentence_rows": 958
+    },
+    "annotation_focus": [
+      "UD syntax",
+      "morphology"
+    ],
+    "decision": "REUSE_LOCAL",
+    "files": [
+      {
+        "bytes": 166408,
+        "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-HK/repository.zip",
+        "sha256": "6d4ff8e2d9207323e0d79de2cecc018c5b7b3a9d8e81555d3d7db22c572c5f2e"
+      },
+      {
+        "bytes": 202,
+        "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-HK/UD_Chinese-HK-72dbb27668c13daa1fb456a14af823d445dc4c3a/LICENSE.txt",
+        "sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79"
+      },
+      {
+        "bytes": 5228,
+        "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-HK/UD_Chinese-HK-72dbb27668c13daa1fb456a14af823d445dc4c3a/README.md",
+        "sha256": "9cc01e2a1cdfc9baa9a7a34a8ce7ce68a7fc2a407c59ad7d2505064aee3c72b3"
+      },
+      {
+        "bytes": 4736,
+        "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-HK/UD_Chinese-HK-72dbb27668c13daa1fb456a14af823d445dc4c3a/stats.xml",
+        "sha256": "b2205e4f98724cb63a151aa4eb99494173a3dce10604100d7f6011b6d113d85a"
+      },
+      {
+        "bytes": 942232,
+        "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-HK/UD_Chinese-HK-72dbb27668c13daa1fb456a14af823d445dc4c3a/zh_hk-ud-test.conllu",
+        "sha256": "a71ff348dd1e45c2cd525ed537a78d6c4b6c5edc15a19641bedc0a8465de820e"
+      }
+    ],
+    "language_profiles": [
+      "cmn-Hant-HK"
+    ],
+    "local_path": "build/semantic-foundation-01/private/raw/UD-CHINESE-HK/repository.zip",
+    "local_status": "PRESENT_HASH_VERIFIED",
+    "notes": [
+      "香港电影字幕和立法会记录的繁体中文层，与 Cantonese HK 平行"
+    ],
+    "official_url": "https://universaldependencies.org/treebanks/zh_hk/index.html",
+    "reported_scope": {},
+    "resource_id": "UD-CHINESE-HK",
+    "resource_type": "TREEBANK",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": null,
+      "annotation_license": "CC BY-SA 4.0",
+      "code_license": null,
+      "data_license": "CC BY-SA 4.0",
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "CLEAR_FOR_PUBLIC_REUSE",
+    "title": "UD Chinese HK",
+    "version": "r2.19"
+  },
+  {
+    "access_status": "LOCAL_ALREADY_PRESENT",
+    "actual_local_scope": {
+      "files": 5,
+      "prior_projection_sentence_rows": 929
+    },
+    "annotation_focus": [
+      "UD syntax",
+      "morphology"
+    ],
+    "decision": "REUSE_LOCAL",
+    "files": [
+      {
+        "bytes": 126177,
+        "path": "build/semantic-foundation-01/private/raw/UD-YUE-HK/repository.zip",
+        "sha256": "f44c0dd2c15b7931144369b33459f2d96503b80493574bb97bee88ab3b329100"
+      },
+      {
+        "bytes": 202,
+        "path": "build/semantic-foundation-01/private/raw/UD-YUE-HK/UD_Cantonese-HK-2704e22cadefe2d16968685b8c7d727e312ee14b/LICENSE.txt",
+        "sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79"
+      },
+      {
+        "bytes": 5114,
+        "path": "build/semantic-foundation-01/private/raw/UD-YUE-HK/UD_Cantonese-HK-2704e22cadefe2d16968685b8c7d727e312ee14b/README.md",
+        "sha256": "2067d1face9c636e49a5d3cdc36fd894dfb0cae0850e22decb829ce9b871e44c"
+      },
+      {
+        "bytes": 4726,
+        "path": "build/semantic-foundation-01/private/raw/UD-YUE-HK/UD_Cantonese-HK-2704e22cadefe2d16968685b8c7d727e312ee14b/stats.xml",
+        "sha256": "74c6fb02b89e3604e648ae831b2c9121516aa0ab53a0d972ef8f771fcfd44047"
+      },
+      {
+        "bytes": 757406,
+        "path": "build/semantic-foundation-01/private/raw/UD-YUE-HK/UD_Cantonese-HK-2704e22cadefe2d16968685b8c7d727e312ee14b/yue_hk-ud-test.conllu",
+        "sha256": "ffbd48ca7ff269ca162e285d6142a48ab90897f49c42ced838f9712c4bf4df2b"
+      }
+    ],
+    "language_profiles": [
+      "yue-Hant-HK"
+    ],
+    "local_path": "build/semantic-foundation-01/private/raw/UD-YUE-HK/repository.zip",
+    "local_status": "PRESENT_HASH_VERIFIED",
+    "notes": [
+      "粤语平行样本"
+    ],
+    "official_url": "https://universaldependencies.org/treebanks/yue_hk/index.html",
+    "reported_scope": {},
+    "resource_id": "UD-YUE-HK",
+    "resource_type": "TREEBANK",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": null,
+      "annotation_license": "CC BY-SA 4.0",
+      "code_license": null,
+      "data_license": "CC BY-SA 4.0",
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "CLEAR_FOR_PUBLIC_REUSE",
+    "title": "UD Cantonese HK",
+    "version": "r2.19"
+  },
+  {
+    "access_status": "LOCAL_ALREADY_PRESENT",
+    "actual_local_scope": {
+      "files": 5,
+      "prior_projection_sentence_rows": 451
+    },
+    "annotation_focus": [
+      "UD syntax",
+      "morphology"
+    ],
+    "decision": "REUSE_LOCAL",
+    "files": [
+      {
+        "bytes": 216048,
+        "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-CFL/repository.zip",
+        "sha256": "76b89e695f1c31e28d5f1a8ba9f7544c613310479e3df663b4098675218ae79a"
+      },
+      {
+        "bytes": 202,
+        "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-CFL/UD_Chinese-CFL-ad71b068e4581343dab897ef2d54abf102580897/LICENSE.txt",
+        "sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79"
+      },
+      {
+        "bytes": 7817,
+        "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-CFL/UD_Chinese-CFL-ad71b068e4581343dab897ef2d54abf102580897/README.md",
+        "sha256": "987630d654b7ec57e164518f5a1083ea9f3f490320d28ad23959d88b853c11af"
+      },
+      {
+        "bytes": 4500,
+        "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-CFL/UD_Chinese-CFL-ad71b068e4581343dab897ef2d54abf102580897/stats.xml",
+        "sha256": "9a7ee6423e054e309d5fb514ce132e482b1bf673ec1727c8e040275c7ad7299e"
+      },
+      {
+        "bytes": 651965,
+        "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-CFL/UD_Chinese-CFL-ad71b068e4581343dab897ef2d54abf102580897/zh_cfl-ud-test.conllu",
+        "sha256": "5eb666265585bc1cd1a04ea5ca2d94f2ddc6f00b782ae7dfe815e08504879923"
+      }
+    ],
+    "language_profiles": [
+      "cmn-Hans-learner"
+    ],
+    "local_path": "build/semantic-foundation-01/private/raw/UD-CHINESE-CFL/repository.zip",
+    "local_status": "PRESENT_HASH_VERIFIED",
+    "notes": [
+      "二语学习者作文"
+    ],
+    "official_url": "https://universaldependencies.org/treebanks/zh_cfl/index.html",
+    "reported_scope": {},
+    "resource_id": "UD-CHINESE-CFL",
+    "resource_type": "TREEBANK",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": null,
+      "annotation_license": "CC BY-SA 4.0",
+      "code_license": null,
+      "data_license": "CC BY-SA 4.0",
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "CLEAR_FOR_PUBLIC_REUSE",
+    "title": "UD Chinese CFL",
+    "version": "r2.19"
+  },
+  {
+    "access_status": "LOCAL_ALREADY_PRESENT",
+    "actual_local_scope": {
+      "prior_projection_sentence_rows": 88831,
+      "raw_tsv_nonempty_rows": 89289
+    },
+    "annotation_focus": [
+      "contributed sentences"
+    ],
+    "decision": "REUSE_LOCAL",
+    "files": [
+      {
+        "bytes": 1259986,
+        "path": "datasets/staging/DATA-01/bilingual/tatoeba/cmn_sentences.tsv.bz2",
+        "sha256": "262a48cacb7693f6e47a2c4c42f216a5c45dd28b9b62014b159628cc908e8fcc"
+      }
+    ],
+    "language_profiles": [
+      "cmn-Hans",
+      "cmn-Hant"
+    ],
+    "local_path": "datasets/staging/DATA-01/bilingual/tatoeba/cmn_sentences.tsv.bz2",
+    "local_status": "PRESENT_HASH_VERIFIED",
+    "notes": [
+      "众包例句，来源 ID 可对齐。旧 TSV 缺作者列，公开逐条引用须恢复可归属的句子链接或署名；音频逐条授权。"
+    ],
+    "official_url": "https://tatoeba.org/en/downloads",
+    "reported_scope": {},
+    "resource_id": "TATOEBA-CMN-LOCAL",
+    "resource_type": "TREEBANK",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": null,
+      "annotation_license": null,
+      "code_license": "AGPL-3.0（网站项目，另计）",
+      "data_license": "文本默认 CC BY 2.0 FR，可有条目级 CC0",
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "CLEAR_FOR_LOCAL_RESEARCH",
+    "title": "Tatoeba 本地中文句子快照",
+    "version": "DATA-01 local pinned snapshot"
+  },
+  {
+    "access_status": "LOCAL_ALREADY_PRESENT",
+    "actual_local_scope": {
+      "profiles": {
+        "cmn-contributed-mixed-script": 88831,
+        "yue-Hant-HK": 929,
+        "zh-Hans": 4997,
+        "zh-Hans-learner": 451,
+        "zh-Hans-pedagogical": 2291,
+        "zh-Hant-HK": 958
+      },
+      "sources": {
+        "TATOEBA-CMN-LOCAL": 88831,
+        "UD-CHINESE-BEGINNER": 2291,
+        "UD-CHINESE-CFL": 451,
+        "UD-CHINESE-HK": 958,
+        "UD-GSDSIMP": 4997,
+        "UD-YUE-HK": 929
+      },
+      "unique_sentence_ids": 98457
+    },
+    "annotation_focus": [
+      "cross-source sentence index"
+    ],
+    "decision": "REUSE_LOCAL",
+    "files": [
+      {
+        "bytes": 337175059,
+        "path": "build/semantic-content-01/private/corpus-r2/authentic_sentences.jsonl",
+        "sha256": "56185a854f5195f855efabc14a942526c7e94e4431444fc98feab05300bd3f48"
+      }
+    ],
+    "language_profiles": [
+      "cmn-Hans",
+      "cmn-Hant",
+      "yue-Hant-HK",
+      "cmn-Hans-learner"
+    ],
+    "local_path": "build/semantic-content-01/private/corpus-r2/authentic_sentences.jsonl",
+    "local_status": "PRESENT_HASH_VERIFIED",
+    "notes": [
+      "发现口径按 98,457 条原始 ID，重复表面另算。"
+    ],
+    "official_url": "https://github.com/Judy-Github2003/observable-ai/pull/6",
+    "reported_scope": {},
+    "resource_id": "SC01-AUTHENTIC-98457",
+    "resource_type": "TREEBANK",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": null,
+      "annotation_license": "按源文件；统一索引保留来源",
+      "code_license": null,
+      "data_license": "Tatoeba、各树库分别授权",
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "CLEAR_FOR_LOCAL_RESEARCH",
+    "title": "SC01 冻结真实中文句子索引",
+    "version": "SC01 pinned r2"
+  },
+  {
+    "access_status": "DOWNLOAD_NOW",
+    "actual_local_scope": {
+      "archive_bytes": 6114258,
+      "crc_verified": true,
+      "extracted_bytes": 42210647,
+      "extracted_files": 9,
+      "native_document_boundaries": 936,
+      "records_for_overlap": 86239,
+      "sentences": 86239,
+      "sentences_with_native_document": 86239,
+      "splits": {
+        "DEV": {
+          "native_document_boundaries": 26,
+          "records_for_overlap": 6102,
+          "sentences": 6102,
+          "sentences_with_native_document": 6102,
+          "words": 31043
+        },
+        "TEST": {
+          "native_document_boundaries": 37,
+          "records_for_overlap": 5528,
+          "sentences": 5528,
+          "sentences_with_native_document": 5528,
+          "words": 27566
+        },
+        "TRAIN": {
+          "native_document_boundaries": 873,
+          "records_for_overlap": 74609,
+          "sentences": 74609,
+          "sentences_with_native_document": 74609,
+          "words": 374560
+        }
+      },
+      "words": 433169
+    },
+    "annotation_focus": [
+      "historical dependency syntax",
+      "morphology"
+    ],
+    "annotation_quality": {
+      "agreement": null,
+      "guidelines": "https://universaldependencies.org/guidelines.html",
+      "license_evidence": {
+        "bytes": 202,
+        "path": "build/semantic-resource-02/private/downloads/UD-CLASSICAL-CHINESE-KYOTO/UD_Classical_Chinese-Kyoto-ce0a5837f4bc31e5b0fffb8da6a2fd079d18ded9/LICENSE.txt",
+        "sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79"
+      },
+      "release_commit": "ce0a5837f4bc31e5b0fffb8da6a2fd079d18ded9"
+    },
+    "decision": "P0_ACQUIRE",
+    "files": [
+      {
+        "bytes": 6114258,
+        "path": "build/semantic-resource-02/private/downloads/UD-CLASSICAL-CHINESE-KYOTO/repository.zip",
+        "sha256": "522baba9bb59af38cc6bc73666e021d11082e367d67f9f029dd60f72e1e510e7"
+      },
+      {
+        "bytes": 363,
+        "path": "build/semantic-resource-02/private/downloads/UD-CLASSICAL-CHINESE-KYOTO/UD_Classical_Chinese-Kyoto-ce0a5837f4bc31e5b0fffb8da6a2fd079d18ded9/CONTRIBUTING.md",
+        "sha256": "042512241e1d9db521e7ca59f727b9a37c4b5bad12067d29ee29a3cc5606580b"
+      },
+      {
+        "bytes": 202,
+        "path": "build/semantic-resource-02/private/downloads/UD-CLASSICAL-CHINESE-KYOTO/UD_Classical_Chinese-Kyoto-ce0a5837f4bc31e5b0fffb8da6a2fd079d18ded9/LICENSE.txt",
+        "sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79"
+      },
+      {
+        "bytes": 3032027,
+        "path": "build/semantic-resource-02/private/downloads/UD-CLASSICAL-CHINESE-KYOTO/UD_Classical_Chinese-Kyoto-ce0a5837f4bc31e5b0fffb8da6a2fd079d18ded9/lzh_kyoto-ud-dev.conllu",
+        "sha256": "8a8593b8356cee62e9451a7b2048764c2971db726c64f3f336b07f602917282d"
+      },
+      {
+        "bytes": 2698869,
+        "path": "build/semantic-resource-02/private/downloads/UD-CLASSICAL-CHINESE-KYOTO/UD_Classical_Chinese-Kyoto-ce0a5837f4bc31e5b0fffb8da6a2fd079d18ded9/lzh_kyoto-ud-test.conllu",
+        "sha256": "e492ba5f5054ee560c33197e1681a5c18c3f21adff7dca82be3ed4af09cbf1e5"
+      },
+      {
+        "bytes": 36466386,
+        "path": "build/semantic-resource-02/private/downloads/UD-CLASSICAL-CHINESE-KYOTO/UD_Classical_Chinese-Kyoto-ce0a5837f4bc31e5b0fffb8da6a2fd079d18ded9/lzh_kyoto-ud-train.conllu",
+        "sha256": "1f9b1933c7dea46c720bd4f94ec61188e2c5c2551660e439ed3fd3cc74b52749"
+      },
+      {
+        "bytes": 76,
+        "path": "build/semantic-resource-02/private/downloads/UD-CLASSICAL-CHINESE-KYOTO/UD_Classical_Chinese-Kyoto-ce0a5837f4bc31e5b0fffb8da6a2fd079d18ded9/not-to-release/deprel.lzh",
+        "sha256": "8f67d8c824a46073cec3947cb6df3ba215a0ee544c3dbbe2f262c3c9b2328897"
+      },
+      {
+        "bytes": 129,
+        "path": "build/semantic-resource-02/private/downloads/UD-CLASSICAL-CHINESE-KYOTO/UD_Classical_Chinese-Kyoto-ce0a5837f4bc31e5b0fffb8da6a2fd079d18ded9/not-to-release/feat_val.lzh",
+        "sha256": "666992f3fb3748625984d97a68d156e375ffee6e9b6f7896249555de93930b06"
+      },
+      {
+        "bytes": 4795,
+        "path": "build/semantic-resource-02/private/downloads/UD-CLASSICAL-CHINESE-KYOTO/UD_Classical_Chinese-Kyoto-ce0a5837f4bc31e5b0fffb8da6a2fd079d18ded9/README.md",
+        "sha256": "b07d2ff16490c465096a8ad6223fb2744ecaee499ba05e90b37343bc4cc29753"
+      },
+      {
+        "bytes": 7800,
+        "path": "build/semantic-resource-02/private/downloads/UD-CLASSICAL-CHINESE-KYOTO/UD_Classical_Chinese-Kyoto-ce0a5837f4bc31e5b0fffb8da6a2fd079d18ded9/stats.xml",
+        "sha256": "c2b88b5075ca4d06fb6c516030f403087f847bc44172e349fe6ff8e9112dcfe5"
+      }
+    ],
+    "language_profiles": [
+      "lzh"
+    ],
+    "local_path": "build/semantic-resource-02/private/downloads/UD-CLASSICAL-CHINESE-KYOTO/repository.zip",
+    "local_status": "PRESENT_HASH_VERIFIED",
+    "notes": [
+      "官网总览列公有领域，固定下载随包 LICENSE.txt 为 CC BY-SA 4.0。本轮保留较严格条款，书/章资料边界依上游元数据。"
+    ],
+    "official_url": "https://universaldependencies.org/treebanks/lzh_kyoto/",
+    "reported_scope": {
+      "release": "UD r2.19; see official treebank description"
+    },
+    "resource_id": "UD-CLASSICAL-CHINESE-KYOTO",
+    "resource_type": "TREEBANK",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": null,
+      "annotation_license": "CC BY-SA 4.0",
+      "code_license": null,
+      "data_license": "CC BY-SA 4.0",
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "CLEAR_FOR_LOCAL_RESEARCH",
+    "title": "UD Classical Chinese Kyoto",
+    "version": "r2.19"
+  },
+  {
+    "access_status": "DOWNLOAD_NOW",
+    "actual_local_scope": {
+      "archive_bytes": 527916,
+      "crc_verified": true,
+      "extracted_bytes": 2231395,
+      "extracted_files": 6,
+      "native_document_boundaries": 1000,
+      "records_for_overlap": 1000,
+      "sentences": 1000,
+      "sentences_with_native_document": 1000,
+      "splits": {
+        "TEST": {
+          "native_document_boundaries": 1000,
+          "records_for_overlap": 1000,
+          "sentences": 1000,
+          "sentences_with_native_document": 1000,
+          "words": 21415
+        }
+      },
+      "words": 21415
+    },
+    "annotation_focus": [
+      "parallel dependency syntax",
+      "morphology"
+    ],
+    "annotation_quality": {
+      "agreement": null,
+      "guidelines": "https://universaldependencies.org/guidelines.html",
+      "license_evidence": {
+        "bytes": 19556,
+        "path": "build/semantic-resource-02/private/downloads/UD-CHINESE-PUD/UD_Chinese-PUD-49e46c3520fe412d6b9dc5f8fe43e65bfe423f0f/LICENSE.txt",
+        "sha256": "b278eb53fe50b8bb7fa0d90fb8536c35fdcaa80f9d63812cb51db539555d2a89"
+      },
+      "release_commit": "49e46c3520fe412d6b9dc5f8fe43e65bfe423f0f"
+    },
+    "decision": "P0_ACQUIRE",
+    "files": [
+      {
+        "bytes": 527916,
+        "path": "build/semantic-resource-02/private/downloads/UD-CHINESE-PUD/repository.zip",
+        "sha256": "2cebefa4f113fdbc95b563203322848a326486dd73779d680bc9972356ee49d1"
+      },
+      {
+        "bytes": 0,
+        "path": "build/semantic-resource-02/private/downloads/UD-CHINESE-PUD/UD_Chinese-PUD-49e46c3520fe412d6b9dc5f8fe43e65bfe423f0f/.gitignore",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "bytes": 363,
+        "path": "build/semantic-resource-02/private/downloads/UD-CHINESE-PUD/UD_Chinese-PUD-49e46c3520fe412d6b9dc5f8fe43e65bfe423f0f/CONTRIBUTING.md",
+        "sha256": "042512241e1d9db521e7ca59f727b9a37c4b5bad12067d29ee29a3cc5606580b"
+      },
+      {
+        "bytes": 19556,
+        "path": "build/semantic-resource-02/private/downloads/UD-CHINESE-PUD/UD_Chinese-PUD-49e46c3520fe412d6b9dc5f8fe43e65bfe423f0f/LICENSE.txt",
+        "sha256": "b278eb53fe50b8bb7fa0d90fb8536c35fdcaa80f9d63812cb51db539555d2a89"
+      },
+      {
+        "bytes": 5743,
+        "path": "build/semantic-resource-02/private/downloads/UD-CHINESE-PUD/UD_Chinese-PUD-49e46c3520fe412d6b9dc5f8fe43e65bfe423f0f/README.md",
+        "sha256": "4abc2a54f3b38f8da61c9a751f26d8e3292c99461e9e7fe28b6ad545d3fbd4e7"
+      },
+      {
+        "bytes": 5817,
+        "path": "build/semantic-resource-02/private/downloads/UD-CHINESE-PUD/UD_Chinese-PUD-49e46c3520fe412d6b9dc5f8fe43e65bfe423f0f/stats.xml",
+        "sha256": "2d4917fcdf998fccae89020564224e93e44c0639b7d907df3423b200cd70fb1c"
+      },
+      {
+        "bytes": 2199916,
+        "path": "build/semantic-resource-02/private/downloads/UD-CHINESE-PUD/UD_Chinese-PUD-49e46c3520fe412d6b9dc5f8fe43e65bfe423f0f/zh_pud-ud-test.conllu",
+        "sha256": "38ad4f76224567a275f3492a87a9b7ed91690b8f0959ee4eabac0ae022d6cf41"
+      }
+    ],
+    "language_profiles": [
+      "cmn-Hant-translated"
+    ],
+    "local_path": "build/semantic-resource-02/private/downloads/UD-CHINESE-PUD/repository.zip",
+    "local_status": "PRESENT_HASH_VERIFIED",
+    "notes": [
+      "官方测试分片含翻译及平行 ID。原文域与翻译路径单列；# newdoc 标志不能视为独立原始文章数。"
+    ],
+    "official_url": "https://universaldependencies.org/treebanks/zh_pud/index.html",
+    "reported_scope": {
+      "release": "UD r2.19; see official treebank description"
+    },
+    "resource_id": "UD-CHINESE-PUD",
+    "resource_type": "TREEBANK",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": null,
+      "annotation_license": "CC BY-SA 3.0",
+      "code_license": null,
+      "data_license": "CC BY-SA 3.0",
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "CLEAR_FOR_PUBLIC_REUSE",
+    "title": "UD Chinese PUD",
+    "version": "r2.19"
+  },
+  {
+    "access_status": "DOWNLOAD_NOW",
+    "actual_local_scope": {
+      "archive_bytes": 2527211,
+      "crc_verified": true,
+      "extracted_bytes": 11659357,
+      "extracted_files": 8,
+      "records_for_overlap": 4997,
+      "sentences": 4997,
+      "splits": {
+        "DEV": {
+          "records_for_overlap": 500,
+          "sentences": 500,
+          "words": 12665
+        },
+        "TEST": {
+          "records_for_overlap": 500,
+          "sentences": 500,
+          "words": 12010
+        },
+        "TRAIN": {
+          "records_for_overlap": 3997,
+          "sentences": 3997,
+          "words": 98614
+        }
+      },
+      "words": 123289
+    },
+    "annotation_focus": [
+      "parallel dependency syntax",
+      "morphology"
+    ],
+    "annotation_quality": {
+      "agreement": null,
+      "guidelines": "https://universaldependencies.org/guidelines.html",
+      "license_evidence": {
+        "bytes": 202,
+        "path": "build/semantic-resource-02/private/downloads/UD-CHINESE-GSD/UD_Chinese-GSD-666317e1b3030c18ecc19871367f6a98eb77b137/LICENSE.txt",
+        "sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79"
+      },
+      "release_commit": "666317e1b3030c18ecc19871367f6a98eb77b137"
+    },
+    "decision": "P0_ACQUIRE",
+    "files": [
+      {
+        "bytes": 2527211,
+        "path": "build/semantic-resource-02/private/downloads/UD-CHINESE-GSD/repository.zip",
+        "sha256": "a3b675872f2506a235bcee7ea8ea5bbcfd67203ffa81812344acac50aece3c3e"
+      },
+      {
+        "bytes": 0,
+        "path": "build/semantic-resource-02/private/downloads/UD-CHINESE-GSD/UD_Chinese-GSD-666317e1b3030c18ecc19871367f6a98eb77b137/.gitignore",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "bytes": 363,
+        "path": "build/semantic-resource-02/private/downloads/UD-CHINESE-GSD/UD_Chinese-GSD-666317e1b3030c18ecc19871367f6a98eb77b137/CONTRIBUTING.md",
+        "sha256": "042512241e1d9db521e7ca59f727b9a37c4b5bad12067d29ee29a3cc5606580b"
+      },
+      {
+        "bytes": 202,
+        "path": "build/semantic-resource-02/private/downloads/UD-CHINESE-GSD/UD_Chinese-GSD-666317e1b3030c18ecc19871367f6a98eb77b137/LICENSE.txt",
+        "sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79"
+      },
+      {
+        "bytes": 3075,
+        "path": "build/semantic-resource-02/private/downloads/UD-CHINESE-GSD/UD_Chinese-GSD-666317e1b3030c18ecc19871367f6a98eb77b137/README.md",
+        "sha256": "f9748d8a752833c4fba6ecac6a15e1c87520c5f7ec39db73f6d84d3834e254f4"
+      },
+      {
+        "bytes": 6005,
+        "path": "build/semantic-resource-02/private/downloads/UD-CHINESE-GSD/UD_Chinese-GSD-666317e1b3030c18ecc19871367f6a98eb77b137/stats.xml",
+        "sha256": "e5965eefb7fb317ab1949adde03210d8b2a667297ad050a20f948128cac8bc95"
+      },
+      {
+        "bytes": 1195022,
+        "path": "build/semantic-resource-02/private/downloads/UD-CHINESE-GSD/UD_Chinese-GSD-666317e1b3030c18ecc19871367f6a98eb77b137/zh_gsd-ud-dev.conllu",
+        "sha256": "bf166510a2841a2ed98ee383abd76118ce9a3df23a94774b0e2c2bd9c0ff3e68"
+      },
+      {
+        "bytes": 1136346,
+        "path": "build/semantic-resource-02/private/downloads/UD-CHINESE-GSD/UD_Chinese-GSD-666317e1b3030c18ecc19871367f6a98eb77b137/zh_gsd-ud-test.conllu",
+        "sha256": "0ec6919aa6250a754f623ba4ac456879385f9f2c8a217dc40a3ae5653ac14cbb"
+      },
+      {
+        "bytes": 9318344,
+        "path": "build/semantic-resource-02/private/downloads/UD-CHINESE-GSD/UD_Chinese-GSD-666317e1b3030c18ecc19871367f6a98eb77b137/zh_gsd-ud-train.conllu",
+        "sha256": "e49c17c615b3492073825a5c2abcd68b5087d58686db0f314553ba103d3c65e9"
+      }
+    ],
+    "language_profiles": [
+      "cmn-Hant"
+    ],
+    "local_path": "build/semantic-resource-02/private/downloads/UD-CHINESE-GSD/repository.zip",
+    "local_status": "PRESENT_HASH_VERIFIED",
+    "notes": [
+      "与本机简体版通过原生 parallel_id 对齐。两种字形版本保留相同切分组。"
+    ],
+    "official_url": "https://universaldependencies.org/treebanks/zh_gsd/index.html",
+    "reported_scope": {
+      "release": "UD r2.19; see official treebank description"
+    },
+    "resource_id": "UD-CHINESE-GSD",
+    "resource_type": "TREEBANK",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": null,
+      "annotation_license": "CC BY-SA 4.0",
+      "code_license": null,
+      "data_license": "CC BY-SA 4.0",
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "CLEAR_FOR_PUBLIC_REUSE",
+    "title": "UD Chinese GSD（繁体）",
+    "version": "r2.19"
+  },
+  {
+    "access_status": "DOWNLOAD_NOW",
+    "actual_local_scope": {
+      "archive_bytes": 21112,
+      "crc_verified": true,
+      "extracted_bytes": 65860,
+      "extracted_files": 5,
+      "records_for_overlap": 100,
+      "sentences": 100,
+      "splits": {
+        "TEST": {
+          "records_for_overlap": 100,
+          "sentences": 100,
+          "words": 648
+        }
+      },
+      "words": 648
+    },
+    "annotation_focus": [
+      "historical dependency syntax",
+      "morphology"
+    ],
+    "annotation_quality": {
+      "agreement": null,
+      "guidelines": "https://universaldependencies.org/guidelines.html",
+      "license_evidence": {
+        "bytes": 202,
+        "path": "build/semantic-resource-02/private/downloads/UD-CLASSICAL-CHINESE-TUECL/UD_Classical_Chinese-TueCL-0d35ec4b78bba618ff621b63c57fe9542ab61240/LICENSE.txt",
+        "sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79"
+      },
+      "release_commit": "0d35ec4b78bba618ff621b63c57fe9542ab61240"
+    },
+    "decision": "P0_ACQUIRE",
+    "files": [
+      {
+        "bytes": 21112,
+        "path": "build/semantic-resource-02/private/downloads/UD-CLASSICAL-CHINESE-TUECL/repository.zip",
+        "sha256": "40d0ab892778355081f824893a5fcf4cd5183e0cc5193019c699f546b7ee167b"
+      },
+      {
+        "bytes": 363,
+        "path": "build/semantic-resource-02/private/downloads/UD-CLASSICAL-CHINESE-TUECL/UD_Classical_Chinese-TueCL-0d35ec4b78bba618ff621b63c57fe9542ab61240/CONTRIBUTING.md",
+        "sha256": "042512241e1d9db521e7ca59f727b9a37c4b5bad12067d29ee29a3cc5606580b"
+      },
+      {
+        "bytes": 202,
+        "path": "build/semantic-resource-02/private/downloads/UD-CLASSICAL-CHINESE-TUECL/UD_Classical_Chinese-TueCL-0d35ec4b78bba618ff621b63c57fe9542ab61240/LICENSE.txt",
+        "sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79"
+      },
+      {
+        "bytes": 59420,
+        "path": "build/semantic-resource-02/private/downloads/UD-CLASSICAL-CHINESE-TUECL/UD_Classical_Chinese-TueCL-0d35ec4b78bba618ff621b63c57fe9542ab61240/lzh_tuecl-ud-test.conllu",
+        "sha256": "596d6b22837e0e5bc72471dc6d10d80029da276c4e3298d89bfd4a1c1727fa2a"
+      },
+      {
+        "bytes": 1060,
+        "path": "build/semantic-resource-02/private/downloads/UD-CLASSICAL-CHINESE-TUECL/UD_Classical_Chinese-TueCL-0d35ec4b78bba618ff621b63c57fe9542ab61240/README.md",
+        "sha256": "b2571e77f61f480ea5ba938d63dd5c9cea7730521541dea251a8a25c3fb3bb9b"
+      },
+      {
+        "bytes": 4815,
+        "path": "build/semantic-resource-02/private/downloads/UD-CLASSICAL-CHINESE-TUECL/UD_Classical_Chinese-TueCL-0d35ec4b78bba618ff621b63c57fe9542ab61240/stats.xml",
+        "sha256": "b181d7d125048342ad7faab02ab92b81526d259c83a06a6bc4d29d28be777457"
+      }
+    ],
+    "language_profiles": [
+      "lzh"
+    ],
+    "local_path": "build/semantic-resource-02/private/downloads/UD-CLASSICAL-CHINESE-TUECL/repository.zip",
+    "local_status": "PRESENT_HASH_VERIFIED",
+    "notes": [
+      "独立人工标注的官方测试分片，须与京都版按文本和来源分组核重。"
+    ],
+    "official_url": "https://universaldependencies.org/treebanks/lzh_tuecl/index.html",
+    "reported_scope": {
+      "release": "UD r2.19; see official treebank description"
+    },
+    "resource_id": "UD-CLASSICAL-CHINESE-TUECL",
+    "resource_type": "TREEBANK",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": null,
+      "annotation_license": "CC BY-SA 4.0",
+      "code_license": null,
+      "data_license": "CC BY-SA 4.0",
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "CLEAR_FOR_PUBLIC_REUSE",
+    "title": "UD Classical Chinese TueCL",
+    "version": "r2.19"
+  },
+  {
+    "access_status": "DOWNLOAD_NOW",
+    "actual_local_scope": {
+      "archive_bytes": 2930755,
+      "crc_verified": true,
+      "extracted_bytes": 14671517,
+      "extracted_files": 14,
+      "splits": null,
+      "tongjiazi_corpus/corpus.jsonl": {
+        "field_names": [
+          "出处",
+          "古音",
+          "拼音",
+          "时代",
+          "标注位置",
+          "正字字头",
+          "注音",
+          "语料ID",
+          "语料文本",
+          "通假字字头",
+          "释义"
+        ],
+        "malformed": 0,
+        "records": 12498
+      },
+      "tongjiazi_evaluation/based_detection.jsonl": {
+        "field_names": [
+          "input",
+          "output"
+        ],
+        "malformed": 0,
+        "records": 1772
+      },
+      "tongjiazi_evaluation/based_recognition.jsonl": {
+        "field_names": [
+          "input",
+          "output"
+        ],
+        "malformed": 0,
+        "records": 1042
+      },
+      "tongjiazi_evaluation/extended_detection.jsonl": {
+        "field_names": [
+          "input",
+          "output"
+        ],
+        "malformed": 0,
+        "records": 13488
+      },
+      "tongjiazi_evaluation/extended_recognition.jsonl": {
+        "field_names": [
+          "input",
+          "output"
+        ],
+        "malformed": 0,
+        "records": 7633
+      },
+      "tongjiazi_knowledge_base/nodes.jsonl": {
+        "field_names": [
+          "字",
+          "结构",
+          "节点ID",
+          "部件",
+          "部首"
+        ],
+        "malformed": 0,
+        "records": 4247
+      },
+      "tongjiazi_knowledge_base/tongjia_links.jsonl": {
+        "field_names": [
+          "关联语料ID集合",
+          "古音",
+          "拼音",
+          "正字",
+          "注音",
+          "通假字",
+          "通假字关系ID",
+          "释义"
+        ],
+        "malformed": 0,
+        "records": 8009
+      },
+      "tongjiazi_knowledge_base/xingsheng_links.jsonl": {
+        "field_names": [
+          "声旁",
+          "形声关系ID",
+          "形声字"
+        ],
+        "malformed": 0,
+        "records": 657
+      },
+      "tongjiazi_knowledge_base/yuliao.jsonl": {
+        "field_names": [
+          "出处",
+          "时代",
+          "来源",
+          "语料",
+          "语料ID"
+        ],
+        "malformed": 0,
+        "records": 13437
+      }
+    },
+    "annotation_focus": [
+      "phonographic borrowing",
+      "graph",
+      "annotated corpus",
+      "evaluation"
+    ],
+    "annotation_quality": {
+      "agreement": null,
+      "guidelines": "https://aclanthology.org/2023.ccl-1.47/",
+      "license_evidence": "https://github.com/frederick-wang/tongjiazi-resources",
+      "release_commit": "ac5273e854724ef33b8912e050afb984695a1065"
+    },
+    "decision": "P0_ACQUIRE",
+    "files": [
+      {
+        "bytes": 2930755,
+        "path": "build/semantic-resource-02/private/downloads/TONGJIAZI-CCL2023/repository.zip",
+        "sha256": "00bbc93e116bf47d306a60b42e17c6a5957ae661ba98965fa6c10886031f61e7"
+      },
+      {
+        "bytes": 4482841,
+        "path": "build/semantic-resource-02/private/downloads/TONGJIAZI-CCL2023/tongjiazi-resources-ac5273e854724ef33b8912e050afb984695a1065/corpus/tongjiazi_corpus/corpus.jsonl",
+        "sha256": "da475ee08de20bb870d1bfddd664f8513ee428847c875aa324309ac5add4d4af"
+      },
+      {
+        "bytes": 995222,
+        "path": "build/semantic-resource-02/private/downloads/TONGJIAZI-CCL2023/tongjiazi-resources-ac5273e854724ef33b8912e050afb984695a1065/corpus/tongjiazi_corpus.zip",
+        "sha256": "b2c5110899935deba75f23dc9cb1fa846046866a46501278f1d0463928a6f8e6"
+      },
+      {
+        "bytes": 193051,
+        "path": "build/semantic-resource-02/private/downloads/TONGJIAZI-CCL2023/tongjiazi-resources-ac5273e854724ef33b8912e050afb984695a1065/evaluation/tongjiazi_evaluation/based_detection.jsonl",
+        "sha256": "3f78a82b90a6fda2a3ca516c8a1be2138b6e3008ac59c58ae34d8bc375c8334d"
+      },
+      {
+        "bytes": 132628,
+        "path": "build/semantic-resource-02/private/downloads/TONGJIAZI-CCL2023/tongjiazi-resources-ac5273e854724ef33b8912e050afb984695a1065/evaluation/tongjiazi_evaluation/based_recognition.jsonl",
+        "sha256": "9a2504a1893797334852ca90585b2edde450b1d96c583aec6c0e9c96d9f30f61"
+      },
+      {
+        "bytes": 1431052,
+        "path": "build/semantic-resource-02/private/downloads/TONGJIAZI-CCL2023/tongjiazi-resources-ac5273e854724ef33b8912e050afb984695a1065/evaluation/tongjiazi_evaluation/extended_detection.jsonl",
+        "sha256": "772338ffdf527cbf421d4650033bc628173f4f7491b1ef8492a39bcfa9db1ae7"
+      },
+      {
+        "bytes": 950159,
+        "path": "build/semantic-resource-02/private/downloads/TONGJIAZI-CCL2023/tongjiazi-resources-ac5273e854724ef33b8912e050afb984695a1065/evaluation/tongjiazi_evaluation/extended_recognition.jsonl",
+        "sha256": "80ea4cc84eec566873a2e4c1c57b24fb3b5b8b933493a0c6d81c3c3ee4778855"
+      },
+      {
+        "bytes": 891484,
+        "path": "build/semantic-resource-02/private/downloads/TONGJIAZI-CCL2023/tongjiazi-resources-ac5273e854724ef33b8912e050afb984695a1065/evaluation/tongjiazi_evaluation.zip",
+        "sha256": "45027194d45b506839fc7fa178d5da1aae6124d69407bbd1d3396218074ecb83"
+      },
+      {
+        "bytes": 353623,
+        "path": "build/semantic-resource-02/private/downloads/TONGJIAZI-CCL2023/tongjiazi-resources-ac5273e854724ef33b8912e050afb984695a1065/knowledge_base/tongjiazi_knowledge_base/nodes.jsonl",
+        "sha256": "11eab6d69ca599f28e35c7ea0b17117d958b810c9455284ed4982df8c581c263"
+      },
+      {
+        "bytes": 1888063,
+        "path": "build/semantic-resource-02/private/downloads/TONGJIAZI-CCL2023/tongjiazi-resources-ac5273e854724ef33b8912e050afb984695a1065/knowledge_base/tongjiazi_knowledge_base/tongjia_links.jsonl",
+        "sha256": "c4866b5b83c4c901bd5db4574e97f0ce1d0f4527ff288aaddac9f6f3c7c9a1fc"
+      },
+      {
+        "bytes": 36682,
+        "path": "build/semantic-resource-02/private/downloads/TONGJIAZI-CCL2023/tongjiazi-resources-ac5273e854724ef33b8912e050afb984695a1065/knowledge_base/tongjiazi_knowledge_base/xingsheng_links.jsonl",
+        "sha256": "fcc7aee002e573abe16665673a1e0866fe2a3063558ae86a00f01bd09b78b8f8"
+      },
+      {
+        "bytes": 2270127,
+        "path": "build/semantic-resource-02/private/downloads/TONGJIAZI-CCL2023/tongjiazi-resources-ac5273e854724ef33b8912e050afb984695a1065/knowledge_base/tongjiazi_knowledge_base/yuliao.jsonl",
+        "sha256": "897d931329e2580c885045161355b02d738c490e5358ebf8b7ca4e51ec16869a"
+      },
+      {
+        "bytes": 1038585,
+        "path": "build/semantic-resource-02/private/downloads/TONGJIAZI-CCL2023/tongjiazi-resources-ac5273e854724ef33b8912e050afb984695a1065/knowledge_base/tongjiazi_knowledge_base.zip",
+        "sha256": "d553bc34b7251eb0558ed15c78dd1e15e562ea639e256eb2b89ad39d6affb012"
+      },
+      {
+        "bytes": 1091,
+        "path": "build/semantic-resource-02/private/downloads/TONGJIAZI-CCL2023/tongjiazi-resources-ac5273e854724ef33b8912e050afb984695a1065/LICENSE",
+        "sha256": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+      },
+      {
+        "bytes": 6909,
+        "path": "build/semantic-resource-02/private/downloads/TONGJIAZI-CCL2023/tongjiazi-resources-ac5273e854724ef33b8912e050afb984695a1065/README.md",
+        "sha256": "071949ac91bcb7192df15a2f617e1058896f672c8281b58898f0b7f5de5a2776"
+      }
+    ],
+    "language_profiles": [
+      "lzh"
+    ],
+    "local_path": "build/semantic-resource-02/private/downloads/TONGJIAZI-CCL2023/repository.zip",
+    "local_status": "PRESENT_HASH_VERIFIED",
+    "notes": [
+      "文本、知识库及评测分别统计。固定归档中的三份压缩包使用作者 README 明示的公开解包口令通过 CRC，保留原书版本来源。"
+    ],
+    "official_url": "https://aclanthology.org/2023.ccl-1.47/",
+    "reported_scope": {
+      "paper_corpus_approx": 11000,
+      "paper_edges": 8350,
+      "paper_evaluation_rows": 19678,
+      "paper_nodes": 4185
+    },
+    "resource_id": "TONGJIAZI-CCL2023",
+    "resource_type": "LEXICON",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": null,
+      "annotation_license": "Project MIT (author's complete corpus/graph/evaluation project statement)",
+      "code_license": "Project MIT (author's complete corpus/graph/evaluation project statement)",
+      "data_license": "Project MIT (author's complete corpus/graph/evaluation project statement)",
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "CLEAR_FOR_PUBLIC_REUSE",
+    "title": "古汉语通假字资源库",
+    "version": "ac5273e854724ef33b8912e050afb984695a1065"
+  },
+  {
+    "access_status": "SEARCH_ONLY",
+    "annotation_focus": [
+      "historical concordance",
+      "edition metadata"
+    ],
+    "decision": "P2_MONITOR",
+    "language_profiles": [
+      "lzh"
+    ],
+    "local_status": "NOT_PRESENT",
+    "notes": [
+      "有现代标点、整理、校注版本并列，未核验统一批量授权。"
+    ],
+    "official_url": "https://ancientchinese.ling.sinica.edu.tw/ASACC_version/",
+    "reported_scope": {},
+    "resource_id": "ASACC",
+    "resource_type": "TREEBANK",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": "按文献版本检索。通过研究所联系窗口申请指定历史分区及允许用途。",
+      "annotation_license": null,
+      "code_license": null,
+      "data_license": null,
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "UNKNOWN",
+    "title": "中央研究院古漢語文獻語料庫"
+  },
+  {
+    "access_status": "SEARCH_ONLY",
+    "annotation_focus": [
+      "classical text concordance"
+    ],
+    "decision": "P2_MONITOR",
+    "language_profiles": [
+      "lzh"
+    ],
+    "local_status": "NOT_PRESENT",
+    "notes": [
+      "任务中保留查询线索；无统一批量数据授权。浏览器读取 FAQ 遭 HTTP 403。"
+    ],
+    "official_url": "https://ctext.org/faq",
+    "reported_scope": {},
+    "resource_id": "CTEXT",
+    "resource_type": "LEXICON",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": "官网 FAQ 与 Data Wiki/API 条款分开核对，逐书核实版本，再向维护者申请固定快照。",
+      "annotation_license": null,
+      "code_license": null,
+      "data_license": null,
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "UNKNOWN",
+    "title": "Chinese Text Project 中国哲学书电子化计划"
+  },
+  {
+    "access_status": "REQUEST_PERMISSION",
+    "annotation_focus": [
+      "historical concordance",
+      "edition provenance"
+    ],
+    "decision": "P2_MONITOR",
+    "language_profiles": [
+      "lzh"
+    ],
+    "local_status": "NOT_PRESENT",
+    "notes": [
+      "官方提供查询手册。未核验批量下载与现代整理权利。"
+    ],
+    "official_url": "https://www.chant.org/",
+    "reported_scope": {},
+    "resource_id": "CHANT",
+    "resource_type": "TREEBANK",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": "先查机构图书馆是否订阅，再向汉达文库索取指明库、篇章、版本的书面研究许可。",
+      "annotation_license": null,
+      "code_license": null,
+      "data_license": null,
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "UNKNOWN",
+    "title": "香港中文大学汉达文库"
+  },
+  {
+    "access_status": "REQUEST_PERMISSION",
+    "annotation_focus": [
+      "event",
+      "participant",
+      "semantic dependency"
+    ],
+    "decision": "P1_REQUEST",
+    "language_profiles": [
+      "lzh"
+    ],
+    "local_status": "NOT_PRESENT",
+    "notes": [
+      "作者报告标注一致率 kappa 78.83%。没有核验到许可明确的完整下载。"
+    ],
+    "official_url": "https://aclanthology.org/2022.ccl-1.40/",
+    "reported_scope": {
+      "kappa": 0.7883,
+      "sentences": 3000
+    },
+    "resource_id": "ACH-SDP-24HISTORIES",
+    "resource_type": "SEMANTIC_DEPENDENCY",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": "由论文通讯作者确认完整标注版、标注规范、历史底本和本地研究条件。",
+      "annotation_license": null,
+      "code_license": null,
+      "data_license": null,
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "UNKNOWN",
+    "title": "基于二十四史的古汉语语义依存库"
+  },
+  {
+    "access_status": "RIGHTS_UNKNOWN",
+    "annotation_focus": [
+      "diachronic lexicography",
+      "sense labels"
+    ],
+    "decision": "P1_REQUEST",
+    "language_profiles": [
+      "lzh"
+    ],
+    "local_status": "NOT_PRESENT",
+    "notes": [
+      "作者提供 https://github.com/iris2hu/ancient_chinese_sense_annotation ，两张工作表所在仓库未见许可。"
+    ],
+    "official_url": "https://aclanthology.org/2021.ccl-1.50/",
+    "reported_scope": {},
+    "resource_id": "ANCIENT-WSD-CCL2021",
+    "resource_type": "WSD_CORPUS",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": "向论文作者确认两张工作表的底本权限及数据、义项衍生发布条款。",
+      "annotation_license": null,
+      "code_license": null,
+      "data_license": null,
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "UNKNOWN",
+    "title": "古汉语历时词义标注"
+  },
+  {
+    "access_status": "RIGHTS_UNKNOWN",
+    "annotation_focus": [
+      "historical entity",
+      "relation"
+    ],
+    "decision": "P1_REQUEST",
+    "language_profiles": [
+      "lzh"
+    ],
+    "local_status": "NOT_PRESENT",
+    "notes": [
+      "论文链接官方作者仓库 https://github.com/tangxuemei1995/CHisIEC ，该仓库官方 license API 返回 HTTP 404；论文 CC BY-NC 不覆盖所有载荷。"
+    ],
+    "official_url": "https://aclanthology.org/2024.lrec-main.283/",
+    "reported_scope": {
+      "books": 13,
+      "named_entities": 14194,
+      "relations": 8609
+    },
+    "resource_id": "CHISIEC",
+    "resource_type": "SEMANTIC_GRAPH",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": "通过论文作者确认固定 NER/RE 数据包、二十四史各底本以及代码和数据再分发书面条款。",
+      "annotation_license": null,
+      "code_license": null,
+      "data_license": null,
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "UNKNOWN",
+    "title": "CHisIEC 古汉语历史信息抽取标注"
+  },
+  {
+    "access_status": "RIGHTS_UNKNOWN",
+    "annotation_focus": [
+      "patent claims",
+      "character syntax"
+    ],
+    "decision": "P1_REQUEST",
+    "language_profiles": [
+      "lzh"
+    ],
+    "local_status": "NOT_PRESENT",
+    "notes": [
+      "专利权利要求，字符级人工结构转换为 UD。许可冲突范围尚未澄清。"
+    ],
+    "official_url": "https://github.com/UniversalDependencies/UD_Chinese-PatentChar",
+    "reported_scope": {},
+    "resource_id": "UD-CHINESE-PATENTCHAR",
+    "resource_type": "TREEBANK",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": "请 UD 维护者确认 r2.19 README 所列 NC 条款与 LICENSE.txt 的适用范围及 CNIPA 原文权利。",
+      "annotation_license": null,
+      "code_license": null,
+      "data_license": null,
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "UNKNOWN",
+    "title": "UD Chinese PatentChar"
+  },
+  {
+    "access_status": "SEARCH_ONLY",
+    "annotation_focus": [
+      "East Asian classical text metadata"
+    ],
+    "decision": "P2_MONITOR",
+    "language_profiles": [
+      "lzh"
+    ],
+    "local_status": "NOT_PRESENT",
+    "notes": [
+      "仓库声明 CC BY-SA 4.0，现代底本与译注权利独立。全文标注证据欠缺。"
+    ],
+    "official_url": "https://github.com/ShiraTheMogul/fanyahanwen-corpus",
+    "reported_scope": {},
+    "resource_id": "FANYA-HANWEN",
+    "resource_type": "TREEBANK",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": "使用仓库书目定位候选版本，按书分别核对来源与公开下载；项目网站请求曾超时。",
+      "annotation_license": null,
+      "code_license": null,
+      "data_license": null,
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "UNKNOWN",
+    "title": "泛亚汉文语料库"
+  },
+  {
+    "access_status": "RIGHTS_UNKNOWN",
+    "annotation_focus": [
+      "classical document text"
+    ],
+    "decision": "P2_MONITOR",
+    "language_profiles": [
+      "lzh"
+    ],
+    "local_status": "NOT_PRESENT",
+    "notes": [
+      "数据卡整体标 CC0，逐书声明未核实。与作者另外发布的模型生成题分开，未验证人工语义标注。"
+    ],
+    "official_url": "https://huggingface.co/datasets/gujilab/chinese-classical-corpus",
+    "reported_scope": {},
+    "resource_id": "GUJILAB-CLASSICAL",
+    "resource_type": "TREEBANK",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": "请维护者提供逐书版本和来源许可清单。",
+      "annotation_license": null,
+      "code_license": null,
+      "data_license": null,
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "UNKNOWN",
+    "title": "Gujilab Structured Classical Chinese Corpus"
+  },
+  {
+    "access_status": "DOWNLOAD_NOW",
+    "annotation_focus": [
+      "negation cue",
+      "speculation cue",
+      "scope"
+    ],
+    "decision": "P1_REQUEST",
+    "language_profiles": [
+      "cmn-Hans"
+    ],
+    "local_status": "NOT_PRESENT",
+    "notes": [
+      "作者明确允许科研免费下载。论文中的 HTTP 与对应 HTTPS 在本机均返回 HTTP 410；未发现同一机构的可用替代。"
+    ],
+    "official_url": "https://aclanthology.org/P15-1064/",
+    "reported_scope": {
+      "domains": [
+        "scientific",
+        "financial",
+        "review"
+      ],
+      "sentences": 16841
+    },
+    "resource_id": "CNESP",
+    "resource_type": "DISCOURSE_TREEBANK",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": "联系 ACL 论文中的苏州大学通讯作者，申请官方固定下载和逐域授权。",
+      "annotation_license": null,
+      "code_license": null,
+      "data_license": "原作者明示研究使用；再分发未核验",
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "CLEAR_FOR_LOCAL_RESEARCH",
+    "title": "CNeSp 汉语否定与推测语料"
+  },
+  {
+    "access_status": "REQUEST_PERMISSION",
+    "annotation_focus": [
+      "negation cue",
+      "scope",
+      "negated event",
+      "parallel"
+    ],
+    "decision": "P1_REQUEST",
+    "language_profiles": [
+      "cmn-Hans"
+    ],
+    "local_status": "NOT_PRESENT",
+    "notes": [
+      "作者人工修订英文及投影后中文。官方仓库无 LICENSE，中文译本不继承英文原作公有领域状态。不下载中文原文。"
+    ],
+    "official_url": "https://github.com/qianchu/NegPar",
+    "reported_scope": {
+      "paper": "https://www.research.ed.ac.uk/files/74978955/NegPar.pdf",
+      "stories": 4
+    },
+    "resource_id": "NEGPAR",
+    "resource_type": "DISCOURSE_TREEBANK",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": "请作者确认中文译本和修订标注可用条款，保留四篇小说的平行来源。",
+      "annotation_license": null,
+      "code_license": null,
+      "data_license": null,
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "UNKNOWN",
+    "title": "NegPar 英汉平行否定标注"
+  },
+  {
+    "access_status": "REQUEST_PERMISSION",
+    "annotation_focus": [
+      "negation scope",
+      "learner correction"
+    ],
+    "decision": "P1_REQUEST",
+    "language_profiles": [
+      "cmn-Hans"
+    ],
+    "local_status": "NOT_PRESENT",
+    "notes": [
+      "作者标注英语、日语母语者原句与母语改正文本。论文链接的入口仍未核验到固定文件及适用许可。"
+    ],
+    "official_url": "https://aclanthology.org/2021.bea-1.1/",
+    "reported_scope": {
+      "learner_sentences": 8000
+    },
+    "resource_id": "CSL-NEGATION-SCOPE",
+    "resource_type": "LEARNER_CORPUS",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": "从论文的 PKU CoLI 作者路线索取 2021 版与学习者作文协议，询问分组和原文匿名处理条件。",
+      "annotation_license": null,
+      "code_license": null,
+      "data_license": null,
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "UNKNOWN",
+    "title": "汉语二语否定范围人工标注"
+  },
+  {
+    "access_status": "REQUEST_PERMISSION",
+    "annotation_focus": [
+      "classifier agreement",
+      "complement selection",
+      "syntactic contrasts"
+    ],
+    "decision": "P1_REQUEST",
+    "language_profiles": [
+      "cmn-Hans"
+    ],
+    "local_status": "NOT_PRESENT",
+    "notes": [
+      "仓库显示语料 ZIP，官方 license API 返回 404。合成最小对立可用于控制，需与自然来源分开。"
+    ],
+    "official_url": "https://github.com/beileixiang/CLiMP",
+    "reported_scope": {
+      "contrasts": 16,
+      "pairs_per_contrast": 1000,
+      "paper": "https://arxiv.org/abs/2101.11131"
+    },
+    "resource_id": "CLIMP",
+    "resource_type": "GRAMMAR_KB",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": "由作者确认固定 CLiMP_corpus.zip、数据和生成规则条款。",
+      "annotation_license": null,
+      "code_license": null,
+      "data_license": null,
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "UNKNOWN",
+    "title": "CLiMP 汉语最小对立控制集"
+  },
+  {
+    "access_status": "REQUEST_PERMISSION",
+    "annotation_focus": [
+      "event factuality",
+      "certainty",
+      "negation"
+    ],
+    "decision": "P1_REQUEST",
+    "language_profiles": [
+      "cmn-Hans"
+    ],
+    "local_status": "NOT_PRESENT",
+    "notes": [
+      "论文给出五类事实性，但公布的统计表不是完整文本语料。保留事件、文档与句间范围差异。"
+    ],
+    "official_url": "https://jcst.ict.ac.cn/cn/article/doi/10.1007/s11390-024-2655-1",
+    "reported_scope": {
+      "chinese_factuality_table_rows": 5150,
+      "english_factuality_table_rows": 5030
+    },
+    "resource_id": "EXDLEF",
+    "resource_type": "SEMANTIC_GRAPH",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": "向论文作者申请固定数据、原始新闻来源和文档/事件权利，确认 DLEF-v2 的继承条件。",
+      "annotation_license": null,
+      "code_license": null,
+      "data_license": null,
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "UNKNOWN",
+    "title": "ExDLEF 篇章级事件事实性库"
+  },
+  {
+    "access_status": "REQUEST_PERMISSION",
+    "annotation_focus": [
+      "cross-sentence events",
+      "arguments",
+      "event relations"
+    ],
+    "decision": "P1_REQUEST",
+    "language_profiles": [
+      "cmn-Hans"
+    ],
+    "local_status": "NOT_PRESENT",
+    "notes": [
+      "官方作者仓库 https://github.com/Lilice-r/DEIE 发布 train/dev/test；license API 返回 404。论文 CC BY-NC 不覆盖语料。"
+    ],
+    "official_url": "https://aclanthology.org/2024.lrec-main.410/",
+    "reported_scope": {
+      "arguments_approx": 242000,
+      "documents": 20000,
+      "events_approx": 56000
+    },
+    "resource_id": "DEIE",
+    "resource_type": "SEMANTIC_GRAPH",
+    "retrieved_at": "2026-12-01",
+    "rights": {
+      "access_agreement": "向论文通讯作者确认 GitHub 固定发布包的新闻原文、标注、派生分发许可。",
+      "annotation_license": null,
+      "code_license": null,
+      "data_license": null,
+      "redistribution_derived": "需按所列条款逐层核验，交付仅含元数据",
+      "redistribution_raw": "需按所列条款逐层核验，交付仅含元数据"
+    },
+    "rights_status": "UNKNOWN",
+    "title": "DEIE 中文新闻篇章事件标注"
+  }
+]

@@ -1,0 +1,303 @@
+[
+  {
+    "resource_id": "MICLS",
+    "official_url": "https://huggingface.co/datasets/wyy209/MiCLS",
+    "access_status": "DOWNLOAD_NOW",
+    "retrieval_time": "2026-12-01T10:14:13.247760+00:00",
+    "result": "DOWNLOADED",
+    "files": [
+      {
+        "path": "private/downloads/MICLS/README.md",
+        "bytes": 3695,
+        "sha256": "f74c3c93ea43b6e29071c5379cd88b40a7c889c1942b55f98488c0bc38cf1180"
+      },
+      {
+        "path": "private/downloads/MICLS/MorInv.txt",
+        "bytes": 354840,
+        "sha256": "963c147bf47887c561f1e9df9dc71d43626d5e8aee16902bd352cc2013f2b78e"
+      },
+      {
+        "path": "private/downloads/MICLS/WrdInv.txt",
+        "bytes": 1169108,
+        "sha256": "bfba3b6707708c12f9eab45ff696bd968919e1c062aac5db81c74a0a6b1a9460"
+      },
+      {
+        "path": "private/downloads/MICLS/train.tsv",
+        "bytes": 27348033,
+        "sha256": "8c0bf6bfcfb6ab51cf6d8702deae4d21e444edaca4cf705d5f2ddd49fa40608b"
+      },
+      {
+        "path": "private/downloads/MICLS/val.tsv",
+        "bytes": 3367283,
+        "sha256": "c3ddee55882894c82c249f222b9d83590a165c5edb43ce69054d906b2526b082"
+      },
+      {
+        "path": "private/downloads/MICLS/test.tsv",
+        "bytes": 3401863,
+        "sha256": "e26db4af7f4d22b17192d1ac0fb14bc099369e15d3d86a85d86da1bbba38a818"
+      },
+      {
+        "path": "private/downloads/MICLS/OOV.tsv",
+        "bytes": 26875,
+        "sha256": "58435ffabf85814aef0904ec51ce1968cf2fc2d834929acf2f481ac4d54d9e25"
+      }
+    ],
+    "command_or_route": "https://huggingface.co/datasets/wyy209/MiCLS/resolve/dc4713c88a89d5c8c63d4ef104421047ffabb2b5/README.md | https://huggingface.co/datasets/wyy209/MiCLS/resolve/dc4713c88a89d5c8c63d4ef104421047ffabb2b5/MorInv.txt | https://huggingface.co/datasets/wyy209/MiCLS/resolve/dc4713c88a89d5c8c63d4ef104421047ffabb2b5/WrdInv.txt | https://huggingface.co/datasets/wyy209/MiCLS/resolve/dc4713c88a89d5c8c63d4ef104421047ffabb2b5/train.tsv | https://huggingface.co/datasets/wyy209/MiCLS/resolve/dc4713c88a89d5c8c63d4ef104421047ffabb2b5/val.tsv | https://huggingface.co/datasets/wyy209/MiCLS/resolve/dc4713c88a89d5c8c63d4ef104421047ffabb2b5/test.tsv | https://huggingface.co/datasets/wyy209/MiCLS/resolve/dc4713c88a89d5c8c63d4ef104421047ffabb2b5/OOV.tsv",
+    "error": null,
+    "rights_note": "Author-distributed public subset has MIT metadata; source dictionaries/texts have separate rights."
+  },
+  {
+    "resource_id": "SUDA-WSD",
+    "official_url": "https://github.com/SUDA-LA/Modern-Chinese-Word-Sense-Annotated-dataset",
+    "access_status": "RIGHTS_UNKNOWN",
+    "retrieval_time": "2026-12-01 (catalog audit date, no payload retrieval)",
+    "result": "BLOCKED",
+    "files": [],
+    "command_or_route": "Official Git tree confirms candidate release files (Chinese_wsd_final.json, single/multi-sense JSON and Dataset_ALL split files) and no root data license.",
+    "error": "Data not retrieved: RIGHTS_UNKNOWN.",
+    "rights_note": "No applicable data license established."
+  },
+  {
+    "resource_id": "LOPENTU-CWN-SEMCOR",
+    "official_url": "https://huggingface.co/datasets/lopentu/Chinese-Wordnet-SemCor",
+    "access_status": "RIGHTS_UNKNOWN",
+    "retrieval_time": "2026-12-01 (catalog audit date, no payload retrieval)",
+    "result": "BLOCKED",
+    "files": [],
+    "command_or_route": "Author HF files publicly listed and ungated; the license tag is not evidence that the paper or authors obtained a separate grant for original ASBC excerpts.",
+    "error": "Data not retrieved: RIGHTS_UNKNOWN.",
+    "rights_note": "Author card MIT; downstream grant for original Academia Sinica Balanced Corpus excerpts not established."
+  },
+  {
+    "resource_id": "XMU-WSD-RULES",
+    "official_url": "https://nclds.xmu.edu.cn/dpw",
+    "access_status": "REQUEST_PERMISSION",
+    "retrieval_time": "2026-12-01 (catalog audit date, no payload retrieval)",
+    "result": "BLOCKED",
+    "files": [],
+    "command_or_route": "Contact the provider using the official XMU center contact directory linked in this resource record. Specify requested release and export fields, and ask separately about local academic use, annotation-only exports, upstream restrictions and open-derived release.",
+    "error": "Data not retrieved: REQUEST_PERMISSION.",
+    "rights_note": "No applicable data license established."
+  },
+  {
+    "resource_id": "XMU-WSD-VALIDATION",
+    "official_url": "https://nclds.xmu.edu.cn/default",
+    "access_status": "REQUEST_PERMISSION",
+    "retrieval_time": "2026-12-01 (catalog audit date, no payload retrieval)",
+    "result": "BLOCKED",
+    "files": [],
+    "command_or_route": "Contact the provider using the official XMU center contact directory linked in this resource record. Specify requested release and export fields, and ask separately about local academic use, annotation-only exports, upstream restrictions and open-derived release.",
+    "error": "Data not retrieved: REQUEST_PERMISSION.",
+    "rights_note": "No applicable data license established."
+  },
+  {
+    "resource_id": "XMU-WSD-WEB-PREVIEW",
+    "official_url": "https://nclds.xmu.edu.cn/dpw",
+    "access_status": "SEARCH_ONLY",
+    "retrieval_time": "2026-12-01 (catalog audit date, no payload retrieval)",
+    "result": "NOT_ATTEMPTED",
+    "files": [],
+    "command_or_route": "Use the center's ordinary single-word search for source checks. No evidence for an authorized programmatic export or public reproduction.",
+    "error": "Data not retrieved: SEARCH_ONLY.",
+    "rights_note": "No applicable data license established."
+  },
+  {
+    "resource_id": "XMU-SCHOOL-VOCAB",
+    "official_url": "https://nclds.xmu.edu.cn/default",
+    "access_status": "SEARCH_ONLY",
+    "retrieval_time": "2026-12-01 (catalog audit date, no payload retrieval)",
+    "result": "NOT_ATTEMPTED",
+    "files": [],
+    "command_or_route": "Contact the provider using the official XMU center contact directory linked in this resource record. Specify requested release and export fields, and ask separately about local academic use, annotation-only exports, upstream restrictions and open-derived release.",
+    "error": "Data not retrieved: SEARCH_ONLY.",
+    "rights_note": "No applicable data license established."
+  },
+  {
+    "resource_id": "XMU-MODERN-CORPUS",
+    "official_url": "https://nclds.xmu.edu.cn/default",
+    "access_status": "SEARCH_ONLY",
+    "retrieval_time": "2026-12-01 (catalog audit date, no payload retrieval)",
+    "result": "NOT_ATTEMPTED",
+    "files": [],
+    "command_or_route": "Contact the provider using the official XMU center contact directory linked in this resource record. Specify requested release and export fields, and ask separately about local academic use, annotation-only exports, upstream restrictions and open-derived release.",
+    "error": "Data not retrieved: SEARCH_ONLY.",
+    "rights_note": "No applicable data license established."
+  },
+  {
+    "resource_id": "PKU-PHRASE-SAMPLE",
+    "official_url": "https://opendata.pku.edu.cn/dataset.xhtml?persistentId=doi:10.18170/DVN/NPDNSO",
+    "access_status": "REQUEST_PERMISSION",
+    "retrieval_time": "2026-12-01 (catalog audit date, no payload retrieval)",
+    "result": "BLOCKED",
+    "files": [],
+    "command_or_route": "Use the official Dataverse Contact button and give the DOI, version, intended noncommercial repository uses and exact corpus/export scope. Obtain written permission for local project use and for any proposed derivative publication before retrieval.",
+    "error": "Data not retrieved: REQUEST_PERMISSION.",
+    "rights_note": "PKU Dataverse file access terms: personal academic use only, cite the provider. No all/partial publication, third-party transfer, or slightly modified redistribution."
+  },
+  {
+    "resource_id": "PKU-PHRASE-FULL",
+    "official_url": "https://opendata.pku.edu.cn/dataset.xhtml?persistentId=doi:10.18170/DVN/NPDNSO",
+    "access_status": "REQUEST_PERMISSION",
+    "retrieval_time": "2026-12-01 (catalog audit date, no payload retrieval)",
+    "result": "BLOCKED",
+    "files": [],
+    "command_or_route": "Use the official Dataverse Contact button and give the DOI, version, intended noncommercial repository uses and exact corpus/export scope. Obtain written permission for local project use and for any proposed derivative publication before retrieval.",
+    "error": "Data not retrieved: REQUEST_PERMISSION.",
+    "rights_note": "No applicable data license established."
+  },
+  {
+    "resource_id": "PKU-GRAMMAR-INFO",
+    "official_url": "https://opendata.pku.edu.cn/dataset.xhtml?persistentId=doi:10.18170/DVN/EDQWIL",
+    "access_status": "REQUEST_PERMISSION",
+    "retrieval_time": "2026-12-01 (catalog audit date, no payload retrieval)",
+    "result": "BLOCKED",
+    "files": [],
+    "command_or_route": "Use the official Dataverse Contact button and give the DOI, version, intended noncommercial repository uses and exact corpus/export scope. Obtain written permission for local project use and for any proposed derivative publication before retrieval.",
+    "error": "Data not retrieved: REQUEST_PERMISSION.",
+    "rights_note": "PKU Dataverse file access terms: personal academic use only, cite the provider. No all/partial publication, third-party transfer, or slightly modified redistribution."
+  },
+  {
+    "resource_id": "PKU-GRAMMAR-INFO-FULL",
+    "official_url": "https://opendata.pku.edu.cn/dataset.xhtml?persistentId=doi:10.18170/DVN/EDQWIL",
+    "access_status": "REQUEST_PERMISSION",
+    "retrieval_time": "2026-12-01 (catalog audit date, no payload retrieval)",
+    "result": "BLOCKED",
+    "files": [],
+    "command_or_route": "Use the official Dataverse Contact button and give the DOI, version, intended noncommercial repository uses and exact corpus/export scope. Obtain written permission for local project use and for any proposed derivative publication before retrieval.",
+    "error": "Data not retrieved: REQUEST_PERMISSION.",
+    "rights_note": "PKU Dataverse file access terms: personal academic use only, cite the provider. No all/partial publication, third-party transfer, or slightly modified redistribution."
+  },
+  {
+    "resource_id": "PKU-MULTILEVEL",
+    "official_url": "https://opendata.pku.edu.cn/dataset.xhtml?persistentId=doi:10.18170/DVN/SEYRX5",
+    "access_status": "REQUEST_PERMISSION",
+    "retrieval_time": "2026-12-01 (catalog audit date, no payload retrieval)",
+    "result": "BLOCKED",
+    "files": [],
+    "command_or_route": "Use the official Dataverse Contact button and give the DOI, version, intended noncommercial repository uses and exact corpus/export scope. Obtain written permission for local project use and for any proposed derivative publication before retrieval.",
+    "error": "Data not retrieved: REQUEST_PERMISSION.",
+    "rights_note": "PKU Dataverse file access terms: personal academic use only, cite the provider. No all/partial publication, third-party transfer, or slightly modified redistribution."
+  },
+  {
+    "resource_id": "PKU-MULTILINGUAL-CONCEPT",
+    "official_url": "https://opendata.pku.edu.cn/dataset.xhtml?persistentId=doi:10.18170/DVN/JAU6RB",
+    "access_status": "REQUEST_PERMISSION",
+    "retrieval_time": "2026-12-01 (catalog audit date, no payload retrieval)",
+    "result": "BLOCKED",
+    "files": [],
+    "command_or_route": "Use the official Dataverse Contact button and give the DOI, version, intended noncommercial repository uses and exact corpus/export scope. Obtain written permission for local project use and for any proposed derivative publication before retrieval.",
+    "error": "Data not retrieved: REQUEST_PERMISSION.",
+    "rights_note": "PKU Dataverse file access terms: personal academic use only, cite the provider. No all/partial publication, third-party transfer, or slightly modified redistribution."
+  },
+  {
+    "resource_id": "PKU-DOMAIN-TERMINOLOGY",
+    "official_url": "https://opendata.pku.edu.cn/dataset.xhtml?persistentId=doi:10.18170/DVN/PUDSHB",
+    "access_status": "REQUEST_PERMISSION",
+    "retrieval_time": "2026-12-01 (catalog audit date, no payload retrieval)",
+    "result": "BLOCKED",
+    "files": [],
+    "command_or_route": "Use the official Dataverse Contact button and give the DOI, version, intended noncommercial repository uses and exact corpus/export scope. Obtain written permission for local project use and for any proposed derivative publication before retrieval.",
+    "error": "Data not retrieved: REQUEST_PERMISSION.",
+    "rights_note": "PKU Dataverse file access terms: personal academic use only, cite the provider. No all/partial publication, third-party transfer, or slightly modified redistribution."
+  },
+  {
+    "resource_id": "PKU-CLKB-COMMON",
+    "official_url": "https://opendata.pku.edu.cn/dataset.xhtml?persistentId=doi:10.18170/DVN/XR0STB",
+    "access_status": "SEARCH_ONLY",
+    "retrieval_time": "2026-12-01 (catalog audit date, no payload retrieval)",
+    "result": "NOT_ATTEMPTED",
+    "files": [],
+    "command_or_route": "Useful for provenance, excluded from linguistic payload totals.",
+    "error": "Data not retrieved: SEARCH_ONLY.",
+    "rights_note": "Catalog CC0 waiver"
+  },
+  {
+    "resource_id": "PKU-CCL2026",
+    "official_url": "https://cclcorpus.pku.edu.cn/",
+    "access_status": "SEARCH_ONLY",
+    "retrieval_time": "2026-12-01 (catalog audit date, no payload retrieval)",
+    "result": "NOT_ATTEMPTED",
+    "files": [],
+    "command_or_route": "Use the current official query portal. Ask Beijing University Center for Chinese Linguistics via its official website https://ccl.pku.edu.cn/ for documented API, batch export, cache limits, citation and learner/corrected data access with exact permissions.",
+    "error": "Data not retrieved: SEARCH_ONLY.",
+    "rights_note": "No applicable data license established."
+  },
+  {
+    "resource_id": "THUOCL",
+    "official_url": "https://github.com/thunlp/THUOCL",
+    "access_status": "DOWNLOAD_NOW",
+    "retrieval_time": "2026-12-01T10:14:13.247760+00:00",
+    "result": "DOWNLOADED",
+    "files": [
+      {
+        "path": "private/downloads/THUOCL/THUOCL.zip",
+        "bytes": 1261616,
+        "sha256": "0c710aeaf9b75b345c944c3c4f625bb4c8135ee97518dc5be5f444bf5ed1f89b"
+      }
+    ],
+    "command_or_route": "https://codeload.github.com/thunlp/THUOCL/zip/a30ce79d895d01ab5132a5c74c29703ff7efb4cc",
+    "error": null,
+    "rights_note": "MIT in the official data repository; README explicitly allows academic/commercial use with attribution."
+  },
+  {
+    "resource_id": "CLD-2.1",
+    "official_url": "https://www.chineselexicaldatabase.com/download.php",
+    "access_status": "DOWNLOAD_NOW",
+    "retrieval_time": "2026-12-01T10:14:13.247760+00:00",
+    "result": "DOWNLOADED",
+    "files": [
+      {
+        "path": "private/downloads/CLD-2.1/CLD2.1.csv.zip",
+        "bytes": 19835499,
+        "sha256": "c45813b1ba4c6122abeef13befa5de47d6a6a8b423c9defae121af053f984595"
+      }
+    ],
+    "command_or_route": "https://www.chineselexicaldatabase.com/counter/click.php?id=4",
+    "error": null,
+    "rights_note": "Version 2.1 author report states GNU General Public License, version/options not stated in the inspected archive."
+  },
+  {
+    "resource_id": "MCL-WIC",
+    "official_url": "https://github.com/SapienzaNLP/mcl-wic",
+    "access_status": "DOWNLOAD_NOW",
+    "retrieval_time": "2026-12-01T10:16:37.508815+00:00",
+    "result": "DOWNLOADED",
+    "files": [
+      {
+        "path": "private/downloads/MCL-WIC/SemEval-2021_MCL-WiC_all-datasets.zip",
+        "bytes": 2863146,
+        "sha256": "595008e12a88c701850ddd0ca1e42d2a3385d51a6bac451f358f2d770b0ce6e0"
+      },
+      {
+        "path": "private/downloads/MCL-WIC/SemEval-2021_MCL-WiC_test-gold-data.zip",
+        "bytes": 28382,
+        "sha256": "e94a0acbf035610c86efa327dcf156159159e2c37627e78b64098a7242f11e62"
+      }
+    ],
+    "command_or_route": "https://raw.githubusercontent.com/SapienzaNLP/mcl-wic/30d05d85a9902081bec8ca2eb2ba552e7570b1e7/SemEval-2021_MCL-WiC_all-datasets.zip | https://raw.githubusercontent.com/SapienzaNLP/mcl-wic/30d05d85a9902081bec8ca2eb2ba552e7570b1e7/SemEval-2021_MCL-WiC_test-gold-data.zip",
+    "error": null,
+    "rights_note": "CC BY-NC 4.0; official archive includes the license."
+  },
+  {
+    "resource_id": "CHNLS",
+    "official_url": "https://github.com/KpKqwq/CHLS",
+    "access_status": "RIGHTS_UNKNOWN",
+    "retrieval_time": "2026-12-01 (catalog audit date, no payload retrieval)",
+    "result": "BLOCKED",
+    "files": [],
+    "command_or_route": "Use the ACL paper's corresponding author contact and author repository to request explicit data/annotation licenses, split provenance and source-wise downstream permissions.",
+    "error": "Data not retrieved: RIGHTS_UNKNOWN.",
+    "rights_note": "No applicable data license established."
+  },
+  {
+    "resource_id": "LDC-CHINESE-COGBANK",
+    "official_url": "https://catalog.ldc.upenn.edu/LDC2020T01",
+    "access_status": "REQUEST_PERMISSION",
+    "retrieval_time": "2026-12-01 (catalog audit date, no payload retrieval)",
+    "result": "BLOCKED",
+    "files": [],
+    "command_or_route": "Institution checks membership or discounted research access; obtain catalog agreement and verify permitted derivative/public scope. No account registration, agreement acceptance or purchase performed.",
+    "error": "Data not retrieved: REQUEST_PERMISSION.",
+    "rights_note": "LDC registered-user license with member/non-member terms."
+  }
+]

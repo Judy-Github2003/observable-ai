@@ -1,0 +1,854 @@
+{
+  "baseline_comparison": {
+    "SC01-98457": {
+      "exact_texts": 98457,
+      "folded_texts": 98457,
+      "rows": 98457
+    },
+    "SF01-UD-PROJECTION": {
+      "exact_texts": 9645,
+      "folded_texts": 9630,
+      "rows": 9752
+    }
+  },
+  "baseline_gsdsimp_native_parallel_ids": 4997,
+  "dictionaries": {
+    "cow_native_wordforms": 76362,
+    "local_hownet_zh_wordforms": 135008,
+    "same_surface_only": 24752,
+    "sense_crosswalks_inferred": 0
+  },
+  "docfee_sentence_comparison": {
+    "baseline_intersections": {
+      "SC01-98457": {
+        "exact": 1,
+        "folded": 7,
+        "holdout_vs_train": 0
+      },
+      "SF01-UD-PROJECTION": {
+        "exact": 0,
+        "folded": 0,
+        "holdout_vs_train": 0
+      }
+    },
+    "distinct_nfc_segments": 401381,
+    "segment_rows": 667235,
+    "split_rule": "break after Chinese full stop, exclamation/question marks or newlines"
+  },
+  "hownet_rights_reference": "https://github.com/thunlp/OpenHowNet#introduction-to-hownet",
+  "pairwise_source_text": [
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "AS-SRL",
+      "right": "CROSSWOZ"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "AS-SRL",
+      "right": "DOCFEE"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "AS-SRL",
+      "right": "GCDT"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "AS-SRL",
+      "right": "HKCANCOR"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "AS-SRL",
+      "right": "MCL-WIC"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "AS-SRL",
+      "right": "MICLS"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "AS-SRL",
+      "right": "TONGJIAZI-CCL2023"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "AS-SRL",
+      "right": "UD-CHINESE-GSD"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "AS-SRL",
+      "right": "UD-CHINESE-PUD"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "AS-SRL",
+      "right": "UD-CLASSICAL-CHINESE-KYOTO"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "AS-SRL",
+      "right": "UD-CLASSICAL-CHINESE-TUECL"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "CROSSWOZ",
+      "right": "DOCFEE"
+    },
+    {
+      "exact": 1,
+      "folded": 3,
+      "left": "CROSSWOZ",
+      "right": "GCDT"
+    },
+    {
+      "exact": 3,
+      "folded": 6,
+      "left": "CROSSWOZ",
+      "right": "HKCANCOR"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "CROSSWOZ",
+      "right": "MCL-WIC"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "CROSSWOZ",
+      "right": "MICLS"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "CROSSWOZ",
+      "right": "TONGJIAZI-CCL2023"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "CROSSWOZ",
+      "right": "UD-CHINESE-GSD"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "CROSSWOZ",
+      "right": "UD-CHINESE-PUD"
+    },
+    {
+      "exact": 0,
+      "folded": 1,
+      "left": "CROSSWOZ",
+      "right": "UD-CLASSICAL-CHINESE-KYOTO"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "CROSSWOZ",
+      "right": "UD-CLASSICAL-CHINESE-TUECL"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "DOCFEE",
+      "right": "GCDT"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "DOCFEE",
+      "right": "HKCANCOR"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "DOCFEE",
+      "right": "MCL-WIC"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "DOCFEE",
+      "right": "MICLS"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "DOCFEE",
+      "right": "TONGJIAZI-CCL2023"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "DOCFEE",
+      "right": "UD-CHINESE-GSD"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "DOCFEE",
+      "right": "UD-CHINESE-PUD"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "DOCFEE",
+      "right": "UD-CLASSICAL-CHINESE-KYOTO"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "DOCFEE",
+      "right": "UD-CLASSICAL-CHINESE-TUECL"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "GCDT",
+      "right": "HKCANCOR"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "GCDT",
+      "right": "MCL-WIC"
+    },
+    {
+      "exact": 0,
+      "folded": 2,
+      "left": "GCDT",
+      "right": "MICLS"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "GCDT",
+      "right": "TONGJIAZI-CCL2023"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "GCDT",
+      "right": "UD-CHINESE-GSD"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "GCDT",
+      "right": "UD-CHINESE-PUD"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "GCDT",
+      "right": "UD-CLASSICAL-CHINESE-KYOTO"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "GCDT",
+      "right": "UD-CLASSICAL-CHINESE-TUECL"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "HKCANCOR",
+      "right": "MCL-WIC"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "HKCANCOR",
+      "right": "MICLS"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "HKCANCOR",
+      "right": "TONGJIAZI-CCL2023"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "HKCANCOR",
+      "right": "UD-CHINESE-GSD"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "HKCANCOR",
+      "right": "UD-CHINESE-PUD"
+    },
+    {
+      "exact": 0,
+      "folded": 6,
+      "left": "HKCANCOR",
+      "right": "UD-CLASSICAL-CHINESE-KYOTO"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "HKCANCOR",
+      "right": "UD-CLASSICAL-CHINESE-TUECL"
+    },
+    {
+      "exact": 0,
+      "folded": 3,
+      "left": "MCL-WIC",
+      "right": "MICLS"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "MCL-WIC",
+      "right": "TONGJIAZI-CCL2023"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "MCL-WIC",
+      "right": "UD-CHINESE-GSD"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "MCL-WIC",
+      "right": "UD-CHINESE-PUD"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "MCL-WIC",
+      "right": "UD-CLASSICAL-CHINESE-KYOTO"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "MCL-WIC",
+      "right": "UD-CLASSICAL-CHINESE-TUECL"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "MICLS",
+      "right": "TONGJIAZI-CCL2023"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "MICLS",
+      "right": "UD-CHINESE-GSD"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "MICLS",
+      "right": "UD-CHINESE-PUD"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "MICLS",
+      "right": "UD-CLASSICAL-CHINESE-KYOTO"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "MICLS",
+      "right": "UD-CLASSICAL-CHINESE-TUECL"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "TONGJIAZI-CCL2023",
+      "right": "UD-CHINESE-GSD"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "TONGJIAZI-CCL2023",
+      "right": "UD-CHINESE-PUD"
+    },
+    {
+      "exact": 3,
+      "folded": 78,
+      "left": "TONGJIAZI-CCL2023",
+      "right": "UD-CLASSICAL-CHINESE-KYOTO"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "TONGJIAZI-CCL2023",
+      "right": "UD-CLASSICAL-CHINESE-TUECL"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "UD-CHINESE-GSD",
+      "right": "UD-CHINESE-PUD"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "UD-CHINESE-GSD",
+      "right": "UD-CLASSICAL-CHINESE-KYOTO"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "UD-CHINESE-GSD",
+      "right": "UD-CLASSICAL-CHINESE-TUECL"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "UD-CHINESE-PUD",
+      "right": "UD-CLASSICAL-CHINESE-KYOTO"
+    },
+    {
+      "exact": 0,
+      "folded": 0,
+      "left": "UD-CHINESE-PUD",
+      "right": "UD-CLASSICAL-CHINESE-TUECL"
+    },
+    {
+      "exact": 2,
+      "folded": 2,
+      "left": "UD-CLASSICAL-CHINESE-KYOTO",
+      "right": "UD-CLASSICAL-CHINESE-TUECL"
+    }
+  ],
+  "records": {
+    "AS-SRL": {
+      "baseline_intersections": {
+        "SC01-98457": {
+          "exact": 0,
+          "folded": 0,
+          "source_holdout_vs_existing_explicit_train": 0
+        },
+        "SF01-UD-PROJECTION": {
+          "exact": 0,
+          "folded": 0,
+          "source_holdout_vs_existing_explicit_train": 0
+        }
+      },
+      "both_dictionary_surface_intersection": null,
+      "cow_surface_intersection": null,
+      "eligible_text_rows": 9000,
+      "extra_unique_collisions_after_fold": 0,
+      "hownet_surface_intersection": null,
+      "internal_cross_split_folded_keys": 0,
+      "native_parallel_ids": 0,
+      "projection_document_or_group_ids": 0,
+      "projection_rows": 9000,
+      "projection_sha256": "fa9da5991caf365dccada3d6ffb51abf3703f535f598bf75398f3d9ae062ea47",
+      "row_exact_duplicates": 0,
+      "shared_native_gsdsimp_parallel_ids": 0,
+      "unique_exact_texts": 9000,
+      "unique_folded_texts": 9000,
+      "unique_wordforms_compared": 0
+    },
+    "CLD-2.1": {
+      "baseline_intersections": {
+        "SC01-98457": {
+          "exact": 0,
+          "folded": 0,
+          "source_holdout_vs_existing_explicit_train": 0
+        },
+        "SF01-UD-PROJECTION": {
+          "exact": 0,
+          "folded": 0,
+          "source_holdout_vs_existing_explicit_train": 0
+        }
+      },
+      "both_dictionary_surface_intersection": 17018,
+      "cow_surface_intersection": 17637,
+      "eligible_text_rows": 0,
+      "extra_unique_collisions_after_fold": 0,
+      "hownet_surface_intersection": 42105,
+      "internal_cross_split_folded_keys": 0,
+      "native_parallel_ids": 0,
+      "projection_document_or_group_ids": 0,
+      "projection_rows": 48644,
+      "projection_sha256": "faf1fff82ed668d7cf2f394dc8eb3cf94dc9564b331abe5aa168201e694a964d",
+      "row_exact_duplicates": 0,
+      "shared_native_gsdsimp_parallel_ids": 0,
+      "unique_exact_texts": 0,
+      "unique_folded_texts": 0,
+      "unique_wordforms_compared": 48644
+    },
+    "CROSSWOZ": {
+      "baseline_intersections": {
+        "SC01-98457": {
+          "exact": 25,
+          "folded": 33,
+          "source_holdout_vs_existing_explicit_train": 0
+        },
+        "SF01-UD-PROJECTION": {
+          "exact": 3,
+          "folded": 4,
+          "source_holdout_vs_existing_explicit_train": 0
+        }
+      },
+      "both_dictionary_surface_intersection": null,
+      "cow_surface_intersection": null,
+      "eligible_text_rows": 101562,
+      "extra_unique_collisions_after_fold": 875,
+      "hownet_surface_intersection": null,
+      "internal_cross_split_folded_keys": 1716,
+      "native_parallel_ids": 0,
+      "projection_document_or_group_ids": 6012,
+      "projection_rows": 101562,
+      "projection_sha256": "d172328d383cc8c17eb7f59601db8340c8eec419fe89d645d7449574b7937644",
+      "row_exact_duplicates": 22102,
+      "shared_native_gsdsimp_parallel_ids": 0,
+      "unique_exact_texts": 79460,
+      "unique_folded_texts": 78585,
+      "unique_wordforms_compared": 0
+    },
+    "DOCFEE": {
+      "baseline_intersections": {
+        "SC01-98457": {
+          "exact": 0,
+          "folded": 0,
+          "source_holdout_vs_existing_explicit_train": 0
+        },
+        "SF01-UD-PROJECTION": {
+          "exact": 0,
+          "folded": 0,
+          "source_holdout_vs_existing_explicit_train": 0
+        }
+      },
+      "both_dictionary_surface_intersection": null,
+      "cow_surface_intersection": null,
+      "eligible_text_rows": 19044,
+      "extra_unique_collisions_after_fold": 1,
+      "hownet_surface_intersection": null,
+      "internal_cross_split_folded_keys": 9,
+      "native_parallel_ids": 0,
+      "projection_document_or_group_ids": 19044,
+      "projection_rows": 19044,
+      "projection_sha256": "af81b31405faa734e62d9af4cd93e8e04bfe015e3cbd08d834c65ca76b3e30f8",
+      "row_exact_duplicates": 36,
+      "shared_native_gsdsimp_parallel_ids": 0,
+      "unique_exact_texts": 19008,
+      "unique_folded_texts": 19007,
+      "unique_wordforms_compared": 0
+    },
+    "GCDT": {
+      "baseline_intersections": {
+        "SC01-98457": {
+          "exact": 3,
+          "folded": 5,
+          "source_holdout_vs_existing_explicit_train": 0
+        },
+        "SF01-UD-PROJECTION": {
+          "exact": 0,
+          "folded": 1,
+          "source_holdout_vs_existing_explicit_train": 0
+        }
+      },
+      "both_dictionary_surface_intersection": 4761,
+      "cow_surface_intersection": 4897,
+      "eligible_text_rows": 2692,
+      "extra_unique_collisions_after_fold": 3,
+      "hownet_surface_intersection": 7024,
+      "internal_cross_split_folded_keys": 3,
+      "native_parallel_ids": 0,
+      "projection_document_or_group_ids": 50,
+      "projection_rows": 2692,
+      "projection_sha256": "8398df243fcc0867f8d71e7c33387153a596117b5e89c352b5cf9126083d94fe",
+      "row_exact_duplicates": 32,
+      "shared_native_gsdsimp_parallel_ids": 0,
+      "unique_exact_texts": 2660,
+      "unique_folded_texts": 2657,
+      "unique_wordforms_compared": 9818
+    },
+    "HKCANCOR": {
+      "baseline_intersections": {
+        "SC01-98457": {
+          "exact": 14,
+          "folded": 26,
+          "source_holdout_vs_existing_explicit_train": 0
+        },
+        "SF01-UD-PROJECTION": {
+          "exact": 9,
+          "folded": 15,
+          "source_holdout_vs_existing_explicit_train": 0
+        }
+      },
+      "both_dictionary_surface_intersection": null,
+      "cow_surface_intersection": null,
+      "eligible_text_rows": 10207,
+      "extra_unique_collisions_after_fold": 72,
+      "hownet_surface_intersection": null,
+      "internal_cross_split_folded_keys": 0,
+      "native_parallel_ids": 0,
+      "projection_document_or_group_ids": 58,
+      "projection_rows": 10207,
+      "projection_sha256": "8edbc2b8e98427c1fbde56b9a8c96b421cb04379892bafaead05a34dc3d3a374",
+      "row_exact_duplicates": 1682,
+      "shared_native_gsdsimp_parallel_ids": 0,
+      "unique_exact_texts": 8525,
+      "unique_folded_texts": 8453,
+      "unique_wordforms_compared": 0
+    },
+    "MCL-WIC": {
+      "baseline_intersections": {
+        "SC01-98457": {
+          "exact": 3,
+          "folded": 3,
+          "source_holdout_vs_existing_explicit_train": 0
+        },
+        "SF01-UD-PROJECTION": {
+          "exact": 3,
+          "folded": 3,
+          "source_holdout_vs_existing_explicit_train": 0
+        }
+      },
+      "both_dictionary_surface_intersection": 724,
+      "cow_surface_intersection": 805,
+      "eligible_text_rows": 5000,
+      "extra_unique_collisions_after_fold": 0,
+      "hownet_surface_intersection": 854,
+      "internal_cross_split_folded_keys": 0,
+      "native_parallel_ids": 0,
+      "projection_document_or_group_ids": 0,
+      "projection_rows": 5000,
+      "projection_sha256": "791370f7658ca47fc0e928dd0b9ab9809dc4d0d80fd960e903f33f66eeaea5c2",
+      "row_exact_duplicates": 1010,
+      "shared_native_gsdsimp_parallel_ids": 0,
+      "unique_exact_texts": 3990,
+      "unique_folded_texts": 3990,
+      "unique_wordforms_compared": 967
+    },
+    "MICLS": {
+      "baseline_intersections": {
+        "SC01-98457": {
+          "exact": 0,
+          "folded": 9,
+          "source_holdout_vs_existing_explicit_train": 1
+        },
+        "SF01-UD-PROJECTION": {
+          "exact": 0,
+          "folded": 5,
+          "source_holdout_vs_existing_explicit_train": 1
+        }
+      },
+      "both_dictionary_surface_intersection": 5450,
+      "cow_surface_intersection": 5529,
+      "eligible_text_rows": 80280,
+      "extra_unique_collisions_after_fold": 2794,
+      "hownet_surface_intersection": 13618,
+      "internal_cross_split_folded_keys": 429,
+      "native_parallel_ids": 0,
+      "projection_document_or_group_ids": 0,
+      "projection_rows": 80280,
+      "projection_sha256": "3bd5c345cd7925c225ca9e9ad7fcd4fd8c8532b1e0b99336e312fad50cff9fb3",
+      "row_exact_duplicates": 18,
+      "shared_native_gsdsimp_parallel_ids": 0,
+      "unique_exact_texts": 80262,
+      "unique_folded_texts": 77468,
+      "unique_wordforms_compared": 15073
+    },
+    "THUOCL": {
+      "baseline_intersections": {
+        "SC01-98457": {
+          "exact": 0,
+          "folded": 0,
+          "source_holdout_vs_existing_explicit_train": 0
+        },
+        "SF01-UD-PROJECTION": {
+          "exact": 0,
+          "folded": 0,
+          "source_holdout_vs_existing_explicit_train": 0
+        }
+      },
+      "both_dictionary_surface_intersection": 3318,
+      "cow_surface_intersection": 4744,
+      "eligible_text_rows": 0,
+      "extra_unique_collisions_after_fold": 0,
+      "hownet_surface_intersection": 13420,
+      "internal_cross_split_folded_keys": 0,
+      "native_parallel_ids": 0,
+      "projection_document_or_group_ids": 0,
+      "projection_rows": 157172,
+      "projection_sha256": "4ef7323b97f71393d0ba46914b2e37ed8159c2449b441e8ca40ce1feed7767bc",
+      "row_exact_duplicates": 0,
+      "shared_native_gsdsimp_parallel_ids": 0,
+      "unique_exact_texts": 0,
+      "unique_folded_texts": 0,
+      "unique_wordforms_compared": 156289
+    },
+    "TONGJIAZI-CCL2023": {
+      "baseline_intersections": {
+        "SC01-98457": {
+          "exact": 0,
+          "folded": 0,
+          "source_holdout_vs_existing_explicit_train": 0
+        },
+        "SF01-UD-PROJECTION": {
+          "exact": 0,
+          "folded": 0,
+          "source_holdout_vs_existing_explicit_train": 0
+        }
+      },
+      "both_dictionary_surface_intersection": null,
+      "cow_surface_intersection": null,
+      "eligible_text_rows": 12498,
+      "extra_unique_collisions_after_fold": 26,
+      "hownet_surface_intersection": null,
+      "internal_cross_split_folded_keys": 0,
+      "native_parallel_ids": 0,
+      "projection_document_or_group_ids": 7319,
+      "projection_rows": 12498,
+      "projection_sha256": "e1c45da08e619769b01cd956b3a568880e1fdb65ad2e9fdf6e5f8ce3163d38f6",
+      "row_exact_duplicates": 498,
+      "shared_native_gsdsimp_parallel_ids": 0,
+      "unique_exact_texts": 12000,
+      "unique_folded_texts": 11974,
+      "unique_wordforms_compared": 0
+    },
+    "UD-CHINESE-GSD": {
+      "baseline_intersections": {
+        "SC01-98457": {
+          "exact": 10,
+          "folded": 10,
+          "source_holdout_vs_existing_explicit_train": 0
+        },
+        "SF01-UD-PROJECTION": {
+          "exact": 10,
+          "folded": 10,
+          "source_holdout_vs_existing_explicit_train": 0
+        }
+      },
+      "both_dictionary_surface_intersection": 3236,
+      "cow_surface_intersection": 3371,
+      "eligible_text_rows": 4997,
+      "extra_unique_collisions_after_fold": 0,
+      "hownet_surface_intersection": 6222,
+      "internal_cross_split_folded_keys": 0,
+      "native_parallel_ids": 4997,
+      "projection_document_or_group_ids": 0,
+      "projection_rows": 4997,
+      "projection_sha256": "881d61873c0aebe9e9d3a69077a9ad1d1f0c9db318cdd77435f7b39241682973",
+      "row_exact_duplicates": 0,
+      "shared_native_gsdsimp_parallel_ids": 4997,
+      "unique_exact_texts": 4997,
+      "unique_folded_texts": 4997,
+      "unique_wordforms_compared": 20272
+    },
+    "UD-CHINESE-PUD": {
+      "baseline_intersections": {
+        "SC01-98457": {
+          "exact": 0,
+          "folded": 0,
+          "source_holdout_vs_existing_explicit_train": 0
+        },
+        "SF01-UD-PROJECTION": {
+          "exact": 0,
+          "folded": 0,
+          "source_holdout_vs_existing_explicit_train": 0
+        }
+      },
+      "both_dictionary_surface_intersection": 1370,
+      "cow_surface_intersection": 1406,
+      "eligible_text_rows": 1000,
+      "extra_unique_collisions_after_fold": 0,
+      "hownet_surface_intersection": 2004,
+      "internal_cross_split_folded_keys": 0,
+      "native_parallel_ids": 1000,
+      "projection_document_or_group_ids": 397,
+      "projection_rows": 1000,
+      "projection_sha256": "e589a0e3c2ca26c4e76cef805921824aa8ff3cadad0b11a3c068ee2edd1afcb3",
+      "row_exact_duplicates": 0,
+      "shared_native_gsdsimp_parallel_ids": 0,
+      "unique_exact_texts": 1000,
+      "unique_folded_texts": 1000,
+      "unique_wordforms_compared": 5486
+    },
+    "UD-CLASSICAL-CHINESE-KYOTO": {
+      "baseline_intersections": {
+        "SC01-98457": {
+          "exact": 0,
+          "folded": 24,
+          "source_holdout_vs_existing_explicit_train": 0
+        },
+        "SF01-UD-PROJECTION": {
+          "exact": 0,
+          "folded": 4,
+          "source_holdout_vs_existing_explicit_train": 0
+        }
+      },
+      "both_dictionary_surface_intersection": 1119,
+      "cow_surface_intersection": 1128,
+      "eligible_text_rows": 86239,
+      "extra_unique_collisions_after_fold": 1,
+      "hownet_surface_intersection": 6008,
+      "internal_cross_split_folded_keys": 485,
+      "native_parallel_ids": 0,
+      "projection_document_or_group_ids": 936,
+      "projection_rows": 86239,
+      "projection_sha256": "0f0c0759b25a9fa1e55b44da84a739d2b7b6fe62dcf566cc432e59c2a78f8526",
+      "row_exact_duplicates": 12151,
+      "shared_native_gsdsimp_parallel_ids": 0,
+      "unique_exact_texts": 74088,
+      "unique_folded_texts": 74087,
+      "unique_wordforms_compared": 9834
+    },
+    "UD-CLASSICAL-CHINESE-TUECL": {
+      "baseline_intersections": {
+        "SC01-98457": {
+          "exact": 0,
+          "folded": 0,
+          "source_holdout_vs_existing_explicit_train": 0
+        },
+        "SF01-UD-PROJECTION": {
+          "exact": 0,
+          "folded": 0,
+          "source_holdout_vs_existing_explicit_train": 0
+        }
+      },
+      "both_dictionary_surface_intersection": 116,
+      "cow_surface_intersection": 116,
+      "eligible_text_rows": 100,
+      "extra_unique_collisions_after_fold": 0,
+      "hownet_surface_intersection": 244,
+      "internal_cross_split_folded_keys": 0,
+      "native_parallel_ids": 0,
+      "projection_document_or_group_ids": 0,
+      "projection_rows": 100,
+      "projection_sha256": "62ba6cc746d16557fbfd3b8d26e75349bc6b8060a2c5a2e7ce4fa62ecd9a66f4",
+      "row_exact_duplicates": 2,
+      "shared_native_gsdsimp_parallel_ids": 0,
+      "unique_exact_texts": 98,
+      "unique_folded_texts": 98,
+      "unique_wordforms_compared": 255
+    }
+  },
+  "rule": "NFC exact text; folded text deletes punctuation and whitespace; no simplified/traditional conversion, no translations inferred, no sense identity from equal strings",
+  "student_reference": {
+    "defs_reusable": 73,
+    "grammar_compiled": 201,
+    "predicate_classes": 508,
+    "release_id": "OA:SC01:RELEASE:e9a7e950606bed48d6209bf1497ac28e6cfead775dac58b4e0107fa110b35996",
+    "source_sense_classes": 105104
+  },
+  "uncovered": "Resources with withheld payloads, missing permitted projections or no native shared document IDs have no quantitative cross-source document estimate."
+}

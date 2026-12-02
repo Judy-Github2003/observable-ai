@@ -1,0 +1,1002 @@
+{
+  "existing_sqlite_indexes": {
+    "cedict": {
+      "build_sidecar": {
+        "bytes": 383,
+        "expected_sha256": null,
+        "path": "build/arls-r03/materials/lex_full/cedict.json",
+        "sha256": "0b8fe369b5af8a63bd2acdde3108e97ebeb993bc7b671726353ee8d88c6ad934",
+        "status": "MEASURED"
+      },
+      "bytes": 51286016,
+      "declared_upstream_input": {
+        "bytes": 3984733,
+        "expected_sha256": "c4450a361f0659bb1bf152577d07cc45f65dc280616b68b23bafc6fec817155b",
+        "path": "datasets/staging/DATA-00/raw/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "c4450a361f0659bb1bf152577d07cc45f65dc280616b68b23bafc6fec817155b",
+        "status": "SHA_MATCH"
+      },
+      "expected_sha256": null,
+      "path": "build/arls-r03/materials/lex_full/cedict.sqlite",
+      "row_counts": {
+        "edge": 156042,
+        "entry": 203426,
+        "example": 0,
+        "rejected": 0
+      },
+      "sha256": "f603f97751013c6d80773f7883b4dbfdd1db9637f7463b965cc559a0bad72f48",
+      "status": "MEASURED"
+    },
+    "cedict-current": {
+      "build_sidecar": {
+        "bytes": 394,
+        "expected_sha256": null,
+        "path": "build/arls-r03/materials/lex_full/cedict-current.json",
+        "sha256": "453f7b1964d02c39515346fcb8d649de4fcef34491009f08733236f4a1ef059e",
+        "status": "MEASURED"
+      },
+      "bytes": 51294208,
+      "declared_upstream_input": {
+        "bytes": 3984819,
+        "expected_sha256": "4a558d0fe2d055a30391a2a07030fbc25677f7f6cea115c55d323c100845d5b3",
+        "path": "datasets/staging/ZH-DATA-03/raw/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "4a558d0fe2d055a30391a2a07030fbc25677f7f6cea115c55d323c100845d5b3",
+        "status": "SHA_MATCH"
+      },
+      "expected_sha256": null,
+      "path": "build/arls-r03/materials/lex_full/cedict-current.sqlite",
+      "row_counts": {
+        "edge": 156054,
+        "entry": 203435,
+        "example": 0,
+        "rejected": 0
+      },
+      "sha256": "dc952cbd832d5641b8be02c9bfdecc2bf057e9b3c3397e244fe1683e554aa4d1",
+      "status": "MEASURED"
+    },
+    "cow": {
+      "build_sidecar": {
+        "bytes": 394,
+        "expected_sha256": null,
+        "path": "build/arls-r03/materials/lex_full/cow.json",
+        "sha256": "42cb1f9c4ce3dd49e2e16ec78cd4379b338a4ff44a43245fefab715c8614d46e",
+        "status": "MEASURED"
+      },
+      "bytes": 74657792,
+      "declared_upstream_input": {
+        "bytes": 2902528,
+        "expected_sha256": "93e9357dda50a38ce626904c2229479afa177df74d9c504aebfeba06ff2f241e",
+        "path": "datasets/staging/DATA-01/chinese/cow/cow-1.1.tar.xz",
+        "sha256": "93e9357dda50a38ce626904c2229479afa177df74d9c504aebfeba06ff2f241e",
+        "status": "SHA_MATCH"
+      },
+      "expected_sha256": null,
+      "path": "build/arls-r03/materials/lex_full/cow.sqlite",
+      "row_counts": {
+        "edge": 556195,
+        "entry": 105175,
+        "example": 1234,
+        "rejected": 0
+      },
+      "sha256": "c68e0f8cb3b7d2f6bc14410e29df8acbe21788897fa541eebfce10178e425aff",
+      "status": "MEASURED"
+    },
+    "gsc": {
+      "build_sidecar": {
+        "bytes": 361,
+        "expected_sha256": null,
+        "path": "build/arls-r03/materials/lex_full/gsc.json",
+        "sha256": "f395471f6c80a67c7e3887f3ea1234c1d87df074dd5411d2652a203e21675ad9",
+        "status": "MEASURED"
+      },
+      "bytes": 1777664,
+      "declared_upstream_input": {
+        "bytes": 481989,
+        "expected_sha256": "bec882bc208fdaf50d851e37b045f233bfc234238b96e17c8e154c5485367f6b",
+        "path": "C:\\自研小模型\\data\\raw\\gsc\\gsc_pinyin_with_tone.csv",
+        "sha256": "bec882bc208fdaf50d851e37b045f233bfc234238b96e17c8e154c5485367f6b",
+        "status": "SHA_MATCH"
+      },
+      "expected_sha256": null,
+      "path": "build/arls-r03/materials/lex_full/gsc.sqlite",
+      "row_counts": {
+        "edge": 2521,
+        "entry": 8105,
+        "example": 0,
+        "rejected": 0
+      },
+      "sha256": "b043848b84ff81d2b506e35075f4d7d1860b72041362aa7316d97294ab44a280",
+      "status": "MEASURED"
+    },
+    "gsc-standard": {
+      "build_sidecar": {
+        "bytes": 340,
+        "expected_sha256": null,
+        "path": "build/arls-r03/materials/lex_full/gsc-standard.json",
+        "sha256": "6584580ba244838953b39dc0e76c3b8eb8440000dc06015b38a4474a81571f92",
+        "status": "MEASURED"
+      },
+      "bytes": 671744,
+      "declared_upstream_input": {
+        "bytes": 481989,
+        "expected_sha256": "bec882bc208fdaf50d851e37b045f233bfc234238b96e17c8e154c5485367f6b",
+        "path": "C:\\自研小模型\\data\\raw\\gsc\\gsc_pinyin_with_tone.csv",
+        "sha256": "bec882bc208fdaf50d851e37b045f233bfc234238b96e17c8e154c5485367f6b",
+        "status": "SHA_MATCH"
+      },
+      "expected_sha256": null,
+      "path": "build/arls-r03/materials/lex_full/gsc-standard.sqlite",
+      "row_counts": {
+        "edge": 0,
+        "entry": 8105,
+        "example": 0,
+        "rejected": 0
+      },
+      "sha256": "8ad90dc4ee459ac1038a6ceb5f604bb91dde1ec85c14d9ee78b2bc6177ccd66c",
+      "status": "MEASURED"
+    },
+    "hsk": {
+      "build_sidecar": {
+        "bytes": 364,
+        "expected_sha256": null,
+        "path": "build/arls-r03/materials/lex_full/hsk.json",
+        "sha256": "bf095586e725dd0a1c6176a753a0fe0bdde8ba9d573bf6b703ccad3a86d6b879",
+        "status": "MEASURED"
+      },
+      "bytes": 2666496,
+      "declared_upstream_input": {
+        "bytes": 2393509,
+        "expected_sha256": "c8b590005c25def132c8401f4414c5b9cc9855a8fb00c9fad8cd22249895d0af",
+        "path": "datasets/staging/DATA-01/chinese/hsk/hsk-3-0-words.json",
+        "sha256": "c8b590005c25def132c8401f4414c5b9cc9855a8fb00c9fad8cd22249895d0af",
+        "status": "SHA_MATCH"
+      },
+      "expected_sha256": null,
+      "path": "build/arls-r03/materials/lex_full/hsk.sqlite",
+      "row_counts": {
+        "edge": 6443,
+        "entry": 11147,
+        "example": 0,
+        "rejected": 0
+      },
+      "sha256": "7e0e9588bea7d51a887769ac56d9e2aad5f4e33870425d7cab92653bde8deea6",
+      "status": "MEASURED"
+    },
+    "kaikki-en": {
+      "build_sidecar": {
+        "bytes": 543,
+        "expected_sha256": null,
+        "path": "build/arls-r03/materials/lex_full/kaikki-en.json",
+        "sha256": "a6c80a90711dc803534da9addf603e3c2c8571f6d5ff4fb9c8f86696f0af1033",
+        "status": "MEASURED"
+      },
+      "bytes": 591876096,
+      "declared_upstream_input": {
+        "bytes": 534186395,
+        "expected_sha256": "4d03b6cba283744756c57ff661c2c6cbfe34fcf8ff513a966576cf7d97e91a99",
+        "path": "datasets/staging/DATA-01/english/kaikki/kaikki.org-dictionary-English.jsonl.gz",
+        "sha256": "4d03b6cba283744756c57ff661c2c6cbfe34fcf8ff513a966576cf7d97e91a99",
+        "status": "SHA_MATCH"
+      },
+      "expected_sha256": null,
+      "path": "build/arls-r03/materials/lex_full/kaikki-en.sqlite",
+      "row_counts": {
+        "edge": 2316226,
+        "entry": 1795047,
+        "example": 770649,
+        "rejected": 1
+      },
+      "sha256": "a97a508f0f40f09c7dd7aeefaaffbc0045c160ee6d04e45d619ce7220e766b76",
+      "status": "MEASURED"
+    },
+    "kaikki-zh": {
+      "build_sidecar": {
+        "bytes": 537,
+        "expected_sha256": null,
+        "path": "build/arls-r03/materials/lex_full/kaikki-zh.json",
+        "sha256": "4fc1b56affbbadefc38088452dea8f3ab11cdab0461f9468ce060f112c65a5f5",
+        "status": "MEASURED"
+      },
+      "bytes": 500764672,
+      "declared_upstream_input": {
+        "bytes": 155996429,
+        "expected_sha256": "9663c01322014cea417fbe4812cc073ca2d6a6998946edb244bf4f26853819c9",
+        "path": "datasets/staging/DATA-01/chinese/kaikki/kaikki.org-dictionary-Chinese.jsonl.gz",
+        "sha256": "9663c01322014cea417fbe4812cc073ca2d6a6998946edb244bf4f26853819c9",
+        "status": "SHA_MATCH"
+      },
+      "expected_sha256": null,
+      "path": "build/arls-r03/materials/lex_full/kaikki-zh.sqlite",
+      "row_counts": {
+        "edge": 6313718,
+        "entry": 392964,
+        "example": 91100,
+        "rejected": 1
+      },
+      "sha256": "2b8f01e60089d4b6f1f1c453eccf0c7a93a0352642ad2c654bff2c3451df6044",
+      "status": "MEASURED"
+    },
+    "mmh-dictionary": {
+      "build_sidecar": {
+        "bytes": 338,
+        "expected_sha256": null,
+        "path": "build/arls-r03/materials/lex_full/mmh-dictionary.json",
+        "sha256": "32e6c5f82e5e2f55ffd29d95853342d16ceefc27558b66cc4e3450626a8135e8",
+        "status": "MEASURED"
+      },
+      "bytes": 2134016,
+      "declared_upstream_input": {
+        "bytes": 2570140,
+        "expected_sha256": "744bb05d5b0742e9ee35c37791f94d56a173349b3367569e7ca11e510364d203",
+        "path": "datasets/staging/DATA-01/chinese/mmh/dictionary.txt",
+        "sha256": "744bb05d5b0742e9ee35c37791f94d56a173349b3367569e7ca11e510364d203",
+        "status": "SHA_MATCH"
+      },
+      "expected_sha256": null,
+      "path": "build/arls-r03/materials/lex_full/mmh-dictionary.sqlite",
+      "row_counts": {
+        "edge": 0,
+        "entry": 9574,
+        "example": 0,
+        "rejected": 0
+      },
+      "sha256": "be7298d6bd4fd39d5092f67dda759b530ce5d52956022cd579ccac521b19f160",
+      "status": "MEASURED"
+    },
+    "mmh-strokes": {
+      "build_sidecar": {
+        "bytes": 333,
+        "expected_sha256": null,
+        "path": "build/arls-r03/materials/lex_full/mmh-strokes.json",
+        "sha256": "c80ee9e85ff431e549745f99bf3667271eb0d5946cbb403680cb543d8905eaf6",
+        "status": "MEASURED"
+      },
+      "bytes": 786432,
+      "declared_upstream_input": {
+        "bytes": 30778076,
+        "expected_sha256": "a28c478b5178e98f67f510b2d52fde08a69dc664654ef43498253b9b764d46ee",
+        "path": "datasets/staging/DATA-01/chinese/mmh/graphics.txt",
+        "sha256": "a28c478b5178e98f67f510b2d52fde08a69dc664654ef43498253b9b764d46ee",
+        "status": "SHA_MATCH"
+      },
+      "expected_sha256": null,
+      "path": "build/arls-r03/materials/lex_full/mmh-strokes.sqlite",
+      "row_counts": {
+        "edge": 0,
+        "entry": 9574,
+        "example": 0,
+        "rejected": 0
+      },
+      "sha256": "5e2b5cfd8bd7e9db45513036ff9c7d117e241fc8a18f5c6704d51e3e211c9eeb",
+      "status": "MEASURED"
+    },
+    "shuowen": {
+      "build_sidecar": {
+        "bytes": 354,
+        "expected_sha256": null,
+        "path": "build/arls-r03/materials/lex_full/shuowen.json",
+        "sha256": "bec429776c9e816586fc4352ff80bd0e74a841fee06f1e818340d36a0039150c",
+        "status": "MEASURED"
+      },
+      "bytes": 2215936,
+      "declared_upstream_input": {
+        "bytes": 7061685,
+        "expected_sha256": "f0f60b7db010a10f0146e2ef26f224a0db39b8cd466e3e342f71fd168ec6e88c",
+        "path": "C:\\自研小模型\\data\\raw\\shuowen_repo.zip",
+        "sha256": "f0f60b7db010a10f0146e2ef26f224a0db39b8cd466e3e342f71fd168ec6e88c",
+        "status": "SHA_MATCH"
+      },
+      "expected_sha256": null,
+      "path": "build/arls-r03/materials/lex_full/shuowen.sqlite",
+      "row_counts": {
+        "edge": 1244,
+        "entry": 9833,
+        "example": 0,
+        "rejected": 0
+      },
+      "sha256": "d4ea157e5039afd6130794800e36ec0a5e0537d37e48515010f3e6f1c1f47db6",
+      "status": "MEASURED"
+    },
+    "unihan": {
+      "build_sidecar": {
+        "bytes": 364,
+        "expected_sha256": null,
+        "path": "build/arls-r03/materials/lex_full/unihan.json",
+        "sha256": "c224e73417a92bc11874b7534bcbf79b48a52ed86e62ed9d4ed7c76fa643888b",
+        "status": "MEASURED"
+      },
+      "bytes": 138780672,
+      "declared_upstream_input": {
+        "bytes": 8340649,
+        "expected_sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e",
+        "path": "datasets/staging/DATA-00/raw/unihan/Unihan.zip",
+        "sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e",
+        "status": "SHA_MATCH"
+      },
+      "expected_sha256": null,
+      "path": "build/arls-r03/materials/lex_full/unihan.sqlite",
+      "row_counts": {
+        "edge": 21094,
+        "entry": 1479698,
+        "example": 0,
+        "rejected": 0
+      },
+      "sha256": "3facd532a123bb2be6fbd6a8dff0144b86a55026f408261fe8e39a20a7569f0d",
+      "status": "MEASURED"
+    }
+  },
+  "foundation_normalized": {
+    "CFN-1.0-DOC-SAMPLES": {
+      "actual_lines": 2,
+      "bytes": 9811,
+      "expected_bytes": 9811,
+      "expected_records": 2,
+      "expected_sha256": "e5e97fb1b596aa10d0cbd6b5f8b59d96a451bb05d1543bd0d0254c53dbe68171",
+      "official_kind_receipt": {
+        "frame_schema": 1,
+        "frame_sentence": 1
+      },
+      "path": "build/nlp-foundation-01/normalized/CFN-1.0-DOC-SAMPLES.jsonl",
+      "sha256": "e5e97fb1b596aa10d0cbd6b5f8b59d96a451bb05d1543bd0d0254c53dbe68171",
+      "status": "SHA_MATCH",
+      "version": "1.0"
+    },
+    "COW-1.1": {
+      "actual_lines": 234026,
+      "bytes": 377097971,
+      "expected_bytes": 377097971,
+      "expected_records": 234026,
+      "expected_sha256": "17558fa34235d18892078158dac05c915cf9623510a5e2169f022dc176afbe79",
+      "official_kind_receipt": {
+        "lexical_entry": 82660,
+        "lexical_sense": 105175,
+        "lexicon_metadata": 2,
+        "synset": 46189
+      },
+      "path": "build/nlp-foundation-01/normalized/COW-1.1.jsonl",
+      "sha256": "17558fa34235d18892078158dac05c915cf9623510a5e2169f022dc176afbe79",
+      "status": "SHA_MATCH",
+      "version": "1.1"
+    },
+    "CPB-1.0-PREVIEW": {
+      "actual_lines": 1,
+      "bytes": 2625,
+      "expected_bytes": 2625,
+      "expected_records": 1,
+      "expected_sha256": "225c3c388af9eaceb6ed2a619ba6d1cedb1fa4726868e8a74dc2c6c51d684a8c",
+      "official_kind_receipt": {
+        "predicate_roleset": 1
+      },
+      "path": "build/nlp-foundation-01/normalized/CPB-1.0-PREVIEW.jsonl",
+      "sha256": "225c3c388af9eaceb6ed2a619ba6d1cedb1fa4726868e8a74dc2c6c51d684a8c",
+      "status": "SHA_MATCH",
+      "version": "1.0"
+    },
+    "HOWNET-OPEN": {
+      "actual_lines": 243830,
+      "bytes": 551161565,
+      "expected_bytes": 551161565,
+      "expected_records": 243830,
+      "expected_sha256": "c8802e4220fd073fe449c5742007a4f6a7c86e362c0086d1c61cb8b09ab9d3e0",
+      "official_kind_receipt": {
+        "sememe": 2540,
+        "sememe_relation": 3316,
+        "sememe_sense": 237974
+      },
+      "path": "build/nlp-foundation-01/normalized/HOWNET-OPEN.jsonl",
+      "sha256": "c8802e4220fd073fe449c5742007a4f6a7c86e362c0086d1c61cb8b09ab9d3e0",
+      "status": "SHA_MATCH",
+      "version": "official-api-sha256-daaa31e2627e"
+    },
+    "OMW-EN-2.0": {
+      "actual_lines": 481257,
+      "bytes": 974508932,
+      "expected_bytes": 974508932,
+      "expected_records": 481257,
+      "expected_sha256": "cf1a799f6283efefeb9006fbf01ad0eb48fb75829f3957362d5741635d5c841e",
+      "official_kind_receipt": {
+        "lexical_entry": 156584,
+        "lexical_sense": 206978,
+        "lexicon_metadata": 36,
+        "synset": 117659
+      },
+      "path": "build/nlp-foundation-01/normalized/OMW-EN-2.0.jsonl",
+      "sha256": "cf1a799f6283efefeb9006fbf01ad0eb48fb75829f3957362d5741635d5c841e",
+      "status": "SHA_MATCH",
+      "version": "2.0"
+    },
+    "PROPBANK-3.1-ANN": {
+      "actual_lines": 18510,
+      "bytes": 62907378,
+      "expected_bytes": 62907378,
+      "expected_records": 18510,
+      "expected_sha256": "0b4ce5de50729f38204a728553cc060e129e64f97ca8843cc19b8cff6c7b213b",
+      "official_kind_receipt": {
+        "annotation_skeleton": 1002,
+        "tree_pointer_annotation": 17508
+      },
+      "path": "build/nlp-foundation-01/normalized/PROPBANK-3.1-ANN.jsonl",
+      "sha256": "0b4ce5de50729f38204a728553cc060e129e64f97ca8843cc19b8cff6c7b213b",
+      "status": "SHA_MATCH",
+      "version": "3.1"
+    },
+    "PROPBANK-3.4": {
+      "actual_lines": 34645,
+      "bytes": 145334281,
+      "expected_bytes": 145334281,
+      "expected_records": 34645,
+      "expected_sha256": "e26cfbce2bc58e398ac03caaa22c9ef9e8e92d972b4693eb453eec9869bdb856",
+      "official_kind_receipt": {
+        "predicate_example": 23439,
+        "predicate_roleset": 11206
+      },
+      "path": "build/nlp-foundation-01/normalized/PROPBANK-3.4.jsonl",
+      "sha256": "e26cfbce2bc58e398ac03caaa22c9ef9e8e92d972b4693eb453eec9869bdb856",
+      "status": "SHA_MATCH",
+      "version": "3.4.0"
+    },
+    "PWN-3.0": {
+      "actual_lines": 485892,
+      "bytes": 773324660,
+      "expected_bytes": 773324660,
+      "expected_records": 485892,
+      "expected_sha256": "f4a2dc8d2ca1407138a1c6acf3332eb94277077e3f644814e0a90ce09e475910",
+      "official_kind_receipt": {
+        "archive_member_header": 8,
+        "exception_form": 5952,
+        "lemma_index": 155287,
+        "lexical_sense": 206941,
+        "lexicon_metadata": 45,
+        "synset": 117659
+      },
+      "path": "build/nlp-foundation-01/normalized/PWN-3.0.jsonl",
+      "sha256": "f4a2dc8d2ca1407138a1c6acf3332eb94277077e3f644814e0a90ce09e475910",
+      "status": "SHA_MATCH",
+      "version": "3.0"
+    },
+    "PWN-3.1": {
+      "actual_lines": 486453,
+      "bytes": 767972022,
+      "expected_bytes": 767972022,
+      "expected_records": 486453,
+      "expected_sha256": "7790e95ca82754fc5b10e4b1aed849d2fac4cc3362cad90337fefb2f7a0f8cdd",
+      "official_kind_receipt": {
+        "archive_member_header": 8,
+        "exception_form": 5952,
+        "lemma_index": 155467,
+        "lexical_sense": 207235,
+        "synset": 117791
+      },
+      "path": "build/nlp-foundation-01/normalized/PWN-3.1.jsonl",
+      "sha256": "7790e95ca82754fc5b10e4b1aed849d2fac4cc3362cad90337fefb2f7a0f8cdd",
+      "status": "SHA_MATCH",
+      "version": "3.1"
+    },
+    "UD-ZH-GSDSIMP": {
+      "actual_lines": 4997,
+      "bytes": 71058447,
+      "expected_bytes": 71058447,
+      "expected_records": 4997,
+      "expected_sha256": "13213f2fe2d4340c7d45fbd7b77dafeb2748a874b6f71b0fc3743a995c460b95",
+      "official_kind_receipt": {
+        "syntax_sentence": 4997
+      },
+      "path": "build/nlp-foundation-01/normalized/UD-ZH-GSDSIMP.jsonl",
+      "sha256": "13213f2fe2d4340c7d45fbd7b77dafeb2748a874b6f71b0fc3743a995c460b95",
+      "status": "SHA_MATCH",
+      "version": "2.17"
+    },
+    "VERBNET-3.4": {
+      "actual_lines": 609,
+      "bytes": 11471950,
+      "expected_bytes": 11471950,
+      "expected_records": 609,
+      "expected_sha256": "90da6d0cc751e510274cb9b0d0f0fffd49fe5db3f8c875fab0101f599161c0fd",
+      "official_kind_receipt": {
+        "verb_class": 609
+      },
+      "path": "build/nlp-foundation-01/normalized/VERBNET-3.4.jsonl",
+      "sha256": "90da6d0cc751e510274cb9b0d0f0fffd49fe5db3f8c875fab0101f599161c0fd",
+      "status": "SHA_MATCH",
+      "version": "3.4"
+    }
+  },
+  "foundation_raw": [
+    {
+      "bytes": 2902528,
+      "historical_metadata_access_status": "ACQUIRED",
+      "matched": 1,
+      "physical_files": 1,
+      "source_id": "COW-1.1",
+      "version": "1.1"
+    },
+    {
+      "bytes": 11288332,
+      "historical_metadata_access_status": "ACQUIRED",
+      "matched": 1,
+      "physical_files": 1,
+      "source_id": "OMW-EN-2.0",
+      "version": "2.0"
+    },
+    {
+      "bytes": 74698239,
+      "historical_metadata_access_status": "ACQUIRED",
+      "matched": 1,
+      "physical_files": 1,
+      "source_id": "HOWNET-OPEN",
+      "version": "official-api-sha256-daaa31e2627e"
+    },
+    {
+      "bytes": 11537239,
+      "historical_metadata_access_status": "ACQUIRED",
+      "matched": 1,
+      "physical_files": 1,
+      "source_id": "PWN-3.0",
+      "version": "3.0"
+    },
+    {
+      "bytes": 16358468,
+      "historical_metadata_access_status": "ACQUIRED",
+      "matched": 1,
+      "physical_files": 1,
+      "source_id": "PWN-3.1",
+      "version": "3.1"
+    },
+    {
+      "bytes": 39292859,
+      "historical_metadata_access_status": "ACQUIRED",
+      "matched": 7567,
+      "physical_files": 7567,
+      "source_id": "PROPBANK-3.4",
+      "version": "3.4.0"
+    },
+    {
+      "bytes": 10028090,
+      "historical_metadata_access_status": "PARTIAL",
+      "matched": 7,
+      "physical_files": 7,
+      "source_id": "PROPBANK-3.1-ANN",
+      "version": "3.1"
+    },
+    {
+      "bytes": 4819026,
+      "historical_metadata_access_status": "ACQUIRED",
+      "matched": 331,
+      "physical_files": 331,
+      "source_id": "VERBNET-3.4",
+      "version": "3.4"
+    },
+    {
+      "bytes": 0,
+      "historical_metadata_access_status": "ACCESS_PENDING",
+      "matched": 0,
+      "physical_files": 0,
+      "source_id": "CPB-1.0",
+      "version": "1.0"
+    },
+    {
+      "bytes": 0,
+      "historical_metadata_access_status": "ACCESS_PENDING",
+      "matched": 0,
+      "physical_files": 0,
+      "source_id": "CPB-2.0",
+      "version": "2.0"
+    },
+    {
+      "bytes": 0,
+      "historical_metadata_access_status": "ACCESS_PENDING",
+      "matched": 0,
+      "physical_files": 0,
+      "source_id": "CPB-3.0",
+      "version": "3.0"
+    },
+    {
+      "bytes": 724,
+      "historical_metadata_access_status": "ACQUIRED",
+      "matched": 1,
+      "physical_files": 1,
+      "source_id": "CPB-1.0-PREVIEW",
+      "version": "1.0"
+    },
+    {
+      "bytes": 14186627,
+      "historical_metadata_access_status": "ACQUIRED",
+      "matched": 7,
+      "physical_files": 7,
+      "source_id": "UD-ZH-GSDSIMP",
+      "version": "2.17"
+    },
+    {
+      "bytes": 0,
+      "historical_metadata_access_status": "ACCESS_PENDING",
+      "matched": 0,
+      "physical_files": 0,
+      "source_id": "CFN-1.0",
+      "version": "1.0"
+    },
+    {
+      "bytes": 35382,
+      "historical_metadata_access_status": "PARTIAL",
+      "matched": 4,
+      "physical_files": 4,
+      "source_id": "CFN-1.0-DOC-SAMPLES",
+      "version": "1.0"
+    }
+  ],
+  "foundation_raw_status_counts": {
+    "SHA_MATCH": 7922
+  },
+  "full_local_inventory": {
+    "bytes": 2927995,
+    "expected_sha256": null,
+    "path": "build/semantic-resource-02/private/LOCAL_FILE_HASHES.json",
+    "sha256": "77e7948515e38793396613fbdae4dffe9a4d60630e1fca4b23ed6979fdc68ecc",
+    "status": "MEASURED"
+  },
+  "historical_experiment_assets": {
+    "def_manifest.json": {
+      "bytes": 827,
+      "expected_sha256": null,
+      "path": "build/semantic-resource-02/worktree/research/semantic-content-01/def_manifest.json",
+      "sha256": "cf4f10e4d88f21bf50fc1857e648ad93d25c43cf26dd2bbe0e781577050b6910",
+      "status": "MEASURED"
+    },
+    "grammar_manifest.json": {
+      "bytes": 1308,
+      "expected_sha256": null,
+      "path": "build/semantic-resource-02/worktree/research/semantic-content-01/grammar_manifest.json",
+      "sha256": "9355c2cb0f88dd10119f143ca296f71f15fcb740b66ec494ec570b8b31145dc0",
+      "status": "MEASURED"
+    },
+    "lexical_class_manifest.json": {
+      "bytes": 15351,
+      "expected_sha256": null,
+      "path": "build/semantic-resource-02/worktree/research/semantic-content-01/lexical_class_manifest.json",
+      "sha256": "2d3a9bea5d9ac74ff257bead4fb3db0bcd2be902b7a56bba6938623694906f7d",
+      "status": "MEASURED"
+    },
+    "predicate_manifest.json": {
+      "bytes": 122930,
+      "expected_sha256": null,
+      "path": "build/semantic-resource-02/worktree/research/semantic-content-01/predicate_manifest.json",
+      "sha256": "7960f73b80b28cf6ee8c5d296446696aa36f632aa3a1b6f10be07f1d51d98267",
+      "status": "MEASURED"
+    },
+    "relation_manifest.json": {
+      "bytes": 2965,
+      "expected_sha256": null,
+      "path": "build/semantic-resource-02/worktree/research/semantic-content-01/relation_manifest.json",
+      "sha256": "683a5de08af749997d20a3bdc65ccdb3f2ba8b807191c511554b5705c3026394",
+      "status": "MEASURED"
+    },
+    "sc01_annotations.jsonl": {
+      "actual_lines": 5020,
+      "bytes": 3065810,
+      "expected_sha256": "b5943ab247581c18e881d80f66495606ed859062b4450c98bb30732611cc8690",
+      "path": "build/semantic-content-01/private/teaching-r2/annotations.jsonl",
+      "sha256": "b5943ab247581c18e881d80f66495606ed859062b4450c98bb30732611cc8690",
+      "status": "SHA_MATCH"
+    },
+    "sc01_authentic_corpus": {
+      "actual_lines": 98457,
+      "bytes": 337175059,
+      "expected_sha256": "56185a854f5195f855efabc14a942526c7e94e4431444fc98feab05300bd3f48",
+      "path": "build/semantic-content-01/private/corpus-r2/authentic_sentences.jsonl",
+      "sha256": "56185a854f5195f855efabc14a942526c7e94e4431444fc98feab05300bd3f48",
+      "status": "SHA_MATCH",
+      "units": {
+        "profiles": {
+          "cmn-contributed-mixed-script": 88831,
+          "yue-Hant-HK": 929,
+          "zh-Hans": 4997,
+          "zh-Hans-learner": 451,
+          "zh-Hans-pedagogical": 2291,
+          "zh-Hant-HK": 958
+        },
+        "sources": {
+          "TATOEBA-CMN-LOCAL": 88831,
+          "UD-CHINESE-BEGINNER": 2291,
+          "UD-CHINESE-CFL": 451,
+          "UD-CHINESE-HK": 958,
+          "UD-GSDSIMP": 4997,
+          "UD-YUE-HK": 929
+        },
+        "unique_sentence_ids": 98457
+      }
+    },
+    "sc01_contrast_pairs.jsonl": {
+      "actual_lines": 1080,
+      "bytes": 238329,
+      "expected_sha256": "cdd43100b8bc4604c25f449e000d71ada2155234433e22d4c2671660faea23d1",
+      "path": "build/semantic-content-01/private/teaching-r2/contrast_pairs.jsonl",
+      "sha256": "cdd43100b8bc4604c25f449e000d71ada2155234433e22d4c2671660faea23d1",
+      "status": "SHA_MATCH"
+    },
+    "sc01_cow_wn_lmf_index": {
+      "bytes": 262766592,
+      "expected_sha256": "ef013a0b6b0e9b09b72ca091fd87e9d228a6b0fdc4a6cad5ff68643c59f6fb11",
+      "path": "build/semantic-content-01/private/lex-batch-0003/lexicon.sqlite",
+      "sha256": "ef013a0b6b0e9b09b72ca091fd87e9d228a6b0fdc4a6cad5ff68643c59f6fb11",
+      "status": "SHA_MATCH"
+    },
+    "sc01_dialogues.jsonl": {
+      "actual_lines": 1104,
+      "bytes": 2103976,
+      "expected_sha256": "11566fd6d9ed0c90395321531fe9a5c3a5ca69351bd530f5551cdf419a4b08f0",
+      "path": "build/semantic-content-01/private/teaching-r2/dialogues.jsonl",
+      "sha256": "11566fd6d9ed0c90395321531fe9a5c3a5ca69351bd530f5551cdf419a4b08f0",
+      "status": "SHA_MATCH"
+    },
+    "sc01_lexical_manifest": {
+      "bytes": 3239,
+      "expected_sha256": null,
+      "path": "build/semantic-content-01/private/lex-batch-0003/manifest.json",
+      "sha256": "36dc66ab1f82615f93ead3d0b22e30fc190ecef61ee1d675493e9ecff2cba79d",
+      "status": "MEASURED"
+    },
+    "sf01_treebank": {
+      "actual_lines": 9752,
+      "bytes": 257125387,
+      "expected_sha256": "3389cf82f4718095478e6ba1c4083c296ad86e45b0664a8a96fb2e2143d9245d",
+      "path": "build/semantic-foundation-01/private/treebank/sentences.jsonl",
+      "sha256": "3389cf82f4718095478e6ba1c4083c296ad86e45b0664a8a96fb2e2143d9245d",
+      "status": "SHA_MATCH"
+    },
+    "tatoeba_local_upstream": {
+      "bytes": 1259986,
+      "expected_sha256": "262a48cacb7693f6e47a2c4c42f216a5c45dd28b9b62014b159628cc908e8fcc",
+      "path": "datasets/staging/DATA-01/bilingual/tatoeba/cmn_sentences.tsv.bz2",
+      "sha256": "262a48cacb7693f6e47a2c4c42f216a5c45dd28b9b62014b159628cc908e8fcc",
+      "status": "SHA_MATCH"
+    },
+    "teaching_data_manifest.json": {
+      "bytes": 3568,
+      "expected_sha256": null,
+      "path": "build/semantic-resource-02/worktree/research/semantic-content-01/teaching_data_manifest.json",
+      "sha256": "be1454dfdffee31b1c5df498e8a93ff8281aaf13745d33b7b8cd7c6146c5493c",
+      "status": "MEASURED"
+    }
+  },
+  "physical_foundation_raw_files": 7922,
+  "physical_ud_r219_files": 27,
+  "private_dictionaries": {
+    "catalogued_databases": 3,
+    "status": "file hashes, sizes and table counts retained in local inventory only; text not read"
+  },
+  "read_only_student_summary": {
+    "defs_reusable": 73,
+    "grammar_compiled": 201,
+    "predicate_classes": 508,
+    "release_id": "OA:SC01:RELEASE:e9a7e950606bed48d6209bf1497ac28e6cfead775dac58b4e0107fa110b35996",
+    "source_sense_classes": 105104
+  },
+  "ud_r219_original": [
+    {
+      "files": [
+        {
+          "bytes": 2524307,
+          "expected_sha256": "fd65570687cb27e90c0c6e5036160794fd32195c8fbc4e6b90733224100c2272",
+          "path": "build/semantic-foundation-01/private/raw/UD-GSDSIMP/repository.zip",
+          "sha256": "fd65570687cb27e90c0c6e5036160794fd32195c8fbc4e6b90733224100c2272",
+          "status": "SHA_MATCH"
+        },
+        {
+          "bytes": 202,
+          "expected_sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79",
+          "path": "build/semantic-foundation-01/private/raw/UD-GSDSIMP/UD_Chinese-GSDSimp-9cec74a70258bd354327d40a8e9837d942d88f85/LICENSE.txt",
+          "sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79",
+          "status": "SHA_MATCH"
+        },
+        {
+          "bytes": 3105,
+          "expected_sha256": "02287bdf80282151d8ca7ef3c3f7a3c3b98609f7266f145e3e3dd0a05693abd3",
+          "path": "build/semantic-foundation-01/private/raw/UD-GSDSIMP/UD_Chinese-GSDSimp-9cec74a70258bd354327d40a8e9837d942d88f85/README.md",
+          "sha256": "02287bdf80282151d8ca7ef3c3f7a3c3b98609f7266f145e3e3dd0a05693abd3",
+          "status": "SHA_MATCH"
+        },
+        {
+          "bytes": 5996,
+          "expected_sha256": "f67d5eb3a8b43fca78a64a4f78d76ee7b3906b3a869fcba7ae77ade2c83c0f9e",
+          "path": "build/semantic-foundation-01/private/raw/UD-GSDSIMP/UD_Chinese-GSDSimp-9cec74a70258bd354327d40a8e9837d942d88f85/stats.xml",
+          "sha256": "f67d5eb3a8b43fca78a64a4f78d76ee7b3906b3a869fcba7ae77ade2c83c0f9e",
+          "status": "SHA_MATCH"
+        },
+        {
+          "bytes": 1195378,
+          "expected_sha256": "bd494a95dc3ba35005141daf44f35f51b5bc3497c6921fc2af419313e01857b1",
+          "path": "build/semantic-foundation-01/private/raw/UD-GSDSIMP/UD_Chinese-GSDSimp-9cec74a70258bd354327d40a8e9837d942d88f85/zh_gsdsimp-ud-dev.conllu",
+          "sha256": "bd494a95dc3ba35005141daf44f35f51b5bc3497c6921fc2af419313e01857b1",
+          "status": "SHA_MATCH"
+        },
+        {
+          "bytes": 1136615,
+          "expected_sha256": "5af5c5b74afb334f2d4f6e95e32764a22569c809726edaa2be59761616452f0b",
+          "path": "build/semantic-foundation-01/private/raw/UD-GSDSIMP/UD_Chinese-GSDSimp-9cec74a70258bd354327d40a8e9837d942d88f85/zh_gsdsimp-ud-test.conllu",
+          "sha256": "5af5c5b74afb334f2d4f6e95e32764a22569c809726edaa2be59761616452f0b",
+          "status": "SHA_MATCH"
+        },
+        {
+          "bytes": 9321026,
+          "expected_sha256": "afa9d230acde5173c779d9a1b270a1da0c2174df47fbc74151c4c9958d113d02",
+          "path": "build/semantic-foundation-01/private/raw/UD-GSDSIMP/UD_Chinese-GSDSimp-9cec74a70258bd354327d40a8e9837d942d88f85/zh_gsdsimp-ud-train.conllu",
+          "sha256": "afa9d230acde5173c779d9a1b270a1da0c2174df47fbc74151c4c9958d113d02",
+          "status": "SHA_MATCH"
+        }
+      ],
+      "historical_metadata_access_status": "OPEN",
+      "source_id": "UD-GSDSIMP",
+      "version": "r2.19"
+    },
+    {
+      "files": [
+        {
+          "bytes": 825944,
+          "expected_sha256": "05ca0aca9bdb5c54d92a3938218ffbd9459e8b079815f22c65c1a5bc124e6ce5",
+          "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-BEGINNER/repository.zip",
+          "sha256": "05ca0aca9bdb5c54d92a3938218ffbd9459e8b079815f22c65c1a5bc124e6ce5",
+          "status": "SHA_MATCH"
+        },
+        {
+          "bytes": 801,
+          "expected_sha256": "8e52de6d28cf096aa72b129e798ff61b716813fba109f78bb4d8b81fcdb8cd4e",
+          "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-BEGINNER/UD_Chinese-Beginner-1897cec0077a0a8cd20beec73a456c6ee92f4722/LICENSE.txt",
+          "sha256": "8e52de6d28cf096aa72b129e798ff61b716813fba109f78bb4d8b81fcdb8cd4e",
+          "status": "SHA_MATCH"
+        },
+        {
+          "bytes": 3709,
+          "expected_sha256": "455d56f6d509c2ef12e5c1195ab021292c0fdffa7a704f9a3202006c25389dc2",
+          "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-BEGINNER/UD_Chinese-Beginner-1897cec0077a0a8cd20beec73a456c6ee92f4722/README.md",
+          "sha256": "455d56f6d509c2ef12e5c1195ab021292c0fdffa7a704f9a3202006c25389dc2",
+          "status": "SHA_MATCH"
+        },
+        {
+          "bytes": 5205,
+          "expected_sha256": "d633886b35b486871e720cffa9dc30f42169a30594ef3a0e205ebbe924e39ef4",
+          "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-BEGINNER/UD_Chinese-Beginner-1897cec0077a0a8cd20beec73a456c6ee92f4722/stats.xml",
+          "sha256": "d633886b35b486871e720cffa9dc30f42169a30594ef3a0e205ebbe924e39ef4",
+          "status": "SHA_MATCH"
+        },
+        {
+          "bytes": 2399413,
+          "expected_sha256": "cf867de93fd211bf9de4b3bf059ff2734ae7b4c364f2849468a0f2b8b11b7489",
+          "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-BEGINNER/UD_Chinese-Beginner-1897cec0077a0a8cd20beec73a456c6ee92f4722/zh_beginner-ud-test.conllu",
+          "sha256": "cf867de93fd211bf9de4b3bf059ff2734ae7b4c364f2849468a0f2b8b11b7489",
+          "status": "SHA_MATCH"
+        }
+      ],
+      "historical_metadata_access_status": "OPEN",
+      "source_id": "UD-CHINESE-BEGINNER",
+      "version": "r2.19"
+    },
+    {
+      "files": [
+        {
+          "bytes": 166408,
+          "expected_sha256": "6d4ff8e2d9207323e0d79de2cecc018c5b7b3a9d8e81555d3d7db22c572c5f2e",
+          "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-HK/repository.zip",
+          "sha256": "6d4ff8e2d9207323e0d79de2cecc018c5b7b3a9d8e81555d3d7db22c572c5f2e",
+          "status": "SHA_MATCH"
+        },
+        {
+          "bytes": 202,
+          "expected_sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79",
+          "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-HK/UD_Chinese-HK-72dbb27668c13daa1fb456a14af823d445dc4c3a/LICENSE.txt",
+          "sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79",
+          "status": "SHA_MATCH"
+        },
+        {
+          "bytes": 5228,
+          "expected_sha256": "9cc01e2a1cdfc9baa9a7a34a8ce7ce68a7fc2a407c59ad7d2505064aee3c72b3",
+          "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-HK/UD_Chinese-HK-72dbb27668c13daa1fb456a14af823d445dc4c3a/README.md",
+          "sha256": "9cc01e2a1cdfc9baa9a7a34a8ce7ce68a7fc2a407c59ad7d2505064aee3c72b3",
+          "status": "SHA_MATCH"
+        },
+        {
+          "bytes": 4736,
+          "expected_sha256": "b2205e4f98724cb63a151aa4eb99494173a3dce10604100d7f6011b6d113d85a",
+          "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-HK/UD_Chinese-HK-72dbb27668c13daa1fb456a14af823d445dc4c3a/stats.xml",
+          "sha256": "b2205e4f98724cb63a151aa4eb99494173a3dce10604100d7f6011b6d113d85a",
+          "status": "SHA_MATCH"
+        },
+        {
+          "bytes": 942232,
+          "expected_sha256": "a71ff348dd1e45c2cd525ed537a78d6c4b6c5edc15a19641bedc0a8465de820e",
+          "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-HK/UD_Chinese-HK-72dbb27668c13daa1fb456a14af823d445dc4c3a/zh_hk-ud-test.conllu",
+          "sha256": "a71ff348dd1e45c2cd525ed537a78d6c4b6c5edc15a19641bedc0a8465de820e",
+          "status": "SHA_MATCH"
+        }
+      ],
+      "historical_metadata_access_status": "OPEN",
+      "source_id": "UD-CHINESE-HK",
+      "version": "r2.19"
+    },
+    {
+      "files": [
+        {
+          "bytes": 126177,
+          "expected_sha256": "f44c0dd2c15b7931144369b33459f2d96503b80493574bb97bee88ab3b329100",
+          "path": "build/semantic-foundation-01/private/raw/UD-YUE-HK/repository.zip",
+          "sha256": "f44c0dd2c15b7931144369b33459f2d96503b80493574bb97bee88ab3b329100",
+          "status": "SHA_MATCH"
+        },
+        {
+          "bytes": 202,
+          "expected_sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79",
+          "path": "build/semantic-foundation-01/private/raw/UD-YUE-HK/UD_Cantonese-HK-2704e22cadefe2d16968685b8c7d727e312ee14b/LICENSE.txt",
+          "sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79",
+          "status": "SHA_MATCH"
+        },
+        {
+          "bytes": 5114,
+          "expected_sha256": "2067d1face9c636e49a5d3cdc36fd894dfb0cae0850e22decb829ce9b871e44c",
+          "path": "build/semantic-foundation-01/private/raw/UD-YUE-HK/UD_Cantonese-HK-2704e22cadefe2d16968685b8c7d727e312ee14b/README.md",
+          "sha256": "2067d1face9c636e49a5d3cdc36fd894dfb0cae0850e22decb829ce9b871e44c",
+          "status": "SHA_MATCH"
+        },
+        {
+          "bytes": 4726,
+          "expected_sha256": "74c6fb02b89e3604e648ae831b2c9121516aa0ab53a0d972ef8f771fcfd44047",
+          "path": "build/semantic-foundation-01/private/raw/UD-YUE-HK/UD_Cantonese-HK-2704e22cadefe2d16968685b8c7d727e312ee14b/stats.xml",
+          "sha256": "74c6fb02b89e3604e648ae831b2c9121516aa0ab53a0d972ef8f771fcfd44047",
+          "status": "SHA_MATCH"
+        },
+        {
+          "bytes": 757406,
+          "expected_sha256": "ffbd48ca7ff269ca162e285d6142a48ab90897f49c42ced838f9712c4bf4df2b",
+          "path": "build/semantic-foundation-01/private/raw/UD-YUE-HK/UD_Cantonese-HK-2704e22cadefe2d16968685b8c7d727e312ee14b/yue_hk-ud-test.conllu",
+          "sha256": "ffbd48ca7ff269ca162e285d6142a48ab90897f49c42ced838f9712c4bf4df2b",
+          "status": "SHA_MATCH"
+        }
+      ],
+      "historical_metadata_access_status": "OPEN",
+      "source_id": "UD-YUE-HK",
+      "version": "r2.19"
+    },
+    {
+      "files": [
+        {
+          "bytes": 216048,
+          "expected_sha256": "76b89e695f1c31e28d5f1a8ba9f7544c613310479e3df663b4098675218ae79a",
+          "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-CFL/repository.zip",
+          "sha256": "76b89e695f1c31e28d5f1a8ba9f7544c613310479e3df663b4098675218ae79a",
+          "status": "SHA_MATCH"
+        },
+        {
+          "bytes": 202,
+          "expected_sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79",
+          "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-CFL/UD_Chinese-CFL-ad71b068e4581343dab897ef2d54abf102580897/LICENSE.txt",
+          "sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79",
+          "status": "SHA_MATCH"
+        },
+        {
+          "bytes": 7817,
+          "expected_sha256": "987630d654b7ec57e164518f5a1083ea9f3f490320d28ad23959d88b853c11af",
+          "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-CFL/UD_Chinese-CFL-ad71b068e4581343dab897ef2d54abf102580897/README.md",
+          "sha256": "987630d654b7ec57e164518f5a1083ea9f3f490320d28ad23959d88b853c11af",
+          "status": "SHA_MATCH"
+        },
+        {
+          "bytes": 4500,
+          "expected_sha256": "9a7ee6423e054e309d5fb514ce132e482b1bf673ec1727c8e040275c7ad7299e",
+          "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-CFL/UD_Chinese-CFL-ad71b068e4581343dab897ef2d54abf102580897/stats.xml",
+          "sha256": "9a7ee6423e054e309d5fb514ce132e482b1bf673ec1727c8e040275c7ad7299e",
+          "status": "SHA_MATCH"
+        },
+        {
+          "bytes": 651965,
+          "expected_sha256": "5eb666265585bc1cd1a04ea5ca2d94f2ddc6f00b782ae7dfe815e08504879923",
+          "path": "build/semantic-foundation-01/private/raw/UD-CHINESE-CFL/UD_Chinese-CFL-ad71b068e4581343dab897ef2d54abf102580897/zh_cfl-ud-test.conllu",
+          "sha256": "5eb666265585bc1cd1a04ea5ca2d94f2ddc6f00b782ae7dfe815e08504879923",
+          "status": "SHA_MATCH"
+        }
+      ],
+      "historical_metadata_access_status": "OPEN",
+      "source_id": "UD-CHINESE-CFL",
+      "version": "r2.19"
+    }
+  ],
+  "ud_r219_status_counts": {
+    "SHA_MATCH": 27
+  }
+}
