@@ -318,6 +318,11 @@ def _apply(spec, kids, words, weights):
             if marker not in LOCATIVE_PREFIX or flags.get("selected_location"):
                 return None, "INCOMPATIBLE_LOCATION_MARKER"
             flags["selected_location"] = other.bindings["head"].id
+            if spec.key == "post-object-location":
+                # VP extension preserves the independently constructed valency.
+                # Its head remains a child and its argument IDs remain descendants.
+                bindings.update(head.bindings)
+                bindings["head"] = head
         elif marker in {"向", "对", "跟"} and not flags.get("selected_recipient"):
             flags["selected_recipient"] = other.bindings["head"].id
     if op == "complement":
