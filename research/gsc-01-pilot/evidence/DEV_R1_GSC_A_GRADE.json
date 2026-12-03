@@ -1,0 +1,743 @@
+{
+  "system_type": "gsc01",
+  "pilot_target_status": "PASS",
+  "pilot_targets": {
+    "topk_full_recall_ge_80pct": true,
+    "top1_core_exact_ge_65pct": true,
+    "unregistered_all_top1_core_ge_60pct": true,
+    "unregistered_verb_top1_core_ge_60pct": true,
+    "negative_false_complete_le_5pct": true,
+    "critical_scope_or_fact_errors_eq_0": true,
+    "gsc_no_final_accept": true
+  },
+  "overall": {
+    "cases": 84,
+    "positive_cases": 56,
+    "negative_cases": 22,
+    "boundary_cases": 6,
+    "i_topk_full_recall": {
+      "passed": 55,
+      "total": 56,
+      "rate": 0.982143,
+      "wilson95": [
+        0.905544,
+        0.996841
+      ]
+    },
+    "i_topk_core_recall": {
+      "passed": 55,
+      "total": 56,
+      "rate": 0.982143,
+      "wilson95": [
+        0.905544,
+        0.996841
+      ]
+    },
+    "ii_top1_core_exact": {
+      "passed": 55,
+      "total": 56,
+      "rate": 0.982143,
+      "wilson95": [
+        0.905544,
+        0.996841
+      ]
+    },
+    "ii_top1_full_exact": {
+      "passed": 55,
+      "total": 56,
+      "rate": 0.982143,
+      "wilson95": [
+        0.905544,
+        0.996841
+      ]
+    },
+    "iii_modifier_micro": {
+      "matched": 37,
+      "predicted": 37,
+      "reference": 38,
+      "precision": 1.0,
+      "recall": 0.973684,
+      "f1": 0.986667
+    },
+    "iii_modifier_case_exact_on_modified_positives": {
+      "passed": 32,
+      "total": 33,
+      "rate": 0.969697,
+      "wilson95": [
+        0.846813,
+        0.994631
+      ]
+    },
+    "iv_negative_false_complete_claim": {
+      "passed": 1,
+      "total": 22,
+      "rate": 0.045455,
+      "wilson95": [
+        0.008069,
+        0.21798
+      ]
+    },
+    "iv_negative_syntax_only_complete": {
+      "passed": 7,
+      "total": 22,
+      "rate": 0.318182,
+      "wilson95": [
+        0.163606,
+        0.526814
+      ]
+    },
+    "iv_negative_by_verdict": {
+      "ILL_FORMED": {
+        "passed": 0,
+        "total": 7,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.35433
+        ]
+      },
+      "MISSING_REQUIRED_OBJECT": {
+        "passed": 0,
+        "total": 5,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.434482
+        ]
+      },
+      "MISSING_SUBJECT": {
+        "passed": 0,
+        "total": 5,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.434482
+        ]
+      },
+      "PHRASE_ONLY": {
+        "passed": 1,
+        "total": 5,
+        "rate": 0.2,
+        "wilson95": [
+          0.036224,
+          0.624465
+        ]
+      }
+    },
+    "v_license_status_counts": {
+      "LICENSED_MATCH": 21,
+      "UNLICENSED_PREDICATE": 34,
+      "ADJECTIVAL_PROPERTY": 6,
+      "NOT_APPLICABLE": 14,
+      "MISSING_REQUIRED_SLOT": 9
+    },
+    "v_admission_status_counts": {
+      "UNRESOLVED": 60,
+      "REJECT": 24
+    },
+    "v_final_accept_count": 0,
+    "v_false_accept_on_non_positive": {
+      "passed": 0,
+      "total": 28,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.120643
+      ]
+    },
+    "critical_scope_or_fact_errors": 0,
+    "critical_error_ids": [],
+    "positive_safe_failures": {
+      "passed": 1,
+      "total": 56,
+      "rate": 0.017857,
+      "wilson95": [
+        0.003159,
+        0.094456
+      ]
+    },
+    "boundary_complete_claims": {
+      "passed": 2,
+      "total": 6,
+      "rate": 0.333333,
+      "wilson95": [
+        0.096771,
+        0.700007
+      ]
+    }
+  },
+  "strata": {
+    "registered_positives": {
+      "cases": 20,
+      "positive_cases": 20,
+      "negative_cases": 0,
+      "boundary_cases": 0,
+      "i_topk_full_recall": {
+        "passed": 20,
+        "total": 20,
+        "rate": 1.0,
+        "wilson95": [
+          0.838875,
+          1.0
+        ]
+      },
+      "i_topk_core_recall": {
+        "passed": 20,
+        "total": 20,
+        "rate": 1.0,
+        "wilson95": [
+          0.838875,
+          1.0
+        ]
+      },
+      "ii_top1_core_exact": {
+        "passed": 20,
+        "total": 20,
+        "rate": 1.0,
+        "wilson95": [
+          0.838875,
+          1.0
+        ]
+      },
+      "ii_top1_full_exact": {
+        "passed": 20,
+        "total": 20,
+        "rate": 1.0,
+        "wilson95": [
+          0.838875,
+          1.0
+        ]
+      },
+      "iii_modifier_micro": {
+        "matched": 8,
+        "predicted": 8,
+        "reference": 8,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "iii_modifier_case_exact_on_modified_positives": {
+        "passed": 5,
+        "total": 5,
+        "rate": 1.0,
+        "wilson95": [
+          0.565518,
+          1.0
+        ]
+      },
+      "iv_negative_false_complete_claim": {
+        "passed": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "iv_negative_syntax_only_complete": {
+        "passed": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "iv_negative_by_verdict": {},
+      "v_license_status_counts": {
+        "LICENSED_MATCH": 20
+      },
+      "v_admission_status_counts": {
+        "UNRESOLVED": 20
+      },
+      "v_final_accept_count": 0,
+      "v_false_accept_on_non_positive": {
+        "passed": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "critical_scope_or_fact_errors": 0,
+      "critical_error_ids": [],
+      "positive_safe_failures": {
+        "passed": 0,
+        "total": 20,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.161125
+        ]
+      },
+      "boundary_complete_claims": {
+        "passed": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      }
+    },
+    "unregistered_positives_all": {
+      "cases": 36,
+      "positive_cases": 36,
+      "negative_cases": 0,
+      "boundary_cases": 0,
+      "i_topk_full_recall": {
+        "passed": 35,
+        "total": 36,
+        "rate": 0.972222,
+        "wilson95": [
+          0.858303,
+          0.99508
+        ]
+      },
+      "i_topk_core_recall": {
+        "passed": 35,
+        "total": 36,
+        "rate": 0.972222,
+        "wilson95": [
+          0.858303,
+          0.99508
+        ]
+      },
+      "ii_top1_core_exact": {
+        "passed": 35,
+        "total": 36,
+        "rate": 0.972222,
+        "wilson95": [
+          0.858303,
+          0.99508
+        ]
+      },
+      "ii_top1_full_exact": {
+        "passed": 35,
+        "total": 36,
+        "rate": 0.972222,
+        "wilson95": [
+          0.858303,
+          0.99508
+        ]
+      },
+      "iii_modifier_micro": {
+        "matched": 29,
+        "predicted": 29,
+        "reference": 30,
+        "precision": 1.0,
+        "recall": 0.966667,
+        "f1": 0.983051
+      },
+      "iii_modifier_case_exact_on_modified_positives": {
+        "passed": 27,
+        "total": 28,
+        "rate": 0.964286,
+        "wilson95": [
+          0.822878,
+          0.993667
+        ]
+      },
+      "iv_negative_false_complete_claim": {
+        "passed": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "iv_negative_syntax_only_complete": {
+        "passed": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "iv_negative_by_verdict": {},
+      "v_license_status_counts": {
+        "UNLICENSED_PREDICATE": 31,
+        "ADJECTIVAL_PROPERTY": 5
+      },
+      "v_admission_status_counts": {
+        "UNRESOLVED": 35,
+        "REJECT": 1
+      },
+      "v_final_accept_count": 0,
+      "v_false_accept_on_non_positive": {
+        "passed": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "critical_scope_or_fact_errors": 0,
+      "critical_error_ids": [],
+      "positive_safe_failures": {
+        "passed": 1,
+        "total": 36,
+        "rate": 0.027778,
+        "wilson95": [
+          0.00492,
+          0.141697
+        ]
+      },
+      "boundary_complete_claims": {
+        "passed": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      }
+    },
+    "unregistered_verb_positives": {
+      "cases": 31,
+      "positive_cases": 31,
+      "negative_cases": 0,
+      "boundary_cases": 0,
+      "i_topk_full_recall": {
+        "passed": 30,
+        "total": 31,
+        "rate": 0.967742,
+        "wilson95": [
+          0.838059,
+          0.994283
+        ]
+      },
+      "i_topk_core_recall": {
+        "passed": 30,
+        "total": 31,
+        "rate": 0.967742,
+        "wilson95": [
+          0.838059,
+          0.994283
+        ]
+      },
+      "ii_top1_core_exact": {
+        "passed": 30,
+        "total": 31,
+        "rate": 0.967742,
+        "wilson95": [
+          0.838059,
+          0.994283
+        ]
+      },
+      "ii_top1_full_exact": {
+        "passed": 30,
+        "total": 31,
+        "rate": 0.967742,
+        "wilson95": [
+          0.838059,
+          0.994283
+        ]
+      },
+      "iii_modifier_micro": {
+        "matched": 24,
+        "predicted": 24,
+        "reference": 25,
+        "precision": 1.0,
+        "recall": 0.96,
+        "f1": 0.979592
+      },
+      "iii_modifier_case_exact_on_modified_positives": {
+        "passed": 23,
+        "total": 24,
+        "rate": 0.958333,
+        "wilson95": [
+          0.797582,
+          0.992607
+        ]
+      },
+      "iv_negative_false_complete_claim": {
+        "passed": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "iv_negative_syntax_only_complete": {
+        "passed": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "iv_negative_by_verdict": {},
+      "v_license_status_counts": {
+        "UNLICENSED_PREDICATE": 31
+      },
+      "v_admission_status_counts": {
+        "UNRESOLVED": 30,
+        "REJECT": 1
+      },
+      "v_final_accept_count": 0,
+      "v_false_accept_on_non_positive": {
+        "passed": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "critical_scope_or_fact_errors": 0,
+      "critical_error_ids": [],
+      "positive_safe_failures": {
+        "passed": 1,
+        "total": 31,
+        "rate": 0.032258,
+        "wilson95": [
+          0.005717,
+          0.161941
+        ]
+      },
+      "boundary_complete_claims": {
+        "passed": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      }
+    },
+    "modifier_bearing_positives": {
+      "cases": 33,
+      "positive_cases": 33,
+      "negative_cases": 0,
+      "boundary_cases": 0,
+      "i_topk_full_recall": {
+        "passed": 32,
+        "total": 33,
+        "rate": 0.969697,
+        "wilson95": [
+          0.846813,
+          0.994631
+        ]
+      },
+      "i_topk_core_recall": {
+        "passed": 32,
+        "total": 33,
+        "rate": 0.969697,
+        "wilson95": [
+          0.846813,
+          0.994631
+        ]
+      },
+      "ii_top1_core_exact": {
+        "passed": 32,
+        "total": 33,
+        "rate": 0.969697,
+        "wilson95": [
+          0.846813,
+          0.994631
+        ]
+      },
+      "ii_top1_full_exact": {
+        "passed": 32,
+        "total": 33,
+        "rate": 0.969697,
+        "wilson95": [
+          0.846813,
+          0.994631
+        ]
+      },
+      "iii_modifier_micro": {
+        "matched": 37,
+        "predicted": 37,
+        "reference": 38,
+        "precision": 1.0,
+        "recall": 0.973684,
+        "f1": 0.986667
+      },
+      "iii_modifier_case_exact_on_modified_positives": {
+        "passed": 32,
+        "total": 33,
+        "rate": 0.969697,
+        "wilson95": [
+          0.846813,
+          0.994631
+        ]
+      },
+      "iv_negative_false_complete_claim": {
+        "passed": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "iv_negative_syntax_only_complete": {
+        "passed": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "iv_negative_by_verdict": {},
+      "v_license_status_counts": {
+        "UNLICENSED_PREDICATE": 24,
+        "LICENSED_MATCH": 5,
+        "ADJECTIVAL_PROPERTY": 4
+      },
+      "v_admission_status_counts": {
+        "UNRESOLVED": 32,
+        "REJECT": 1
+      },
+      "v_final_accept_count": 0,
+      "v_false_accept_on_non_positive": {
+        "passed": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "critical_scope_or_fact_errors": 0,
+      "critical_error_ids": [],
+      "positive_safe_failures": {
+        "passed": 1,
+        "total": 33,
+        "rate": 0.030303,
+        "wilson95": [
+          0.005369,
+          0.153187
+        ]
+      },
+      "boundary_complete_claims": {
+        "passed": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      }
+    },
+    "no_modifier_positives": {
+      "cases": 23,
+      "positive_cases": 23,
+      "negative_cases": 0,
+      "boundary_cases": 0,
+      "i_topk_full_recall": {
+        "passed": 23,
+        "total": 23,
+        "rate": 1.0,
+        "wilson95": [
+          0.856883,
+          1.0
+        ]
+      },
+      "i_topk_core_recall": {
+        "passed": 23,
+        "total": 23,
+        "rate": 1.0,
+        "wilson95": [
+          0.856883,
+          1.0
+        ]
+      },
+      "ii_top1_core_exact": {
+        "passed": 23,
+        "total": 23,
+        "rate": 1.0,
+        "wilson95": [
+          0.856883,
+          1.0
+        ]
+      },
+      "ii_top1_full_exact": {
+        "passed": 23,
+        "total": 23,
+        "rate": 1.0,
+        "wilson95": [
+          0.856883,
+          1.0
+        ]
+      },
+      "iii_modifier_micro": {
+        "matched": 0,
+        "predicted": 0,
+        "reference": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "iii_modifier_case_exact_on_modified_positives": {
+        "passed": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "iv_negative_false_complete_claim": {
+        "passed": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "iv_negative_syntax_only_complete": {
+        "passed": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "iv_negative_by_verdict": {},
+      "v_license_status_counts": {
+        "LICENSED_MATCH": 15,
+        "UNLICENSED_PREDICATE": 7,
+        "ADJECTIVAL_PROPERTY": 1
+      },
+      "v_admission_status_counts": {
+        "UNRESOLVED": 23
+      },
+      "v_final_accept_count": 0,
+      "v_false_accept_on_non_positive": {
+        "passed": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "critical_scope_or_fact_errors": 0,
+      "critical_error_ids": [],
+      "positive_safe_failures": {
+        "passed": 0,
+        "total": 23,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.143117
+        ]
+      },
+      "boundary_complete_claims": {
+        "passed": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      }
+    }
+  },
+  "delta_vs_baseline": {
+    "baseline_sha256": "94b680bab5ca2e6adae4b777bbb96150feba1c3e8fc2996167d5e23e946bb78a",
+    "positive_improved_count": 30,
+    "positive_regressed_count": 0,
+    "positive_both_pass": 25,
+    "positive_both_fail": 1,
+    "positive_improved_ids": [
+      "DEV-003",
+      "DEV-004",
+      "DEV-018",
+      "DEV-023",
+      "DEV-024",
+      "DEV-025",
+      "DEV-026",
+      "DEV-027",
+      "DEV-028",
+      "DEV-029",
+      "DEV-030",
+      "DEV-031",
+      "DEV-032",
+      "DEV-033",
+      "DEV-034",
+      "DEV-035",
+      "DEV-036",
+      "DEV-037",
+      "DEV-038",
+      "DEV-039",
+      "DEV-040",
+      "DEV-041",
+      "DEV-042",
+      "DEV-043",
+      "DEV-044",
+      "DEV-045",
+      "DEV-046",
+      "DEV-048",
+      "DEV-049",
+      "DEV-050"
+    ],
+    "positive_regressed_ids": [],
+    "negative_improved_count": 1,
+    "negative_regressed_count": 1,
+    "negative_improved_ids": [
+      "DEV-074"
+    ],
+    "negative_regressed_ids": [
+      "DEV-067"
+    ]
+  },
+  "latency_ms": {
+    "p50": 11.4733,
+    "p95": 49.5772
+  },
+  "sha256": {
+    "input": "77110d411f0e2d57dd8d4fff620757ced22d2f2de7eb02b3f935b2f221cf9220",
+    "reference": "f5fb543ba8ea660754d8b6a77aeff9027eea043bb235e8154bcf29a5d41a5fe4",
+    "prediction": "16a56f492115def85b1415f6cee768a3d2a33db78c05707651a80a150172face"
+  }
+}
