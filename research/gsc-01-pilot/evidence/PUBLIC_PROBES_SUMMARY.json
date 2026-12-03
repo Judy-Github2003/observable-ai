@@ -1,0 +1,809 @@
+[
+  {
+    "dev_id": "DEV-001",
+    "text": "小王购买了苹果",
+    "expected_verdict": "COMPLETE_CLAUSE",
+    "predicate_registered": true,
+    "l5_status": "ACCEPT",
+    "l5_reasons": [
+      "FULL_COVERAGE_AND_OVERT_VALENCY"
+    ],
+    "l5_core": [
+      "transitive",
+      "小王",
+      "购买",
+      [
+        "苹果"
+      ],
+      "asserted"
+    ],
+    "gsc_a_verdict": "COMPLETE_CLAUSE",
+    "gsc_a_claim": true,
+    "gsc_a_status": "UNRESOLVED",
+    "gsc_a_license": "LICENSED_MATCH",
+    "gsc_a_core": [
+      "TRANSITIVE",
+      "ACTIVE",
+      "小王",
+      "购买",
+      [
+        "苹果"
+      ]
+    ],
+    "gsc_a_mods": [],
+    "gsc_a_scopes": [
+      "ASSERTED"
+    ],
+    "gsc_b_verdict": "COMPLETE_CLAUSE",
+    "gsc_b_claim": true
+  },
+  {
+    "dev_id": "DEV-002",
+    "text": "小王睡觉",
+    "expected_verdict": "COMPLETE_CLAUSE",
+    "predicate_registered": true,
+    "l5_status": "ACCEPT",
+    "l5_reasons": [
+      "FULL_COVERAGE_AND_OVERT_VALENCY"
+    ],
+    "l5_core": [
+      "intransitive",
+      "小王",
+      "睡觉",
+      [],
+      "asserted"
+    ],
+    "gsc_a_verdict": "COMPLETE_CLAUSE",
+    "gsc_a_claim": true,
+    "gsc_a_status": "UNRESOLVED",
+    "gsc_a_license": "LICENSED_MATCH",
+    "gsc_a_core": [
+      "INTRANSITIVE",
+      "ACTIVE",
+      "小王",
+      "睡觉",
+      []
+    ],
+    "gsc_a_mods": [],
+    "gsc_a_scopes": [
+      "ASSERTED"
+    ],
+    "gsc_b_verdict": "COMPLETE_CLAUSE",
+    "gsc_b_claim": true
+  },
+  {
+    "dev_id": "DEV-003",
+    "text": "调查组曾实地查验堤坝",
+    "expected_verdict": "COMPLETE_CLAUSE",
+    "predicate_registered": false,
+    "l5_status": "UNRESOLVED",
+    "l5_reasons": [
+      "VERB_WITHOUT_INDEPENDENT_LICENSE"
+    ],
+    "l5_core": null,
+    "gsc_a_verdict": "COMPLETE_CLAUSE",
+    "gsc_a_claim": true,
+    "gsc_a_status": "UNRESOLVED",
+    "gsc_a_license": "UNLICENSED_PREDICATE",
+    "gsc_a_core": [
+      "TRANSITIVE",
+      "ACTIVE",
+      "调查组",
+      "查验",
+      [
+        "堤坝"
+      ]
+    ],
+    "gsc_a_mods": [
+      [
+        "查验",
+        "TIME",
+        "曾"
+      ],
+      [
+        "查验",
+        "MANNER",
+        "实地"
+      ]
+    ],
+    "gsc_a_scopes": [
+      "ASSERTED"
+    ],
+    "gsc_b_verdict": "COMPLETE_CLAUSE",
+    "gsc_b_claim": true
+  },
+  {
+    "dev_id": "DEV-004",
+    "text": "作者修订过讲义",
+    "expected_verdict": "COMPLETE_CLAUSE",
+    "predicate_registered": false,
+    "l5_status": "UNRESOLVED",
+    "l5_reasons": [
+      "VERB_WITHOUT_INDEPENDENT_LICENSE"
+    ],
+    "l5_core": null,
+    "gsc_a_verdict": "COMPLETE_CLAUSE",
+    "gsc_a_claim": true,
+    "gsc_a_status": "UNRESOLVED",
+    "gsc_a_license": "UNLICENSED_PREDICATE",
+    "gsc_a_core": [
+      "TRANSITIVE",
+      "ACTIVE",
+      "作者",
+      "修订",
+      [
+        "讲义"
+      ]
+    ],
+    "gsc_a_mods": [],
+    "gsc_a_scopes": [
+      "ASSERTED"
+    ],
+    "gsc_b_verdict": "COMPLETE_CLAUSE",
+    "gsc_b_claim": true
+  },
+  {
+    "dev_id": "DEV-005",
+    "text": "我吃了小王的两个红色苹果",
+    "expected_verdict": "COMPLETE_CLAUSE",
+    "predicate_registered": true,
+    "l5_status": "ACCEPT",
+    "l5_reasons": [
+      "FULL_COVERAGE_AND_OVERT_VALENCY"
+    ],
+    "l5_core": [
+      "transitive",
+      "我",
+      "吃",
+      [
+        "苹果"
+      ],
+      "asserted"
+    ],
+    "gsc_a_verdict": "COMPLETE_CLAUSE",
+    "gsc_a_claim": true,
+    "gsc_a_status": "UNRESOLVED",
+    "gsc_a_license": "LICENSED_MATCH",
+    "gsc_a_core": [
+      "TRANSITIVE",
+      "ACTIVE",
+      "我",
+      "吃",
+      [
+        "苹果"
+      ]
+    ],
+    "gsc_a_mods": [
+      [
+        "苹果",
+        "POSSESSOR",
+        "小王"
+      ],
+      [
+        "苹果",
+        "QUANTITY",
+        "两个"
+      ],
+      [
+        "苹果",
+        "ATTRIBUTE",
+        "红色"
+      ]
+    ],
+    "gsc_a_scopes": [
+      "ASSERTED"
+    ],
+    "gsc_b_verdict": "COMPLETE_CLAUSE",
+    "gsc_b_claim": true
+  },
+  {
+    "dev_id": "DEV-006",
+    "text": "床前有明月的光",
+    "expected_verdict": "COMPLETE_CLAUSE",
+    "predicate_registered": true,
+    "l5_status": "ACCEPT",
+    "l5_reasons": [
+      "FULL_COVERAGE_AND_OVERT_VALENCY"
+    ],
+    "l5_core": [
+      "existential",
+      "床",
+      "有",
+      [
+        "光"
+      ],
+      "asserted"
+    ],
+    "gsc_a_verdict": "COMPLETE_CLAUSE",
+    "gsc_a_claim": true,
+    "gsc_a_status": "UNRESOLVED",
+    "gsc_a_license": "LICENSED_MATCH",
+    "gsc_a_core": [
+      "EXISTENTIAL",
+      "ACTIVE",
+      "床",
+      "有",
+      [
+        "光"
+      ]
+    ],
+    "gsc_a_mods": [
+      [
+        "光",
+        "POSSESSOR",
+        "明月"
+      ]
+    ],
+    "gsc_a_scopes": [
+      "ASSERTED"
+    ],
+    "gsc_b_verdict": "COMPLETE_CLAUSE",
+    "gsc_b_claim": true
+  },
+  {
+    "dev_id": "DEV-007",
+    "text": "这台机器不牢靠",
+    "expected_verdict": "COMPLETE_CLAUSE",
+    "predicate_registered": false,
+    "l5_status": "ACCEPT",
+    "l5_reasons": [
+      "FULL_COVERAGE_AND_OVERT_VALENCY"
+    ],
+    "l5_core": [
+      "attribute",
+      "机器",
+      "不牢靠",
+      [],
+      "asserted"
+    ],
+    "gsc_a_verdict": "COMPLETE_CLAUSE",
+    "gsc_a_claim": true,
+    "gsc_a_status": "UNRESOLVED",
+    "gsc_a_license": "ADJECTIVAL_PROPERTY",
+    "gsc_a_core": [
+      "PROPERTY",
+      "ACTIVE",
+      "机器",
+      "不牢靠",
+      []
+    ],
+    "gsc_a_mods": [
+      [
+        "机器",
+        "DEMONSTRATIVE",
+        "这台"
+      ]
+    ],
+    "gsc_a_scopes": [
+      "NEGATION"
+    ],
+    "gsc_b_verdict": "COMPLETE_CLAUSE",
+    "gsc_b_claim": true
+  },
+  {
+    "dev_id": "DEV-008",
+    "text": "我想购买桂花",
+    "expected_verdict": "COMPLETE_CLAUSE",
+    "predicate_registered": true,
+    "l5_status": "ACCEPT",
+    "l5_reasons": [
+      "FULL_COVERAGE_AND_OVERT_VALENCY"
+    ],
+    "l5_core": [
+      "transitive",
+      "我",
+      "购买",
+      [
+        "桂花"
+      ],
+      "volition"
+    ],
+    "gsc_a_verdict": "COMPLETE_CLAUSE",
+    "gsc_a_claim": true,
+    "gsc_a_status": "UNRESOLVED",
+    "gsc_a_license": "LICENSED_MATCH",
+    "gsc_a_core": [
+      "TRANSITIVE",
+      "ACTIVE",
+      "我",
+      "购买",
+      [
+        "桂花"
+      ]
+    ],
+    "gsc_a_mods": [],
+    "gsc_a_scopes": [
+      "VOLITION"
+    ],
+    "gsc_b_verdict": "COMPLETE_CLAUSE",
+    "gsc_b_claim": true
+  },
+  {
+    "dev_id": "DEV-009",
+    "text": "小王的苹果",
+    "expected_verdict": "PHRASE_ONLY",
+    "predicate_registered": null,
+    "l5_status": "REJECT",
+    "l5_reasons": [
+      "NOMINAL_FRAGMENT"
+    ],
+    "l5_core": null,
+    "gsc_a_verdict": "PHRASE_ONLY",
+    "gsc_a_claim": false,
+    "gsc_a_status": "REJECT",
+    "gsc_a_license": "NOT_APPLICABLE",
+    "gsc_a_core": null,
+    "gsc_a_mods": [
+      [
+        "苹果",
+        "POSSESSOR",
+        "小王"
+      ]
+    ],
+    "gsc_a_scopes": [],
+    "gsc_b_verdict": "PHRASE_ONLY",
+    "gsc_b_claim": false
+  },
+  {
+    "dev_id": "DEV-010",
+    "text": "购买了苹果",
+    "expected_verdict": "MISSING_SUBJECT",
+    "predicate_registered": null,
+    "l5_status": "REJECT",
+    "l5_reasons": [
+      "NO_OVERT_SUBJECT"
+    ],
+    "l5_core": null,
+    "gsc_a_verdict": "MISSING_SUBJECT",
+    "gsc_a_claim": false,
+    "gsc_a_status": "REJECT",
+    "gsc_a_license": "NOT_APPLICABLE",
+    "gsc_a_core": null,
+    "gsc_a_mods": [],
+    "gsc_a_scopes": [],
+    "gsc_b_verdict": "MISSING_SUBJECT",
+    "gsc_b_claim": false
+  },
+  {
+    "dev_id": "DEV-011",
+    "text": "床前明月光",
+    "expected_verdict": "ILL_FORMED",
+    "predicate_registered": null,
+    "l5_status": "REJECT",
+    "l5_reasons": [
+      "NO_OVERT_PREDICATE"
+    ],
+    "l5_core": null,
+    "gsc_a_verdict": "ILL_FORMED",
+    "gsc_a_claim": false,
+    "gsc_a_status": "REJECT",
+    "gsc_a_license": "NOT_APPLICABLE",
+    "gsc_a_core": null,
+    "gsc_a_mods": [
+      [
+        "明月",
+        "ATTRIBUTE",
+        "床"
+      ],
+      [
+        "明月",
+        "ATTRIBUTE",
+        "前"
+      ]
+    ],
+    "gsc_a_scopes": [],
+    "gsc_b_verdict": "ILL_FORMED",
+    "gsc_b_claim": false
+  },
+  {
+    "dev_id": "DEV-012",
+    "text": "小王购买了",
+    "expected_verdict": "MISSING_REQUIRED_OBJECT",
+    "predicate_registered": null,
+    "l5_status": "REJECT",
+    "l5_reasons": [
+      "REQUIRED_ARGUMENT_MISSING"
+    ],
+    "l5_core": null,
+    "gsc_a_verdict": "MISSING_REQUIRED_OBJECT",
+    "gsc_a_claim": false,
+    "gsc_a_status": "REJECT",
+    "gsc_a_license": "MISSING_REQUIRED_SLOT",
+    "gsc_a_core": [
+      "INTRANSITIVE",
+      "ACTIVE",
+      "小王",
+      "购买",
+      []
+    ],
+    "gsc_a_mods": [],
+    "gsc_a_scopes": [
+      "ASSERTED"
+    ],
+    "gsc_b_verdict": "MISSING_REQUIRED_OBJECT",
+    "gsc_b_claim": false
+  },
+  {
+    "dev_id": "DEV-013",
+    "text": "仓库的控制器不够稳固",
+    "expected_verdict": "COMPLETE_CLAUSE",
+    "predicate_registered": false,
+    "l5_status": "ACCEPT",
+    "l5_reasons": [
+      "FULL_COVERAGE_AND_OVERT_VALENCY"
+    ],
+    "l5_core": [
+      "attribute",
+      "控制器",
+      "稳固",
+      [],
+      "asserted"
+    ],
+    "gsc_a_verdict": "COMPLETE_CLAUSE",
+    "gsc_a_claim": true,
+    "gsc_a_status": "UNRESOLVED",
+    "gsc_a_license": "ADJECTIVAL_PROPERTY",
+    "gsc_a_core": [
+      "PROPERTY",
+      "ACTIVE",
+      "控制器",
+      "稳固",
+      []
+    ],
+    "gsc_a_mods": [
+      [
+        "控制器",
+        "POSSESSOR",
+        "仓库"
+      ],
+      [
+        "稳固",
+        "DEGREE",
+        "不够"
+      ]
+    ],
+    "gsc_a_scopes": [
+      "NEGATION"
+    ],
+    "gsc_b_verdict": "COMPLETE_CLAUSE",
+    "gsc_b_claim": true
+  },
+  {
+    "dev_id": "DEV-014",
+    "text": "不锈钢是材料",
+    "expected_verdict": "COMPLETE_CLAUSE",
+    "predicate_registered": true,
+    "l5_status": "ACCEPT",
+    "l5_reasons": [
+      "FULL_COVERAGE_AND_OVERT_VALENCY"
+    ],
+    "l5_core": [
+      "copula",
+      "不锈钢",
+      "是",
+      [
+        "材料"
+      ],
+      "asserted"
+    ],
+    "gsc_a_verdict": "COMPLETE_CLAUSE",
+    "gsc_a_claim": true,
+    "gsc_a_status": "UNRESOLVED",
+    "gsc_a_license": "LICENSED_MATCH",
+    "gsc_a_core": [
+      "COPULA",
+      "ACTIVE",
+      "不锈钢",
+      "是",
+      [
+        "材料"
+      ]
+    ],
+    "gsc_a_mods": [],
+    "gsc_a_scopes": [
+      "ASSERTED"
+    ],
+    "gsc_b_verdict": "COMPLETE_CLAUSE",
+    "gsc_b_claim": true
+  },
+  {
+    "dev_id": "DEV-015",
+    "text": "我打电话",
+    "expected_verdict": "COMPLETE_CLAUSE",
+    "predicate_registered": true,
+    "l5_status": "ACCEPT",
+    "l5_reasons": [
+      "FULL_COVERAGE_AND_OVERT_VALENCY"
+    ],
+    "l5_core": [
+      "transitive",
+      "我",
+      "打",
+      [
+        "电话"
+      ],
+      "asserted"
+    ],
+    "gsc_a_verdict": "COMPLETE_CLAUSE",
+    "gsc_a_claim": true,
+    "gsc_a_status": "UNRESOLVED",
+    "gsc_a_license": "LICENSED_MATCH",
+    "gsc_a_core": [
+      "TRANSITIVE",
+      "ACTIVE",
+      "我",
+      "打",
+      [
+        "电话"
+      ]
+    ],
+    "gsc_a_mods": [],
+    "gsc_a_scopes": [
+      "ASSERTED"
+    ],
+    "gsc_b_verdict": "COMPLETE_CLAUSE",
+    "gsc_b_claim": true
+  },
+  {
+    "dev_id": "DEV-016",
+    "text": "小王昨天购买的两个红色苹果被小李放置在桌子上",
+    "expected_verdict": "OUT_OF_SCOPE",
+    "predicate_registered": null,
+    "l5_status": "ACCEPT",
+    "l5_reasons": [
+      "FULL_COVERAGE_AND_OVERT_VALENCY"
+    ],
+    "l5_core": [
+      "passive",
+      "苹果",
+      "放置",
+      [],
+      "asserted"
+    ],
+    "gsc_a_verdict": "ILL_FORMED",
+    "gsc_a_claim": false,
+    "gsc_a_status": "REJECT",
+    "gsc_a_license": "NOT_APPLICABLE",
+    "gsc_a_core": [
+      "TRANSITIVE",
+      "PASSIVE",
+      "苹果",
+      "放置",
+      []
+    ],
+    "gsc_a_mods": [
+      [
+        "苹果",
+        "QUANTITY",
+        "两个"
+      ],
+      [
+        "苹果",
+        "ATTRIBUTE",
+        "红色"
+      ],
+      [
+        "放置",
+        "LOCATION",
+        "在桌子上"
+      ]
+    ],
+    "gsc_a_scopes": [
+      "ASSERTED"
+    ],
+    "gsc_b_verdict": "ILL_FORMED",
+    "gsc_b_claim": false
+  },
+  {
+    "dev_id": "DEV-017",
+    "text": "石头购买苹果",
+    "expected_verdict": "COMPLETE_CLAUSE",
+    "predicate_registered": true,
+    "l5_status": "ACCEPT",
+    "l5_reasons": [
+      "FULL_COVERAGE_AND_OVERT_VALENCY"
+    ],
+    "l5_core": [
+      "transitive",
+      "石头",
+      "购买",
+      [
+        "苹果"
+      ],
+      "asserted"
+    ],
+    "gsc_a_verdict": "COMPLETE_CLAUSE",
+    "gsc_a_claim": true,
+    "gsc_a_status": "UNRESOLVED",
+    "gsc_a_license": "LICENSED_MATCH",
+    "gsc_a_core": [
+      "TRANSITIVE",
+      "ACTIVE",
+      "石头",
+      "购买",
+      [
+        "苹果"
+      ]
+    ],
+    "gsc_a_mods": [],
+    "gsc_a_scopes": [
+      "ASSERTED"
+    ],
+    "gsc_b_verdict": "COMPLETE_CLAUSE",
+    "gsc_b_claim": true
+  },
+  {
+    "dev_id": "DEV-018",
+    "text": "技术员仔细校对了图纸",
+    "expected_verdict": "COMPLETE_CLAUSE",
+    "predicate_registered": false,
+    "l5_status": "UNRESOLVED",
+    "l5_reasons": [
+      "VERB_WITHOUT_INDEPENDENT_LICENSE"
+    ],
+    "l5_core": null,
+    "gsc_a_verdict": "COMPLETE_CLAUSE",
+    "gsc_a_claim": true,
+    "gsc_a_status": "UNRESOLVED",
+    "gsc_a_license": "UNLICENSED_PREDICATE",
+    "gsc_a_core": [
+      "TRANSITIVE",
+      "ACTIVE",
+      "技术员",
+      "校对",
+      [
+        "图纸"
+      ]
+    ],
+    "gsc_a_mods": [
+      [
+        "校对",
+        "MANNER",
+        "仔细"
+      ]
+    ],
+    "gsc_a_scopes": [
+      "ASSERTED"
+    ],
+    "gsc_b_verdict": "COMPLETE_CLAUSE",
+    "gsc_b_claim": true
+  },
+  {
+    "dev_id": "DEV-019",
+    "text": "苹果小王购买了",
+    "expected_verdict": "ILL_FORMED",
+    "predicate_registered": null,
+    "l5_status": "UNRESOLVED",
+    "l5_reasons": [
+      "NO_LICENSED_COMPLETE_STRUCTURE"
+    ],
+    "l5_core": null,
+    "gsc_a_verdict": "ILL_FORMED",
+    "gsc_a_claim": false,
+    "gsc_a_status": "REJECT",
+    "gsc_a_license": "NOT_APPLICABLE",
+    "gsc_a_core": [
+      "INTRANSITIVE",
+      "ACTIVE",
+      "小王",
+      "购买",
+      []
+    ],
+    "gsc_a_mods": [],
+    "gsc_a_scopes": [
+      "ASSERTED"
+    ],
+    "gsc_b_verdict": "ILL_FORMED",
+    "gsc_b_claim": false
+  },
+  {
+    "dev_id": "DEV-020",
+    "text": "这批计划需要调整",
+    "expected_verdict": "AMBIGUOUS",
+    "predicate_registered": true,
+    "l5_status": "ACCEPT",
+    "l5_reasons": [
+      "FULL_COVERAGE_AND_OVERT_VALENCY"
+    ],
+    "l5_core": [
+      "transitive",
+      "计划",
+      "需要",
+      [
+        "调整"
+      ],
+      "asserted"
+    ],
+    "gsc_a_verdict": "COMPLETE_CLAUSE",
+    "gsc_a_claim": true,
+    "gsc_a_status": "UNRESOLVED",
+    "gsc_a_license": "LICENSED_MATCH",
+    "gsc_a_core": [
+      "TRANSITIVE",
+      "ACTIVE",
+      "计划",
+      "需要",
+      [
+        "调整"
+      ]
+    ],
+    "gsc_a_mods": [
+      [
+        "计划",
+        "DEMONSTRATIVE",
+        "这批"
+      ]
+    ],
+    "gsc_a_scopes": [
+      "ASSERTED"
+    ],
+    "gsc_b_verdict": "COMPLETE_CLAUSE",
+    "gsc_b_claim": true
+  },
+  {
+    "dev_id": "DEV-021",
+    "text": "小王修理了",
+    "expected_verdict": "MISSING_REQUIRED_OBJECT",
+    "predicate_registered": null,
+    "l5_status": "REJECT",
+    "l5_reasons": [
+      "REQUIRED_ARGUMENT_MISSING"
+    ],
+    "l5_core": null,
+    "gsc_a_verdict": "MISSING_REQUIRED_OBJECT",
+    "gsc_a_claim": false,
+    "gsc_a_status": "REJECT",
+    "gsc_a_license": "MISSING_REQUIRED_SLOT",
+    "gsc_a_core": [
+      "INTRANSITIVE",
+      "ACTIVE",
+      "小王",
+      "修理",
+      []
+    ],
+    "gsc_a_mods": [],
+    "gsc_a_scopes": [
+      "ASSERTED"
+    ],
+    "gsc_b_verdict": "MISSING_REQUIRED_OBJECT",
+    "gsc_b_claim": false
+  },
+  {
+    "dev_id": "DEV-022",
+    "text": "小王修理了机器",
+    "expected_verdict": "COMPLETE_CLAUSE",
+    "predicate_registered": true,
+    "l5_status": "ACCEPT",
+    "l5_reasons": [
+      "FULL_COVERAGE_AND_OVERT_VALENCY"
+    ],
+    "l5_core": [
+      "transitive",
+      "小王",
+      "修理",
+      [
+        "机器"
+      ],
+      "asserted"
+    ],
+    "gsc_a_verdict": "COMPLETE_CLAUSE",
+    "gsc_a_claim": true,
+    "gsc_a_status": "UNRESOLVED",
+    "gsc_a_license": "LICENSED_MATCH",
+    "gsc_a_core": [
+      "TRANSITIVE",
+      "ACTIVE",
+      "小王",
+      "修理",
+      [
+        "机器"
+      ]
+    ],
+    "gsc_a_mods": [],
+    "gsc_a_scopes": [
+      "ASSERTED"
+    ],
+    "gsc_b_verdict": "COMPLETE_CLAUSE",
+    "gsc_b_claim": true
+  }
+]
