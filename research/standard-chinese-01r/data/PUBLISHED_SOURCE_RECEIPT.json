@@ -1,0 +1,24 @@
+{
+  "source": "https://github.com/UniversalDependencies/UD_Chinese-GSDSimp/tree/r2.17",
+  "author": "Peng Qi, Koichi Yasuoka, and source text contributors",
+  "exact_files": {
+    "dev": "330a3b6341205cbd3a916c762a641a07bcb14ad132cff4140323fad03335bc52",
+    "test": "e8d48a143dc7b1970b7c152dfd9c1f9a555a62a5e7b0acd706056e1e2bab8d56"
+  },
+  "annotation_license": "CC BY-SA 4.0",
+  "text_provenance": "underlying wiki text is a distinct rights layer; stored locally",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "count": 24,
+  "alignment_excluded_ids": [],
+  "counts": {
+    "ACCEPT": 7,
+    "REJECT": 1,
+    "UNRESOLVED": 16
+  },
+  "reused_historical_corpus": true,
+  "counts_toward_sealed": false,
+  "sha256": {
+    "published.inputs.jsonl": "73f9a1b29abc5086eca004fd875410683f99fc66dcea3b352625f89b96566a2d",
+    "published.reference.jsonl": "23ca67bb1284d630e824788e8c263205a24a0ad394046f83aefb488c2d981654"
+  }
+}
