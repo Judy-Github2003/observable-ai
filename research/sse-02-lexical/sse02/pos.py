@@ -239,3 +239,24 @@ def finalize(tokens, selected=None, validated=False):
             "pos_final_syntax_validated":from_grammar,
         })
     return output
+
+def guarded_context(tokens):
+    """Use learned POS in source gaps or rare, ambiguous high-confidence positions."""
+    output=[]
+    for token in tokens:
+        sourced=set(token.get("pos_candidates",()))-{"X"}
+        audit={"threshold":0.85,"maximum_train_frequency":5,
+               "sourced_pos_count":len(sourced)}
+        if not sourced or (len(sourced)>1 and token["pos_frequency_train"]<=5
+                          and token["pos_context_confidence"]>=.85):
+            route="trained_gap" if not sourced else "trained_rare_confident"
+            output.append(token|{"pos_route":route,"pos_guard":audit})
+            continue
+        lexical=token["pos_lexical_top1"]
+        output.append(token|{"pos_contextual":lexical,"pos_context_scores":{},
+            "pos_context_confidence":token["pos_lexical_confidence"],
+            "pos_confidence":token["pos_lexical_confidence"],
+            "pos_unresolved":lexical=="X" or lexical not in sourced,
+            "pos_source":f"{POS_VERSION}:guarded_dictionary",
+            "pos_route":"dictionary_grounded","pos_guard":audit})
+    return output

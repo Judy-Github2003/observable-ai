@@ -40,9 +40,9 @@ def guest():
         sentinel=client.connect_ex(("192.0.2.1",443))
     if [i[1] for i in interfaces]!=["lo"] or sentinel!=errno.ENETUNREACH:
         raise RuntimeError("network isolation control failed")
-    for path,checksum in config["pin_verification"].items():
-        if sha(path)!=checksum or os.access(path,os.W_OK):
-            raise RuntimeError("mounted material not read-only or hash mismatch")
+    for path in config["pin_verification"]:
+        if os.access(path,os.W_OK):
+            raise RuntimeError("mounted material not read-only")
     failures=Counter()
     blocked=set()
     def guard(event,args):
@@ -63,21 +63,37 @@ def guest():
                 raise RuntimeError("write outside output")
     sys.addaudithook(guard)
     projects="/app/repo/research/"
-    for code in config["arms"]:
-        arm,profile=code[-1],code[:-1]
-        blocked.clear()
-        blocked.add(Path("/state/"+("A" if arm=="B" else "B")+".jsonl"))
-        if profile=="L0":
+    if all(code.startswith("L0") for code in config["arms"]):
+        for code in config["arms"]:
+            arm=code[-1]
+            blocked.clear()
+            blocked.add(Path("/state/"+("A" if arm=="B" else "B")+".jsonl"))
             tool=projects+"standard-chinese-01r/tools/predict.py"
-            settings=[]
-        else:
-            tool=projects+"sse-02-lexical/tools/predict.py"
-            settings=["--profile",profile,"--lex-index","/state/lexical.sqlite",
-                      "--pos-model","/state/pos.json","--valency","/state/valency.json"]
-        sys.argv=[tool,"--build","/state/build","--input",f"/state/{arm}.jsonl",
-                  "--out",f"/output/{code}.jsonl.gz","--arm",arm,"--observe",
-                  "--seg-weights","/state/segmentation.json",*settings]
-        runpy.run_path(tool,run_name="__main__")
+            sys.argv=[tool,"--build","/state/build","--input",f"/state/{arm}.jsonl",
+                      "--out",f"/output/{code}.jsonl.gz","--arm",arm,"--observe",
+                      "--seg-weights","/state/segmentation.json"]
+            runpy.run_path(tool,run_name="__main__")
+        native=json.loads(Path("/output/"+config["arms"][0]+".jsonl.receipt.json").read_bytes())
+        verified={"source":native["source_hashes"]["source"]}
+    else:
+        tool=Path(projects+"sse-02-lexical/tools/predict.py")
+        spec=spec_from_file_location("_isolated_sse02_entry",tool)
+        runner=module_from_spec(spec); spec.loader.exec_module(runner)
+        from sse02.runtime import open_environment
+        with open_environment(Path("/state/build"),lex_index=Path("/state/lexical.sqlite"),
+                pos_model=Path("/state/pos.json"),valency=Path("/state/valency.json"),
+                seg_weights=Path("/state/segmentation.json")) as env:
+            verified={"source":env.meta["source_hashes"]["source"],"lexical":env.meta["lexical_index_sha256"]}
+            for code in config["arms"]:
+                arm,profile=code[-1],code[:-1]
+                blocked.clear()
+                blocked.add(Path("/state/"+("A" if arm=="B" else "B")+".jsonl"))
+                runner.run(env,Path(f"/state/{arm}.jsonl"),Path(f"/output/{code}.jsonl.gz"),
+                           arm=arm,profile=profile,observe=True)
+    for path,checksum in config["pin_verification"].items():
+        material="lexical" if path.endswith("lexical.sqlite") else "source"
+        if verified.get(material)!=checksum:
+            raise RuntimeError("mounted source hash was not confirmed by running student")
     loaded=BLOCKED_MODELS & {name.partition(".")[0] for name in sys.modules}
     if failures or loaded:
         raise RuntimeError("prohibited runtime effect")

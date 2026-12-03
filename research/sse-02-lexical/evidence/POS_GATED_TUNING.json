@@ -1,0 +1,174 @@
+{
+  "development": {
+    "cases": 1792,
+    "excluded": {},
+    "gates": {
+      "gap-0.68": {
+        "affected_unresolved": 68,
+        "any_selection": 9826,
+        "changed": 68,
+        "correct": 9073,
+        "gains": 27,
+        "learned_grounded": 0,
+        "learned_routing": 68,
+        "losses": 0
+      },
+      "gap-0.75": {
+        "affected_unresolved": 22,
+        "any_selection": 9780,
+        "changed": 22,
+        "correct": 9050,
+        "gains": 4,
+        "learned_grounded": 0,
+        "learned_routing": 22,
+        "losses": 0
+      },
+      "gap-0.80": {
+        "affected_unresolved": 5,
+        "any_selection": 9763,
+        "changed": 5,
+        "correct": 9049,
+        "gains": 3,
+        "learned_grounded": 0,
+        "learned_routing": 5,
+        "losses": 0
+      },
+      "gap-only": {
+        "affected_unresolved": 162,
+        "any_selection": 9874,
+        "changed": 116,
+        "correct": 9087,
+        "gains": 41,
+        "learned_grounded": 0,
+        "learned_routing": 162,
+        "losses": 0
+      },
+      "gap-or-content-0.85": {
+        "affected_unresolved": 162,
+        "any_selection": 9874,
+        "changed": 156,
+        "correct": 9114,
+        "gains": 73,
+        "learned_grounded": 783,
+        "learned_routing": 945,
+        "losses": 5
+      },
+      "gap-or-rare-0.85": {
+        "affected_unresolved": 162,
+        "any_selection": 9874,
+        "changed": 154,
+        "correct": 9116,
+        "gains": 73,
+        "learned_grounded": 502,
+        "learned_routing": 664,
+        "losses": 3
+      },
+      "gap-or-unseen-0.80": {
+        "affected_unresolved": 162,
+        "any_selection": 9874,
+        "changed": 170,
+        "correct": 9112,
+        "gains": 79,
+        "learned_grounded": 160,
+        "learned_routing": 322,
+        "losses": 13
+      }
+    },
+    "inputs_sha256": "7f2b148c7a45bbca9327360a7c8906935ed6ecf6427c6cb2466df25bfd744bf5",
+    "modes": {
+      "candidate_recall": 9724,
+      "dictionary": 9046,
+      "total": 9920,
+      "trained": 8515
+    },
+    "reference_sha256": "8488470efa03a6d5666641f0e473cee4ac744c0ceced1487fdfafa5b49771ce2"
+  },
+  "model_version": "4df0594885b761313aeddd09b8f9bfc4028d83460fd7bd557ea7a8951487f563",
+  "scope": "Pre-exam evaluated authored tuning and separate public development; no gold used at prediction.",
+  "seconds": 10.09368929998891,
+  "source_index_version": "0d3505898d9c23d750fa6ef2552f542d8b6a8d6f42cfa97c04557b56e56f3e11",
+  "tuning": {
+    "cases": 504,
+    "excluded": {},
+    "gates": {
+      "gap-0.68": {
+        "affected_unresolved": 9,
+        "any_selection": 2742,
+        "changed": 9,
+        "correct": 2532,
+        "gains": 6,
+        "learned_grounded": 0,
+        "learned_routing": 9,
+        "losses": 0
+      },
+      "gap-0.75": {
+        "affected_unresolved": 5,
+        "any_selection": 2738,
+        "changed": 5,
+        "correct": 2528,
+        "gains": 2,
+        "learned_grounded": 0,
+        "learned_routing": 5,
+        "losses": 0
+      },
+      "gap-0.80": {
+        "affected_unresolved": 4,
+        "any_selection": 2737,
+        "changed": 4,
+        "correct": 2528,
+        "gains": 2,
+        "learned_grounded": 0,
+        "learned_routing": 4,
+        "losses": 0
+      },
+      "gap-only": {
+        "affected_unresolved": 57,
+        "any_selection": 2772,
+        "changed": 39,
+        "correct": 2547,
+        "gains": 21,
+        "learned_grounded": 0,
+        "learned_routing": 57,
+        "losses": 0
+      },
+      "gap-or-content-0.85": {
+        "affected_unresolved": 57,
+        "any_selection": 2772,
+        "changed": 67,
+        "correct": 2535,
+        "gains": 28,
+        "learned_grounded": 176,
+        "learned_routing": 233,
+        "losses": 19
+      },
+      "gap-or-rare-0.85": {
+        "affected_unresolved": 57,
+        "any_selection": 2772,
+        "changed": 49,
+        "correct": 2553,
+        "gains": 28,
+        "learned_grounded": 80,
+        "learned_routing": 137,
+        "losses": 1
+      },
+      "gap-or-unseen-0.80": {
+        "affected_unresolved": 57,
+        "any_selection": 2772,
+        "changed": 61,
+        "correct": 2543,
+        "gains": 29,
+        "learned_grounded": 31,
+        "learned_routing": 88,
+        "losses": 12
+      }
+    },
+    "inputs_sha256": "00b8f3b721df1708d1f76576cb7dbc6ad9b0b4918341c9cbc0089a2bce202f6d",
+    "modes": {
+      "candidate_recall": 2731,
+      "dictionary": 2526,
+      "total": 2790,
+      "trained": 2337
+    },
+    "reference_sha256": "73107c414850843dbaab855bdf86c09d223ff334038c820e82468a6412772a53"
+  }
+}

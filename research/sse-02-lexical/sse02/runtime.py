@@ -83,7 +83,8 @@ def _compact_pos(tokens):
     return [{"id":t["id"],"span":t["span"],"lexical":t.get("pos_lexical_top1"),
              "context":t.get("pos_contextual"),"final":t["pos_selected"],
              "sources":sorted({s["source"] for s in t["sense_candidates"]}),
-             "candidate_count":len(t["sense_candidates"]),"new_evidence_hits":t.get("new_evidence_hits",0)}
+             "candidate_count":len(t["sense_candidates"]),"new_evidence_hits":t.get("new_evidence_hits",0),
+             "routing":t.get("pos_route"),"routing_guard":t.get("pos_guard")}
             for t in tokens]
 
 
@@ -93,7 +94,7 @@ def predict(row,env, *, arm="A",profile="L5",observe=False,budget=4096,
         raise ValueError("unknown SSE experiment arm")
     if profile=="L0":
         return predict_l0(row,env.base,env.seg,arm=arm,observe=observe,budget=budget,disabled=disabled)
-    from .pos import finalize
+    from .pos import finalize,guarded_context
     started=perf_counter()
     settings=_version(profile) if switches is None else {k:k in switches for k in ("lex","trained","valency")}
     if profile=="L1":
@@ -119,6 +120,8 @@ def predict(row,env, *, arm="A",profile="L5",observe=False,budget=4096,
             tokens,seg_trace=_annotation(request,env,arm,settings,morphology="sse02-nominal-formation" not in disabled)
             mode="trained" if settings["trained"] else "untuned"
             pos_input=env.model.analyze(tokens,mode=mode,observe=observe)
+            if profile=="L5" and settings["trained"]:
+                pos_input=guarded_context(pos_input)
             if arm=="C":
                 # Only diagnostic C supplies actual labeled POS to the parser.
                 pos_input=[t|{"pos_selected":an["pos_selected"]} for t,an in zip(pos_input,tokens,strict=True)]
