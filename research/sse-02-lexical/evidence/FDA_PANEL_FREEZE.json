@@ -1,0 +1,36 @@
+{
+  "counts": {
+    "failure": 100,
+    "success": 50,
+    "negative": 50
+  },
+  "observed_legacy_strata": {
+    "failure": {
+      "NO_LICENSED_COMPLETE_STRUCTURE": 37,
+      "NO_OVERT_PREDICATE": 23,
+      "NO_REVIEWED_LEXICAL_CATEGORY": 37,
+      "SVO": 3
+    },
+    "success": {
+      "BA": 10,
+      "BEI": 10,
+      "CONDITIONAL": 10,
+      "QUESTION": 10,
+      "SVO": 10
+    },
+    "negative": {
+      "COMPETING_STRUCTURES": 1,
+      "DISPOSAL_MISSING_THEME": 3,
+      "MISPLACED_ASPECT": 6,
+      "NOMINAL_FRAGMENT": 5,
+      "NO_LICENSED_COMPLETE_STRUCTURE": 5,
+      "NO_OVERT_PREDICATE": 5,
+      "NO_OVERT_SUBJECT": 5,
+      "NO_REVIEWED_LEXICAL_CATEGORY": 5,
+      "REQUIRED_ARGUMENT_MISSING": 5,
+      "UNBALANCED_QUOTATION": 5,
+      "UNKNOWN": 5
+    }
+  },
+  "sha256": "0905a27c48fee6a3b823a111b9cec606d7e0efc3f18c79cdbc32b221aea23f7a"
+}

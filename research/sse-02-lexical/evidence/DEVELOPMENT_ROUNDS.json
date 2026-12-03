@@ -1,0 +1,394 @@
+{
+  "L0": {
+    "cases": 1792,
+    "accept_positive": {
+      "passed": 285,
+      "total": 960,
+      "rate": 0.296875,
+      "wilson95": [
+        0.2688296823286282,
+        0.326539456022546
+      ]
+    },
+    "reject_negative": {
+      "passed": 273,
+      "total": 704,
+      "rate": 0.3877840909090909,
+      "wilson95": [
+        0.35249346366857587,
+        0.42429271066810376
+      ]
+    },
+    "structure_core_exact": {
+      "passed": 282,
+      "total": 960,
+      "rate": 0.29375,
+      "wilson95": [
+        0.265805270926191,
+        0.32333877724577054
+      ]
+    },
+    "false_accept": {
+      "passed": 15,
+      "total": 832,
+      "rate": 0.018028846153846152,
+      "wilson95": [
+        0.010955678554236367,
+        0.02953221364315471
+      ]
+    },
+    "modifier": {
+      "matched": 192,
+      "predicted": 215,
+      "reference": 704,
+      "f1": 0.4178454842219804
+    },
+    "critical_scope_errors": 0,
+    "contextual_POS": {
+      "passed": 8461,
+      "total": 10048,
+      "rate": 0.8420581210191083,
+      "wilson95": [
+        0.8347969317382444,
+        0.8490578652279854
+      ]
+    },
+    "grade_sha256": "63d1162abb173b2d4935dbf2d1ce947aeaca8ec85c98ff3c261234c35389d744"
+  },
+  "L1": {
+    "cases": 1792,
+    "accept_positive": {
+      "passed": 285,
+      "total": 960,
+      "rate": 0.296875,
+      "wilson95": [
+        0.2688296823286282,
+        0.326539456022546
+      ]
+    },
+    "reject_negative": {
+      "passed": 273,
+      "total": 704,
+      "rate": 0.3877840909090909,
+      "wilson95": [
+        0.35249346366857587,
+        0.42429271066810376
+      ]
+    },
+    "structure_core_exact": {
+      "passed": 282,
+      "total": 960,
+      "rate": 0.29375,
+      "wilson95": [
+        0.265805270926191,
+        0.32333877724577054
+      ]
+    },
+    "false_accept": {
+      "passed": 15,
+      "total": 832,
+      "rate": 0.018028846153846152,
+      "wilson95": [
+        0.010955678554236367,
+        0.02953221364315471
+      ]
+    },
+    "modifier": {
+      "matched": 192,
+      "predicted": 215,
+      "reference": 704,
+      "f1": 0.4178454842219804
+    },
+    "critical_scope_errors": 0,
+    "contextual_POS": {
+      "passed": 8461,
+      "total": 10048,
+      "rate": 0.8420581210191083,
+      "wilson95": [
+        0.8347969317382444,
+        0.8490578652279854
+      ]
+    },
+    "grade_sha256": "7525cd4cf15fee6d974751a877656512492ba28df81f6b9cfe5d80a55288d42f"
+  },
+  "L2": {
+    "cases": 1792,
+    "accept_positive": {
+      "passed": 304,
+      "total": 960,
+      "rate": 0.31666666666666665,
+      "wilson95": [
+        0.288021050416672,
+        0.346773659069516
+      ]
+    },
+    "reject_negative": {
+      "passed": 279,
+      "total": 704,
+      "rate": 0.3963068181818182,
+      "wilson95": [
+        0.3608318703407139,
+        0.4329072527805217
+      ]
+    },
+    "structure_core_exact": {
+      "passed": 301,
+      "total": 960,
+      "rate": 0.31354166666666666,
+      "wilson95": [
+        0.2849866887198896,
+        0.3435829305870857
+      ]
+    },
+    "false_accept": {
+      "passed": 16,
+      "total": 832,
+      "rate": 0.019230769230769232,
+      "wilson95": [
+        0.011871354041924215,
+        0.031009336429288832
+      ]
+    },
+    "modifier": {
+      "matched": 206,
+      "predicted": 230,
+      "reference": 704,
+      "f1": 0.4411134903640257
+    },
+    "critical_scope_errors": 0,
+    "contextual_POS": {
+      "passed": 8506,
+      "total": 10048,
+      "rate": 0.8465366242038217,
+      "wilson95": [
+        0.839356817671555,
+        0.8534515626125337
+      ]
+    },
+    "grade_sha256": "8d486b6777b72a24a9f68414f14be78c4bc00c01ac4753483a2346d7795d1de8"
+  },
+  "L5.r2": {
+    "cases": 1792,
+    "accept_positive": {
+      "passed": 306,
+      "total": 960,
+      "rate": 0.31875,
+      "wilson95": [
+        0.290044805463341,
+        0.34889996414232216
+      ]
+    },
+    "reject_negative": {
+      "passed": 268,
+      "total": 704,
+      "rate": 0.3806818181818182,
+      "wilson95": [
+        0.34555356873439524,
+        0.4171051482818211
+      ]
+    },
+    "structure_core_exact": {
+      "passed": 267,
+      "total": 960,
+      "rate": 0.278125,
+      "wilson95": [
+        0.25070786660213124,
+        0.30731073067376685
+      ]
+    },
+    "false_accept": {
+      "passed": 11,
+      "total": 832,
+      "rate": 0.013221153846153846,
+      "wilson95": [
+        0.007398261258301109,
+        0.0235184378438021
+      ]
+    },
+    "modifier": {
+      "matched": 206,
+      "predicted": 230,
+      "reference": 704,
+      "f1": 0.4411134903640257
+    },
+    "critical_scope_errors": 0,
+    "contextual_POS": {
+      "passed": 8146,
+      "total": 10048,
+      "rate": 0.8107085987261147,
+      "wilson95": [
+        0.802930799699578,
+        0.8182489140416409
+      ]
+    },
+    "grade_sha256": "4e2758f848bcfc770d20f421e420f46027d3cbf62aeded56658aa474ee5a431f"
+  },
+  "L5.r3": {
+    "cases": 1792,
+    "accept_positive": {
+      "passed": 425,
+      "total": 960,
+      "rate": 0.4427083333333333,
+      "wilson95": [
+        0.41157805428488853,
+        0.4742952924295451
+      ]
+    },
+    "reject_negative": {
+      "passed": 322,
+      "total": 704,
+      "rate": 0.45738636363636365,
+      "wilson95": [
+        0.4209168157052548,
+        0.49431844037196543
+      ]
+    },
+    "structure_core_exact": {
+      "passed": 418,
+      "total": 960,
+      "rate": 0.4354166666666667,
+      "wilson95": [
+        0.40437174808497783,
+        0.4669763882112929
+      ]
+    },
+    "false_accept": {
+      "passed": 14,
+      "total": 832,
+      "rate": 0.016826923076923076,
+      "wilson95": [
+        0.0100494906263301,
+        0.028045603297239013
+      ]
+    },
+    "modifier": {
+      "matched": 280,
+      "predicted": 313,
+      "reference": 704,
+      "f1": 0.5506391347099312
+    },
+    "critical_scope_errors": 0,
+    "contextual_POS": {
+      "passed": 8579,
+      "total": 10048,
+      "rate": 0.8538017515923567,
+      "wilson95": [
+        0.8467584494418201,
+        0.8605746326690171
+      ]
+    },
+    "grade_sha256": "4629e681aa6854592b382a9295acd9a1d64cf162b0577f1b14ea0866a3523090"
+  },
+  "L5.r4": {
+    "cases": 1792,
+    "accept_positive": {
+      "passed": 423,
+      "total": 960,
+      "rate": 0.440625,
+      "wilson95": [
+        0.4095184121980172,
+        0.47220487439694137
+      ]
+    },
+    "reject_negative": {
+      "passed": 326,
+      "total": 704,
+      "rate": 0.4630681818181818,
+      "wilson95": [
+        0.4265345788056743,
+        0.5000026431279165
+      ]
+    },
+    "structure_core_exact": {
+      "passed": 418,
+      "total": 960,
+      "rate": 0.4354166666666667,
+      "wilson95": [
+        0.40437174808497783,
+        0.4669763882112929
+      ]
+    },
+    "false_accept": {
+      "passed": 7,
+      "total": 832,
+      "rate": 0.008413461538461538,
+      "wilson95": [
+        0.004081345732543319,
+        0.017264160274272022
+      ]
+    },
+    "modifier": {
+      "matched": 280,
+      "predicted": 313,
+      "reference": 704,
+      "f1": 0.5506391347099312
+    },
+    "critical_scope_errors": 0,
+    "contextual_POS": {
+      "passed": 8579,
+      "total": 10048,
+      "rate": 0.8538017515923567,
+      "wilson95": [
+        0.8467584494418201,
+        0.8605746326690171
+      ]
+    },
+    "grade_sha256": "e984a08abe2821cd248c041069369cc9e1d1bd255d69fe5f77df42d2a3b9ae2f"
+  },
+  "L5.final": {
+    "cases": 1792,
+    "accept_positive": {
+      "passed": 423,
+      "total": 960,
+      "rate": 0.440625,
+      "wilson95": [
+        0.4095184121980172,
+        0.47220487439694137
+      ]
+    },
+    "reject_negative": {
+      "passed": 326,
+      "total": 704,
+      "rate": 0.4630681818181818,
+      "wilson95": [
+        0.4265345788056743,
+        0.5000026431279165
+      ]
+    },
+    "structure_core_exact": {
+      "passed": 418,
+      "total": 960,
+      "rate": 0.4354166666666667,
+      "wilson95": [
+        0.40437174808497783,
+        0.4669763882112929
+      ]
+    },
+    "false_accept": {
+      "passed": 6,
+      "total": 832,
+      "rate": 0.007211538461538462,
+      "wilson95": [
+        0.0033091817223161128,
+        0.015643526010677263
+      ]
+    },
+    "modifier": {
+      "matched": 280,
+      "predicted": 313,
+      "reference": 704,
+      "f1": 0.5506391347099312
+    },
+    "critical_scope_errors": 0,
+    "contextual_POS": {
+      "passed": 9180,
+      "total": 10048,
+      "rate": 0.9136146496815286,
+      "wilson95": [
+        0.9079623529152369,
+        0.9189508086185575
+      ]
+    },
+    "grade_sha256": "e1af29a26c553488da7ce0bf90b4fba1d8948d3aad96049f0a9f27b7dc8204b8"
+  }
+}

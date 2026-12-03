@@ -1,0 +1,1870 @@
+{
+  "semantic_release": {
+    "path_relative_to_build": "semantic-content-02/private/release.sqlite",
+    "bytes": 5349056512,
+    "sha256": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991",
+    "rights": "per-record release source lineage",
+    "raw_redistributed": false,
+    "groups": [
+      {
+        "source": "AS-SRL",
+        "language": "zh-Hans-Mandarin-Modern",
+        "kind": "ARGUMENT_BINDING",
+        "category": "PREDICATE",
+        "records": 22535
+      },
+      {
+        "source": "AS-SRL",
+        "language": "zh-Hans-Mandarin-Modern",
+        "kind": "PREDICATE_OCCURRENCE",
+        "category": "PREDICATE",
+        "records": 12611
+      },
+      {
+        "source": "AS-SRL",
+        "language": "zh-Hans-Mandarin-Modern",
+        "kind": "SENTENCE_SEMANTIC_VIEW",
+        "category": "SENTENCE",
+        "records": 3741
+      },
+      {
+        "source": "CLD-2.1",
+        "language": "zh-Hans-Mandarin-Modern",
+        "kind": "LEXICAL_ATTRIBUTE",
+        "category": "LEXICAL",
+        "records": 3231
+      },
+      {
+        "source": "CROSSWOZ",
+        "language": "zh-Hans-Mandarin-Modern",
+        "kind": "DIALOGUE_ACT",
+        "category": "DIALOGUE",
+        "records": 33122
+      },
+      {
+        "source": "CROSSWOZ",
+        "language": "zh-Hans-Mandarin-Modern",
+        "kind": "DIALOGUE_STATE_UPDATE",
+        "category": "DIALOGUE",
+        "records": 21878
+      },
+      {
+        "source": "CROSSWOZ",
+        "language": "zh-Hans-Mandarin-Modern",
+        "kind": "SENTENCE_SEMANTIC_VIEW",
+        "category": "SENTENCE",
+        "records": 23735
+      },
+      {
+        "source": "DOCFEE",
+        "language": "zh-Hans-Mandarin-Modern",
+        "kind": "EVENT_ARGUMENT",
+        "category": "EVENT_DISCOURSE",
+        "records": 102998
+      },
+      {
+        "source": "DOCFEE",
+        "language": "zh-Hans-Mandarin-Modern",
+        "kind": "EVENT_INSTANCE",
+        "category": "EVENT_DISCOURSE",
+        "records": 32473
+      },
+      {
+        "source": "GCDT",
+        "language": "zh-Hans-Mandarin-Modern",
+        "kind": "DISCOURSE_EDU",
+        "category": "EVENT_DISCOURSE",
+        "records": 7480
+      },
+      {
+        "source": "GCDT",
+        "language": "zh-Hans-Mandarin-Modern",
+        "kind": "DISCOURSE_RELATION",
+        "category": "EVENT_DISCOURSE",
+        "records": 6687
+      },
+      {
+        "source": "HKCANCOR",
+        "language": "yue-Hant-HK",
+        "kind": "SENTENCE_SEMANTIC_VIEW",
+        "category": "SENTENCE",
+        "records": 3233
+      },
+      {
+        "source": "HOWNET-OPEN",
+        "language": "zh-Hans-Mandarin-Modern",
+        "kind": "LEXICAL_SENSE_CLASS",
+        "category": "LEXICAL",
+        "records": 152544
+      },
+      {
+        "source": "HOWNET-OPEN",
+        "language": "zh-Hans-Mandarin-Modern",
+        "kind": "SEMEME_RELATION",
+        "category": "RELATION",
+        "records": 35007
+      },
+      {
+        "source": "HOWNET-OPEN",
+        "language": "zh-en-bilingual-metalanguage",
+        "kind": "SEMEME_RELATION",
+        "category": "RELATION",
+        "records": 3244
+      },
+      {
+        "source": "MICLS",
+        "language": "zh-Hans-Mandarin-Modern",
+        "kind": "WSD_CONTEXT_OBSERVATION",
+        "category": "LEXICAL",
+        "records": 47456
+      },
+      {
+        "source": "RISAWOZ-NLU",
+        "language": "zh-Hans-Mandarin-Modern",
+        "kind": "SENTENCE_SEMANTIC_VIEW",
+        "category": "SENTENCE",
+        "records": 86666
+      },
+      {
+        "source": "THUOCL",
+        "language": "zh-Hans-Mandarin-Modern",
+        "kind": "DOMAIN_MEMBERSHIP",
+        "category": "RELATION",
+        "records": 156977
+      },
+      {
+        "source": "TONGJIAZI-CCL2023",
+        "language": "lzh-Classical-Chinese",
+        "kind": "DIRECTED_LEXICAL_RELATION",
+        "category": "RELATION",
+        "records": 4772
+      },
+      {
+        "source": "UD-CHINESE-GSD",
+        "language": "zh-Hant-Mandarin",
+        "kind": "SENTENCE_SEMANTIC_VIEW",
+        "category": "SENTENCE",
+        "records": 1464
+      },
+      {
+        "source": "UD-CLASSICAL-CHINESE-KYOTO",
+        "language": "lzh-Classical-Chinese",
+        "kind": "GRAMMAR_ABSTRACTION",
+        "category": "GRAMMAR",
+        "records": 2696
+      },
+      {
+        "source": "UD-CLASSICAL-CHINESE-KYOTO",
+        "language": "lzh-Classical-Chinese",
+        "kind": "GRAMMAR_APPLICATION",
+        "category": "GRAMMAR",
+        "records": 107304
+      },
+      {
+        "source": "UD-CLASSICAL-CHINESE-KYOTO",
+        "language": "lzh-Classical-Chinese",
+        "kind": "SELECTION_CONSTRAINT",
+        "category": "PREDICATE",
+        "records": 58689
+      },
+      {
+        "source": "UD-CLASSICAL-CHINESE-KYOTO",
+        "language": "lzh-Classical-Chinese",
+        "kind": "SENTENCE_SEMANTIC_VIEW",
+        "category": "SENTENCE",
+        "records": 61161
+      },
+      {
+        "source": "UD-CLASSICAL-CHINESE-KYOTO",
+        "language": "lzh-Classical-Chinese",
+        "kind": "VALENCY_FRAME",
+        "category": "PREDICATE",
+        "records": 8296
+      }
+    ],
+    "total": 1000000
+  },
+  "compiled_contracts": {
+    "path_relative_to_build": "semantic-conversion-02/private/evaluation/final-offline-paired/stage/state/source_contracts.sqlite",
+    "bytes": 19243008,
+    "sha256": "716e2b4acacf06ca7a769b2b2bc3f5690c04dbdd6956149c034258926540f69f",
+    "rights": "inherited local origin references",
+    "raw_redistributed": false,
+    "lexical_rows_forms_ids": [
+      104895,
+      76056,
+      104895
+    ],
+    "contract_groups": [
+      [
+        "construction",
+        "UD-CHINESE-GSD",
+        47
+      ],
+      [
+        "dialogue",
+        "CROSSWOZ",
+        183
+      ],
+      [
+        "dialogue",
+        "RISAWOZ-NLU",
+        1178
+      ],
+      [
+        "dialogue_slot",
+        "CROSSWOZ",
+        137
+      ],
+      [
+        "discourse",
+        "GCDT",
+        9
+      ],
+      [
+        "event",
+        "DOCFEE",
+        102
+      ],
+      [
+        "lexical_relation",
+        "COW-1.1",
+        14704
+      ],
+      [
+        "micls_context",
+        "MICLS",
+        16
+      ],
+      [
+        "valency",
+        "AS-SRL",
+        6482
+      ]
+    ]
+  },
+  "local_raw_indices": {
+    "cow": {
+      "path_relative_to_build": "arls-r03/materials/lex_full/cow.sqlite",
+      "bytes": 74657792,
+      "sha256": "c68e0f8cb3b7d2f6bc14410e29df8acbe21788897fa541eebfce10178e425aff",
+      "rights": "COW 1.1; WordNet-style terms",
+      "raw_redistributed": false,
+      "entry_rows": 105175,
+      "form_strings": 76176,
+      "source_refs": 105175,
+      "pos_counts": [
+        [
+          "zh",
+          "a",
+          36599
+        ],
+        [
+          "zh",
+          "n",
+          48905
+        ],
+        [
+          "zh",
+          "r",
+          4530
+        ],
+        [
+          "zh",
+          "u",
+          1
+        ],
+        [
+          "zh",
+          "v",
+          14863
+        ],
+        [
+          "zh",
+          "x",
+          277
+        ]
+      ],
+      "edge_counts": [
+        [
+          "also",
+          5345
+        ],
+        [
+          "antonym",
+          44916
+        ],
+        [
+          "attribute",
+          1022
+        ],
+        [
+          "causes",
+          123
+        ],
+        [
+          "domain_region",
+          581
+        ],
+        [
+          "domain_topic",
+          753
+        ],
+        [
+          "entails",
+          262
+        ],
+        [
+          "eq_synonym",
+          562
+        ],
+        [
+          "exemplifies",
+          1167
+        ],
+        [
+          "has_domain_region",
+          581
+        ],
+        [
+          "has_domain_topic",
+          753
+        ],
+        [
+          "holo_member",
+          45
+        ],
+        [
+          "holo_part",
+          104
+        ],
+        [
+          "holo_substance",
+          24
+        ],
+        [
+          "hypernym",
+          3295
+        ],
+        [
+          "hyponym",
+          3295
+        ],
+        [
+          "instance_hypernym",
+          1319
+        ],
+        [
+          "instance_hyponym",
+          1319
+        ],
+        [
+          "is_caused_by",
+          123
+        ],
+        [
+          "is_entailed_by",
+          262
+        ],
+        [
+          "is_exemplified_by",
+          1167
+        ],
+        [
+          "mero_member",
+          45
+        ],
+        [
+          "mero_part",
+          104
+        ],
+        [
+          "mero_substance",
+          24
+        ],
+        [
+          "restricted_by",
+          377
+        ],
+        [
+          "restricts",
+          377
+        ],
+        [
+          "similar",
+          170098
+        ],
+        [
+          "synonym",
+          318152
+        ]
+      ],
+      "schema": [
+        [
+          "edge",
+          "CREATE TABLE edge(lang,form,ref,rel,tgt,cond)"
+        ],
+        [
+          "entry",
+          "CREATE TABLE entry(lang,form,ref,pos,gloss,props)"
+        ],
+        [
+          "example",
+          "CREATE TABLE example(ref,ord,kind,digest)"
+        ],
+        [
+          "ordered_edge",
+          "CREATE INDEX ordered_edge on edge(lang,form)"
+        ],
+        [
+          "ordered_entry",
+          "CREATE INDEX ordered_entry on entry(lang,form)"
+        ],
+        [
+          "rejected",
+          "CREATE TABLE rejected(ref,reason)"
+        ]
+      ]
+    },
+    "cedict-current": {
+      "path_relative_to_build": "arls-r03/materials/lex_full/cedict-current.sqlite",
+      "bytes": 51294208,
+      "sha256": "dc952cbd832d5641b8be02c9bfdecc2bf057e9b3c3397e244fe1683e554aa4d1",
+      "rights": "CC-CEDICT; CC BY-SA 4.0",
+      "raw_redistributed": false,
+      "entry_rows": 203435,
+      "form_strings": 198660,
+      "source_refs": 125408,
+      "pos_counts": [
+        [
+          "zh",
+          "",
+          203435
+        ]
+      ],
+      "edge_counts": [
+        [
+          "variant",
+          156054
+        ]
+      ],
+      "schema": [
+        [
+          "edge",
+          "CREATE TABLE edge(lang,form,ref,rel,tgt,cond)"
+        ],
+        [
+          "entry",
+          "CREATE TABLE entry(lang,form,ref,pos,gloss,props)"
+        ],
+        [
+          "example",
+          "CREATE TABLE example(ref,ord,kind,digest)"
+        ],
+        [
+          "ordered_edge",
+          "CREATE INDEX ordered_edge on edge(lang,form)"
+        ],
+        [
+          "ordered_entry",
+          "CREATE INDEX ordered_entry on entry(lang,form)"
+        ],
+        [
+          "rejected",
+          "CREATE TABLE rejected(ref,reason)"
+        ]
+      ]
+    },
+    "hsk": {
+      "path_relative_to_build": "arls-r03/materials/lex_full/hsk.sqlite",
+      "bytes": 2666496,
+      "sha256": "7e0e9588bea7d51a887769ac56d9e2aad5f4e33870425d7cab92653bde8deea6",
+      "rights": "HearMandarin HSK 3.0; CC BY 4.0",
+      "raw_redistributed": false,
+      "entry_rows": 11147,
+      "form_strings": 11043,
+      "source_refs": 11147,
+      "pos_counts": [
+        [
+          "zh",
+          "",
+          642
+        ],
+        [
+          "zh",
+          "adjective",
+          1186
+        ],
+        [
+          "zh",
+          "adjective; adverb",
+          45
+        ],
+        [
+          "zh",
+          "adjective; adverb; noun",
+          1
+        ],
+        [
+          "zh",
+          "adjective; adverb; noun; measure word",
+          1
+        ],
+        [
+          "zh",
+          "adjective; adverb; verb",
+          1
+        ],
+        [
+          "zh",
+          "adjective; conjunction",
+          1
+        ],
+        [
+          "zh",
+          "adjective; noun",
+          52
+        ],
+        [
+          "zh",
+          "adjective; noun; verb",
+          2
+        ],
+        [
+          "zh",
+          "adjective; prefix",
+          1
+        ],
+        [
+          "zh",
+          "adjective; prefix; adverb",
+          1
+        ],
+        [
+          "zh",
+          "adjective; preposition; verb; measure word",
+          1
+        ],
+        [
+          "zh",
+          "adjective; verb",
+          116
+        ],
+        [
+          "zh",
+          "adjective; verb; adverb",
+          8
+        ],
+        [
+          "zh",
+          "adjective; verb; adverb; preposition; conjunction",
+          1
+        ],
+        [
+          "zh",
+          "adjective; verb; noun",
+          8
+        ],
+        [
+          "zh",
+          "adjective; verb; pronoun; numeral; adverb",
+          1
+        ],
+        [
+          "zh",
+          "adverb",
+          319
+        ],
+        [
+          "zh",
+          "adverb; adjective",
+          12
+        ],
+        [
+          "zh",
+          "adverb; conjunction",
+          9
+        ],
+        [
+          "zh",
+          "adverb; noun",
+          5
+        ],
+        [
+          "zh",
+          "adverb; preposition",
+          1
+        ],
+        [
+          "zh",
+          "adverb; pronoun",
+          2
+        ],
+        [
+          "zh",
+          "adverb; quantity",
+          1
+        ],
+        [
+          "zh",
+          "adverb; verb",
+          7
+        ],
+        [
+          "zh",
+          "adverb; verb; adjective",
+          1
+        ],
+        [
+          "zh",
+          "adverb; verb; noun",
+          1
+        ],
+        [
+          "zh",
+          "conjunction",
+          72
+        ],
+        [
+          "zh",
+          "conjunction; adjective",
+          1
+        ],
+        [
+          "zh",
+          "conjunction; adverb",
+          5
+        ],
+        [
+          "zh",
+          "conjunction; particle",
+          1
+        ],
+        [
+          "zh",
+          "interjection",
+          8
+        ],
+        [
+          "zh",
+          "measure word",
+          80
+        ],
+        [
+          "zh",
+          "measure word; adjective",
+          1
+        ],
+        [
+          "zh",
+          "measure word; noun",
+          12
+        ],
+        [
+          "zh",
+          "measure word; noun; verb",
+          1
+        ],
+        [
+          "zh",
+          "measure word; noun; verb; suffix",
+          1
+        ],
+        [
+          "zh",
+          "measure word; preposition",
+          1
+        ],
+        [
+          "zh",
+          "measure word; verb",
+          4
+        ],
+        [
+          "zh",
+          "measure word; verb; noun",
+          1
+        ],
+        [
+          "zh",
+          "noun",
+          3771
+        ],
+        [
+          "zh",
+          "noun; adjective",
+          118
+        ],
+        [
+          "zh",
+          "noun; adjective; adverb",
+          3
+        ],
+        [
+          "zh",
+          "noun; adjective; verb",
+          1
+        ],
+        [
+          "zh",
+          "noun; adjective; verb; adverb",
+          1
+        ],
+        [
+          "zh",
+          "noun; adverb",
+          23
+        ],
+        [
+          "zh",
+          "noun; adverb; adjective",
+          1
+        ],
+        [
+          "zh",
+          "noun; adverb; prefix",
+          1
+        ],
+        [
+          "zh",
+          "noun; conjunction",
+          3
+        ],
+        [
+          "zh",
+          "noun; measure word",
+          39
+        ],
+        [
+          "zh",
+          "noun; measure word; adjective",
+          1
+        ],
+        [
+          "zh",
+          "noun; measure word; suffix",
+          1
+        ],
+        [
+          "zh",
+          "noun; measure word; verb",
+          1
+        ],
+        [
+          "zh",
+          "noun; numeral",
+          1
+        ],
+        [
+          "zh",
+          "noun; suffix",
+          3
+        ],
+        [
+          "zh",
+          "noun; verb",
+          97
+        ],
+        [
+          "zh",
+          "noun; verb; adjective",
+          4
+        ],
+        [
+          "zh",
+          "noun; verb; measure word",
+          7
+        ],
+        [
+          "zh",
+          "noun; verb; preposition",
+          1
+        ],
+        [
+          "zh",
+          "numeral",
+          20
+        ],
+        [
+          "zh",
+          "numeral; adverb",
+          2
+        ],
+        [
+          "zh",
+          "onomatopoeia; interjection",
+          1
+        ],
+        [
+          "zh",
+          "onomatopoeia; verb",
+          1
+        ],
+        [
+          "zh",
+          "particle",
+          23
+        ],
+        [
+          "zh",
+          "particle; adverb; conjunction",
+          1
+        ],
+        [
+          "zh",
+          "particle; noun; measure word",
+          1
+        ],
+        [
+          "zh",
+          "prefix",
+          1
+        ],
+        [
+          "zh",
+          "preposition",
+          19
+        ],
+        [
+          "zh",
+          "preposition; adverb",
+          3
+        ],
+        [
+          "zh",
+          "preposition; conjunction",
+          7
+        ],
+        [
+          "zh",
+          "preposition; conjunction; noun; verb",
+          1
+        ],
+        [
+          "zh",
+          "preposition; verb; adverb",
+          1
+        ],
+        [
+          "zh",
+          "preposition; verb; noun",
+          1
+        ],
+        [
+          "zh",
+          "pronoun",
+          69
+        ],
+        [
+          "zh",
+          "pronoun; adverb",
+          6
+        ],
+        [
+          "zh",
+          "pronoun; adverb; conjunction",
+          1
+        ],
+        [
+          "zh",
+          "pronoun; conjunction",
+          2
+        ],
+        [
+          "zh",
+          "pronoun; numeral",
+          1
+        ],
+        [
+          "zh",
+          "quantity",
+          7
+        ],
+        [
+          "zh",
+          "quantity; adverb",
+          4
+        ],
+        [
+          "zh",
+          "quantity; noun",
+          2
+        ],
+        [
+          "zh",
+          "suffix",
+          8
+        ],
+        [
+          "zh",
+          "suffix; verb",
+          2
+        ],
+        [
+          "zh",
+          "suffix; verb; noun; measure word",
+          1
+        ],
+        [
+          "zh",
+          "verb",
+          3743
+        ],
+        [
+          "zh",
+          "verb; adjective",
+          99
+        ],
+        [
+          "zh",
+          "verb; adjective; adverb",
+          4
+        ],
+        [
+          "zh",
+          "verb; adjective; conjunction",
+          1
+        ],
+        [
+          "zh",
+          "verb; adjective; measure word",
+          2
+        ],
+        [
+          "zh",
+          "verb; adjective; noun",
+          3
+        ],
+        [
+          "zh",
+          "verb; adjective; particle",
+          1
+        ],
+        [
+          "zh",
+          "verb; adverb",
+          38
+        ],
+        [
+          "zh",
+          "verb; adverb; adjective",
+          1
+        ],
+        [
+          "zh",
+          "verb; adverb; conjunction",
+          2
+        ],
+        [
+          "zh",
+          "verb; adverb; noun",
+          2
+        ],
+        [
+          "zh",
+          "verb; adverb; prefix",
+          1
+        ],
+        [
+          "zh",
+          "verb; conjunction",
+          6
+        ],
+        [
+          "zh",
+          "verb; measure word",
+          10
+        ],
+        [
+          "zh",
+          "verb; noun",
+          313
+        ],
+        [
+          "zh",
+          "verb; noun; adjective",
+          1
+        ],
+        [
+          "zh",
+          "verb; noun; adverb",
+          2
+        ],
+        [
+          "zh",
+          "verb; noun; measure word",
+          10
+        ],
+        [
+          "zh",
+          "verb; numeral",
+          1
+        ],
+        [
+          "zh",
+          "verb; particle",
+          2
+        ],
+        [
+          "zh",
+          "verb; preposition",
+          24
+        ],
+        [
+          "zh",
+          "verb; preposition; adjective",
+          1
+        ],
+        [
+          "zh",
+          "verb; preposition; adverb",
+          2
+        ],
+        [
+          "zh",
+          "verb; preposition; noun",
+          1
+        ],
+        [
+          "zh",
+          "verb; suffix",
+          1
+        ]
+      ],
+      "edge_counts": [
+        [
+          "variant",
+          6443
+        ]
+      ],
+      "schema": [
+        [
+          "edge",
+          "CREATE TABLE edge(lang,form,ref,rel,tgt,cond)"
+        ],
+        [
+          "entry",
+          "CREATE TABLE entry(lang,form,ref,pos,gloss,props)"
+        ],
+        [
+          "example",
+          "CREATE TABLE example(ref,ord,kind,digest)"
+        ],
+        [
+          "ordered_edge",
+          "CREATE INDEX ordered_edge on edge(lang,form)"
+        ],
+        [
+          "ordered_entry",
+          "CREATE INDEX ordered_entry on entry(lang,form)"
+        ],
+        [
+          "rejected",
+          "CREATE TABLE rejected(ref,reason)"
+        ]
+      ]
+    },
+    "kaikki-zh": {
+      "path_relative_to_build": "arls-r03/materials/lex_full/kaikki-zh.sqlite",
+      "bytes": 500764672,
+      "sha256": "2b8f01e60089d4b6f1f1c453eccf0c7a93a0352642ad2c654bff2c3451df6044",
+      "rights": "Kaikki/Wiktextract Chinese; local CC BY-SA lineage per DATA-01",
+      "raw_redistributed": false,
+      "entry_rows": 392964,
+      "form_strings": 308750,
+      "source_refs": 392964,
+      "pos_counts": [
+        [
+          "zh",
+          "adj",
+          14271
+        ],
+        [
+          "zh",
+          "adv",
+          3811
+        ],
+        [
+          "zh",
+          "character",
+          58358
+        ],
+        [
+          "zh",
+          "circumpos",
+          3
+        ],
+        [
+          "zh",
+          "classifier",
+          195
+        ],
+        [
+          "zh",
+          "conj",
+          424
+        ],
+        [
+          "zh",
+          "det",
+          31
+        ],
+        [
+          "zh",
+          "infix",
+          2
+        ],
+        [
+          "zh",
+          "intj",
+          669
+        ],
+        [
+          "zh",
+          "name",
+          24391
+        ],
+        [
+          "zh",
+          "noun",
+          109941
+        ],
+        [
+          "zh",
+          "num",
+          151
+        ],
+        [
+          "zh",
+          "particle",
+          94
+        ],
+        [
+          "zh",
+          "phrase",
+          10640
+        ],
+        [
+          "zh",
+          "postp",
+          40
+        ],
+        [
+          "zh",
+          "prefix",
+          6
+        ],
+        [
+          "zh",
+          "prep",
+          122
+        ],
+        [
+          "zh",
+          "pron",
+          718
+        ],
+        [
+          "zh",
+          "proverb",
+          887
+        ],
+        [
+          "zh",
+          "punct",
+          50
+        ],
+        [
+          "zh",
+          "romanization",
+          2
+        ],
+        [
+          "zh",
+          "soft-redirect",
+          125147
+        ],
+        [
+          "zh",
+          "suffix",
+          29
+        ],
+        [
+          "zh",
+          "symbol",
+          73
+        ],
+        [
+          "zh",
+          "verb",
+          42909
+        ]
+      ],
+      "edge_counts": [
+        [
+          "antonym",
+          15235
+        ],
+        [
+          "derived",
+          820028
+        ],
+        [
+          "form_of",
+          109
+        ],
+        [
+          "related",
+          9615
+        ],
+        [
+          "synonym",
+          5458324
+        ],
+        [
+          "variant",
+          10407
+        ]
+      ],
+      "schema": [
+        [
+          "edge",
+          "CREATE TABLE edge(lang,form,ref,rel,tgt,cond)"
+        ],
+        [
+          "entry",
+          "CREATE TABLE entry(lang,form,ref,pos,gloss,props)"
+        ],
+        [
+          "example",
+          "CREATE TABLE example(ref,ord,kind,digest)"
+        ],
+        [
+          "ordered_edge",
+          "CREATE INDEX ordered_edge on edge(lang,form)"
+        ],
+        [
+          "ordered_entry",
+          "CREATE INDEX ordered_entry on entry(lang,form)"
+        ],
+        [
+          "rejected",
+          "CREATE TABLE rejected(ref,reason)"
+        ]
+      ]
+    },
+    "unihan": {
+      "path_relative_to_build": "arls-r03/materials/lex_full/unihan.sqlite",
+      "bytes": 138780672,
+      "sha256": "3facd532a123bb2be6fbd6a8dff0144b86a55026f408261fe8e39a20a7569f0d",
+      "rights": "Unicode data v3; graphemes and index attributes",
+      "raw_redistributed": false,
+      "entry_rows": 1479698,
+      "form_strings": 101997,
+      "source_refs": 1479698,
+      "pos_counts": [
+        [
+          "zh",
+          "",
+          1479698
+        ]
+      ],
+      "edge_counts": [
+        [
+          "variant",
+          21094
+        ]
+      ],
+      "schema": [
+        [
+          "edge",
+          "CREATE TABLE edge(lang,form,ref,rel,tgt,cond)"
+        ],
+        [
+          "entry",
+          "CREATE TABLE entry(lang,form,ref,pos,gloss,props)"
+        ],
+        [
+          "example",
+          "CREATE TABLE example(ref,ord,kind,digest)"
+        ],
+        [
+          "ordered_edge",
+          "CREATE INDEX ordered_edge on edge(lang,form)"
+        ],
+        [
+          "ordered_entry",
+          "CREATE INDEX ordered_entry on entry(lang,form)"
+        ],
+        [
+          "rejected",
+          "CREATE TABLE rejected(ref,reason)"
+        ]
+      ]
+    },
+    "mmh-dictionary": {
+      "path_relative_to_build": "arls-r03/materials/lex_full/mmh-dictionary.sqlite",
+      "bytes": 2134016,
+      "sha256": "be7298d6bd4fd39d5092f67dda759b530ce5d52956022cd579ccac521b19f160",
+      "rights": "Make Me a Hanzi dictionary; LGPL-3.0-or-later per warehouse",
+      "raw_redistributed": false,
+      "entry_rows": 9574,
+      "form_strings": 9574,
+      "source_refs": 9574,
+      "pos_counts": [
+        [
+          "zh",
+          "",
+          9574
+        ]
+      ],
+      "edge_counts": [],
+      "schema": [
+        [
+          "edge",
+          "CREATE TABLE edge(lang,form,ref,rel,tgt,cond)"
+        ],
+        [
+          "entry",
+          "CREATE TABLE entry(lang,form,ref,pos,gloss,props)"
+        ],
+        [
+          "example",
+          "CREATE TABLE example(ref,ord,kind,digest)"
+        ],
+        [
+          "ordered_edge",
+          "CREATE INDEX ordered_edge on edge(lang,form)"
+        ],
+        [
+          "ordered_entry",
+          "CREATE INDEX ordered_entry on entry(lang,form)"
+        ],
+        [
+          "rejected",
+          "CREATE TABLE rejected(ref,reason)"
+        ]
+      ]
+    },
+    "mmh-strokes": {
+      "path_relative_to_build": "arls-r03/materials/lex_full/mmh-strokes.sqlite",
+      "bytes": 786432,
+      "sha256": "5e2b5cfd8bd7e9db45513036ff9c7d117e241fc8a18f5c6704d51e3e211c9eeb",
+      "rights": "Make Me a Hanzi strokes; Arphic per warehouse",
+      "raw_redistributed": false,
+      "entry_rows": 9574,
+      "form_strings": 9574,
+      "source_refs": 9574,
+      "pos_counts": [
+        [
+          "zh",
+          "",
+          9574
+        ]
+      ],
+      "edge_counts": [],
+      "schema": [
+        [
+          "edge",
+          "CREATE TABLE edge(lang,form,ref,rel,tgt,cond)"
+        ],
+        [
+          "entry",
+          "CREATE TABLE entry(lang,form,ref,pos,gloss,props)"
+        ],
+        [
+          "example",
+          "CREATE TABLE example(ref,ord,kind,digest)"
+        ],
+        [
+          "ordered_edge",
+          "CREATE INDEX ordered_edge on edge(lang,form)"
+        ],
+        [
+          "ordered_entry",
+          "CREATE INDEX ordered_entry on entry(lang,form)"
+        ],
+        [
+          "rejected",
+          "CREATE TABLE rejected(ref,reason)"
+        ]
+      ]
+    },
+    "gsc-standard": {
+      "path_relative_to_build": "arls-r03/materials/lex_full/gsc-standard.sqlite",
+      "bytes": 671744,
+      "sha256": "8ad90dc4ee459ac1038a6ceb5f604bb91dde1ec85c14d9ee78b2bc6177ccd66c",
+      "rights": "DATA-01 gsc-standard; local character level list",
+      "raw_redistributed": false,
+      "entry_rows": 8105,
+      "form_strings": 8105,
+      "source_refs": 8105,
+      "pos_counts": [
+        [
+          "zh",
+          "",
+          8105
+        ]
+      ],
+      "edge_counts": [],
+      "schema": [
+        [
+          "edge",
+          "CREATE TABLE edge(lang,form,ref,rel,tgt,cond)"
+        ],
+        [
+          "entry",
+          "CREATE TABLE entry(lang,form,ref,pos,gloss,props)"
+        ],
+        [
+          "example",
+          "CREATE TABLE example(ref,ord,kind,digest)"
+        ],
+        [
+          "ordered_edge",
+          "CREATE INDEX ordered_edge on edge(lang,form)"
+        ],
+        [
+          "ordered_entry",
+          "CREATE INDEX ordered_entry on entry(lang,form)"
+        ],
+        [
+          "rejected",
+          "CREATE TABLE rejected(ref,reason)"
+        ]
+      ]
+    },
+    "gsc": {
+      "path_relative_to_build": "arls-r03/materials/lex_full/gsc.sqlite",
+      "bytes": 1777664,
+      "sha256": "b043848b84ff81d2b506e35075f4d7d1860b72041362aa7316d97294ab44a280",
+      "rights": "DATA-01 gsc; local character level list",
+      "raw_redistributed": false,
+      "entry_rows": 8105,
+      "form_strings": 8105,
+      "source_refs": 8105,
+      "pos_counts": [
+        [
+          "zh",
+          "",
+          8105
+        ]
+      ],
+      "edge_counts": [
+        [
+          "variant",
+          2521
+        ]
+      ],
+      "schema": [
+        [
+          "edge",
+          "CREATE TABLE edge(lang,form,ref,rel,tgt,cond)"
+        ],
+        [
+          "entry",
+          "CREATE TABLE entry(lang,form,ref,pos,gloss,props)"
+        ],
+        [
+          "example",
+          "CREATE TABLE example(ref,ord,kind,digest)"
+        ],
+        [
+          "ordered_edge",
+          "CREATE INDEX ordered_edge on edge(lang,form)"
+        ],
+        [
+          "ordered_entry",
+          "CREATE INDEX ordered_entry on entry(lang,form)"
+        ],
+        [
+          "rejected",
+          "CREATE TABLE rejected(ref,reason)"
+        ]
+      ]
+    },
+    "shuowen": {
+      "path_relative_to_build": "arls-r03/materials/lex_full/shuowen.sqlite",
+      "bytes": 2215936,
+      "sha256": "d4ea157e5039afd6130794800e36ec0a5e0537d37e48515010f3e6f1c1f47db6",
+      "rights": "historical grapheme source; inventory only for modern grammar",
+      "raw_redistributed": false,
+      "entry_rows": 9833,
+      "form_strings": 9815,
+      "source_refs": 9833,
+      "pos_counts": [
+        [
+          "zh",
+          "",
+          9833
+        ]
+      ],
+      "edge_counts": [
+        [
+          "variant",
+          1244
+        ]
+      ],
+      "schema": [
+        [
+          "edge",
+          "CREATE TABLE edge(lang,form,ref,rel,tgt,cond)"
+        ],
+        [
+          "entry",
+          "CREATE TABLE entry(lang,form,ref,pos,gloss,props)"
+        ],
+        [
+          "example",
+          "CREATE TABLE example(ref,ord,kind,digest)"
+        ],
+        [
+          "ordered_edge",
+          "CREATE INDEX ordered_edge on edge(lang,form)"
+        ],
+        [
+          "ordered_entry",
+          "CREATE INDEX ordered_entry on entry(lang,form)"
+        ],
+        [
+          "rejected",
+          "CREATE TABLE rejected(ref,reason)"
+        ]
+      ]
+    },
+    "cedict": {
+      "path_relative_to_build": "arls-r03/materials/lex_full/cedict.sqlite",
+      "bytes": 51286016,
+      "sha256": "f603f97751013c6d80773f7883b4dbfdd1db9637f7463b965cc559a0bad72f48",
+      "rights": "older edition of CC-CEDICT; inventory only",
+      "raw_redistributed": false,
+      "entry_rows": 203426,
+      "form_strings": 198654,
+      "source_refs": 125405,
+      "pos_counts": [
+        [
+          "zh",
+          "",
+          203426
+        ]
+      ],
+      "edge_counts": [
+        [
+          "variant",
+          156042
+        ]
+      ],
+      "schema": [
+        [
+          "edge",
+          "CREATE TABLE edge(lang,form,ref,rel,tgt,cond)"
+        ],
+        [
+          "entry",
+          "CREATE TABLE entry(lang,form,ref,pos,gloss,props)"
+        ],
+        [
+          "example",
+          "CREATE TABLE example(ref,ord,kind,digest)"
+        ],
+        [
+          "ordered_edge",
+          "CREATE INDEX ordered_edge on edge(lang,form)"
+        ],
+        [
+          "ordered_entry",
+          "CREATE INDEX ordered_entry on entry(lang,form)"
+        ],
+        [
+          "rejected",
+          "CREATE TABLE rejected(ref,reason)"
+        ]
+      ]
+    },
+    "kaikki-en": {
+      "path_relative_to_build": "arls-r03/materials/lex_full/kaikki-en.sqlite",
+      "bytes": 591876096,
+      "sha256": "a97a508f0f40f09c7dd7aeefaaffbc0045c160ee6d04e45d619ce7220e766b76",
+      "rights": "English index; no Chinese student POS activation",
+      "raw_redistributed": false,
+      "entry_rows": 1795047,
+      "form_strings": 1396110,
+      "source_refs": 1795047,
+      "pos_counts": [
+        [
+          "en",
+          "adj",
+          220282
+        ],
+        [
+          "en",
+          "adv",
+          31012
+        ],
+        [
+          "en",
+          "adv_phrase",
+          1
+        ],
+        [
+          "en",
+          "article",
+          55
+        ],
+        [
+          "en",
+          "character",
+          268
+        ],
+        [
+          "en",
+          "circumfix",
+          3
+        ],
+        [
+          "en",
+          "conj",
+          554
+        ],
+        [
+          "en",
+          "contraction",
+          1102
+        ],
+        [
+          "en",
+          "det",
+          479
+        ],
+        [
+          "en",
+          "infix",
+          59
+        ],
+        [
+          "en",
+          "interfix",
+          41
+        ],
+        [
+          "en",
+          "intj",
+          5748
+        ],
+        [
+          "en",
+          "name",
+          279055
+        ],
+        [
+          "en",
+          "noun",
+          970758
+        ],
+        [
+          "en",
+          "num",
+          689
+        ],
+        [
+          "en",
+          "particle",
+          191
+        ],
+        [
+          "en",
+          "phrase",
+          5958
+        ],
+        [
+          "en",
+          "postp",
+          4
+        ],
+        [
+          "en",
+          "prefix",
+          3426
+        ],
+        [
+          "en",
+          "prep",
+          1531
+        ],
+        [
+          "en",
+          "prep_phrase",
+          4016
+        ],
+        [
+          "en",
+          "pron",
+          1319
+        ],
+        [
+          "en",
+          "proverb",
+          1662
+        ],
+        [
+          "en",
+          "punct",
+          71
+        ],
+        [
+          "en",
+          "suffix",
+          2197
+        ],
+        [
+          "en",
+          "symbol",
+          583
+        ],
+        [
+          "en",
+          "verb",
+          263983
+        ]
+      ],
+      "edge_counts": [
+        [
+          "antonym",
+          54503
+        ],
+        [
+          "derived",
+          731887
+        ],
+        [
+          "form_of",
+          539546
+        ],
+        [
+          "related",
+          95408
+        ],
+        [
+          "synonym",
+          717999
+        ],
+        [
+          "variant",
+          176883
+        ]
+      ],
+      "schema": [
+        [
+          "edge",
+          "CREATE TABLE edge(lang,form,ref,rel,tgt,cond)"
+        ],
+        [
+          "entry",
+          "CREATE TABLE entry(lang,form,ref,pos,gloss,props)"
+        ],
+        [
+          "example",
+          "CREATE TABLE example(ref,ord,kind,digest)"
+        ],
+        [
+          "ordered_edge",
+          "CREATE INDEX ordered_edge on edge(lang,form)"
+        ],
+        [
+          "ordered_entry",
+          "CREATE INDEX ordered_entry on entry(lang,form)"
+        ],
+        [
+          "rejected",
+          "CREATE TABLE rejected(ref,reason)"
+        ]
+      ]
+    }
+  },
+  "private_notices": {
+    "chengyu-private-summary.json": {
+      "path_relative_to_build": "arls-r03/materials/lex_full/chengyu-private-summary.json",
+      "bytes": 981,
+      "sha256": "7ece7eead7c8a04427e8a5f6574e0644a9d9e842728fe9cb401a69fe6bf93e8c",
+      "rights": "local rights-restricted inventory, no new projection",
+      "raw_redistributed": false
+    },
+    "cidian-private-summary.json": {
+      "path_relative_to_build": "arls-r03/materials/lex_full/cidian-private-summary.json",
+      "bytes": 1041,
+      "sha256": "2b6cd4cdc95b10977484f37fbdb3819e4cd6e158addedddec84530794f9d83d5",
+      "rights": "local rights-restricted inventory, no new projection",
+      "raw_redistributed": false
+    },
+    "zidian-private-summary.json": {
+      "path_relative_to_build": "arls-r03/materials/lex_full/zidian-private-summary.json",
+      "bytes": 1110,
+      "sha256": "3c6609dbcc674b7701e2fed82a23c282a850fd89ca2fa4c9ac2b45bba141648e",
+      "rights": "local rights-restricted inventory, no new projection",
+      "raw_redistributed": false
+    }
+  },
+  "normalized": {
+    "COW-1.1": {
+      "path_relative_to_build": "nlp-foundation-01/normalized/COW-1.1.jsonl",
+      "bytes": 377097971,
+      "sha256": "17558fa34235d18892078158dac05c915cf9623510a5e2169f022dc176afbe79",
+      "rights": "original NLP-IR source-specific lineage",
+      "raw_redistributed": false,
+      "records": {
+        "lexicon_metadata": 2,
+        "lexical_entry": 82660,
+        "lexical_sense": 105175,
+        "synset": 46189
+      },
+      "splits": {},
+      "lexical_fields": {
+        "forms": 82660,
+        "lemma": 187835,
+        "pos": 187835,
+        "senses": 82660,
+        "lexical_entry_id": 105175,
+        "relations": 105175,
+        "sense_id": 105175,
+        "synset_id": 105175
+      }
+    },
+    "HOWNET-OPEN": {
+      "path_relative_to_build": "nlp-foundation-01/normalized/HOWNET-OPEN.jsonl",
+      "bytes": 551161565,
+      "sha256": "c8802e4220fd073fe449c5742007a4f6a7c86e362c0086d1c61cb8b09ab9d3e0",
+      "rights": "original NLP-IR source-specific lineage",
+      "raw_redistributed": false,
+      "records": {
+        "sememe": 2540,
+        "sememe_relation": 3316,
+        "sememe_sense": 237974
+      },
+      "splits": {},
+      "lexical_fields": {}
+    },
+    "UD-ZH-GSDSIMP": {
+      "path_relative_to_build": "nlp-foundation-01/normalized/UD-ZH-GSDSIMP.jsonl",
+      "bytes": 71058447,
+      "sha256": "13213f2fe2d4340c7d45fbd7b77dafeb2748a874b6f71b0fc3743a995c460b95",
+      "rights": "original NLP-IR source-specific lineage",
+      "raw_redistributed": false,
+      "records": {
+        "syntax_sentence": 4997
+      },
+      "splits": {
+        "train": 3997,
+        "dev": 500,
+        "test": 500
+      },
+      "lexical_fields": {}
+    }
+  },
+  "excluded_for_normative_training": {
+    "historical": "Kyoto/TueCL, character-only gloss and Shuowen",
+    "parallel_versions": "Traditional GSD duplicates GSDSimp sentence origin",
+    "dev_test": "Audit only, never train or induct valency",
+    "spoken_ellipsis": "AS-SRL partial role evidence stays distinct from normative mandatory-slot permission",
+    "restricted": "Unresolved raw commercial or data license kept local and not newly projected"
+  }
+}

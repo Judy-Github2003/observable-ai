@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "uid": 65534,
+  "gid": 65534,
+  "interfaces": [
+    [
+      1,
+      "lo"
+    ]
+  ],
+  "sentinel": "ENETUNREACH",
+  "code_assets_readonly": true,
+  "full_frozen_parent_present": true,
+  "host_drive_visible_in_jail": false,
+  "answers_staged": false,
+  "audit_no_effects": true,
+  "loaded_model_modules": [],
+  "arms": [
+    "L0A"
+  ],
+  "mounted_verified": {
+    "/state/build/semantic-content-02/private/release.sqlite": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991"
+  },
+  "distinct_network_namespace": true,
+  "tar_bytes": 30289920,
+  "without_copying_mounted_files": true,
+  "input_pins_sha256": "05c1d9ca8955d56b8cad78cb1b76b8495adf0835e72f3f9237a0b618f3c19422",
+  "prediction_sha256": {
+    "L0A": "f07e068afb0d46b3332bb68d4142474bd232f38d84e7e6b94d8fdd55a31800e0"
+  }
+}
