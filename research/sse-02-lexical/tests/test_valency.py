@@ -97,6 +97,21 @@ class ValencyGateTests(unittest.TestCase):
             self.assertEqual(r["admission"]["status"],"ACCEPT",raw)
             self.assertEqual(extract(tokens,r["syntax"])["cores"][0]["scope"],scope,raw)
 
+    def test_resultative_is_opt_in_and_requires_grounded_verb(self):
+        text=sample([("学生","NOUN"),("写完","VERB"),("报告","NOUN"),("。","PUNCT")])
+        compose=ValencyProvider(self.sidecar,mode="compose")
+        self.assertNotEqual(analyze(text,provider=compose)["admission"]["status"],"ACCEPT")
+        text[1]["sense_candidates"][0] |= {"source":"test:grounded-lexicon","confidence":"source"}
+        self.assertNotEqual(analyze(text,provider=self.provider)["admission"]["status"],"ACCEPT")
+        result=analyze(text,provider=compose)
+        self.assertEqual(result["admission"]["status"],"ACCEPT")
+        composition=next(node["features"]["predicate_composition"] for node in result["syntax"]["nodes"]
+                         if "predicate_composition" in node["features"])
+        self.assertEqual(composition["stem"],"写")
+        self.assertEqual(composition["result_morpheme"],"完")
+        text[1]["sense_candidates"].append({"pos":"NOUN", "source":"test:nominal-lexicalization"})
+        self.assertNotEqual(analyze(text,provider=compose)["admission"]["status"],"ACCEPT")
+
 
 if __name__=="__main__":
     unittest.main()

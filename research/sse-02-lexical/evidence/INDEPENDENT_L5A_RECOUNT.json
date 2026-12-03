@@ -1,0 +1,3428 @@
+{
+  "prediction_sha256": "b066e09e7cf0adda09069810c87a0969db2bd992dd343f3fbe2e29512c8c7c81",
+  "input_sha256": "92d96b4e42fa2a5a80e8de0726360903a2dc56d7a33df8bbbf096c9083ad238e",
+  "reference_sha256": "6689e6c4a16e80995b22e13ef17376216413bbe56d9ecc4697db0066d1966ae2",
+  "arm": "L5A",
+  "counts": {
+    "cases": 2030,
+    "decided": 275,
+    "pred_UNRESOLVED": 1755,
+    "ref_UNRESOLVED": 132,
+    "admission_equal": 399,
+    "positive_seen": 1176,
+    "positive_accept": 74,
+    "strict_negative_seen": 722,
+    "strict_negative_reject": 193,
+    "nonpositive_seen": 854,
+    "nonpositive_accept": 3,
+    "boundary_intersection": 9258,
+    "boundary_reference": 9258,
+    "boundary_prediction": 9258,
+    "boundary_exact": 2030,
+    "pos_reference": 11288,
+    "pos_aligned": 11288,
+    "pos_candidate_hit": 10831,
+    "pos_lex_match": 10005,
+    "pos_context_match": 10130,
+    "pos_final_match": 10129,
+    "pos_lex_available": 11288,
+    "pos_context_available": 11288,
+    "pos_final_available": 11288,
+    "pos_label_NOUN": 4762,
+    "pos_candidate_NOUN": 4490,
+    "pos_context_NOUN": 4494,
+    "pos_final_NOUN": 4492,
+    "pos_label_X": 128,
+    "pos_candidate_X": 128,
+    "pos_context_X": 70,
+    "pos_final_X": 70,
+    "pos_label_PUNCT": 2231,
+    "pos_candidate_PUNCT": 2231,
+    "pos_context_PUNCT": 2231,
+    "pos_final_PUNCT": 2231,
+    "scope_gold": 281,
+    "scope_accepted": 23,
+    "scope_guard_missing": 2,
+    "conditional_text_assertion": 0,
+    "world_fact_claims": 0,
+    "unknown_label": 63,
+    "unknown_accepted": 2,
+    "unknown_slot_lost": 0,
+    "guessed_unknown_value": 0,
+    "scope_failed_case": 2,
+    "ref_ACCEPT": 1176,
+    "pos_label_VERB": 1808,
+    "pos_candidate_VERB": 1655,
+    "pos_context_VERB": 1467,
+    "pos_final_VERB": 1461,
+    "pos_label_PART": 926,
+    "pos_candidate_PART": 926,
+    "pos_context_PART": 926,
+    "pos_final_PART": 926,
+    "out_legacy_seen": 1130,
+    "out_legacy_accept": 42,
+    "pred_REJECT": 198,
+    "ref_REJECT": 722,
+    "pos_label_ADJ": 234,
+    "pos_candidate_ADJ": 219,
+    "pos_context_ADJ": 191,
+    "pos_final_ADJ": 192,
+    "pos_label_ADP": 418,
+    "pos_candidate_ADP": 418,
+    "pos_context_ADP": 206,
+    "pos_final_ADP": 208,
+    "pos_label_ADV": 278,
+    "pos_candidate_ADV": 271,
+    "pos_context_ADV": 63,
+    "pos_final_ADV": 68,
+    "pos_label_AUX": 207,
+    "pos_candidate_AUX": 203,
+    "pos_context_AUX": 198,
+    "pos_final_AUX": 198,
+    "pos_label_DET": 10,
+    "pos_candidate_DET": 9,
+    "pos_context_DET": 8,
+    "pos_final_DET": 7,
+    "pos_label_SCONJ": 130,
+    "pos_candidate_SCONJ": 129,
+    "pos_context_SCONJ": 129,
+    "pos_final_SCONJ": 129,
+    "pos_label_NUM": 138,
+    "pos_candidate_NUM": 138,
+    "pos_context_NUM": 137,
+    "pos_final_NUM": 135,
+    "pos_label_PRON": 6,
+    "pos_candidate_PRON": 6,
+    "pos_context_PRON": 3,
+    "pos_final_PRON": 5,
+    "pred_ACCEPT": 77,
+    "pos_label_PROPN": 7,
+    "pos_candidate_PROPN": 3,
+    "pos_context_PROPN": 2,
+    "pos_final_PROPN": 2,
+    "pos_label_CCONJ": 5,
+    "pos_candidate_CCONJ": 5,
+    "pos_context_CCONJ": 5,
+    "pos_final_CCONJ": 5
+  },
+  "metrics": {
+    "positive_accept": {
+      "n": 74,
+      "d": 1176,
+      "rate": 0.06292517006802721,
+      "wilson95": [
+        0.05041943236711277,
+        0.07827706128918732
+      ]
+    },
+    "negative_reject": {
+      "n": 193,
+      "d": 722,
+      "rate": 0.2673130193905817,
+      "wilson95": [
+        0.2363253554218547,
+        0.30076363843916504
+      ]
+    },
+    "false_accept": {
+      "n": 3,
+      "d": 854,
+      "rate": 0.00351288056206089,
+      "wilson95": [
+        0.0011954001405596135,
+        0.010276951445324718
+      ]
+    },
+    "coverage": {
+      "n": 275,
+      "d": 2030,
+      "rate": 0.1354679802955665,
+      "wilson95": [
+        0.12126757485122733,
+        0.15104542005729435
+      ]
+    },
+    "pos_alignment": {
+      "n": 11288,
+      "d": 11288,
+      "rate": 1.0,
+      "wilson95": [
+        0.9996598022709983,
+        0.9999999999999999
+      ]
+    },
+    "pos_candidate": {
+      "n": 10831,
+      "d": 11288,
+      "rate": 0.9595145287030474,
+      "wilson95": [
+        0.9557195363755776,
+        0.9629968694323011
+      ]
+    },
+    "pos_lexical": {
+      "n": 10005,
+      "d": 11288,
+      "rate": 0.8863394755492559,
+      "wilson95": [
+        0.8803523277967327,
+        0.892063759677368
+      ]
+    },
+    "pos_contextual": {
+      "n": 10130,
+      "d": 11288,
+      "rate": 0.8974131821403261,
+      "wilson95": [
+        0.8916799636455498,
+        0.9028760025110233
+      ]
+    },
+    "pos_final": {
+      "n": 10129,
+      "d": 11288,
+      "rate": 0.8973245924875974,
+      "wilson95": [
+        0.8915892659562259,
+        0.9027895811708873
+      ]
+    },
+    "pos_context_coverage": {
+      "n": 11288,
+      "d": 11288,
+      "rate": 1.0,
+      "wilson95": [
+        0.9996598022709983,
+        0.9999999999999999
+      ]
+    },
+    "pos_final_coverage": {
+      "n": 11288,
+      "d": 11288,
+      "rate": 1.0,
+      "wilson95": [
+        0.9996598022709983,
+        0.9999999999999999
+      ]
+    },
+    "boundary_exact": {
+      "n": 2030,
+      "d": 2030,
+      "rate": 1.0,
+      "wilson95": [
+        0.998111229956555,
+        1
+      ]
+    },
+    "out_legacy_accept": {
+      "n": 42,
+      "d": 1130,
+      "rate": 0.03716814159292035,
+      "wilson95": [
+        0.02761397730587216,
+        0.04985845778387396
+      ]
+    },
+    "boundary_f1": 1.0
+  },
+  "scope_critical_ids": [
+    "SSE02-S00270",
+    "SSE02-S01848"
+  ],
+  "scenario_cluster_bootstrap95": {
+    "positive_accept": [
+      0.03192407247627265,
+      0.10535259133389975
+    ],
+    "negative_reject": [
+      0.24343015214384509,
+      0.2937595129375951
+    ],
+    "false_accept": [
+      0.0,
+      0.009592326139088728
+    ],
+    "pos_final": [
+      0.880972917026048,
+      0.9130159233145845
+    ]
+  },
+  "groups": 329,
+  "strata": {
+    "structured_controlled": {
+      "counts": {
+        "cases": 1764,
+        "decided": 229,
+        "pred_UNRESOLVED": 1535,
+        "ref_UNRESOLVED": 126,
+        "admission_equal": 349,
+        "positive_seen": 945,
+        "positive_accept": 36,
+        "strict_negative_seen": 693,
+        "strict_negative_reject": 187,
+        "nonpositive_seen": 819,
+        "nonpositive_accept": 3,
+        "boundary_intersection": 8127,
+        "boundary_reference": 8127,
+        "boundary_prediction": 8127,
+        "boundary_exact": 1764,
+        "pos_reference": 9891,
+        "pos_aligned": 9891,
+        "pos_candidate_hit": 9526,
+        "pos_lex_match": 8810,
+        "pos_context_match": 8907,
+        "pos_final_match": 8903,
+        "pos_lex_available": 9891,
+        "pos_context_available": 9891,
+        "pos_final_available": 9891,
+        "pos_label_NOUN": 4221,
+        "pos_candidate_NOUN": 3983,
+        "pos_context_NOUN": 3997,
+        "pos_final_NOUN": 3996,
+        "pos_label_X": 126,
+        "pos_candidate_X": 126,
+        "pos_context_X": 68,
+        "pos_final_X": 68,
+        "pos_label_PUNCT": 1953,
+        "pos_candidate_PUNCT": 1953,
+        "pos_context_PUNCT": 1953,
+        "pos_final_PUNCT": 1953,
+        "scope_gold": 252,
+        "scope_accepted": 14,
+        "scope_guard_missing": 0,
+        "conditional_text_assertion": 0,
+        "world_fact_claims": 0,
+        "unknown_label": 63,
+        "unknown_accepted": 2,
+        "unknown_slot_lost": 0,
+        "guessed_unknown_value": 0,
+        "scope_failed_case": 0,
+        "ref_ACCEPT": 945,
+        "pos_label_VERB": 1575,
+        "pos_candidate_VERB": 1460,
+        "pos_context_VERB": 1281,
+        "pos_final_VERB": 1275,
+        "pos_label_PART": 819,
+        "pos_candidate_PART": 819,
+        "pos_context_PART": 819,
+        "pos_final_PART": 819,
+        "out_legacy_seen": 930,
+        "out_legacy_accept": 21,
+        "pred_REJECT": 190,
+        "ref_REJECT": 693,
+        "pos_label_ADJ": 189,
+        "pos_candidate_ADJ": 177,
+        "pos_context_ADJ": 159,
+        "pos_final_ADJ": 159,
+        "pos_label_ADP": 378,
+        "pos_candidate_ADP": 378,
+        "pos_context_ADP": 189,
+        "pos_final_ADP": 191,
+        "pos_label_ADV": 189,
+        "pos_candidate_ADV": 189,
+        "pos_context_ADV": 0,
+        "pos_final_ADV": 2,
+        "pos_label_AUX": 189,
+        "pos_candidate_AUX": 189,
+        "pos_context_AUX": 189,
+        "pos_final_AUX": 189,
+        "pos_label_SCONJ": 126,
+        "pos_candidate_SCONJ": 126,
+        "pos_context_SCONJ": 126,
+        "pos_final_SCONJ": 126,
+        "pos_label_NUM": 126,
+        "pos_candidate_NUM": 126,
+        "pos_context_NUM": 126,
+        "pos_final_NUM": 125,
+        "pred_ACCEPT": 39
+      },
+      "metrics": {
+        "positive_accept": {
+          "n": 36,
+          "d": 945,
+          "rate": 0.0380952380952381,
+          "wilson95": [
+            0.027642423521376323,
+            0.05228816774390448
+          ]
+        },
+        "negative_reject": {
+          "n": 187,
+          "d": 693,
+          "rate": 0.2698412698412698,
+          "wilson95": [
+            0.23812892941067598,
+            0.3040911897252687
+          ]
+        },
+        "false_accept": {
+          "n": 3,
+          "d": 819,
+          "rate": 0.003663003663003663,
+          "wilson95": [
+            0.0012465170171940916,
+            0.010713817157804683
+          ]
+        },
+        "coverage": {
+          "n": 229,
+          "d": 1764,
+          "rate": 0.12981859410430838,
+          "wilson95": [
+            0.11493484698515549,
+            0.1463111242054212
+          ]
+        },
+        "pos_alignment": {
+          "n": 9891,
+          "d": 9891,
+          "rate": 1.0,
+          "wilson95": [
+            0.9996117715643527,
+            1
+          ]
+        },
+        "pos_candidate": {
+          "n": 9526,
+          "d": 9891,
+          "rate": 0.9630977656455364,
+          "wilson95": [
+            0.959199088224434,
+            0.966636867624422
+          ]
+        },
+        "pos_lexical": {
+          "n": 8810,
+          "d": 9891,
+          "rate": 0.8907087251036295,
+          "wilson95": [
+            0.8844075886869803,
+            0.8967064930459973
+          ]
+        },
+        "pos_contextual": {
+          "n": 8907,
+          "d": 9891,
+          "rate": 0.9005156202608432,
+          "wilson95": [
+            0.8944605956031054,
+            0.9062596618131685
+          ]
+        },
+        "pos_final": {
+          "n": 8903,
+          "d": 9891,
+          "rate": 0.9001112122131231,
+          "wilson95": [
+            0.8940457048539548,
+            0.9058660504722863
+          ]
+        },
+        "pos_context_coverage": {
+          "n": 9891,
+          "d": 9891,
+          "rate": 1.0,
+          "wilson95": [
+            0.9996117715643527,
+            1
+          ]
+        },
+        "pos_final_coverage": {
+          "n": 9891,
+          "d": 9891,
+          "rate": 1.0,
+          "wilson95": [
+            0.9996117715643527,
+            1
+          ]
+        },
+        "boundary_exact": {
+          "n": 1764,
+          "d": 1764,
+          "rate": 1.0,
+          "wilson95": [
+            0.9978270343183943,
+            1
+          ]
+        },
+        "out_legacy_accept": {
+          "n": 21,
+          "d": 930,
+          "rate": 0.02258064516129032,
+          "wilson95": [
+            0.014815869786412694,
+            0.034273253841098895
+          ]
+        },
+        "boundary_f1": 1.0
+      }
+    },
+    "independently_authored_written": {
+      "counts": {
+        "cases": 266,
+        "decided": 46,
+        "pred_UNRESOLVED": 220,
+        "ref_REJECT": 29,
+        "admission_equal": 50,
+        "positive_seen": 231,
+        "positive_accept": 38,
+        "strict_negative_seen": 29,
+        "strict_negative_reject": 6,
+        "nonpositive_seen": 35,
+        "nonpositive_accept": 0,
+        "boundary_intersection": 1131,
+        "boundary_reference": 1131,
+        "boundary_prediction": 1131,
+        "boundary_exact": 266,
+        "pos_reference": 1397,
+        "pos_aligned": 1397,
+        "pos_candidate_hit": 1305,
+        "pos_lex_match": 1195,
+        "pos_context_match": 1223,
+        "pos_final_match": 1226,
+        "pos_lex_available": 1397,
+        "pos_context_available": 1397,
+        "pos_final_available": 1397,
+        "pos_label_NOUN": 541,
+        "pos_candidate_NOUN": 507,
+        "pos_context_NOUN": 497,
+        "pos_final_NOUN": 496,
+        "pos_label_VERB": 233,
+        "pos_candidate_VERB": 195,
+        "pos_context_VERB": 186,
+        "pos_final_VERB": 186,
+        "pos_label_DET": 10,
+        "pos_candidate_DET": 9,
+        "pos_context_DET": 8,
+        "pos_final_DET": 7,
+        "pos_label_PART": 107,
+        "pos_candidate_PART": 107,
+        "pos_context_PART": 107,
+        "pos_final_PART": 107,
+        "pos_label_PUNCT": 278,
+        "pos_candidate_PUNCT": 278,
+        "pos_context_PUNCT": 278,
+        "pos_final_PUNCT": 278,
+        "scope_gold": 29,
+        "scope_accepted": 9,
+        "scope_guard_missing": 2,
+        "conditional_text_assertion": 0,
+        "world_fact_claims": 0,
+        "unknown_label": 0,
+        "unknown_accepted": 0,
+        "unknown_slot_lost": 0,
+        "guessed_unknown_value": 0,
+        "scope_failed_case": 2,
+        "ref_ACCEPT": 231,
+        "pos_label_ADV": 89,
+        "pos_candidate_ADV": 82,
+        "pos_context_ADV": 63,
+        "pos_final_ADV": 66,
+        "out_legacy_seen": 200,
+        "out_legacy_accept": 21,
+        "pos_label_ADP": 40,
+        "pos_candidate_ADP": 40,
+        "pos_context_ADP": 17,
+        "pos_final_ADP": 17,
+        "pos_label_ADJ": 45,
+        "pos_candidate_ADJ": 42,
+        "pos_context_ADJ": 32,
+        "pos_final_ADJ": 33,
+        "pos_label_PRON": 6,
+        "pos_candidate_PRON": 6,
+        "pos_context_PRON": 3,
+        "pos_final_PRON": 5,
+        "pred_REJECT": 8,
+        "pos_label_NUM": 12,
+        "pos_candidate_NUM": 12,
+        "pos_context_NUM": 11,
+        "pos_final_NUM": 10,
+        "pos_label_AUX": 18,
+        "pos_candidate_AUX": 14,
+        "pos_context_AUX": 9,
+        "pos_final_AUX": 9,
+        "pred_ACCEPT": 38,
+        "pos_label_PROPN": 7,
+        "pos_candidate_PROPN": 3,
+        "pos_context_PROPN": 2,
+        "pos_final_PROPN": 2,
+        "ref_UNRESOLVED": 6,
+        "pos_label_CCONJ": 5,
+        "pos_candidate_CCONJ": 5,
+        "pos_context_CCONJ": 5,
+        "pos_final_CCONJ": 5,
+        "pos_label_X": 2,
+        "pos_candidate_X": 2,
+        "pos_context_X": 2,
+        "pos_final_X": 2,
+        "pos_label_SCONJ": 4,
+        "pos_candidate_SCONJ": 3,
+        "pos_context_SCONJ": 3,
+        "pos_final_SCONJ": 3
+      },
+      "metrics": {
+        "positive_accept": {
+          "n": 38,
+          "d": 231,
+          "rate": 0.1645021645021645,
+          "wilson95": [
+            0.12225821513925256,
+            0.21772203886500718
+          ]
+        },
+        "negative_reject": {
+          "n": 6,
+          "d": 29,
+          "rate": 0.20689655172413793,
+          "wilson95": [
+            0.09846070197989706,
+            0.38390090403471766
+          ]
+        },
+        "false_accept": {
+          "n": 0,
+          "d": 35,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.09890099232076152
+          ]
+        },
+        "coverage": {
+          "n": 46,
+          "d": 266,
+          "rate": 0.17293233082706766,
+          "wilson95": [
+            0.13222541448657923,
+            0.2229515076937821
+          ]
+        },
+        "pos_alignment": {
+          "n": 1397,
+          "d": 1397,
+          "rate": 1.0,
+          "wilson95": [
+            0.9972577490505088,
+            1
+          ]
+        },
+        "pos_candidate": {
+          "n": 1305,
+          "d": 1397,
+          "rate": 0.9341445955619184,
+          "wilson95": [
+            0.9199111923175172,
+            0.9459969319475274
+          ]
+        },
+        "pos_lexical": {
+          "n": 1195,
+          "d": 1397,
+          "rate": 0.8554044380816035,
+          "wilson95": [
+            0.8359871475330322,
+            0.8728725123146096
+          ]
+        },
+        "pos_contextual": {
+          "n": 1223,
+          "d": 1397,
+          "rate": 0.8754473872584109,
+          "wilson95": [
+            0.8570952001919365,
+            0.8917404324164986
+          ]
+        },
+        "pos_final": {
+          "n": 1226,
+          "d": 1397,
+          "rate": 0.8775948460987831,
+          "wilson95": [
+            0.8593648923562915,
+            0.8937538801908
+          ]
+        },
+        "pos_context_coverage": {
+          "n": 1397,
+          "d": 1397,
+          "rate": 1.0,
+          "wilson95": [
+            0.9972577490505088,
+            1
+          ]
+        },
+        "pos_final_coverage": {
+          "n": 1397,
+          "d": 1397,
+          "rate": 1.0,
+          "wilson95": [
+            0.9972577490505088,
+            1
+          ]
+        },
+        "boundary_exact": {
+          "n": 266,
+          "d": 266,
+          "rate": 1.0,
+          "wilson95": [
+            0.9857640155173785,
+            0.9999999999999999
+          ]
+        },
+        "out_legacy_accept": {
+          "n": 21,
+          "d": 200,
+          "rate": 0.105,
+          "wilson95": [
+            0.06970748792739459,
+            0.155180319910049
+          ]
+        },
+        "boundary_f1": 1.0
+      }
+    }
+  },
+  "grammar": {
+    "UNRESOLVED": {
+      "counts": {
+        "cases": 132,
+        "decided": 0,
+        "pred_UNRESOLVED": 132,
+        "ref_UNRESOLVED": 132,
+        "admission_equal": 132,
+        "positive_seen": 0,
+        "positive_accept": 0,
+        "strict_negative_seen": 0,
+        "strict_negative_reject": 0,
+        "nonpositive_seen": 132,
+        "nonpositive_accept": 0,
+        "boundary_intersection": 530,
+        "boundary_reference": 530,
+        "boundary_prediction": 530,
+        "boundary_exact": 132,
+        "pos_reference": 662,
+        "pos_aligned": 662,
+        "pos_candidate_hit": 636,
+        "pos_lex_match": 570,
+        "pos_context_match": 523,
+        "pos_final_match": 523,
+        "pos_lex_available": 662,
+        "pos_context_available": 662,
+        "pos_final_available": 662,
+        "pos_label_NOUN": 328,
+        "pos_candidate_NOUN": 305,
+        "pos_context_NOUN": 313,
+        "pos_final_NOUN": 313,
+        "pos_label_X": 128,
+        "pos_candidate_X": 128,
+        "pos_context_X": 70,
+        "pos_final_X": 70,
+        "pos_label_PUNCT": 132,
+        "pos_candidate_PUNCT": 132,
+        "pos_context_PUNCT": 132,
+        "pos_final_PUNCT": 132,
+        "scope_gold": 0,
+        "scope_accepted": 0,
+        "scope_guard_missing": 0,
+        "conditional_text_assertion": 0,
+        "world_fact_claims": 0,
+        "unknown_label": 0,
+        "unknown_accepted": 0,
+        "unknown_slot_lost": 0,
+        "guessed_unknown_value": 0,
+        "scope_failed_case": 0,
+        "pos_label_ADP": 64,
+        "pos_candidate_ADP": 64,
+        "pos_context_ADP": 1,
+        "pos_final_ADP": 1,
+        "pos_label_VERB": 6,
+        "pos_candidate_VERB": 3,
+        "pos_context_VERB": 3,
+        "pos_final_VERB": 3,
+        "pos_label_CCONJ": 1,
+        "pos_candidate_CCONJ": 1,
+        "pos_context_CCONJ": 1,
+        "pos_final_CCONJ": 1,
+        "pos_label_ADV": 1,
+        "pos_candidate_ADV": 1,
+        "pos_context_ADV": 1,
+        "pos_final_ADV": 1,
+        "pos_label_PROPN": 1,
+        "pos_candidate_PROPN": 1,
+        "pos_context_PROPN": 1,
+        "pos_final_PROPN": 1,
+        "pos_label_PART": 1,
+        "pos_candidate_PART": 1,
+        "pos_context_PART": 1,
+        "pos_final_PART": 1
+      },
+      "metrics": {
+        "positive_accept": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "negative_reject": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "false_accept": {
+          "n": 0,
+          "d": 132,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.028278986797485337
+          ]
+        },
+        "coverage": {
+          "n": 0,
+          "d": 132,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.028278986797485337
+          ]
+        },
+        "pos_alignment": {
+          "n": 662,
+          "d": 662,
+          "rate": 1.0,
+          "wilson95": [
+            0.9942306704251461,
+            0.9999999999999999
+          ]
+        },
+        "pos_candidate": {
+          "n": 636,
+          "d": 662,
+          "rate": 0.9607250755287009,
+          "wilson95": [
+            0.9430751349138582,
+            0.9730588665352946
+          ]
+        },
+        "pos_lexical": {
+          "n": 570,
+          "d": 662,
+          "rate": 0.8610271903323263,
+          "wilson95": [
+            0.8325872810127127,
+            0.8853013299589186
+          ]
+        },
+        "pos_contextual": {
+          "n": 523,
+          "d": 662,
+          "rate": 0.7900302114803626,
+          "wilson95": [
+            0.7573757995592189,
+            0.8193380636481168
+          ]
+        },
+        "pos_final": {
+          "n": 523,
+          "d": 662,
+          "rate": 0.7900302114803626,
+          "wilson95": [
+            0.7573757995592189,
+            0.8193380636481168
+          ]
+        },
+        "pos_context_coverage": {
+          "n": 662,
+          "d": 662,
+          "rate": 1.0,
+          "wilson95": [
+            0.9942306704251461,
+            0.9999999999999999
+          ]
+        },
+        "pos_final_coverage": {
+          "n": 662,
+          "d": 662,
+          "rate": 1.0,
+          "wilson95": [
+            0.9942306704251461,
+            0.9999999999999999
+          ]
+        },
+        "boundary_exact": {
+          "n": 132,
+          "d": 132,
+          "rate": 1.0,
+          "wilson95": [
+            0.9717210132025147,
+            1
+          ]
+        },
+        "out_legacy_accept": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "boundary_f1": 1.0
+      }
+    },
+    "SVO": {
+      "counts": {
+        "cases": 813,
+        "decided": 42,
+        "pred_UNRESOLVED": 771,
+        "ref_ACCEPT": 813,
+        "admission_equal": 39,
+        "positive_seen": 813,
+        "positive_accept": 39,
+        "strict_negative_seen": 0,
+        "strict_negative_reject": 0,
+        "nonpositive_seen": 0,
+        "nonpositive_accept": 0,
+        "boundary_intersection": 3799,
+        "boundary_reference": 3799,
+        "boundary_prediction": 3799,
+        "boundary_exact": 813,
+        "pos_reference": 4612,
+        "pos_aligned": 4612,
+        "pos_candidate_hit": 4391,
+        "pos_lex_match": 4088,
+        "pos_context_match": 4180,
+        "pos_final_match": 4182,
+        "pos_lex_available": 4612,
+        "pos_context_available": 4612,
+        "pos_final_available": 4612,
+        "pos_label_NOUN": 2091,
+        "pos_candidate_NOUN": 1965,
+        "pos_context_NOUN": 1940,
+        "pos_final_NOUN": 1941,
+        "pos_label_VERB": 814,
+        "pos_candidate_VERB": 739,
+        "pos_context_VERB": 644,
+        "pos_final_VERB": 641,
+        "pos_label_PART": 375,
+        "pos_candidate_PART": 375,
+        "pos_context_PART": 375,
+        "pos_final_PART": 375,
+        "pos_label_PUNCT": 813,
+        "pos_candidate_PUNCT": 813,
+        "pos_context_PUNCT": 813,
+        "pos_final_PUNCT": 813,
+        "scope_gold": 135,
+        "scope_accepted": 13,
+        "scope_guard_missing": 0,
+        "conditional_text_assertion": 0,
+        "world_fact_claims": 0,
+        "unknown_label": 63,
+        "unknown_accepted": 2,
+        "unknown_slot_lost": 0,
+        "guessed_unknown_value": 0,
+        "scope_failed_case": 0,
+        "out_legacy_seen": 792,
+        "out_legacy_accept": 21,
+        "pos_label_ADV": 101,
+        "pos_candidate_ADV": 96,
+        "pos_context_ADV": 21,
+        "pos_final_ADV": 26,
+        "pos_label_ADP": 131,
+        "pos_candidate_ADP": 131,
+        "pos_context_ADP": 129,
+        "pos_final_ADP": 129,
+        "pos_label_ADJ": 135,
+        "pos_candidate_ADJ": 127,
+        "pos_context_ADJ": 117,
+        "pos_final_ADJ": 117,
+        "pos_label_NUM": 70,
+        "pos_candidate_NUM": 70,
+        "pos_context_NUM": 69,
+        "pos_final_NUM": 69,
+        "pos_label_AUX": 69,
+        "pos_candidate_AUX": 66,
+        "pos_context_AUX": 66,
+        "pos_final_AUX": 66,
+        "pred_REJECT": 3,
+        "pred_ACCEPT": 39,
+        "pos_label_DET": 6,
+        "pos_candidate_DET": 6,
+        "pos_context_DET": 5,
+        "pos_final_DET": 4,
+        "pos_label_PRON": 1,
+        "pos_candidate_PRON": 1,
+        "pos_context_PRON": 0,
+        "pos_final_PRON": 0,
+        "pos_label_PROPN": 6,
+        "pos_candidate_PROPN": 2,
+        "pos_context_PROPN": 1,
+        "pos_final_PROPN": 1
+      },
+      "metrics": {
+        "positive_accept": {
+          "n": 39,
+          "d": 813,
+          "rate": 0.04797047970479705,
+          "wilson95": [
+            0.035287726052726544,
+            0.0649048608156121
+          ]
+        },
+        "negative_reject": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "false_accept": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "coverage": {
+          "n": 42,
+          "d": 813,
+          "rate": 0.05166051660516605,
+          "wilson95": [
+            0.03844432945117858,
+            0.06909362405496954
+          ]
+        },
+        "pos_alignment": {
+          "n": 4612,
+          "d": 4612,
+          "rate": 1.0,
+          "wilson95": [
+            0.9991677662989928,
+            1
+          ]
+        },
+        "pos_candidate": {
+          "n": 4391,
+          "d": 4612,
+          "rate": 0.952081526452732,
+          "wilson95": [
+            0.9455319620913321,
+            0.9578786158502985
+          ]
+        },
+        "pos_lexical": {
+          "n": 4088,
+          "d": 4612,
+          "rate": 0.8863833477883781,
+          "wilson95": [
+            0.8769012234023177,
+            0.8952223496873637
+          ]
+        },
+        "pos_contextual": {
+          "n": 4180,
+          "d": 4612,
+          "rate": 0.9063313096270599,
+          "wilson95": [
+            0.8975808510669616,
+            0.9144054429678661
+          ]
+        },
+        "pos_final": {
+          "n": 4182,
+          "d": 4612,
+          "rate": 0.906764960971379,
+          "wilson95": [
+            0.8980315865687062,
+            0.9148212883562333
+          ]
+        },
+        "pos_context_coverage": {
+          "n": 4612,
+          "d": 4612,
+          "rate": 1.0,
+          "wilson95": [
+            0.9991677662989928,
+            1
+          ]
+        },
+        "pos_final_coverage": {
+          "n": 4612,
+          "d": 4612,
+          "rate": 1.0,
+          "wilson95": [
+            0.9991677662989928,
+            1
+          ]
+        },
+        "boundary_exact": {
+          "n": 813,
+          "d": 813,
+          "rate": 1.0,
+          "wilson95": [
+            0.9952971794231846,
+            1
+          ]
+        },
+        "out_legacy_accept": {
+          "n": 21,
+          "d": 792,
+          "rate": 0.026515151515151516,
+          "wilson95": [
+            0.01740693240601881,
+            0.04019431255610675
+          ]
+        },
+        "boundary_f1": 1.0
+      }
+    },
+    "REJECT": {
+      "counts": {
+        "cases": 722,
+        "decided": 196,
+        "pred_REJECT": 193,
+        "ref_REJECT": 722,
+        "admission_equal": 193,
+        "positive_seen": 0,
+        "positive_accept": 0,
+        "strict_negative_seen": 722,
+        "strict_negative_reject": 193,
+        "nonpositive_seen": 722,
+        "nonpositive_accept": 3,
+        "boundary_intersection": 2879,
+        "boundary_reference": 2879,
+        "boundary_prediction": 2879,
+        "boundary_exact": 722,
+        "pos_reference": 3601,
+        "pos_aligned": 3601,
+        "pos_candidate_hit": 3474,
+        "pos_lex_match": 3238,
+        "pos_context_match": 3275,
+        "pos_final_match": 3271,
+        "pos_lex_available": 3601,
+        "pos_context_available": 3601,
+        "pos_final_available": 3601,
+        "pos_label_NOUN": 1493,
+        "pos_candidate_NOUN": 1416,
+        "pos_context_NOUN": 1435,
+        "pos_final_NOUN": 1434,
+        "pos_label_PART": 268,
+        "pos_candidate_PART": 268,
+        "pos_context_PART": 268,
+        "pos_final_PART": 268,
+        "pos_label_ADJ": 67,
+        "pos_candidate_ADJ": 61,
+        "pos_context_ADJ": 48,
+        "pos_final_ADJ": 48,
+        "pos_label_PUNCT": 849,
+        "pos_candidate_PUNCT": 849,
+        "pos_context_PUNCT": 849,
+        "pos_final_PUNCT": 849,
+        "scope_gold": 0,
+        "scope_accepted": 0,
+        "scope_guard_missing": 0,
+        "conditional_text_assertion": 0,
+        "world_fact_claims": 0,
+        "unknown_label": 0,
+        "unknown_accepted": 0,
+        "unknown_slot_lost": 0,
+        "guessed_unknown_value": 0,
+        "scope_failed_case": 0,
+        "pred_UNRESOLVED": 526,
+        "pos_label_ADV": 69,
+        "pos_candidate_ADV": 68,
+        "pos_context_ADV": 3,
+        "pos_final_ADV": 3,
+        "pos_label_VERB": 580,
+        "pos_candidate_VERB": 539,
+        "pos_context_VERB": 467,
+        "pos_final_VERB": 465,
+        "pos_label_AUX": 67,
+        "pos_candidate_AUX": 66,
+        "pos_context_AUX": 66,
+        "pos_final_AUX": 66,
+        "pos_label_DET": 3,
+        "pos_candidate_DET": 3,
+        "pos_context_DET": 3,
+        "pos_final_DET": 3,
+        "pos_label_ADP": 70,
+        "pos_candidate_ADP": 70,
+        "pos_context_ADP": 2,
+        "pos_final_ADP": 2,
+        "pos_label_SCONJ": 66,
+        "pos_candidate_SCONJ": 65,
+        "pos_context_SCONJ": 65,
+        "pos_final_SCONJ": 65,
+        "pos_label_NUM": 64,
+        "pos_candidate_NUM": 64,
+        "pos_context_NUM": 64,
+        "pos_final_NUM": 63,
+        "pos_label_CCONJ": 4,
+        "pos_candidate_CCONJ": 4,
+        "pos_context_CCONJ": 4,
+        "pos_final_CCONJ": 4,
+        "pred_ACCEPT": 3,
+        "pos_label_PRON": 1,
+        "pos_candidate_PRON": 1,
+        "pos_context_PRON": 1,
+        "pos_final_PRON": 1
+      },
+      "metrics": {
+        "positive_accept": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "negative_reject": {
+          "n": 193,
+          "d": 722,
+          "rate": 0.2673130193905817,
+          "wilson95": [
+            0.2363253554218547,
+            0.30076363843916504
+          ]
+        },
+        "false_accept": {
+          "n": 3,
+          "d": 722,
+          "rate": 0.004155124653739612,
+          "wilson95": [
+            0.0014141021605487665,
+            0.012144587138529141
+          ]
+        },
+        "coverage": {
+          "n": 196,
+          "d": 722,
+          "rate": 0.27146814404432135,
+          "wilson95": [
+            0.24030230215096238,
+            0.3050529596768249
+          ]
+        },
+        "pos_alignment": {
+          "n": 3601,
+          "d": 3601,
+          "rate": 1.0,
+          "wilson95": [
+            0.998934361229358,
+            1
+          ]
+        },
+        "pos_candidate": {
+          "n": 3474,
+          "d": 3601,
+          "rate": 0.9647320188836435,
+          "wilson95": [
+            0.9581950348983639,
+            0.9702785299543608
+          ]
+        },
+        "pos_lexical": {
+          "n": 3238,
+          "d": 3601,
+          "rate": 0.8991946681477367,
+          "wilson95": [
+            0.8889318771033072,
+            0.9086066645613426
+          ]
+        },
+        "pos_contextual": {
+          "n": 3275,
+          "d": 3601,
+          "rate": 0.9094695917800611,
+          "wilson95": [
+            0.8996561774819645,
+            0.9184103127333583
+          ]
+        },
+        "pos_final": {
+          "n": 3271,
+          "d": 3601,
+          "rate": 0.9083587892252152,
+          "wilson95": [
+            0.8984951353611825,
+            0.9173521171729861
+          ]
+        },
+        "pos_context_coverage": {
+          "n": 3601,
+          "d": 3601,
+          "rate": 1.0,
+          "wilson95": [
+            0.998934361229358,
+            1
+          ]
+        },
+        "pos_final_coverage": {
+          "n": 3601,
+          "d": 3601,
+          "rate": 1.0,
+          "wilson95": [
+            0.998934361229358,
+            1
+          ]
+        },
+        "boundary_exact": {
+          "n": 722,
+          "d": 722,
+          "rate": 1.0,
+          "wilson95": [
+            0.9947075786676896,
+            1
+          ]
+        },
+        "out_legacy_accept": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "boundary_f1": 1.0
+      }
+    },
+    "BA": {
+      "counts": {
+        "cases": 74,
+        "decided": 2,
+        "pred_UNRESOLVED": 72,
+        "ref_ACCEPT": 74,
+        "admission_equal": 2,
+        "positive_seen": 74,
+        "positive_accept": 2,
+        "strict_negative_seen": 0,
+        "strict_negative_reject": 0,
+        "nonpositive_seen": 0,
+        "nonpositive_accept": 0,
+        "boundary_intersection": 376,
+        "boundary_reference": 376,
+        "boundary_prediction": 376,
+        "boundary_exact": 74,
+        "pos_reference": 450,
+        "pos_aligned": 450,
+        "pos_candidate_hit": 434,
+        "pos_lex_match": 348,
+        "pos_context_match": 361,
+        "pos_final_match": 363,
+        "pos_lex_available": 450,
+        "pos_context_available": 450,
+        "pos_final_available": 450,
+        "pos_label_NOUN": 148,
+        "pos_candidate_NOUN": 140,
+        "pos_context_NOUN": 143,
+        "pos_final_NOUN": 143,
+        "pos_label_ADP": 74,
+        "pos_candidate_ADP": 74,
+        "pos_context_ADP": 0,
+        "pos_final_ADP": 2,
+        "pos_label_VERB": 74,
+        "pos_candidate_VERB": 66,
+        "pos_context_VERB": 65,
+        "pos_final_VERB": 65,
+        "pos_label_PART": 74,
+        "pos_candidate_PART": 74,
+        "pos_context_PART": 74,
+        "pos_final_PART": 74,
+        "pos_label_PUNCT": 74,
+        "pos_candidate_PUNCT": 74,
+        "pos_context_PUNCT": 74,
+        "pos_final_PUNCT": 74,
+        "scope_gold": 0,
+        "scope_accepted": 0,
+        "scope_guard_missing": 0,
+        "conditional_text_assertion": 0,
+        "world_fact_claims": 0,
+        "unknown_label": 0,
+        "unknown_accepted": 0,
+        "unknown_slot_lost": 0,
+        "guessed_unknown_value": 0,
+        "scope_failed_case": 0,
+        "out_legacy_seen": 73,
+        "out_legacy_accept": 1,
+        "pos_label_ADJ": 3,
+        "pos_candidate_ADJ": 3,
+        "pos_context_ADJ": 2,
+        "pos_final_ADJ": 2,
+        "pos_label_ADV": 3,
+        "pos_candidate_ADV": 3,
+        "pos_context_ADV": 3,
+        "pos_final_ADV": 3,
+        "pred_ACCEPT": 2
+      },
+      "metrics": {
+        "positive_accept": {
+          "n": 2,
+          "d": 74,
+          "rate": 0.02702702702702703,
+          "wilson95": [
+            0.007443352638440794,
+            0.09329292516713758
+          ]
+        },
+        "negative_reject": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "false_accept": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "coverage": {
+          "n": 2,
+          "d": 74,
+          "rate": 0.02702702702702703,
+          "wilson95": [
+            0.007443352638440794,
+            0.09329292516713758
+          ]
+        },
+        "pos_alignment": {
+          "n": 450,
+          "d": 450,
+          "rate": 1.0,
+          "wilson95": [
+            0.9915356811373723,
+            1
+          ]
+        },
+        "pos_candidate": {
+          "n": 434,
+          "d": 450,
+          "rate": 0.9644444444444444,
+          "wilson95": [
+            0.9430287492132721,
+            0.9779977279321093
+          ]
+        },
+        "pos_lexical": {
+          "n": 348,
+          "d": 450,
+          "rate": 0.7733333333333333,
+          "wilson95": [
+            0.732431494224385,
+            0.8096080114640452
+          ]
+        },
+        "pos_contextual": {
+          "n": 361,
+          "d": 450,
+          "rate": 0.8022222222222222,
+          "wilson95": [
+            0.7629284753772599,
+            0.8363997585546629
+          ]
+        },
+        "pos_final": {
+          "n": 363,
+          "d": 450,
+          "rate": 0.8066666666666666,
+          "wilson95": [
+            0.7676457402798909,
+            0.8404961441510308
+          ]
+        },
+        "pos_context_coverage": {
+          "n": 450,
+          "d": 450,
+          "rate": 1.0,
+          "wilson95": [
+            0.9915356811373723,
+            1
+          ]
+        },
+        "pos_final_coverage": {
+          "n": 450,
+          "d": 450,
+          "rate": 1.0,
+          "wilson95": [
+            0.9915356811373723,
+            1
+          ]
+        },
+        "boundary_exact": {
+          "n": 74,
+          "d": 74,
+          "rate": 1.0,
+          "wilson95": [
+            0.9506502206055314,
+            1
+          ]
+        },
+        "out_legacy_accept": {
+          "n": 1,
+          "d": 73,
+          "rate": 0.0136986301369863,
+          "wilson95": [
+            0.002422251466553234,
+            0.07359737270768085
+          ]
+        },
+        "boundary_f1": 1.0
+      }
+    },
+    "CONDITIONAL": {
+      "counts": {
+        "cases": 64,
+        "decided": 2,
+        "pred_UNRESOLVED": 62,
+        "ref_ACCEPT": 64,
+        "admission_equal": 2,
+        "positive_seen": 64,
+        "positive_accept": 2,
+        "strict_negative_seen": 0,
+        "strict_negative_reject": 0,
+        "nonpositive_seen": 0,
+        "nonpositive_accept": 0,
+        "boundary_intersection": 639,
+        "boundary_reference": 639,
+        "boundary_prediction": 639,
+        "boundary_exact": 64,
+        "pos_reference": 703,
+        "pos_aligned": 703,
+        "pos_candidate_hit": 685,
+        "pos_lex_match": 610,
+        "pos_context_match": 617,
+        "pos_final_match": 617,
+        "pos_lex_available": 703,
+        "pos_context_available": 703,
+        "pos_final_available": 703,
+        "pos_label_SCONJ": 64,
+        "pos_candidate_SCONJ": 64,
+        "pos_context_SCONJ": 64,
+        "pos_final_SCONJ": 64,
+        "pos_label_NOUN": 256,
+        "pos_candidate_NOUN": 243,
+        "pos_context_NOUN": 248,
+        "pos_final_NOUN": 248,
+        "pos_label_VERB": 128,
+        "pos_candidate_VERB": 123,
+        "pos_context_VERB": 113,
+        "pos_final_VERB": 113,
+        "pos_label_PUNCT": 128,
+        "pos_candidate_PUNCT": 128,
+        "pos_context_PUNCT": 128,
+        "pos_final_PUNCT": 128,
+        "pos_label_ADV": 63,
+        "pos_candidate_ADV": 63,
+        "pos_context_ADV": 0,
+        "pos_final_ADV": 0,
+        "pos_label_AUX": 64,
+        "pos_candidate_AUX": 64,
+        "pos_context_AUX": 64,
+        "pos_final_AUX": 64,
+        "scope_gold": 64,
+        "scope_accepted": 2,
+        "scope_guard_missing": 0,
+        "conditional_text_assertion": 0,
+        "world_fact_claims": 0,
+        "unknown_label": 0,
+        "unknown_accepted": 0,
+        "unknown_slot_lost": 0,
+        "guessed_unknown_value": 0,
+        "scope_failed_case": 0,
+        "out_legacy_seen": 63,
+        "out_legacy_accept": 1,
+        "pred_ACCEPT": 2
+      },
+      "metrics": {
+        "positive_accept": {
+          "n": 2,
+          "d": 64,
+          "rate": 0.03125,
+          "wilson95": [
+            0.008612138346372762,
+            0.10697291770733541
+          ]
+        },
+        "negative_reject": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "false_accept": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "coverage": {
+          "n": 2,
+          "d": 64,
+          "rate": 0.03125,
+          "wilson95": [
+            0.008612138346372762,
+            0.10697291770733541
+          ]
+        },
+        "pos_alignment": {
+          "n": 703,
+          "d": 703,
+          "rate": 1.0,
+          "wilson95": [
+            0.994565317621653,
+            1
+          ]
+        },
+        "pos_candidate": {
+          "n": 685,
+          "d": 703,
+          "rate": 0.9743954480796586,
+          "wilson95": [
+            0.9598909556553684,
+            0.9837435633398556
+          ]
+        },
+        "pos_lexical": {
+          "n": 610,
+          "d": 703,
+          "rate": 0.8677098150782361,
+          "wilson95": [
+            0.8406547338001356,
+            0.8907681242516348
+          ]
+        },
+        "pos_contextual": {
+          "n": 617,
+          "d": 703,
+          "rate": 0.8776671408250356,
+          "wilson95": [
+            0.8513716782625566,
+            0.8998576014772696
+          ]
+        },
+        "pos_final": {
+          "n": 617,
+          "d": 703,
+          "rate": 0.8776671408250356,
+          "wilson95": [
+            0.8513716782625566,
+            0.8998576014772696
+          ]
+        },
+        "pos_context_coverage": {
+          "n": 703,
+          "d": 703,
+          "rate": 1.0,
+          "wilson95": [
+            0.994565317621653,
+            1
+          ]
+        },
+        "pos_final_coverage": {
+          "n": 703,
+          "d": 703,
+          "rate": 1.0,
+          "wilson95": [
+            0.994565317621653,
+            1
+          ]
+        },
+        "boundary_exact": {
+          "n": 64,
+          "d": 64,
+          "rate": 1.0,
+          "wilson95": [
+            0.9433759402093781,
+            1
+          ]
+        },
+        "out_legacy_accept": {
+          "n": 1,
+          "d": 63,
+          "rate": 0.015873015873015872,
+          "wilson95": [
+            0.002807494213949692,
+            0.08458525459215988
+          ]
+        },
+        "boundary_f1": 1.0
+      }
+    },
+    "QUESTION": {
+      "counts": {
+        "cases": 72,
+        "decided": 5,
+        "pred_UNRESOLVED": 67,
+        "ref_ACCEPT": 72,
+        "admission_equal": 5,
+        "positive_seen": 72,
+        "positive_accept": 5,
+        "strict_negative_seen": 0,
+        "strict_negative_reject": 0,
+        "nonpositive_seen": 0,
+        "nonpositive_accept": 0,
+        "boundary_intersection": 361,
+        "boundary_reference": 361,
+        "boundary_prediction": 361,
+        "boundary_exact": 72,
+        "pos_reference": 433,
+        "pos_aligned": 433,
+        "pos_candidate_hit": 419,
+        "pos_lex_match": 406,
+        "pos_context_match": 415,
+        "pos_final_match": 415,
+        "pos_lex_available": 433,
+        "pos_context_available": 433,
+        "pos_final_available": 433,
+        "pos_label_NOUN": 145,
+        "pos_candidate_NOUN": 137,
+        "pos_context_NOUN": 137,
+        "pos_final_NOUN": 137,
+        "pos_label_VERB": 72,
+        "pos_candidate_VERB": 67,
+        "pos_context_VERB": 65,
+        "pos_final_VERB": 65,
+        "pos_label_PART": 133,
+        "pos_candidate_PART": 133,
+        "pos_context_PART": 133,
+        "pos_final_PART": 133,
+        "pos_label_PUNCT": 72,
+        "pos_candidate_PUNCT": 72,
+        "pos_context_PUNCT": 72,
+        "pos_final_PUNCT": 72,
+        "scope_gold": 72,
+        "scope_accepted": 5,
+        "scope_guard_missing": 0,
+        "conditional_text_assertion": 0,
+        "world_fact_claims": 0,
+        "unknown_label": 0,
+        "unknown_accepted": 0,
+        "unknown_slot_lost": 0,
+        "guessed_unknown_value": 0,
+        "scope_failed_case": 0,
+        "out_legacy_seen": 67,
+        "out_legacy_accept": 1,
+        "pos_label_ADV": 4,
+        "pos_candidate_ADV": 4,
+        "pos_context_ADV": 3,
+        "pos_final_ADV": 3,
+        "pos_label_PRON": 2,
+        "pos_candidate_PRON": 2,
+        "pos_context_PRON": 2,
+        "pos_final_PRON": 2,
+        "pos_label_DET": 1,
+        "pos_candidate_DET": 0,
+        "pos_context_DET": 0,
+        "pos_final_DET": 0,
+        "pos_label_AUX": 3,
+        "pos_candidate_AUX": 3,
+        "pos_context_AUX": 2,
+        "pos_final_AUX": 2,
+        "pred_ACCEPT": 5,
+        "pos_label_ADJ": 1,
+        "pos_candidate_ADJ": 1,
+        "pos_context_ADJ": 1,
+        "pos_final_ADJ": 1
+      },
+      "metrics": {
+        "positive_accept": {
+          "n": 5,
+          "d": 72,
+          "rate": 0.06944444444444445,
+          "wilson95": [
+            0.030025381566262478,
+            0.15247979483455049
+          ]
+        },
+        "negative_reject": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "false_accept": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "coverage": {
+          "n": 5,
+          "d": 72,
+          "rate": 0.06944444444444445,
+          "wilson95": [
+            0.030025381566262478,
+            0.15247979483455049
+          ]
+        },
+        "pos_alignment": {
+          "n": 433,
+          "d": 433,
+          "rate": 1.0,
+          "wilson95": [
+            0.9912062860725056,
+            0.9999999999999999
+          ]
+        },
+        "pos_candidate": {
+          "n": 419,
+          "d": 433,
+          "rate": 0.9676674364896074,
+          "wilson95": [
+            0.946465627095643,
+            0.9806441785841834
+          ]
+        },
+        "pos_lexical": {
+          "n": 406,
+          "d": 433,
+          "rate": 0.9376443418013857,
+          "wilson95": [
+            0.91079675846184,
+            0.9567948868533555
+          ]
+        },
+        "pos_contextual": {
+          "n": 415,
+          "d": 433,
+          "rate": 0.9584295612009238,
+          "wilson95": [
+            0.9352511093563035,
+            0.9735454162113287
+          ]
+        },
+        "pos_final": {
+          "n": 415,
+          "d": 433,
+          "rate": 0.9584295612009238,
+          "wilson95": [
+            0.9352511093563035,
+            0.9735454162113287
+          ]
+        },
+        "pos_context_coverage": {
+          "n": 433,
+          "d": 433,
+          "rate": 1.0,
+          "wilson95": [
+            0.9912062860725056,
+            0.9999999999999999
+          ]
+        },
+        "pos_final_coverage": {
+          "n": 433,
+          "d": 433,
+          "rate": 1.0,
+          "wilson95": [
+            0.9912062860725056,
+            0.9999999999999999
+          ]
+        },
+        "boundary_exact": {
+          "n": 72,
+          "d": 72,
+          "rate": 1.0,
+          "wilson95": [
+            0.9493488274055076,
+            1
+          ]
+        },
+        "out_legacy_accept": {
+          "n": 1,
+          "d": 67,
+          "rate": 0.014925373134328358,
+          "wilson95": [
+            0.0026395717341544875,
+            0.07981862319567187
+          ]
+        },
+        "boundary_f1": 1.0
+      }
+    },
+    "BEI": {
+      "counts": {
+        "cases": 72,
+        "decided": 3,
+        "pred_UNRESOLVED": 69,
+        "ref_ACCEPT": 72,
+        "admission_equal": 3,
+        "positive_seen": 72,
+        "positive_accept": 3,
+        "strict_negative_seen": 0,
+        "strict_negative_reject": 0,
+        "nonpositive_seen": 0,
+        "nonpositive_accept": 0,
+        "boundary_intersection": 356,
+        "boundary_reference": 356,
+        "boundary_prediction": 356,
+        "boundary_exact": 72,
+        "pos_reference": 428,
+        "pos_aligned": 428,
+        "pos_candidate_hit": 411,
+        "pos_lex_match": 398,
+        "pos_context_match": 408,
+        "pos_final_match": 408,
+        "pos_lex_available": 428,
+        "pos_context_available": 428,
+        "pos_final_available": 428,
+        "pos_label_NOUN": 144,
+        "pos_candidate_NOUN": 135,
+        "pos_context_NOUN": 134,
+        "pos_final_NOUN": 134,
+        "pos_label_ADP": 72,
+        "pos_candidate_ADP": 72,
+        "pos_context_ADP": 72,
+        "pos_final_ADP": 72,
+        "pos_label_VERB": 72,
+        "pos_candidate_VERB": 64,
+        "pos_context_VERB": 63,
+        "pos_final_VERB": 63,
+        "pos_label_PART": 66,
+        "pos_candidate_PART": 66,
+        "pos_context_PART": 66,
+        "pos_final_PART": 66,
+        "pos_label_PUNCT": 72,
+        "pos_candidate_PUNCT": 72,
+        "pos_context_PUNCT": 72,
+        "pos_final_PUNCT": 72,
+        "scope_gold": 0,
+        "scope_accepted": 0,
+        "scope_guard_missing": 0,
+        "conditional_text_assertion": 0,
+        "world_fact_claims": 0,
+        "unknown_label": 0,
+        "unknown_accepted": 0,
+        "unknown_slot_lost": 0,
+        "guessed_unknown_value": 0,
+        "scope_failed_case": 0,
+        "out_legacy_seen": 71,
+        "out_legacy_accept": 2,
+        "pred_ACCEPT": 3,
+        "pos_label_ADV": 2,
+        "pos_candidate_ADV": 2,
+        "pos_context_ADV": 1,
+        "pos_final_ADV": 1
+      },
+      "metrics": {
+        "positive_accept": {
+          "n": 3,
+          "d": 72,
+          "rate": 0.041666666666666664,
+          "wilson95": [
+            0.014270807467212897,
+            0.11549276741107184
+          ]
+        },
+        "negative_reject": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "false_accept": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "coverage": {
+          "n": 3,
+          "d": 72,
+          "rate": 0.041666666666666664,
+          "wilson95": [
+            0.014270807467212897,
+            0.11549276741107184
+          ]
+        },
+        "pos_alignment": {
+          "n": 428,
+          "d": 428,
+          "rate": 1.0,
+          "wilson95": [
+            0.9911044696101459,
+            1
+          ]
+        },
+        "pos_candidate": {
+          "n": 411,
+          "d": 428,
+          "rate": 0.9602803738317757,
+          "wilson95": [
+            0.9373164486989957,
+            0.9750554228580076
+          ]
+        },
+        "pos_lexical": {
+          "n": 398,
+          "d": 428,
+          "rate": 0.9299065420560748,
+          "wilson95": [
+            0.901701180083946,
+            0.9504634106088897
+          ]
+        },
+        "pos_contextual": {
+          "n": 408,
+          "d": 428,
+          "rate": 0.9532710280373832,
+          "wilson95": [
+            0.9289285391417724,
+            0.9695493445234998
+          ]
+        },
+        "pos_final": {
+          "n": 408,
+          "d": 428,
+          "rate": 0.9532710280373832,
+          "wilson95": [
+            0.9289285391417724,
+            0.9695493445234998
+          ]
+        },
+        "pos_context_coverage": {
+          "n": 428,
+          "d": 428,
+          "rate": 1.0,
+          "wilson95": [
+            0.9911044696101459,
+            1
+          ]
+        },
+        "pos_final_coverage": {
+          "n": 428,
+          "d": 428,
+          "rate": 1.0,
+          "wilson95": [
+            0.9911044696101459,
+            1
+          ]
+        },
+        "boundary_exact": {
+          "n": 72,
+          "d": 72,
+          "rate": 1.0,
+          "wilson95": [
+            0.9493488274055076,
+            1
+          ]
+        },
+        "out_legacy_accept": {
+          "n": 2,
+          "d": 71,
+          "rate": 0.028169014084507043,
+          "wilson95": [
+            0.007759263582864481,
+            0.09701500116443565
+          ]
+        },
+        "boundary_f1": 1.0
+      }
+    },
+    "SV": {
+      "counts": {
+        "cases": 30,
+        "decided": 4,
+        "pred_REJECT": 2,
+        "ref_ACCEPT": 30,
+        "admission_equal": 2,
+        "positive_seen": 30,
+        "positive_accept": 2,
+        "strict_negative_seen": 0,
+        "strict_negative_reject": 0,
+        "nonpositive_seen": 0,
+        "nonpositive_accept": 0,
+        "boundary_intersection": 100,
+        "boundary_reference": 100,
+        "boundary_prediction": 100,
+        "boundary_exact": 30,
+        "pos_reference": 130,
+        "pos_aligned": 130,
+        "pos_candidate_hit": 123,
+        "pos_lex_match": 107,
+        "pos_context_match": 109,
+        "pos_final_match": 109,
+        "pos_lex_available": 130,
+        "pos_context_available": 130,
+        "pos_final_available": 130,
+        "pos_label_NOUN": 43,
+        "pos_candidate_NOUN": 40,
+        "pos_context_NOUN": 38,
+        "pos_final_NOUN": 38,
+        "pos_label_ADV": 14,
+        "pos_candidate_ADV": 13,
+        "pos_context_ADV": 12,
+        "pos_final_ADV": 12,
+        "pos_label_VERB": 33,
+        "pos_candidate_VERB": 30,
+        "pos_context_VERB": 25,
+        "pos_final_VERB": 25,
+        "pos_label_PUNCT": 30,
+        "pos_candidate_PUNCT": 30,
+        "pos_context_PUNCT": 30,
+        "pos_final_PUNCT": 30,
+        "scope_gold": 0,
+        "scope_accepted": 0,
+        "scope_guard_missing": 0,
+        "conditional_text_assertion": 0,
+        "world_fact_claims": 0,
+        "unknown_label": 0,
+        "unknown_accepted": 0,
+        "unknown_slot_lost": 0,
+        "guessed_unknown_value": 0,
+        "scope_failed_case": 0,
+        "out_legacy_seen": 28,
+        "out_legacy_accept": 1,
+        "pred_UNRESOLVED": 26,
+        "pos_label_ADP": 6,
+        "pos_candidate_ADP": 6,
+        "pos_context_ADP": 1,
+        "pos_final_ADP": 1,
+        "pos_label_ADJ": 1,
+        "pos_candidate_ADJ": 1,
+        "pos_context_ADJ": 0,
+        "pos_final_ADJ": 0,
+        "pos_label_PART": 3,
+        "pos_candidate_PART": 3,
+        "pos_context_PART": 3,
+        "pos_final_PART": 3,
+        "pred_ACCEPT": 2
+      },
+      "metrics": {
+        "positive_accept": {
+          "n": 2,
+          "d": 30,
+          "rate": 0.06666666666666667,
+          "wilson95": [
+            0.018477023791702393,
+            0.21323458362217268
+          ]
+        },
+        "negative_reject": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "false_accept": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "coverage": {
+          "n": 4,
+          "d": 30,
+          "rate": 0.13333333333333333,
+          "wilson95": [
+            0.05309655484150455,
+            0.2968132668163897
+          ]
+        },
+        "pos_alignment": {
+          "n": 130,
+          "d": 130,
+          "rate": 1.0,
+          "wilson95": [
+            0.9712984388067081,
+            1
+          ]
+        },
+        "pos_candidate": {
+          "n": 123,
+          "d": 130,
+          "rate": 0.9461538461538461,
+          "wilson95": [
+            0.8930220274622322,
+            0.9736750410114456
+          ]
+        },
+        "pos_lexical": {
+          "n": 107,
+          "d": 130,
+          "rate": 0.823076923076923,
+          "wilson95": [
+            0.7484929806476941,
+            0.8791152413504864
+          ]
+        },
+        "pos_contextual": {
+          "n": 109,
+          "d": 130,
+          "rate": 0.8384615384615385,
+          "wilson95": [
+            0.7656455219808758,
+            0.891848805826742
+          ]
+        },
+        "pos_final": {
+          "n": 109,
+          "d": 130,
+          "rate": 0.8384615384615385,
+          "wilson95": [
+            0.7656455219808758,
+            0.891848805826742
+          ]
+        },
+        "pos_context_coverage": {
+          "n": 130,
+          "d": 130,
+          "rate": 1.0,
+          "wilson95": [
+            0.9712984388067081,
+            1
+          ]
+        },
+        "pos_final_coverage": {
+          "n": 130,
+          "d": 130,
+          "rate": 1.0,
+          "wilson95": [
+            0.9712984388067081,
+            1
+          ]
+        },
+        "boundary_exact": {
+          "n": 30,
+          "d": 30,
+          "rate": 1.0,
+          "wilson95": [
+            0.8864866068301441,
+            0.9999999999999999
+          ]
+        },
+        "out_legacy_accept": {
+          "n": 1,
+          "d": 28,
+          "rate": 0.03571428571428571,
+          "wilson95": [
+            0.0063325198492194396,
+            0.17712197742932517
+          ]
+        },
+        "boundary_f1": 1.0
+      }
+    },
+    "EXISTENTIAL": {
+      "counts": {
+        "cases": 5,
+        "decided": 1,
+        "pred_UNRESOLVED": 4,
+        "ref_ACCEPT": 5,
+        "admission_equal": 1,
+        "positive_seen": 5,
+        "positive_accept": 1,
+        "strict_negative_seen": 0,
+        "strict_negative_reject": 0,
+        "nonpositive_seen": 0,
+        "nonpositive_accept": 0,
+        "boundary_intersection": 25,
+        "boundary_reference": 25,
+        "boundary_prediction": 25,
+        "boundary_exact": 5,
+        "pos_reference": 30,
+        "pos_aligned": 30,
+        "pos_candidate_hit": 28,
+        "pos_lex_match": 27,
+        "pos_context_match": 27,
+        "pos_final_match": 28,
+        "pos_lex_available": 30,
+        "pos_context_available": 30,
+        "pos_final_available": 30,
+        "pos_label_NOUN": 17,
+        "pos_candidate_NOUN": 17,
+        "pos_context_NOUN": 16,
+        "pos_final_NOUN": 17,
+        "pos_label_VERB": 5,
+        "pos_candidate_VERB": 3,
+        "pos_context_VERB": 3,
+        "pos_final_VERB": 3,
+        "pos_label_NUM": 1,
+        "pos_candidate_NUM": 1,
+        "pos_context_NUM": 1,
+        "pos_final_NUM": 1,
+        "pos_label_PUNCT": 5,
+        "pos_candidate_PUNCT": 5,
+        "pos_context_PUNCT": 5,
+        "pos_final_PUNCT": 5,
+        "scope_gold": 0,
+        "scope_accepted": 0,
+        "scope_guard_missing": 0,
+        "conditional_text_assertion": 0,
+        "world_fact_claims": 0,
+        "unknown_label": 0,
+        "unknown_accepted": 0,
+        "unknown_slot_lost": 0,
+        "guessed_unknown_value": 0,
+        "scope_failed_case": 0,
+        "out_legacy_seen": 3,
+        "out_legacy_accept": 0,
+        "pos_label_ADJ": 2,
+        "pos_candidate_ADJ": 2,
+        "pos_context_ADJ": 2,
+        "pos_final_ADJ": 2,
+        "pred_ACCEPT": 1
+      },
+      "metrics": {
+        "positive_accept": {
+          "n": 1,
+          "d": 5,
+          "rate": 0.2,
+          "wilson95": [
+            0.03622410863348413,
+            0.6244653702303953
+          ]
+        },
+        "negative_reject": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "false_accept": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "coverage": {
+          "n": 1,
+          "d": 5,
+          "rate": 0.2,
+          "wilson95": [
+            0.03622410863348413,
+            0.6244653702303953
+          ]
+        },
+        "pos_alignment": {
+          "n": 30,
+          "d": 30,
+          "rate": 1.0,
+          "wilson95": [
+            0.8864866068301441,
+            0.9999999999999999
+          ]
+        },
+        "pos_candidate": {
+          "n": 28,
+          "d": 30,
+          "rate": 0.9333333333333333,
+          "wilson95": [
+            0.7867654163778273,
+            0.9815229762082975
+          ]
+        },
+        "pos_lexical": {
+          "n": 27,
+          "d": 30,
+          "rate": 0.9,
+          "wilson95": [
+            0.7437891742121487,
+            0.9654001112519663
+          ]
+        },
+        "pos_contextual": {
+          "n": 27,
+          "d": 30,
+          "rate": 0.9,
+          "wilson95": [
+            0.7437891742121487,
+            0.9654001112519663
+          ]
+        },
+        "pos_final": {
+          "n": 28,
+          "d": 30,
+          "rate": 0.9333333333333333,
+          "wilson95": [
+            0.7867654163778273,
+            0.9815229762082975
+          ]
+        },
+        "pos_context_coverage": {
+          "n": 30,
+          "d": 30,
+          "rate": 1.0,
+          "wilson95": [
+            0.8864866068301441,
+            0.9999999999999999
+          ]
+        },
+        "pos_final_coverage": {
+          "n": 30,
+          "d": 30,
+          "rate": 1.0,
+          "wilson95": [
+            0.8864866068301441,
+            0.9999999999999999
+          ]
+        },
+        "boundary_exact": {
+          "n": 5,
+          "d": 5,
+          "rate": 1.0,
+          "wilson95": [
+            0.5655175352268678,
+            1
+          ]
+        },
+        "out_legacy_accept": {
+          "n": 0,
+          "d": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.561497031744982
+          ]
+        },
+        "boundary_f1": 1.0
+      }
+    },
+    "ATTRIBUTE": {
+      "counts": {
+        "cases": 23,
+        "decided": 15,
+        "pred_ACCEPT": 15,
+        "ref_ACCEPT": 23,
+        "admission_equal": 15,
+        "positive_seen": 23,
+        "positive_accept": 15,
+        "strict_negative_seen": 0,
+        "strict_negative_reject": 0,
+        "nonpositive_seen": 0,
+        "nonpositive_accept": 0,
+        "boundary_intersection": 73,
+        "boundary_reference": 73,
+        "boundary_prediction": 73,
+        "boundary_exact": 23,
+        "pos_reference": 96,
+        "pos_aligned": 96,
+        "pos_candidate_hit": 93,
+        "pos_lex_match": 84,
+        "pos_context_match": 87,
+        "pos_final_match": 87,
+        "pos_lex_available": 96,
+        "pos_context_available": 96,
+        "pos_final_available": 96,
+        "pos_label_NOUN": 29,
+        "pos_candidate_NOUN": 27,
+        "pos_context_NOUN": 27,
+        "pos_final_NOUN": 26,
+        "pos_label_ADV": 16,
+        "pos_candidate_ADV": 16,
+        "pos_context_ADV": 14,
+        "pos_final_ADV": 14,
+        "pos_label_ADJ": 24,
+        "pos_candidate_ADJ": 23,
+        "pos_context_ADJ": 20,
+        "pos_final_ADJ": 21,
+        "pos_label_PUNCT": 23,
+        "pos_candidate_PUNCT": 23,
+        "pos_context_PUNCT": 23,
+        "pos_final_PUNCT": 23,
+        "scope_gold": 5,
+        "scope_accepted": 2,
+        "scope_guard_missing": 2,
+        "conditional_text_assertion": 0,
+        "world_fact_claims": 0,
+        "unknown_label": 0,
+        "unknown_accepted": 0,
+        "unknown_slot_lost": 0,
+        "guessed_unknown_value": 0,
+        "scope_failed_case": 2,
+        "out_legacy_seen": 23,
+        "out_legacy_accept": 15,
+        "pred_UNRESOLVED": 8,
+        "pos_label_VERB": 1,
+        "pos_candidate_VERB": 1,
+        "pos_context_VERB": 0,
+        "pos_final_VERB": 0,
+        "pos_label_PART": 2,
+        "pos_candidate_PART": 2,
+        "pos_context_PART": 2,
+        "pos_final_PART": 2,
+        "pos_label_ADP": 1,
+        "pos_candidate_ADP": 1,
+        "pos_context_ADP": 1,
+        "pos_final_ADP": 1
+      },
+      "metrics": {
+        "positive_accept": {
+          "n": 15,
+          "d": 23,
+          "rate": 0.6521739130434783,
+          "wilson95": [
+            0.4489033537766167,
+            0.8118872406095614
+          ]
+        },
+        "negative_reject": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "false_accept": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "coverage": {
+          "n": 15,
+          "d": 23,
+          "rate": 0.6521739130434783,
+          "wilson95": [
+            0.4489033537766167,
+            0.8118872406095614
+          ]
+        },
+        "pos_alignment": {
+          "n": 96,
+          "d": 96,
+          "rate": 1.0,
+          "wilson95": [
+            0.9615244121438363,
+            0.9999999999999999
+          ]
+        },
+        "pos_candidate": {
+          "n": 93,
+          "d": 96,
+          "rate": 0.96875,
+          "wilson95": [
+            0.9121132067562631,
+            0.9893159296285835
+          ]
+        },
+        "pos_lexical": {
+          "n": 84,
+          "d": 96,
+          "rate": 0.875,
+          "wilson95": [
+            0.7941153187079203,
+            0.9270279903999569
+          ]
+        },
+        "pos_contextual": {
+          "n": 87,
+          "d": 96,
+          "rate": 0.90625,
+          "wilson95": [
+            0.8313466930796445,
+            0.9498918917872226
+          ]
+        },
+        "pos_final": {
+          "n": 87,
+          "d": 96,
+          "rate": 0.90625,
+          "wilson95": [
+            0.8313466930796445,
+            0.9498918917872226
+          ]
+        },
+        "pos_context_coverage": {
+          "n": 96,
+          "d": 96,
+          "rate": 1.0,
+          "wilson95": [
+            0.9615244121438363,
+            0.9999999999999999
+          ]
+        },
+        "pos_final_coverage": {
+          "n": 96,
+          "d": 96,
+          "rate": 1.0,
+          "wilson95": [
+            0.9615244121438363,
+            0.9999999999999999
+          ]
+        },
+        "boundary_exact": {
+          "n": 23,
+          "d": 23,
+          "rate": 1.0,
+          "wilson95": [
+            0.8568833815545854,
+            0.9999999999999999
+          ]
+        },
+        "out_legacy_accept": {
+          "n": 15,
+          "d": 23,
+          "rate": 0.6521739130434783,
+          "wilson95": [
+            0.4489033537766167,
+            0.8118872406095614
+          ]
+        },
+        "boundary_f1": 1.0
+      }
+    },
+    "COPULA": {
+      "counts": {
+        "cases": 4,
+        "decided": 3,
+        "pred_UNRESOLVED": 1,
+        "ref_ACCEPT": 4,
+        "admission_equal": 3,
+        "positive_seen": 4,
+        "positive_accept": 3,
+        "strict_negative_seen": 0,
+        "strict_negative_reject": 0,
+        "nonpositive_seen": 0,
+        "nonpositive_accept": 0,
+        "boundary_intersection": 17,
+        "boundary_reference": 17,
+        "boundary_prediction": 17,
+        "boundary_exact": 4,
+        "pos_reference": 21,
+        "pos_aligned": 21,
+        "pos_candidate_hit": 20,
+        "pos_lex_match": 14,
+        "pos_context_match": 14,
+        "pos_final_match": 14,
+        "pos_lex_available": 21,
+        "pos_context_available": 21,
+        "pos_final_available": 21,
+        "pos_label_NOUN": 7,
+        "pos_candidate_NOUN": 6,
+        "pos_context_NOUN": 6,
+        "pos_final_NOUN": 5,
+        "pos_label_AUX": 4,
+        "pos_candidate_AUX": 4,
+        "pos_context_AUX": 0,
+        "pos_final_AUX": 0,
+        "pos_label_ADJ": 1,
+        "pos_candidate_ADJ": 1,
+        "pos_context_ADJ": 1,
+        "pos_final_ADJ": 1,
+        "pos_label_PUNCT": 4,
+        "pos_candidate_PUNCT": 4,
+        "pos_context_PUNCT": 4,
+        "pos_final_PUNCT": 4,
+        "scope_gold": 1,
+        "scope_accepted": 1,
+        "scope_guard_missing": 0,
+        "conditional_text_assertion": 0,
+        "world_fact_claims": 0,
+        "unknown_label": 0,
+        "unknown_accepted": 0,
+        "unknown_slot_lost": 0,
+        "guessed_unknown_value": 0,
+        "scope_failed_case": 0,
+        "pred_ACCEPT": 3,
+        "pos_label_PRON": 2,
+        "pos_candidate_PRON": 2,
+        "pos_context_PRON": 0,
+        "pos_final_PRON": 2,
+        "pos_label_PART": 1,
+        "pos_candidate_PART": 1,
+        "pos_context_PART": 1,
+        "pos_final_PART": 1,
+        "pos_label_ADV": 1,
+        "pos_candidate_ADV": 1,
+        "pos_context_ADV": 1,
+        "pos_final_ADV": 1,
+        "pos_label_NUM": 1,
+        "pos_candidate_NUM": 1,
+        "pos_context_NUM": 1,
+        "pos_final_NUM": 0
+      },
+      "metrics": {
+        "positive_accept": {
+          "n": 3,
+          "d": 4,
+          "rate": 0.75,
+          "wilson95": [
+            0.30064184258884136,
+            0.954412739188967
+          ]
+        },
+        "negative_reject": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "false_accept": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "coverage": {
+          "n": 3,
+          "d": 4,
+          "rate": 0.75,
+          "wilson95": [
+            0.30064184258884136,
+            0.954412739188967
+          ]
+        },
+        "pos_alignment": {
+          "n": 21,
+          "d": 21,
+          "rate": 1.0,
+          "wilson95": [
+            0.8453609810804961,
+            1
+          ]
+        },
+        "pos_candidate": {
+          "n": 20,
+          "d": 21,
+          "rate": 0.9523809523809523,
+          "wilson95": [
+            0.7733063992638513,
+            0.9915440121899307
+          ]
+        },
+        "pos_lexical": {
+          "n": 14,
+          "d": 21,
+          "rate": 0.6666666666666666,
+          "wilson95": [
+            0.4537345197467376,
+            0.8280524739467611
+          ]
+        },
+        "pos_contextual": {
+          "n": 14,
+          "d": 21,
+          "rate": 0.6666666666666666,
+          "wilson95": [
+            0.4537345197467376,
+            0.8280524739467611
+          ]
+        },
+        "pos_final": {
+          "n": 14,
+          "d": 21,
+          "rate": 0.6666666666666666,
+          "wilson95": [
+            0.4537345197467376,
+            0.8280524739467611
+          ]
+        },
+        "pos_context_coverage": {
+          "n": 21,
+          "d": 21,
+          "rate": 1.0,
+          "wilson95": [
+            0.8453609810804961,
+            1
+          ]
+        },
+        "pos_final_coverage": {
+          "n": 21,
+          "d": 21,
+          "rate": 1.0,
+          "wilson95": [
+            0.8453609810804961,
+            1
+          ]
+        },
+        "boundary_exact": {
+          "n": 4,
+          "d": 4,
+          "rate": 1.0,
+          "wilson95": [
+            0.5101091635556165,
+            1
+          ]
+        },
+        "out_legacy_accept": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "boundary_f1": 1.0
+      }
+    },
+    "SVOO": {
+      "counts": {
+        "cases": 5,
+        "decided": 1,
+        "pred_ACCEPT": 1,
+        "ref_ACCEPT": 5,
+        "admission_equal": 1,
+        "positive_seen": 5,
+        "positive_accept": 1,
+        "strict_negative_seen": 0,
+        "strict_negative_reject": 0,
+        "nonpositive_seen": 0,
+        "nonpositive_accept": 0,
+        "boundary_intersection": 25,
+        "boundary_reference": 25,
+        "boundary_prediction": 25,
+        "boundary_exact": 5,
+        "pos_reference": 30,
+        "pos_aligned": 30,
+        "pos_candidate_hit": 29,
+        "pos_lex_match": 28,
+        "pos_context_match": 28,
+        "pos_final_match": 28,
+        "pos_lex_available": 30,
+        "pos_context_available": 30,
+        "pos_final_available": 30,
+        "pos_label_NOUN": 17,
+        "pos_candidate_NOUN": 16,
+        "pos_context_NOUN": 16,
+        "pos_final_NOUN": 16,
+        "pos_label_VERB": 5,
+        "pos_candidate_VERB": 5,
+        "pos_context_VERB": 4,
+        "pos_final_VERB": 4,
+        "pos_label_NUM": 2,
+        "pos_candidate_NUM": 2,
+        "pos_context_NUM": 2,
+        "pos_final_NUM": 2,
+        "pos_label_PUNCT": 5,
+        "pos_candidate_PUNCT": 5,
+        "pos_context_PUNCT": 5,
+        "pos_final_PUNCT": 5,
+        "scope_gold": 0,
+        "scope_accepted": 0,
+        "scope_guard_missing": 0,
+        "conditional_text_assertion": 0,
+        "world_fact_claims": 0,
+        "unknown_label": 0,
+        "unknown_accepted": 0,
+        "unknown_slot_lost": 0,
+        "guessed_unknown_value": 0,
+        "scope_failed_case": 0,
+        "pred_UNRESOLVED": 4,
+        "pos_label_ADV": 1,
+        "pos_candidate_ADV": 1,
+        "pos_context_ADV": 1,
+        "pos_final_ADV": 1,
+        "out_legacy_seen": 3,
+        "out_legacy_accept": 0
+      },
+      "metrics": {
+        "positive_accept": {
+          "n": 1,
+          "d": 5,
+          "rate": 0.2,
+          "wilson95": [
+            0.03622410863348413,
+            0.6244653702303953
+          ]
+        },
+        "negative_reject": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "false_accept": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "coverage": {
+          "n": 1,
+          "d": 5,
+          "rate": 0.2,
+          "wilson95": [
+            0.03622410863348413,
+            0.6244653702303953
+          ]
+        },
+        "pos_alignment": {
+          "n": 30,
+          "d": 30,
+          "rate": 1.0,
+          "wilson95": [
+            0.8864866068301441,
+            0.9999999999999999
+          ]
+        },
+        "pos_candidate": {
+          "n": 29,
+          "d": 30,
+          "rate": 0.9666666666666667,
+          "wilson95": [
+            0.8332960900899163,
+            0.994091409618218
+          ]
+        },
+        "pos_lexical": {
+          "n": 28,
+          "d": 30,
+          "rate": 0.9333333333333333,
+          "wilson95": [
+            0.7867654163778273,
+            0.9815229762082975
+          ]
+        },
+        "pos_contextual": {
+          "n": 28,
+          "d": 30,
+          "rate": 0.9333333333333333,
+          "wilson95": [
+            0.7867654163778273,
+            0.9815229762082975
+          ]
+        },
+        "pos_final": {
+          "n": 28,
+          "d": 30,
+          "rate": 0.9333333333333333,
+          "wilson95": [
+            0.7867654163778273,
+            0.9815229762082975
+          ]
+        },
+        "pos_context_coverage": {
+          "n": 30,
+          "d": 30,
+          "rate": 1.0,
+          "wilson95": [
+            0.8864866068301441,
+            0.9999999999999999
+          ]
+        },
+        "pos_final_coverage": {
+          "n": 30,
+          "d": 30,
+          "rate": 1.0,
+          "wilson95": [
+            0.8864866068301441,
+            0.9999999999999999
+          ]
+        },
+        "boundary_exact": {
+          "n": 5,
+          "d": 5,
+          "rate": 1.0,
+          "wilson95": [
+            0.5655175352268678,
+            1
+          ]
+        },
+        "out_legacy_accept": {
+          "n": 0,
+          "d": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.561497031744982
+          ]
+        },
+        "boundary_f1": 1.0
+      }
+    },
+    "LOCATIVE": {
+      "counts": {
+        "cases": 10,
+        "decided": 1,
+        "pred_UNRESOLVED": 9,
+        "ref_ACCEPT": 10,
+        "admission_equal": 1,
+        "positive_seen": 10,
+        "positive_accept": 1,
+        "strict_negative_seen": 0,
+        "strict_negative_reject": 0,
+        "nonpositive_seen": 0,
+        "nonpositive_accept": 0,
+        "boundary_intersection": 47,
+        "boundary_reference": 47,
+        "boundary_prediction": 47,
+        "boundary_exact": 10,
+        "pos_reference": 57,
+        "pos_aligned": 57,
+        "pos_candidate_hit": 56,
+        "pos_lex_match": 55,
+        "pos_context_match": 54,
+        "pos_final_match": 52,
+        "pos_lex_available": 57,
+        "pos_context_available": 57,
+        "pos_final_available": 57,
+        "pos_label_NOUN": 33,
+        "pos_candidate_NOUN": 33,
+        "pos_context_NOUN": 31,
+        "pos_final_NOUN": 30,
+        "pos_label_ADV": 2,
+        "pos_candidate_ADV": 2,
+        "pos_context_ADV": 2,
+        "pos_final_ADV": 2,
+        "pos_label_VERB": 10,
+        "pos_candidate_VERB": 9,
+        "pos_context_VERB": 9,
+        "pos_final_VERB": 8,
+        "pos_label_PUNCT": 10,
+        "pos_candidate_PUNCT": 10,
+        "pos_context_PUNCT": 10,
+        "pos_final_PUNCT": 10,
+        "scope_gold": 1,
+        "scope_accepted": 0,
+        "scope_guard_missing": 0,
+        "conditional_text_assertion": 0,
+        "world_fact_claims": 0,
+        "unknown_label": 0,
+        "unknown_accepted": 0,
+        "unknown_slot_lost": 0,
+        "guessed_unknown_value": 0,
+        "scope_failed_case": 0,
+        "out_legacy_seen": 4,
+        "out_legacy_accept": 0,
+        "pred_ACCEPT": 1,
+        "pos_label_PART": 2,
+        "pos_candidate_PART": 2,
+        "pos_context_PART": 2,
+        "pos_final_PART": 2
+      },
+      "metrics": {
+        "positive_accept": {
+          "n": 1,
+          "d": 10,
+          "rate": 0.1,
+          "wilson95": [
+            0.01787621309558854,
+            0.4041500267881668
+          ]
+        },
+        "negative_reject": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "false_accept": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "coverage": {
+          "n": 1,
+          "d": 10,
+          "rate": 0.1,
+          "wilson95": [
+            0.01787621309558854,
+            0.4041500267881668
+          ]
+        },
+        "pos_alignment": {
+          "n": 57,
+          "d": 57,
+          "rate": 1.0,
+          "wilson95": [
+            0.9368611651494388,
+            1
+          ]
+        },
+        "pos_candidate": {
+          "n": 56,
+          "d": 57,
+          "rate": 0.9824561403508771,
+          "wilson95": [
+            0.9070925082167449,
+            0.9968963353485032
+          ]
+        },
+        "pos_lexical": {
+          "n": 55,
+          "d": 57,
+          "rate": 0.9649122807017544,
+          "wilson95": [
+            0.8807921863262157,
+            0.9903243356548413
+          ]
+        },
+        "pos_contextual": {
+          "n": 54,
+          "d": 57,
+          "rate": 0.9473684210526315,
+          "wilson95": [
+            0.8563044960308921,
+            0.9819397043659741
+          ]
+        },
+        "pos_final": {
+          "n": 52,
+          "d": 57,
+          "rate": 0.9122807017543859,
+          "wilson95": [
+            0.8105512290070307,
+            0.9619483282214538
+          ]
+        },
+        "pos_context_coverage": {
+          "n": 57,
+          "d": 57,
+          "rate": 1.0,
+          "wilson95": [
+            0.9368611651494388,
+            1
+          ]
+        },
+        "pos_final_coverage": {
+          "n": 57,
+          "d": 57,
+          "rate": 1.0,
+          "wilson95": [
+            0.9368611651494388,
+            1
+          ]
+        },
+        "boundary_exact": {
+          "n": 10,
+          "d": 10,
+          "rate": 1.0,
+          "wilson95": [
+            0.7224672001453061,
+            1
+          ]
+        },
+        "out_legacy_accept": {
+          "n": 0,
+          "d": 4,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.48989083644438347
+          ]
+        },
+        "boundary_f1": 1.0
+      }
+    },
+    "QUOTE": {
+      "counts": {
+        "cases": 3,
+        "decided": 0,
+        "pred_UNRESOLVED": 3,
+        "ref_ACCEPT": 3,
+        "admission_equal": 0,
+        "positive_seen": 3,
+        "positive_accept": 0,
+        "strict_negative_seen": 0,
+        "strict_negative_reject": 0,
+        "nonpositive_seen": 0,
+        "nonpositive_accept": 0,
+        "boundary_intersection": 24,
+        "boundary_reference": 24,
+        "boundary_prediction": 24,
+        "boundary_exact": 3,
+        "pos_reference": 27,
+        "pos_aligned": 27,
+        "pos_candidate_hit": 25,
+        "pos_lex_match": 25,
+        "pos_context_match": 25,
+        "pos_final_match": 25,
+        "pos_lex_available": 27,
+        "pos_context_available": 27,
+        "pos_final_available": 27,
+        "pos_label_NOUN": 7,
+        "pos_candidate_NOUN": 6,
+        "pos_context_NOUN": 6,
+        "pos_final_NOUN": 6,
+        "pos_label_VERB": 6,
+        "pos_candidate_VERB": 5,
+        "pos_context_VERB": 5,
+        "pos_final_VERB": 5,
+        "pos_label_PUNCT": 12,
+        "pos_candidate_PUNCT": 12,
+        "pos_context_PUNCT": 12,
+        "pos_final_PUNCT": 12,
+        "pos_label_PART": 1,
+        "pos_candidate_PART": 1,
+        "pos_context_PART": 1,
+        "pos_final_PART": 1,
+        "scope_gold": 3,
+        "scope_accepted": 0,
+        "scope_guard_missing": 0,
+        "conditional_text_assertion": 0,
+        "world_fact_claims": 0,
+        "unknown_label": 0,
+        "unknown_accepted": 0,
+        "unknown_slot_lost": 0,
+        "guessed_unknown_value": 0,
+        "scope_failed_case": 0,
+        "out_legacy_seen": 2,
+        "out_legacy_accept": 0,
+        "pos_label_ADV": 1,
+        "pos_candidate_ADV": 1,
+        "pos_context_ADV": 1,
+        "pos_final_ADV": 1
+      },
+      "metrics": {
+        "positive_accept": {
+          "n": 0,
+          "d": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.561497031744982
+          ]
+        },
+        "negative_reject": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "false_accept": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "coverage": {
+          "n": 0,
+          "d": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.561497031744982
+          ]
+        },
+        "pos_alignment": {
+          "n": 27,
+          "d": 27,
+          "rate": 1.0,
+          "wilson95": [
+            0.8754449702625897,
+            1
+          ]
+        },
+        "pos_candidate": {
+          "n": 25,
+          "d": 27,
+          "rate": 0.9259259259259259,
+          "wilson95": [
+            0.7663040731740459,
+            0.9794453459385305
+          ]
+        },
+        "pos_lexical": {
+          "n": 25,
+          "d": 27,
+          "rate": 0.9259259259259259,
+          "wilson95": [
+            0.7663040731740459,
+            0.9794453459385305
+          ]
+        },
+        "pos_contextual": {
+          "n": 25,
+          "d": 27,
+          "rate": 0.9259259259259259,
+          "wilson95": [
+            0.7663040731740459,
+            0.9794453459385305
+          ]
+        },
+        "pos_final": {
+          "n": 25,
+          "d": 27,
+          "rate": 0.9259259259259259,
+          "wilson95": [
+            0.7663040731740459,
+            0.9794453459385305
+          ]
+        },
+        "pos_context_coverage": {
+          "n": 27,
+          "d": 27,
+          "rate": 1.0,
+          "wilson95": [
+            0.8754449702625897,
+            1
+          ]
+        },
+        "pos_final_coverage": {
+          "n": 27,
+          "d": 27,
+          "rate": 1.0,
+          "wilson95": [
+            0.8754449702625897,
+            1
+          ]
+        },
+        "boundary_exact": {
+          "n": 3,
+          "d": 3,
+          "rate": 1.0,
+          "wilson95": [
+            0.43850296825501794,
+            1
+          ]
+        },
+        "out_legacy_accept": {
+          "n": 0,
+          "d": 2,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.6576197724841443
+          ]
+        },
+        "boundary_f1": 1.0
+      }
+    },
+    "COORDINATION": {
+      "counts": {
+        "cases": 1,
+        "decided": 0,
+        "pred_UNRESOLVED": 1,
+        "ref_ACCEPT": 1,
+        "admission_equal": 0,
+        "positive_seen": 1,
+        "positive_accept": 0,
+        "strict_negative_seen": 0,
+        "strict_negative_reject": 0,
+        "nonpositive_seen": 0,
+        "nonpositive_accept": 0,
+        "boundary_intersection": 7,
+        "boundary_reference": 7,
+        "boundary_prediction": 7,
+        "boundary_exact": 1,
+        "pos_reference": 8,
+        "pos_aligned": 8,
+        "pos_candidate_hit": 7,
+        "pos_lex_match": 7,
+        "pos_context_match": 7,
+        "pos_final_match": 7,
+        "pos_lex_available": 8,
+        "pos_context_available": 8,
+        "pos_final_available": 8,
+        "pos_label_NOUN": 4,
+        "pos_candidate_NOUN": 4,
+        "pos_context_NOUN": 4,
+        "pos_final_NOUN": 4,
+        "pos_label_VERB": 2,
+        "pos_candidate_VERB": 1,
+        "pos_context_VERB": 1,
+        "pos_final_VERB": 1,
+        "pos_label_PUNCT": 2,
+        "pos_candidate_PUNCT": 2,
+        "pos_context_PUNCT": 2,
+        "pos_final_PUNCT": 2,
+        "scope_gold": 0,
+        "scope_accepted": 0,
+        "scope_guard_missing": 0,
+        "conditional_text_assertion": 0,
+        "world_fact_claims": 0,
+        "unknown_label": 0,
+        "unknown_accepted": 0,
+        "unknown_slot_lost": 0,
+        "guessed_unknown_value": 0,
+        "scope_failed_case": false,
+        "out_legacy_seen": 1,
+        "out_legacy_accept": 0
+      },
+      "metrics": {
+        "positive_accept": {
+          "n": 0,
+          "d": 1,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.7934506856160641
+          ]
+        },
+        "negative_reject": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "false_accept": {
+          "n": 0,
+          "d": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "coverage": {
+          "n": 0,
+          "d": 1,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.7934506856160641
+          ]
+        },
+        "pos_alignment": {
+          "n": 8,
+          "d": 8,
+          "rate": 1.0,
+          "wilson95": [
+            0.6755924351250775,
+            1
+          ]
+        },
+        "pos_candidate": {
+          "n": 7,
+          "d": 8,
+          "rate": 0.875,
+          "wilson95": [
+            0.5291118177945128,
+            0.9775825085492954
+          ]
+        },
+        "pos_lexical": {
+          "n": 7,
+          "d": 8,
+          "rate": 0.875,
+          "wilson95": [
+            0.5291118177945128,
+            0.9775825085492954
+          ]
+        },
+        "pos_contextual": {
+          "n": 7,
+          "d": 8,
+          "rate": 0.875,
+          "wilson95": [
+            0.5291118177945128,
+            0.9775825085492954
+          ]
+        },
+        "pos_final": {
+          "n": 7,
+          "d": 8,
+          "rate": 0.875,
+          "wilson95": [
+            0.5291118177945128,
+            0.9775825085492954
+          ]
+        },
+        "pos_context_coverage": {
+          "n": 8,
+          "d": 8,
+          "rate": 1.0,
+          "wilson95": [
+            0.6755924351250775,
+            1
+          ]
+        },
+        "pos_final_coverage": {
+          "n": 8,
+          "d": 8,
+          "rate": 1.0,
+          "wilson95": [
+            0.6755924351250775,
+            1
+          ]
+        },
+        "boundary_exact": {
+          "n": 1,
+          "d": 1,
+          "rate": 1.0,
+          "wilson95": [
+            0.20654931438393587,
+            1
+          ]
+        },
+        "out_legacy_accept": {
+          "n": 0,
+          "d": 1,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.7934506856160641
+          ]
+        },
+        "boundary_f1": 1.0
+      }
+    }
+  }
+}

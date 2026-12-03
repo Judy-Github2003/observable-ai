@@ -1,0 +1,460 @@
+{
+  "cohorts": {
+    "failure": 100,
+    "success": 50,
+    "negative": 50
+  },
+  "profile_counts": {
+    "L0": {
+      "failure/cases": 100,
+      "failure/target": 0,
+      "failure/accept": 3,
+      "failure/reject": 23,
+      "failure/checked_pos": 585,
+      "failure/correct_context_pos": 488,
+      "failure/candidate_pos": 551,
+      "success/cases": 50,
+      "success/target": 50,
+      "success/accept": 50,
+      "success/reject": 0,
+      "success/checked_pos": 348,
+      "success/correct_context_pos": 327,
+      "success/candidate_pos": 348,
+      "negative/cases": 50,
+      "negative/target": 34,
+      "negative/accept": 5,
+      "negative/reject": 34,
+      "negative/checked_pos": 241,
+      "negative/correct_context_pos": 218,
+      "negative/candidate_pos": 234
+    },
+    "L1": {
+      "failure/cases": 100,
+      "failure/target": 0,
+      "failure/accept": 3,
+      "failure/reject": 23,
+      "failure/checked_pos": 585,
+      "failure/correct_context_pos": 488,
+      "failure/candidate_pos": 551,
+      "success/cases": 50,
+      "success/target": 50,
+      "success/accept": 50,
+      "success/reject": 0,
+      "success/checked_pos": 348,
+      "success/correct_context_pos": 327,
+      "success/candidate_pos": 348,
+      "negative/cases": 50,
+      "negative/target": 34,
+      "negative/accept": 5,
+      "negative/reject": 34,
+      "negative/checked_pos": 241,
+      "negative/correct_context_pos": 218,
+      "negative/candidate_pos": 234
+    },
+    "L2": {
+      "failure/cases": 100,
+      "failure/target": 13,
+      "failure/accept": 16,
+      "failure/reject": 23,
+      "failure/checked_pos": 585,
+      "failure/correct_context_pos": 473,
+      "failure/candidate_pos": 576,
+      "success/cases": 50,
+      "success/target": 50,
+      "success/accept": 50,
+      "success/reject": 0,
+      "success/checked_pos": 348,
+      "success/correct_context_pos": 293,
+      "success/candidate_pos": 348,
+      "negative/cases": 50,
+      "negative/target": 35,
+      "negative/accept": 5,
+      "negative/reject": 35,
+      "negative/checked_pos": 241,
+      "negative/correct_context_pos": 220,
+      "negative/candidate_pos": 239
+    },
+    "L3": {
+      "failure/cases": 100,
+      "failure/target": 13,
+      "failure/accept": 16,
+      "failure/reject": 23,
+      "failure/checked_pos": 585,
+      "failure/correct_context_pos": 483,
+      "failure/candidate_pos": 576,
+      "success/cases": 50,
+      "success/target": 50,
+      "success/accept": 50,
+      "success/reject": 0,
+      "success/checked_pos": 348,
+      "success/correct_context_pos": 278,
+      "success/candidate_pos": 348,
+      "negative/cases": 50,
+      "negative/target": 33,
+      "negative/accept": 2,
+      "negative/reject": 33,
+      "negative/checked_pos": 241,
+      "negative/correct_context_pos": 225,
+      "negative/candidate_pos": 239
+    },
+    "L4": {
+      "failure/cases": 100,
+      "failure/target": 0,
+      "failure/accept": 3,
+      "failure/reject": 0,
+      "failure/checked_pos": 585,
+      "failure/correct_context_pos": 448,
+      "failure/candidate_pos": 551,
+      "success/cases": 50,
+      "success/target": 50,
+      "success/accept": 50,
+      "success/reject": 0,
+      "success/checked_pos": 348,
+      "success/correct_context_pos": 293,
+      "success/candidate_pos": 348,
+      "negative/cases": 50,
+      "negative/target": 32,
+      "negative/accept": 1,
+      "negative/reject": 32,
+      "negative/checked_pos": 241,
+      "negative/correct_context_pos": 215,
+      "negative/candidate_pos": 234
+    },
+    "L5": {
+      "failure/cases": 100,
+      "failure/target": 13,
+      "failure/accept": 16,
+      "failure/reject": 0,
+      "failure/checked_pos": 585,
+      "failure/correct_context_pos": 523,
+      "failure/candidate_pos": 576,
+      "success/cases": 50,
+      "success/target": 50,
+      "success/accept": 50,
+      "success/reject": 0,
+      "success/checked_pos": 348,
+      "success/correct_context_pos": 327,
+      "success/candidate_pos": 348,
+      "negative/cases": 50,
+      "negative/target": 33,
+      "negative/accept": 1,
+      "negative/reject": 33,
+      "negative/checked_pos": 241,
+      "negative/correct_context_pos": 223,
+      "negative/candidate_pos": 239
+    },
+    "EXPLORE": {
+      "cases": 100,
+      "target": 13,
+      "accepted": 16
+    },
+    "PARITY": {
+      "equivalent": 200,
+      "cases": 200
+    }
+  },
+  "nonrecovery_codes": {
+    "VERB_WITHOUT_INDEPENDENT_LICENSE": 81,
+    "L5_selected_by_validator": 67,
+    "L5_chart_truncated": 0,
+    "FULL_COVERAGE_AND_OVERT_VALENCY": 4,
+    "NO_REVIEWED_LEXICAL_CATEGORY": 10,
+    "COMPETING_STRUCTURES": 1,
+    "NO_LICENSED_COMPLETE_STRUCTURE": 8
+  },
+  "controlled_assessment": {
+    "HYPOTHESIS": 100,
+    "JOINT_CAUSAL_END_TO_END": 13
+  },
+  "valency_POS_factorial_teacher_only": {
+    "A/cases": 100,
+    "A/target": 0,
+    "A/licensed_aspect/target": 0,
+    "A/licensed_aspect/accept": 0,
+    "C/cases": 100,
+    "C/target": 0,
+    "C/licensed_aspect/target": 0,
+    "C/licensed_aspect/accept": 0,
+    "V/cases": 100,
+    "V/target": 42,
+    "V/licensed_aspect/target": 10,
+    "V/licensed_aspect/accept": 10,
+    "C+V/cases": 100,
+    "C+V/target": 80,
+    "C+V/licensed_aspect/target": 20,
+    "C+V/licensed_aspect/accept": 20,
+    "A/same_verb_missing_object/target": 0,
+    "A/same_verb_missing_object/accept": 0,
+    "C/same_verb_missing_object/target": 0,
+    "C/same_verb_missing_object/accept": 0,
+    "V/same_verb_missing_object/target": 11,
+    "V/same_verb_missing_object/accept": 0,
+    "C+V/same_verb_missing_object/target": 20,
+    "C+V/same_verb_missing_object/accept": 0,
+    "A/same_verb_missing_subject/target": 0,
+    "A/same_verb_missing_subject/accept": 0,
+    "C/same_verb_missing_subject/target": 0,
+    "C/same_verb_missing_subject/accept": 0,
+    "V/same_verb_missing_subject/target": 11,
+    "V/same_verb_missing_subject/accept": 0,
+    "C+V/same_verb_missing_subject/target": 20,
+    "C+V/same_verb_missing_subject/accept": 0,
+    "A/neutral_unrelated_valency/target": 0,
+    "A/neutral_unrelated_valency/accept": 0,
+    "C/neutral_unrelated_valency/target": 0,
+    "C/neutral_unrelated_valency/accept": 0,
+    "V/neutral_unrelated_valency/target": 0,
+    "V/neutral_unrelated_valency/accept": 0,
+    "C+V/neutral_unrelated_valency/target": 0,
+    "C+V/neutral_unrelated_valency/accept": 0,
+    "A/same_verb_wish/target": 0,
+    "A/same_verb_wish/accept": 0,
+    "C/same_verb_wish/target": 0,
+    "C/same_verb_wish/accept": 0,
+    "V/same_verb_wish/target": 10,
+    "V/same_verb_wish/accept": 10,
+    "C+V/same_verb_wish/target": 20,
+    "C+V/same_verb_wish/accept": 20
+  },
+  "D_D2_teacher_only": {
+    "new_independent/cases": 28,
+    "projection_failure": 34,
+    "expected_valid_projection_failure": 27,
+    "new_independent/projection_failure": 28,
+    "exposed_independent_known/cases": 15,
+    "exposed_independent_known/projection_failure": 6,
+    "projected": 9,
+    "exposed_independent_known/projected": 9,
+    "admission_accepted": 9,
+    "admission_rejected": 0,
+    "bypassed_search": 9,
+    "mutated_rejected": 9
+  },
+  "E_isolated_reduction_teacher_only": {
+    "mapping": [
+      {
+        "core_id": "expert-event",
+        "predicate_id": "expert-predicate",
+        "source_sense": "SSE01:SENSE:暴打:hit-person",
+        "base_concept": "打",
+        "base_concept_id": "SSE01:CONCEPT:hit-person",
+        "relation": "subtype_of",
+        "status": "MAPPED",
+        "rule": "sse.reduce.hit-person.暴打",
+        "residual": {
+          "surface": "暴打",
+          "predicate_span": [
+            1,
+            3
+          ],
+          "voice": null,
+          "scope": null,
+          "modifiers": [
+            {
+              "target": "expert-predicate",
+              "kind": "aspect",
+              "value": "了",
+              "source_spans": [
+                [
+                  3,
+                  4
+                ]
+              ]
+            }
+          ],
+          "lexical_nuance": "猛烈",
+          "overt_degree": []
+        },
+        "evidence": [
+          {
+            "kind": "inherited_context_constraint",
+            "ref": "197446832a72e1c8a9f5ff827650d92041936b02:research/semantic-conversion-02/scvc02/teacher.py#Frame[hit-person]"
+          },
+          {
+            "kind": "reviewed_new_sense",
+            "ref": "sse-reduction-v1:SSE01:SENSE:暴打:hit-person"
+          }
+        ],
+        "candidates": [
+          {
+            "rule": "sse.reduce.hit-person.暴打",
+            "sense": "SSE01:SENSE:暴打:hit-person",
+            "licensed": true,
+            "reason": "ROLE_AND_SENSE_CONTRACT"
+          }
+        ],
+        "scope": null
+      }
+    ],
+    "disabled": [
+      {
+        "core_id": "expert-event",
+        "predicate_id": "expert-predicate",
+        "source_sense": null,
+        "base_concept": null,
+        "relation": "unmapped",
+        "status": "UNMAPPED",
+        "residual": {
+          "surface": "暴打",
+          "predicate_span": [
+            1,
+            3
+          ],
+          "voice": null,
+          "scope": null,
+          "modifiers": [
+            {
+              "target": "expert-predicate",
+              "kind": "aspect",
+              "value": "了",
+              "source_spans": [
+                [
+                  3,
+                  4
+                ]
+              ]
+            }
+          ]
+        },
+        "evidence": [],
+        "candidates": [
+          {
+            "rule": "sse.reduce.hit-person.暴打",
+            "sense": "SSE01:SENSE:暴打:hit-person",
+            "licensed": false,
+            "reason": "CONTRACT_DISABLED"
+          }
+        ],
+        "reason": "NO_LICENSED_CONTRACT"
+      }
+    ],
+    "restored": true
+  },
+  "nominal_formation_ablation": {
+    "cases": 17,
+    "enabled_target": 5,
+    "disabled_target": 0,
+    "rescued": 5,
+    "restoration": 17
+  },
+  "kva_coalitions": [
+    {
+      "mechanisms": [],
+      "utility": 20,
+      "functional_receipt": "31cccfe60b5f918a55929880d8963e5cbc44368755b46d3dcc092fd50edf32b7",
+      "cases": 48
+    },
+    {
+      "mechanisms": [
+        "lex"
+      ],
+      "utility": 23,
+      "functional_receipt": "f5c594612a529724fe24ab8d2507539b66885b186c15a2580575b259533c831b",
+      "cases": 48
+    },
+    {
+      "mechanisms": [
+        "trained"
+      ],
+      "utility": 18,
+      "functional_receipt": "2812480b6c3538197de068ee9800cb833949f0c54b6ca3a66758b66d380f5e8f",
+      "cases": 48
+    },
+    {
+      "mechanisms": [
+        "valency"
+      ],
+      "utility": 18,
+      "functional_receipt": "6b1d250c2d7c4c0719b5167be44ea3fb3f7faf6278d30db4df69f2915fcd309e",
+      "cases": 48
+    },
+    {
+      "mechanisms": [
+        "lex",
+        "trained"
+      ],
+      "utility": 21,
+      "functional_receipt": "6385bd65f19bc44a7bb076b0a26d92bc08796303e9e168f25c84e4771d6bee13",
+      "cases": 48
+    },
+    {
+      "mechanisms": [
+        "lex",
+        "valency"
+      ],
+      "utility": 21,
+      "functional_receipt": "8176a5a638ce966e31cc3f73113019ddd9333d0a79c39177502e8fed65b5cf60",
+      "cases": 48
+    },
+    {
+      "mechanisms": [
+        "trained",
+        "valency"
+      ],
+      "utility": 18,
+      "functional_receipt": "3a0b7d445551f65ef515711ad03d72f3a11526675b1b26b0f04a7547433f69b5",
+      "cases": 48
+    },
+    {
+      "mechanisms": [
+        "lex",
+        "trained",
+        "valency"
+      ],
+      "utility": 21,
+      "functional_receipt": "2084df38fd927cc27af28309da7357640aae13d64a1607d541c809a40a1e9df6",
+      "cases": 48
+    }
+  ],
+  "kva": {
+    "empty": 20,
+    "full": 21,
+    "gain": 1,
+    "shapley": {
+      "lex": 3.0,
+      "trained": -1.0,
+      "valency": -1.0
+    },
+    "leave_one_out": {
+      "lex": 3,
+      "trained": 0,
+      "valency": 0
+    },
+    "standalone": {
+      "lex": 3,
+      "trained": -2,
+      "valency": -2
+    },
+    "interaction": {
+      "lex × trained": 0.0,
+      "lex × valency": 0.0,
+      "trained × valency": 2.0
+    }
+  },
+  "paired_timing_ms": {
+    "1": {
+      "on": {
+        "n": 98,
+        "median": 2.147400002286304
+      },
+      "off": {
+        "n": 102,
+        "median": 2.2743000008631498
+      }
+    },
+    "2": {
+      "off": {
+        "n": 98,
+        "median": 2.1616499943775125
+      },
+      "on": {
+        "n": 102,
+        "median": 2.300150001246948
+      }
+    }
+  },
+  "network_attempts": {},
+  "trace_sha256": "6a40707e293458b9d6c03f3e3cd4a7b7cf30d0a8cdf0401090589ad45572d803",
+  "assessment_rows": 100,
+  "private_full_results_sha256": "b3576f074343d52757beea3d7474514a39fb28b4740cf23bdaab4904211d65c1"
+}

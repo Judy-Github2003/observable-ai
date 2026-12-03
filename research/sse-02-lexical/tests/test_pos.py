@@ -6,7 +6,7 @@ import sys
 import unittest
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from sse02.pos import PosModel, finalize, parameter
+from sse02.pos import PosModel, finalize, guarded_context, parameter
 
 
 def token(surface, tag="X", *other):
@@ -58,3 +58,24 @@ class TestIndependentPOS(unittest.TestCase):
             path.write_text(json.dumps(state),encoding="utf8")
             with self.assertRaisesRegex(ValueError,"digest or version"):
                 PosModel.load(path)
+
+    def test_guarded_context_never_replaces_high_frequency_or_single_source(self):
+        def prediction(candidates, frequency, confidence):
+            return {"pos_candidates": candidates, "pos_frequency_train": frequency,
+                    "pos_contextual": "VERB", "pos_context_confidence": confidence,
+                    "pos_lexical_top1": "NOUN", "pos_lexical_confidence": .53,
+                    "pos_context_scores": {"VERB": 0., "NOUN": -1.},
+                    "pos_unresolved": candidates == ["X"]}
+
+        inputs = [prediction(["X"], 0, .61), prediction(["NOUN","VERB"], 5, .85),
+                  prediction(["NOUN","VERB"], 6, .97), prediction(["NOUN","VERB"], 5, .849),
+                  prediction(["NOUN"], 1, .95)]
+        result = guarded_context(inputs)
+        self.assertEqual([r["pos_route"] for r in result],
+                         ["trained_gap", "trained_rare_confident", "dictionary_grounded",
+                          "dictionary_grounded", "dictionary_grounded"])
+        self.assertEqual([r["pos_contextual"] for r in result],["VERB","VERB","NOUN","NOUN","NOUN"])
+        self.assertTrue(result[0]["pos_unresolved"])
+        self.assertEqual(result[0]["pos_candidates"],["X"])
+        self.assertEqual(result[2]["pos_context_scores"],{})
+        self.assertEqual(inputs[2]["pos_contextual"],"VERB")
