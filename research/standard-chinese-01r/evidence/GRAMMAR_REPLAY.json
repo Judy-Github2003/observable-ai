@@ -1,0 +1,366 @@
+{
+  "scope": "development only, tokens and source senses retained from immutable R0 A records. Oral and literary probes remain out of scope. Stored POS selection cleared. No fresh segmentation. Independent scoring is separate.",
+  "baseline_input": {
+    "predictions": "dev-r0.A.jsonl.gz",
+    "predictions_sha256": "561f37ac38b41b4588664eed24a6af3c42320c246394905f12bdd4e7b68e65fe",
+    "references": "dev-r0.A.grade.cases.jsonl.gz",
+    "references_sha256": "c1525d2652b9a793d008206b775fc4cd2ab0c77ca3bf7763cd0cf32eec2d056d"
+  },
+  "cases": 670,
+  "rules": 69,
+  "development_status_delta_r0_to_r2": [
+    {
+      "reference": "ACCEPT",
+      "first": "ACCEPT",
+      "second": "ACCEPT",
+      "count": 255
+    },
+    {
+      "reference": "ACCEPT",
+      "first": "REJECT",
+      "second": "ACCEPT",
+      "count": 15
+    },
+    {
+      "reference": "ACCEPT",
+      "first": "UNRESOLVED",
+      "second": "ACCEPT",
+      "count": 118
+    },
+    {
+      "reference": "ACCEPT",
+      "first": "UNRESOLVED",
+      "second": "UNRESOLVED",
+      "count": 37
+    },
+    {
+      "reference": "REJECT",
+      "first": "ACCEPT",
+      "second": "REJECT",
+      "count": 4
+    },
+    {
+      "reference": "REJECT",
+      "first": "REJECT",
+      "second": "REJECT",
+      "count": 83
+    },
+    {
+      "reference": "REJECT",
+      "first": "UNRESOLVED",
+      "second": "REJECT",
+      "count": 107
+    },
+    {
+      "reference": "REJECT",
+      "first": "UNRESOLVED",
+      "second": "UNRESOLVED",
+      "count": 25
+    },
+    {
+      "reference": "UNRESOLVED",
+      "first": "ACCEPT",
+      "second": "ACCEPT",
+      "count": 2
+    },
+    {
+      "reference": "UNRESOLVED",
+      "first": "UNRESOLVED",
+      "second": "UNRESOLVED",
+      "count": 24
+    }
+  ],
+  "retention": {
+    "width": 1,
+    "status_comparison_first_vs_ranked": [
+      {
+        "reference": "ACCEPT",
+        "first": "ACCEPT",
+        "second": "ACCEPT",
+        "count": 388
+      },
+      {
+        "reference": "ACCEPT",
+        "first": "UNRESOLVED",
+        "second": "UNRESOLVED",
+        "count": 37
+      },
+      {
+        "reference": "REJECT",
+        "first": "REJECT",
+        "second": "REJECT",
+        "count": 194
+      },
+      {
+        "reference": "REJECT",
+        "first": "UNRESOLVED",
+        "second": "UNRESOLVED",
+        "count": 25
+      },
+      {
+        "reference": "UNRESOLVED",
+        "first": "ACCEPT",
+        "second": "ACCEPT",
+        "count": 2
+      },
+      {
+        "reference": "UNRESOLVED",
+        "first": "UNRESOLVED",
+        "second": "UNRESOLVED",
+        "count": 24
+      }
+    ],
+    "different_serialized_outputs": {
+      "syntax": 66,
+      "admission": 0,
+      "pos_selected": 66
+    },
+    "examples": [
+      {
+        "id": "D0577",
+        "text": "厨房里有水壶。",
+        "first_rules": [
+          "adjective-bare",
+          "nominal",
+          "nominal-vp",
+          "object",
+          "sentence-ending",
+          "verbal"
+        ],
+        "ranked_rules": [
+          "localizer",
+          "nominal",
+          "nominal-vp",
+          "object",
+          "sentence-ending",
+          "verbal"
+        ]
+      },
+      {
+        "id": "D0215",
+        "text": "园丁修剪几根枝条。",
+        "first_rules": [
+          "det-classifier",
+          "det-np",
+          "nominal",
+          "nominal-vp",
+          "object",
+          "sentence-ending",
+          "verbal"
+        ],
+        "ranked_rules": [
+          "nominal",
+          "nominal-vp",
+          "number-classifier",
+          "object",
+          "quantified",
+          "sentence-ending",
+          "verbal"
+        ]
+      },
+      {
+        "id": "D0658",
+        "text": "温室里有两盆新的水仙。",
+        "first_rules": [
+          "adjective-marked",
+          "adjective-modified",
+          "localizer",
+          "nominal",
+          "nominal-vp",
+          "number-classifier",
+          "object",
+          "quantified",
+          "sentence-ending",
+          "verbal"
+        ],
+        "ranked_rules": [
+          "localizer",
+          "nominal",
+          "nominal-vp",
+          "number-classifier",
+          "object",
+          "owned",
+          "owner-marker",
+          "quantified",
+          "sentence-ending",
+          "verbal"
+        ]
+      },
+      {
+        "id": "D0529",
+        "text": "设计师的照片。",
+        "first_rules": [
+          "adjective-marked",
+          "adjective-modified",
+          "nominal"
+        ],
+        "ranked_rules": [
+          "nominal",
+          "owned",
+          "owner-marker"
+        ]
+      },
+      {
+        "id": "D0012",
+        "text": "书桌上有作业。",
+        "first_rules": [
+          "nominal",
+          "nominal-vp",
+          "object",
+          "predicate-adverb",
+          "sentence-ending",
+          "verbal"
+        ],
+        "ranked_rules": [
+          "localizer",
+          "nominal",
+          "nominal-vp",
+          "object",
+          "sentence-ending",
+          "verbal"
+        ]
+      },
+      {
+        "id": "D0501",
+        "text": "工人装卸八块石料。",
+        "first_rules": [
+          "adjective-bare",
+          "nominal",
+          "nominal-vp",
+          "object",
+          "sentence-ending",
+          "verbal"
+        ],
+        "ranked_rules": [
+          "nominal",
+          "nominal-vp",
+          "number-classifier",
+          "object",
+          "quantified",
+          "sentence-ending",
+          "verbal"
+        ]
+      },
+      {
+        "id": "D0272",
+        "text": "秘书有文件。",
+        "first_rules": [
+          "attribute",
+          "bare-sv",
+          "nominal",
+          "predicate-adverb",
+          "sentence-ending"
+        ],
+        "ranked_rules": [
+          "nominal",
+          "nominal-vp",
+          "object",
+          "sentence-ending",
+          "verbal"
+        ]
+      },
+      {
+        "id": "D0275",
+        "text": "校长交给秘书文件。",
+        "first_rules": [
+          "adjective-bare",
+          "nominal",
+          "nominal-vp",
+          "object",
+          "sentence-ending",
+          "verbal"
+        ],
+        "ranked_rules": [
+          "nominal",
+          "nominal-vp",
+          "sentence-ending",
+          "transfer-object",
+          "transfer-prefix",
+          "verbal"
+        ]
+      },
+      {
+        "id": "D0278",
+        "text": "校长昨天签署文件。",
+        "first_rules": [
+          "nominal",
+          "nominal-vp",
+          "object",
+          "predicate-adverb",
+          "sentence-ending",
+          "verbal"
+        ],
+        "ranked_rules": [
+          "nominal",
+          "nominal-vp",
+          "object",
+          "predicate-time",
+          "sentence-ending",
+          "verbal"
+        ]
+      },
+      {
+        "id": "D0517",
+        "text": "摄影师归还设计师照片。",
+        "first_rules": [
+          "adjective-bare",
+          "nominal",
+          "nominal-vp",
+          "object",
+          "sentence-ending",
+          "verbal"
+        ],
+        "ranked_rules": [
+          "nominal",
+          "nominal-vp",
+          "sentence-ending",
+          "transfer-object",
+          "transfer-prefix",
+          "verbal"
+        ]
+      },
+      {
+        "id": "D0270",
+        "text": "会议室里有文件。",
+        "first_rules": [
+          "attribute",
+          "bare-sv",
+          "location-marker",
+          "nominal",
+          "predicate-before-location",
+          "sentence-ending"
+        ],
+        "ranked_rules": [
+          "localizer",
+          "nominal",
+          "nominal-vp",
+          "object",
+          "sentence-ending",
+          "verbal"
+        ]
+      },
+      {
+        "id": "D0020",
+        "text": "护士检查干净的绷带。",
+        "first_rules": [
+          "adjective-marked",
+          "adjective-modified",
+          "nominal",
+          "nominal-vp",
+          "object",
+          "sentence-ending",
+          "verbal"
+        ],
+        "ranked_rules": [
+          "nominal",
+          "nominal-vp",
+          "object",
+          "owned",
+          "owner-marker",
+          "sentence-ending",
+          "verbal"
+        ]
+      }
+    ]
+  }
+}

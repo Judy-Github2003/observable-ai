@@ -1,0 +1,399 @@
+{
+  "cases": 459,
+  "status": {
+    "UNRESOLVED": 308,
+    "ACCEPT": 101,
+    "REJECT": 50
+  },
+  "joint": {
+    "passed": 90,
+    "total": 459,
+    "rate": 0.19607843137254902,
+    "wilson95": [
+      0.16234261449447532,
+      0.23485918183044172
+    ]
+  },
+  "accept_positive": {
+    "passed": 92,
+    "total": 270,
+    "rate": 0.34074074074074073,
+    "wilson95": [
+      0.28679476140120885,
+      0.3991549105318529
+    ]
+  },
+  "reject_negative": {
+    "passed": 31,
+    "total": 170,
+    "rate": 0.18235294117647058,
+    "wilson95": [
+      0.13154471157059525,
+      0.24719957247418176
+    ]
+  },
+  "false_accept": {
+    "passed": 9,
+    "total": 189,
+    "rate": 0.047619047619047616,
+    "wilson95": [
+      0.025251906569778153,
+      0.08800931333595052
+    ]
+  },
+  "coverage": {
+    "passed": 151,
+    "total": 459,
+    "rate": 0.3289760348583878,
+    "wilson95": [
+      0.28756808053846905,
+      0.37322289445440526
+    ]
+  },
+  "structure_core_exact": {
+    "passed": 62,
+    "total": 270,
+    "rate": 0.22962962962962963,
+    "wilson95": [
+      0.18346297850414806,
+      0.2833818133822125
+    ]
+  },
+  "pos": {
+    "passed": 528,
+    "total": 2775,
+    "rate": 0.19027027027027027,
+    "wilson95": [
+      0.17609824782989625,
+      0.20529863089234873
+    ]
+  },
+  "modifier": {
+    "matched": 53,
+    "predicted": 111,
+    "reference": 291,
+    "f1": 0.263681592039801
+  },
+  "boundary": {
+    "matched": 2257,
+    "predicted": 2453,
+    "reference": 2340,
+    "f1": 0.9417901105779262
+  },
+  "boundary_exact": {
+    "passed": 264,
+    "total": 459,
+    "rate": 0.5751633986928104,
+    "wilson95": [
+      0.5295014466714489,
+      0.6195776789686251
+    ]
+  },
+  "abstraction_accuracy": {
+    "passed": 2,
+    "total": 2,
+    "rate": 1.0,
+    "wilson95": [
+      0.3423802239546494,
+      1
+    ]
+  },
+  "abstraction_coverage": {
+    "passed": 2,
+    "total": 5,
+    "rate": 0.4,
+    "wilson95": [
+      0.11762077314099711,
+      0.7692757205908813
+    ]
+  },
+  "critical_scope_errors": 1,
+  "scope_cases": 54,
+  "failure_dimensions": {
+    "modifiers": 198,
+    "status": 317,
+    "syntax_status": 317,
+    "subject": 171,
+    "predicate": 186,
+    "voice": 132,
+    "kind": 187,
+    "roles": 182,
+    "objects": 142,
+    "scopes": 40,
+    "base_concept": 3
+  },
+  "reasons": {
+    "NO_REVIEWED_LEXICAL_CATEGORY": 131,
+    "FULL_COVERAGE_AND_OVERT_VALENCY": 101,
+    "NO_LICENSED_COMPLETE_STRUCTURE": 175,
+    "NO_OVERT_PREDICATE": 20,
+    "NOMINAL_FRAGMENT": 12,
+    "UNBALANCED_QUOTATION": 14,
+    "REQUIRED_ARGUMENT_MISSING": 3,
+    "NO_OVERT_SUBJECT": 1,
+    "BEAM_TRUNCATED_WITHOUT_COMPLETE_STRUCTURE": 2
+  },
+  "strata": {
+    "independently_authored_written": {
+      "cases": 41,
+      "status": {
+        "UNRESOLVED": 25,
+        "ACCEPT": 15,
+        "REJECT": 1
+      },
+      "joint": {
+        "passed": 14,
+        "total": 41,
+        "rate": 0.34146341463414637,
+        "wilson95": [
+          0.21558808175443026,
+          0.4945016360129264
+        ]
+      },
+      "accept_positive": {
+        "passed": 15,
+        "total": 28,
+        "rate": 0.5357142857142857,
+        "wilson95": [
+          0.35812689108225854,
+          0.704684301314922
+        ]
+      },
+      "reject_negative": {
+        "passed": 1,
+        "total": 8,
+        "rate": 0.125,
+        "wilson95": [
+          0.022417491199971912,
+          0.47088818505608376
+        ]
+      },
+      "false_accept": {
+        "passed": 0,
+        "total": 13,
+        "rate": 0.0,
+        "wilson95": [
+          0,
+          0.22809537513180025
+        ]
+      },
+      "coverage": {
+        "passed": 16,
+        "total": 41,
+        "rate": 0.3902439024390244,
+        "wilson95": [
+          0.25656144970045525,
+          0.5427314318307916
+        ]
+      },
+      "structure_core_exact": {
+        "passed": 10,
+        "total": 28,
+        "rate": 0.35714285714285715,
+        "wilson95": [
+          0.20705829414358318,
+          0.5416969362676942
+        ]
+      },
+      "pos": {
+        "passed": 70,
+        "total": 264,
+        "rate": 0.26515151515151514,
+        "wilson95": [
+          0.21554917401885493,
+          0.3214903846890625
+        ]
+      },
+      "modifier": {
+        "matched": 0,
+        "predicted": 0,
+        "reference": 0,
+        "f1": null
+      },
+      "boundary": {
+        "matched": 224,
+        "predicted": 246,
+        "reference": 233,
+        "f1": 0.9352818371607515
+      },
+      "boundary_exact": {
+        "passed": 17,
+        "total": 41,
+        "rate": 0.4146341463414634,
+        "wilson95": [
+          0.27756549360403493,
+          0.5663289698091571
+        ]
+      },
+      "abstraction_accuracy": {
+        "passed": 2,
+        "total": 2,
+        "rate": 1.0,
+        "wilson95": [
+          0.3423802239546494,
+          1
+        ]
+      },
+      "abstraction_coverage": {
+        "passed": 2,
+        "total": 5,
+        "rate": 0.4,
+        "wilson95": [
+          0.11762077314099711,
+          0.7692757205908813
+        ]
+      },
+      "critical_scope_errors": 1,
+      "scope_cases": 9,
+      "failure_dimensions": {
+        "status": 20,
+        "syntax_status": 20,
+        "subject": 12,
+        "predicate": 14,
+        "objects": 11,
+        "kind": 15,
+        "scopes": 8,
+        "base_concept": 3
+      },
+      "reasons": {
+        "NO_LICENSED_COMPLETE_STRUCTURE": 12,
+        "NO_REVIEWED_LEXICAL_CATEGORY": 13,
+        "FULL_COVERAGE_AND_OVERT_VALENCY": 15,
+        "NO_OVERT_PREDICATE": 1
+      }
+    },
+    "structured_controlled": {
+      "cases": 418,
+      "status": {
+        "UNRESOLVED": 283,
+        "ACCEPT": 86,
+        "REJECT": 49
+      },
+      "joint": {
+        "passed": 76,
+        "total": 418,
+        "rate": 0.18181818181818182,
+        "wilson95": [
+          0.14779593442382377,
+          0.2216354137764701
+        ]
+      },
+      "accept_positive": {
+        "passed": 77,
+        "total": 242,
+        "rate": 0.3181818181818182,
+        "wilson95": [
+          0.2627308686015384,
+          0.37931486119340807
+        ]
+      },
+      "reject_negative": {
+        "passed": 30,
+        "total": 162,
+        "rate": 0.18518518518518517,
+        "wilson95": [
+          0.13290938861875762,
+          0.25204537065522864
+        ]
+      },
+      "false_accept": {
+        "passed": 9,
+        "total": 176,
+        "rate": 0.05113636363636364,
+        "wilson95": [
+          0.027133181672869246,
+          0.09431522637030845
+        ]
+      },
+      "coverage": {
+        "passed": 135,
+        "total": 418,
+        "rate": 0.3229665071770335,
+        "wilson95": [
+          0.2799266855508374,
+          0.3692306059290255
+        ]
+      },
+      "structure_core_exact": {
+        "passed": 52,
+        "total": 242,
+        "rate": 0.21487603305785125,
+        "wilson95": [
+          0.16779508813458383,
+          0.2708675335893094
+        ]
+      },
+      "pos": {
+        "passed": 458,
+        "total": 2511,
+        "rate": 0.1823974512146555,
+        "wilson95": [
+          0.16778187815780338,
+          0.19798330979582568
+        ]
+      },
+      "modifier": {
+        "matched": 53,
+        "predicted": 111,
+        "reference": 291,
+        "f1": 0.263681592039801
+      },
+      "boundary": {
+        "matched": 2033,
+        "predicted": 2207,
+        "reference": 2107,
+        "f1": 0.942512749188688
+      },
+      "boundary_exact": {
+        "passed": 247,
+        "total": 418,
+        "rate": 0.5909090909090909,
+        "wilson95": [
+          0.5431554767053561,
+          0.6370069952374171
+        ]
+      },
+      "abstraction_accuracy": {
+        "passed": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "abstraction_coverage": {
+        "passed": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "critical_scope_errors": 0,
+      "scope_cases": 45,
+      "failure_dimensions": {
+        "modifiers": 198,
+        "status": 297,
+        "syntax_status": 297,
+        "subject": 159,
+        "predicate": 172,
+        "voice": 132,
+        "kind": 172,
+        "roles": 182,
+        "objects": 131,
+        "scopes": 32
+      },
+      "reasons": {
+        "NO_REVIEWED_LEXICAL_CATEGORY": 118,
+        "FULL_COVERAGE_AND_OVERT_VALENCY": 86,
+        "NO_LICENSED_COMPLETE_STRUCTURE": 163,
+        "NO_OVERT_PREDICATE": 19,
+        "NOMINAL_FRAGMENT": 12,
+        "UNBALANCED_QUOTATION": 14,
+        "REQUIRED_ARGUMENT_MISSING": 3,
+        "NO_OVERT_SUBJECT": 1,
+        "BEAM_TRUNCATED_WITHOUT_COMPLETE_STRUCTURE": 2
+      }
+    }
+  },
+  "latency_ms": {
+    "p50": 4.0851009980542585,
+    "p95": 7.149491798190866
+  }
+}

@@ -71,6 +71,12 @@ def boundary_set(words):
     return edges
 
 
+def normalized_scope(value):
+    tag = value.upper()
+    return {"NEGATED":"NEGATION", "VOLITION":"WISH", "QUOTE":"QUOTED",
+            "REPORTED":"EPISTEMIC_REPORT"}.get(tag,tag)
+
+
 def recount(inputs, refs, answers):
     if inputs.keys() != refs.keys() or inputs.keys() != answers.keys():
         raise ValueError(f"Case pairing incomplete. Input={len(inputs)} Reference={len(refs)} Prediction={len(answers)}")
@@ -79,6 +85,8 @@ def recount(inputs, refs, answers):
     by_stratum = Counter()
     groups = {}
     unknown_labels = Counter()
+    scope_coverage = Counter()
+    scope_diagnostics = []
     pos_hits = pos_n = 0
     guessed_edges = true_edges = shared_edges = exact = 0
     for key, inp in inputs.items():
@@ -91,6 +99,23 @@ def recount(inputs, refs, answers):
         labelled = expected["status"]
         accepted = actual.get("status", actual.get("admission", "MISSING"))
         admission[labelled,accepted] += 1
+        expected_scopes = {normalized_scope(v) for v in expected.get("scopes") or ()}
+        if expected_scopes:
+            for item in sorted(expected_scopes):
+                scope_coverage[item,accepted] += 1
+        if accepted == "ACCEPT" and expected_scopes:
+            actual_scopes = {normalized_scope(row["kind"]) for row in result.get("scopes",()) if row.get("kind")}
+            absent = expected_scopes - actual_scopes
+            cores = result.get("cores",())
+            has_verified_fact = any(c.get("verified_fact") for c in cores)
+            whole_nonasserted = bool(expected_scopes & {"NEGATION","WISH","QUESTION","CONDITIONAL"})
+            sole_scope_can_assert_outer = bool(expected_scopes & {"QUOTED","EPISTEMIC_REPORT"})
+            naked_assertion = whole_nonasserted and not sole_scope_can_assert_outer and any(
+                c.get("commitment") == "textual_assertion" for c in cores)
+            if absent or has_verified_fact or naked_assertion:
+                scope_diagnostics.append({"id":key,"missing":sorted(absent),
+                                          "verified_fact":has_verified_fact,
+                                          "unscoped_assertion":naked_assertion})
         syntax[expected["syntax_status"],actual.get("syntax_status","MISSING")] += 1
         by_stratum[gold["stratum"],labelled,accepted] += 1
         if labelled in {"ACCEPT","REJECT"}:
@@ -150,6 +175,8 @@ def recount(inputs, refs, answers):
             "admission_confusion":[[x,y,n] for (x,y),n in sorted(admission.items())],
             "syntax_status_confusion":[[x,y,n] for (x,y),n in sorted(syntax.items())],
             "stratum_admission_confusion":[[s,x,y,n] for (s,x,y),n in sorted(by_stratum.items())],
+            "scope_coverage_by_operator_and_admission":[[s,a,n] for (s,a),n in sorted(scope_coverage.items())],
+            "scope_diagnostics":scope_diagnostics,
             "prediction_contract_warnings":dict(unknown_labels)}
 
 
