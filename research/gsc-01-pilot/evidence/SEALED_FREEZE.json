@@ -1,0 +1,63 @@
+{
+  "task": "GSC-01-PILOT",
+  "frozen_utc": "2026-12-03T07:05:30Z",
+  "isolation_statement": "limited independent evaluation: same machine, filesystem, and agent runtime; developer has not read sealed texts or references prior to scoring",
+  "sha256": {
+    "sealed.inputs.jsonl": "7ff9f328e79fcbf09c3ebcc3d2451668f6065f445955ce301ed1c2859b31a7c8",
+    "sealed.reference.jsonl": "6d2e207d309ac112c231c26f67efe05c761a139a581a7dabb8c741483f49b5c6"
+  },
+  "total_items": 120,
+  "counts_by_category": {
+    "boundary": 10,
+    "negative": 30,
+    "positive": 80
+  },
+  "counts_by_verdict": {
+    "AMBIGUOUS": 5,
+    "COMPLETE_CLAUSE": 80,
+    "ILL_FORMED": 8,
+    "MISSING_REQUIRED_OBJECT": 6,
+    "MISSING_SUBJECT": 8,
+    "OUT_OF_SCOPE": 5,
+    "PHRASE_ONLY": 8
+  },
+  "unregistered_predicate_positives": {
+    "overall": 57,
+    "verb_only": 48,
+    "unique_verbs": 45,
+    "max_verb_frequency": 2
+  },
+  "modifier_bearing_positives": {
+    "total": 52,
+    "multi_modifier_ge_2": 25,
+    "counts_by_kind": {
+      "ADVERBIAL": 2,
+      "ATTRIBUTE": 11,
+      "DEGREE": 6,
+      "DEMONSTRATIVE": 20,
+      "LOCATION": 6,
+      "MANNER": 5,
+      "POSSESSOR": 8,
+      "QUANTITY": 10,
+      "TIME": 11
+    }
+  },
+  "positive_voice_counts": {
+    "ACTIVE": 76,
+    "BA": 2,
+    "PASSIVE": 2
+  },
+  "minimal_contrast_pair_groups": 10,
+  "missing_required_object_verbs_verified_transitive_only": 6,
+  "external_dedup_zero_overlap_verified": true,
+  "external_dedup_sources": [
+    "public_inputs.jsonl",
+    "development.B.inputs.jsonl",
+    "development.inputs.jsonl",
+    "sealed.B.inputs.jsonl",
+    "sealed.inputs.jsonl",
+    "tuning.B.inputs.jsonl",
+    "tuning.inputs.jsonl"
+  ],
+  "registry_valency_sha256": "b0ff0767f7ddbcf694e0e57b9308164f5304d057f34a1592f989a5c428e88162"
+}

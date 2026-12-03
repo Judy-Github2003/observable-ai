@@ -1,0 +1,141 @@
+{
+  "rounds": [
+    {
+      "round": "R1-baseline-L5A",
+      "top1_core": {
+        "passed": 25,
+        "total": 56,
+        "rate": 0.446429,
+        "wilson95": [
+          0.323867,
+          0.575868
+        ]
+      },
+      "unreg_verb_top1": {
+        "passed": 0,
+        "total": 31,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.110255
+        ]
+      },
+      "neg_false_complete": {
+        "passed": 1,
+        "total": 22,
+        "rate": 0.045455,
+        "wilson95": [
+          0.008069,
+          0.21798
+        ]
+      },
+      "critical_errors": 3
+    },
+    {
+      "round": "R1-GSC-A-initial",
+      "topk_full": {
+        "passed": 55,
+        "total": 56,
+        "rate": 0.982143,
+        "wilson95": [
+          0.905544,
+          0.996841
+        ]
+      },
+      "top1_core": {
+        "passed": 55,
+        "total": 56,
+        "rate": 0.982143,
+        "wilson95": [
+          0.905544,
+          0.996841
+        ]
+      },
+      "unreg_verb_top1": {
+        "passed": 30,
+        "total": 31,
+        "rate": 0.967742,
+        "wilson95": [
+          0.838059,
+          0.994283
+        ]
+      },
+      "neg_false_complete": {
+        "passed": 1,
+        "total": 22,
+        "rate": 0.045455,
+        "wilson95": [
+          0.008069,
+          0.21798
+        ]
+      },
+      "critical_errors": 0
+    },
+    {
+      "round": "R3-GSC-A-after-2-fda-repairs",
+      "topk_full": {
+        "passed": 55,
+        "total": 56,
+        "rate": 0.982143,
+        "wilson95": [
+          0.905544,
+          0.996841
+        ]
+      },
+      "top1_core": {
+        "passed": 55,
+        "total": 56,
+        "rate": 0.982143,
+        "wilson95": [
+          0.905544,
+          0.996841
+        ]
+      },
+      "unreg_verb_top1": {
+        "passed": 30,
+        "total": 31,
+        "rate": 0.967742,
+        "wilson95": [
+          0.838059,
+          0.994283
+        ]
+      },
+      "neg_false_complete": {
+        "passed": 0,
+        "total": 22,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.148655
+        ]
+      },
+      "critical_errors": 0,
+      "repairs": [
+        "Repair 1: preserve PROPN/person flags on secondary NOUN leaves (fixes DEV-019 wrong-order NP merge); penalize noisy secondary VERB-from-NOUN / NOUN-from-ADJ and let higher-scoring spanning NP outrank spurious secondary-POS clause (fixes DEV-067 PHRASE_ONLY false complete); add colon to out-of-scope cues; skip compatibility check on partial fragments.",
+        "Repair 2: make contextual-NOUN secondary-predicate penalty symmetric across VERB (0.58) and ADJ (0.54) so intransitive verbs with noisy ADJ entries (DEV-049) rank VERB above ADJ while spanning NPs still beat bogus clauses."
+      ]
+    },
+    {
+      "round": "R3-GSC-C-diagnostic",
+      "top1_core": {
+        "passed": 56,
+        "total": 56,
+        "rate": 1.0,
+        "wilson95": [
+          0.935806,
+          1.0
+        ]
+      },
+      "neg_false_complete": {
+        "passed": 0,
+        "total": 22,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.148655
+        ]
+      },
+      "note": "Recovers DEV-047 (POS_DOMAIN_GAP on OOV noun), confirming 56/56 structural coverage when POS is supplied."
+    }
+  ]
+}
