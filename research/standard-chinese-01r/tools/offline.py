@@ -53,6 +53,8 @@ def guest():
     sys.addaudithook(audit)
     task="/app/repo/research/standard-chinese-01r/tools/predict.py"
     for arm in ("A","B"):
+        restricted.clear()
+        restricted.add(Path("/state/prompt."+("B" if arm=="A" else "A")+".jsonl"))
         sys.argv=[task,"--build","/state/build","--input",f"/state/prompt.{arm}.jsonl","--arm",arm,
                   "--out",f"/output/{arm}.prediction.jsonl.gz","--observe"]
         if Path("/state/grammar_weights.json").exists():
@@ -127,6 +129,8 @@ def host(args):
         add(bare,"state/prompt.B.jsonl")
         if args.weights:
             add(args.weights,"state/grammar_weights.json")
+        if args.seg_weights:
+            add(args.seg_weights,"state/seg_weights.json")
     save(args.out/"INPUT_PINS.json",manifest)
     script=transport.TRANSPORT.replace('chmod 0755 "$jail"',
         'chmod 0755 "$jail"\nmkdir "$jail/output"\nchmod 0777 "$jail/output"').replace(
@@ -153,6 +157,12 @@ def host(args):
     evidence["stage_pins_sha256"]=sha(args.out/"INPUT_PINS.json")
     evidence["full_frozen_source_sha256"]=manifest[state(loc["source"])]
     evidence["prediction_sha256"]={arm:sha(args.out/f"{arm}.prediction.jsonl.gz") for arm in ("A","B")}
+    expected_seg=sha(args.seg_weights) if args.seg_weights else sha(PARENT/"parameters/segmentation.fit1.json")
+    evidence["segmentation_weights_sha256"]=expected_seg
+    for arm in ("A","B"):
+        receipt=read(args.out/f"{arm}.prediction.jsonl.receipt.json")
+        if receipt["segmentation_weights_sha256"]!=expected_seg:
+            raise ValueError("declared segmentation version was not consumed")
     save(args.out/"ISOLATION.json",evidence)
     staging.unlink()
 

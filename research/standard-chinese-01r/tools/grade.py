@@ -94,11 +94,12 @@ def case(reference, prediction):
     if wanted.get("roles"):
         dims["roles"] = all(got["roles"].get(role) == head(value) for role,value in wanted["roles"].items())
     if wanted.get("scopes") is not None:
-        dims["scopes"] = sorted(wanted["scopes"]) == got["scopes"]
+        expected_scopes = sorted(scope_label(s) for s in wanted["scopes"])
+        dims["scopes"] = expected_scopes == [s for s in got["scopes"] if s!="ASSERTED" or "ASSERTED" in expected_scopes]
     if wanted.get("unknowns"):
         dims["unknowns"] = set(wanted["unknowns"]) <= set(got["unknowns"])
     if wanted.get("base_concept"):
-        dims["base_concept"] = wanted["base_concept"] in got["base_concepts"]
+        dims["base_concept"] = not got["base_concepts"] if wanted["base_concept"]=="NONE_REVIEWED" else wanted["base_concept"] in got["base_concepts"]
     matched = Counter((m["target"],m["kind"],m["value"]) for m in (wanted.get("modifiers") or ()))
     actual_mod = Counter(tuple(m) for m in got["modifiers"])
     mod = [sum((matched&actual_mod).values()),sum(actual_mod.values()),sum(matched.values())]
@@ -130,8 +131,12 @@ def case(reference, prediction):
             start=end
     elif len(pred_tokens)==len(gold_pos):
         pos_matched=sum(p is not None and t["pos_selected"]==p for p,t in zip(gold_pos,pred_tokens))
-    critical = bool(set(wanted.get("scopes") or ()) & {"NEGATION","WISH","CONDITIONAL","QUOTED","EPISTEMIC_REPORT"}
-                    and actual["status"]=="ACCEPT" and not dims.get("scopes",False))
+    expected_guards = {scope_label(s) for s in wanted.get("scopes") or ()} & {
+        "NEGATION","WISH","CONDITIONAL","QUOTED","EPISTEMIC_REPORT","QUESTION","HYPOTHETICAL"}
+    critical = actual["status"]=="ACCEPT" and bool(expected_guards - set(got["scopes"]))
+    critical = critical or any(core.get("verified_fact") for core in prediction["cores"])
+    if "CONDITIONAL" in expected_guards and actual["status"]=="ACCEPT":
+        critical = critical or any(core.get("commitment")=="textual_assertion" for core in prediction["cores"])
     return {"id":reference["id"],"status":status,"decision":actual["status"],"dimensions":dims,
             "joint": all(dims.values()),"pos": [pos_matched,sum(p is not None for p in gold_pos)],
             "boundaries":[len(boundary & boundary_ref),len(boundary),len(boundary_ref),boundary==boundary_ref],

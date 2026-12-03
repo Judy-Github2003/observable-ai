@@ -131,7 +131,7 @@ def run(args,lex,seg,meta):
     # The E reference supplies independently explicit action and role mentions,
     # with reviewed sense available in its declared head span, bypassing grammar.
     p=next(row for row in public if row["id"]=="SSE-PUB-E3")
-    reference_core={"cores":[{"id":"expert-action","predicate":{"id":"expert-predicate","head":"暴打","span":[1,3]},
+    reference_core={"cores":[{"id":"expert-action","predicate":{"id":"expert-predicate","head":"暴打","span":[1,3],"head_index":1,"head_span":[1,3]},
                 "subject":{"head":"我","span":[0,1]},"objects":[{"head":"小张","span":[4,6]}],
                 "role_mentions":{"theme":{"head":"小张","span":[4,6],"semantic_types":["person"]}}}],
                 "modifiers":[{"target":"expert-predicate","kind":"aspect","value":"了","source_spans":[[3,4]]}]}
