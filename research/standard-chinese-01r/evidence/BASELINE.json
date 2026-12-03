@@ -1,0 +1,64 @@
+{
+  "parent": "197446832a72e1c8a9f5ff827650d92041936b02",
+  "frozen_chain": [
+    {
+      "archive": "STANDARD_CHINESE_01_RESULT_2026-12-03.zip",
+      "sha256": "f684a538489e1b20fe5d74bac02e6b4452922d2818a9bec51772e1a8dae443a9",
+      "member_count": 89,
+      "bytes": 1436070,
+      "crc": "PASS"
+    },
+    {
+      "archive": "FDA_REPAIR_01_RESULT_2026-12-02.zip",
+      "sha256": "9b05bd5d679f79d9f00d6d7df3610edc64876f081ff339b81e058d16a4895223",
+      "member_count": 59,
+      "bytes": 1191695,
+      "crc": "PASS"
+    },
+    {
+      "archive": "FDA_03_RESULT_2026-12-02.zip",
+      "sha256": "af0b9ef3f434c6bbcfb896dce1e775b4c73ee52cf00172b768d9a5c94e7173cf",
+      "member_count": 82,
+      "bytes": 1072868,
+      "crc": "PASS"
+    },
+    {
+      "archive": "FDA_02_RESULT_2026-12-02.zip",
+      "sha256": "4829007b8a3b9b6876eb5584ecaca756b7faecb27c576ff16aff2b53189ecbbd",
+      "member_count": 92,
+      "bytes": 886874,
+      "crc": "PASS"
+    },
+    {
+      "archive": "SEMANTIC_LEARNING_02_RESULT_2026-12-02.zip",
+      "sha256": "ad47ebe091d7cefcd164139b40fa717108367a3b32ffc0382b5b1d965224de6e",
+      "member_count": 202,
+      "bytes": 615507,
+      "crc": "PASS"
+    }
+  ],
+  "assets": {
+    "segmentation": {
+      "sha256": "41a7fa8bc0e13e382792c45939d73f6c5d59686da85ed956e8cc0e3578a177d1",
+      "bytes": 9198
+    },
+    "ud_train_pos": {
+      "sha256": "d3f52b62cb42d83c63edb9ab640868640f7ae3717b2f0c5f750076f0c7b215f1",
+      "bytes": 1640204
+    }
+  },
+  "preregistration_sha256": "b6f0bcdd0e9d787db823f747daaf3e309c3a712ad9462e223df0acdf8c2022f2",
+  "r0": {
+    "boundary_F1": 0.8367,
+    "main_semantic_exact": [
+      7,
+      340
+    ],
+    "native_dependency_F1": 0.0396,
+    "historical_dialogue": [
+      28,
+      18,
+      39
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "status": "PASS",
+  "history770": {
+    "cases": 770,
+    "exactly_equal": 770,
+    "diff_commitments": [],
+    "input_sha256": "f2ec6eae2a37d67482b09381d5863694f68c30023266bcd2445fe5b8cf8405e4",
+    "weights_sha256": "cab5165ac936b441d2480ab2a1e4d6fc0eb2fd8b625381f7f59003e981569f5d",
+    "predictions_sha256": [
+      "eb3f781e6dd8f8449dfe9bb1ca468998498a8bea05f2ba6e431bd3491105c49c",
+      "d448c70da601232c37fdf0a61184a9639a3bf324bf5c1996416b2245833a70a8",
+      "9331125e4c71e540c8be274f2c18488b24c744a929126229ec2e73a738637237",
+      "91867bd73c653c017fa3f36ab494a4d6d0334f03cc6dc0c55b7d0817750fe463"
+    ],
+    "turns": 770,
+    "original_grader": {
+      "mode": "legacy",
+      "reference_sha256": "5916f5e929d50339d9bb5dcd1556fb726c8d0fc1b7b0835d3efd6b0d3ca26b63",
+      "score_frozen_sha256": "5bdf32200e51d963c0dcb324a23373c5e31bf84bc75914fe6ffce1126f2f550f",
+      "pairs_against_first": {
+        "E3_REPLAY": {
+          "correct_retained": {
+            "paired_interval": {
+              "N": 770,
+              "delta": 0.0,
+              "paired_bootstrap_95pct": [
+                0.0,
+                0.0
+              ]
+            },
+            "gains": 0,
+            "losses": 0
+          },
+          "correct_top1": {
+            "paired_interval": {
+              "N": 770,
+              "delta": 0.0,
+              "paired_bootstrap_95pct": [
+                0.0,
+                0.0
+              ]
+            },
+            "gains": 0,
+            "losses": 0
+          },
+          "correct_accepted": {
+            "paired_interval": {
+              "N": 770,
+              "delta": 0.0,
+              "paired_bootstrap_95pct": [
+                0.0,
+                0.0
+              ]
+            },
+            "gains": 0,
+            "losses": 0
+          },
+          "wrong_accepted": {
+            "paired_interval": {
+              "N": 770,
+              "delta": 0.0,
+              "paired_bootstrap_95pct": [
+                0.0,
+                0.0
+              ]
+            },
+            "gains": 0,
+            "losses": 0
+          },
+          "question_positive_pass": {
+            "paired_interval": null,
+            "gains": 0,
+            "losses": 0
+          }
+        }
+      },
+      "arms": {
+        "E3_FROZEN": {
+          "graph_N": 770,
+          "generated_unknown": 0,
+          "correct_generated": 42,
+          "correct_retained": 42,
+          "correct_top1": 35,
+          "correct_accepted": 26,
+          "wrong_accepted": 6,
+          "accepted": 32,
+          "stage/accepted": 26,
+          "verified_world_writes": 0,
+          "external_actions": 0,
+          "stage/missing_observed_correct_root": 728,
+          "stage/first_not_accepted": 9,
+          "stage/retained_misranked": 7
+        },
+        "E3_REPLAY": {
+          "graph_N": 770,
+          "generated_unknown": 0,
+          "correct_generated": 42,
+          "correct_retained": 42,
+          "correct_top1": 35,
+          "correct_accepted": 26,
+          "wrong_accepted": 6,
+          "accepted": 32,
+          "stage/accepted": 26,
+          "verified_world_writes": 0,
+          "external_actions": 0,
+          "stage/missing_observed_correct_root": 728,
+          "stage/first_not_accepted": 9,
+          "stage/retained_misranked": 7
+        }
+      }
+    }
+  },
+  "history39": {
+    "cases": 39,
+    "exactly_equal": 39,
+    "diff_commitments": [],
+    "input_sha256": "839a1ad705a6a6fb75f72ca9e796a6c8497cd8c703855d724ac14ba3aa64d814",
+    "weights_sha256": "cab5165ac936b441d2480ab2a1e4d6fc0eb2fd8b625381f7f59003e981569f5d",
+    "predictions_sha256": [
+      "bcb8201c886273c7922f5c84627b2c55ab0881735f106696c8b58bd1801dfac8",
+      "c3af82fbb72d5c0f9f4ab2d1a13e379f13321fae08a428bd3fd1fdc85641c72c"
+    ],
+    "turns": 97,
+    "original_grader": {
+      "frozen": {
+        "correct": 28,
+        "unknown": 11
+      },
+      "replay": {
+        "correct": 28,
+        "unknown": 11
+      }
+    }
+  },
+  "route": "E3 native natural; SSE and STCN nominal proposals not attached"
+}

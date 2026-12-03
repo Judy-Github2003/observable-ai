@@ -1,0 +1,257 @@
+{
+  "n_rows": 459,
+  "metrics": {
+    "ACCEPT": {
+      "correct": 91,
+      "total": 270,
+      "value": 0.337037037037037,
+      "wilson95": [
+        0.2832901128658219,
+        0.3953560629945662
+      ],
+      "stratified_scenario_bootstrap95": [
+        0.26296296296296295,
+        0.4185185185185185
+      ]
+    },
+    "REJECT": {
+      "correct": 30,
+      "total": 170,
+      "value": 0.17647058823529413,
+      "wilson95": [
+        0.12650138930452165,
+        0.2407381590390194
+      ],
+      "stratified_scenario_bootstrap95": [
+        0.12429378531073447,
+        0.23493975903614459
+      ]
+    },
+    "point_POS_all_annotated_nonpunctuation": {
+      "correct": 451,
+      "total": 2294,
+      "value": 0.1965998256320837,
+      "wilson95": [
+        0.180849417441496,
+        0.21336466349235264
+      ]
+    },
+    "token_boundary": {
+      "actual": 2340,
+      "reference": 2340,
+      "intersection": 2340,
+      "f1": 1.0,
+      "exact": {
+        "correct": 459,
+        "total": 459,
+        "value": 1.0,
+        "wilson95": [
+          0.9917002706920816,
+          1
+        ]
+      }
+    }
+  },
+  "admission_confusion": [
+    [
+      "ACCEPT",
+      "ACCEPT",
+      91
+    ],
+    [
+      "ACCEPT",
+      "REJECT",
+      11
+    ],
+    [
+      "ACCEPT",
+      "UNRESOLVED",
+      168
+    ],
+    [
+      "REJECT",
+      "ACCEPT",
+      8
+    ],
+    [
+      "REJECT",
+      "REJECT",
+      30
+    ],
+    [
+      "REJECT",
+      "UNRESOLVED",
+      132
+    ],
+    [
+      "UNRESOLVED",
+      "UNRESOLVED",
+      19
+    ]
+  ],
+  "syntax_status_confusion": [
+    [
+      "COMPLETE",
+      "COMPLETE",
+      91
+    ],
+    [
+      "COMPLETE",
+      "INCOMPLETE",
+      11
+    ],
+    [
+      "COMPLETE",
+      "UNRESOLVED",
+      168
+    ],
+    [
+      "INCOMPLETE",
+      "COMPLETE",
+      8
+    ],
+    [
+      "INCOMPLETE",
+      "INCOMPLETE",
+      30
+    ],
+    [
+      "INCOMPLETE",
+      "UNRESOLVED",
+      132
+    ],
+    [
+      "UNRESOLVED",
+      "UNRESOLVED",
+      19
+    ]
+  ],
+  "stratum_admission_confusion": [
+    [
+      "independently_authored_written",
+      "ACCEPT",
+      "ACCEPT",
+      13
+    ],
+    [
+      "independently_authored_written",
+      "ACCEPT",
+      "UNRESOLVED",
+      15
+    ],
+    [
+      "independently_authored_written",
+      "REJECT",
+      "REJECT",
+      2
+    ],
+    [
+      "independently_authored_written",
+      "REJECT",
+      "UNRESOLVED",
+      6
+    ],
+    [
+      "independently_authored_written",
+      "UNRESOLVED",
+      "UNRESOLVED",
+      5
+    ],
+    [
+      "structured_controlled",
+      "ACCEPT",
+      "ACCEPT",
+      78
+    ],
+    [
+      "structured_controlled",
+      "ACCEPT",
+      "REJECT",
+      11
+    ],
+    [
+      "structured_controlled",
+      "ACCEPT",
+      "UNRESOLVED",
+      153
+    ],
+    [
+      "structured_controlled",
+      "REJECT",
+      "ACCEPT",
+      8
+    ],
+    [
+      "structured_controlled",
+      "REJECT",
+      "REJECT",
+      28
+    ],
+    [
+      "structured_controlled",
+      "REJECT",
+      "UNRESOLVED",
+      126
+    ],
+    [
+      "structured_controlled",
+      "UNRESOLVED",
+      "UNRESOLVED",
+      14
+    ]
+  ],
+  "scope_coverage_by_operator_and_admission": [
+    [
+      "CONDITIONAL",
+      "UNRESOLVED",
+      1
+    ],
+    [
+      "NEGATION",
+      "ACCEPT",
+      11
+    ],
+    [
+      "NEGATION",
+      "UNRESOLVED",
+      7
+    ],
+    [
+      "QUESTION",
+      "ACCEPT",
+      2
+    ],
+    [
+      "QUESTION",
+      "UNRESOLVED",
+      18
+    ],
+    [
+      "QUOTED",
+      "ACCEPT",
+      1
+    ],
+    [
+      "QUOTED",
+      "UNRESOLVED",
+      1
+    ],
+    [
+      "WISH",
+      "ACCEPT",
+      4
+    ],
+    [
+      "WISH",
+      "UNRESOLVED",
+      12
+    ]
+  ],
+  "scope_diagnostics": [],
+  "prediction_contract_warnings": {},
+  "sha256": {
+    "sealed.inputs.jsonl": "05e7ab567af315fa2ab789ef0092c27f64a7231021fb8d3df926f0d0f7d8c50e",
+    "sealed.reference.jsonl": "8d7d3bdf616d30bb65269508871a334342e76ad01139e63f0f9422f3f166075a",
+    "A.prediction.jsonl.gz": "923442a8bfc5f5dfa1df813d801a9e3e5311809a56a8679bb286acd2f2f3d4d3"
+  }
+}

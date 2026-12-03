@@ -1,0 +1,120 @@
+{
+  "commit": "364b2638ebe1f017565093c866a0bc2d6c51f4c8",
+  "status": "PASS_WITH_DOCUMENTED_LINE_ENDING_CONVERSION",
+  "files_checked": 16,
+  "git_line_ending_conversions": 8,
+  "checks": {
+    "sse/assets.py": {
+      "working_tree_sha256": "f3a7ffdefb56f7cfde8d691fee0687faa416444b32e3d30068d339005228bebc",
+      "committed_sha256": "e3d3b339fd9a5e0ce4181b00ccce8e93fc151511d63f11364295805c379a2758",
+      "pinned_worktree_match": true,
+      "bytes_same": false,
+      "same_after_line_ending_normalization": true
+    },
+    "sse/cores.py": {
+      "working_tree_sha256": "081024d7c9614c3b1456b2c777b03795c23248b98f56b3a5458091be031e7262",
+      "committed_sha256": "081024d7c9614c3b1456b2c777b03795c23248b98f56b3a5458091be031e7262",
+      "pinned_worktree_match": true,
+      "bytes_same": true,
+      "same_after_line_ending_normalization": true
+    },
+    "sse/grammar.py": {
+      "working_tree_sha256": "9f955eaad7d892fad02794bdc96db698a7e2c47bfa94061e12ffa043f6a77c7e",
+      "committed_sha256": "9f955eaad7d892fad02794bdc96db698a7e2c47bfa94061e12ffa043f6a77c7e",
+      "pinned_worktree_match": true,
+      "bytes_same": true,
+      "same_after_line_ending_normalization": true
+    },
+    "sse/grammar_rules.py": {
+      "working_tree_sha256": "43cd5df73acb8f99394f452c0440857f4a48bbd4e450fdae94a8c4651caabe90",
+      "committed_sha256": "2ebac7bf358b8303d4458bc62301a8e4d2e6f2ff9713a599eead591c434e3883",
+      "pinned_worktree_match": true,
+      "bytes_same": false,
+      "same_after_line_ending_normalization": true
+    },
+    "sse/observability.py": {
+      "working_tree_sha256": "fab95d42b440acc2b5c30e5c0119c079ace3c1e8bc930ab89689eabc3128e148",
+      "committed_sha256": "94dae9c62eef5f9f4942f50f5dbaa0c4758abb9c9d453afcb8a8414a90a24db3",
+      "pinned_worktree_match": true,
+      "bytes_same": false,
+      "same_after_line_ending_normalization": true
+    },
+    "sse/reduction.py": {
+      "working_tree_sha256": "bbc04f831f880ded815e08675b8185230f5b544021812362fd2282570f91a5cc",
+      "committed_sha256": "bbc04f831f880ded815e08675b8185230f5b544021812362fd2282570f91a5cc",
+      "pinned_worktree_match": true,
+      "bytes_same": true,
+      "same_after_line_ending_normalization": true
+    },
+    "sse/runtime.py": {
+      "working_tree_sha256": "472ce062e8e00c3da94ed74b55a00b005d6cea793dc1479fd5cc6db576f76093",
+      "committed_sha256": "a3950ee184584c4b4669a180b6ba73ee69c312370d66f3c8b00fcb415cad70d5",
+      "pinned_worktree_match": true,
+      "bytes_same": false,
+      "same_after_line_ending_normalization": true
+    },
+    "tools/causal.py": {
+      "working_tree_sha256": "3dcf4f0f5e66098536b5276808a3a4c688d1767f1b4d0fa2809dc276447f840b",
+      "committed_sha256": "3dcf4f0f5e66098536b5276808a3a4c688d1767f1b4d0fa2809dc276447f840b",
+      "pinned_worktree_match": true,
+      "bytes_same": true,
+      "same_after_line_ending_normalization": true
+    },
+    "tools/grade.py": {
+      "working_tree_sha256": "056aa0a2c883b7e5d96bcc82ee6a9d6aae33475d88acdaefb9e261c64c1e945c",
+      "committed_sha256": "056aa0a2c883b7e5d96bcc82ee6a9d6aae33475d88acdaefb9e261c64c1e945c",
+      "pinned_worktree_match": true,
+      "bytes_same": true,
+      "same_after_line_ending_normalization": true
+    },
+    "tools/history.py": {
+      "working_tree_sha256": "c81bb1505dbdef580514145ce87de84d6239f7f4dbff680c9cc85700ab26f13f",
+      "committed_sha256": "1285def87ed10c08827baafe021cbaf70e92cf28ee301d08c5e30089e63ba8a9",
+      "pinned_worktree_match": true,
+      "bytes_same": false,
+      "same_after_line_ending_normalization": true
+    },
+    "tools/learn.py": {
+      "working_tree_sha256": "8476de89be1a94a5dd4569edde50500a3d50939bf9a4f3fcd8ae149bd3615941",
+      "committed_sha256": "43b45125731e134beb560c74e54c250df606262b8a7ab825904119eee5d7bfcb",
+      "pinned_worktree_match": true,
+      "bytes_same": false,
+      "same_after_line_ending_normalization": true
+    },
+    "tools/offline.py": {
+      "working_tree_sha256": "108b32cc505ba498752c296092029e1163b7daa08136399a4620baccb0fedd4d",
+      "committed_sha256": "108b32cc505ba498752c296092029e1163b7daa08136399a4620baccb0fedd4d",
+      "pinned_worktree_match": true,
+      "bytes_same": true,
+      "same_after_line_ending_normalization": true
+    },
+    "tools/predict.py": {
+      "working_tree_sha256": "56bd95fe0206aa7842fc008bd5b00b57535b3993221895b02a010118c17da51f",
+      "committed_sha256": "33e0880c67bc501f80beed1f34bbcad0cf2688b45b9b292f1c3000081e3049b5",
+      "pinned_worktree_match": true,
+      "bytes_same": false,
+      "same_after_line_ending_normalization": true
+    },
+    "evidence/SEGMENTATION_WEIGHTS.json": {
+      "working_tree_sha256": "5c723d330cb2d8b7e83966630625dec6fe342ba1017a2c36bef13c5cb579d5bd",
+      "committed_sha256": "5c723d330cb2d8b7e83966630625dec6fe342ba1017a2c36bef13c5cb579d5bd",
+      "pinned_worktree_match": true,
+      "bytes_same": true,
+      "same_after_line_ending_normalization": true
+    },
+    "PREREGISTRATION.md": {
+      "working_tree_sha256": "b6f0bcdd0e9d787db823f747daaf3e309c3a712ad9462e223df0acdf8c2022f2",
+      "committed_sha256": "9a3bac0d20115233ac9589cd4ae145148849d406a8c719a91bf7c64714bffb8a",
+      "pinned_worktree_match": true,
+      "bytes_same": false,
+      "same_after_line_ending_normalization": true
+    },
+    "data/PANEL_FREEZE.json": {
+      "working_tree_sha256": "14aad9f0fb0ec7bff2e3349be709d3403219e23d250e37c37a9c43ddb534da40",
+      "committed_sha256": "14aad9f0fb0ec7bff2e3349be709d3403219e23d250e37c37a9c43ddb534da40",
+      "pinned_worktree_match": true,
+      "bytes_same": true,
+      "same_after_line_ending_normalization": true
+    }
+  }
+}

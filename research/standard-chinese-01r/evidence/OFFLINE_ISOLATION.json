@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "uid": 65534,
+  "gid": 65534,
+  "code_assets_readonly": true,
+  "no_host_mounts": true,
+  "network_interfaces": [
+    [
+      1,
+      "lo"
+    ]
+  ],
+  "sentinel": "ENETUNREACH",
+  "audit_attempts": {},
+  "model_modules": [],
+  "full_frozen_source_present": true,
+  "grade_assets_staged": false,
+  "distinct_kernel_network_namespace": true,
+  "input_sha256": "05e7ab567af315fa2ab789ef0092c27f64a7231021fb8d3df926f0d0f7d8c50e",
+  "stage_pins_sha256": "bc8c1f2357aef179ec85dc997aabeaa7b2d041256d587baea9971e2a141806bb",
+  "full_frozen_source_sha256": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991",
+  "prediction_sha256": {
+    "A": "923442a8bfc5f5dfa1df813d801a9e3e5311809a56a8679bb286acd2f2f3d4d3",
+    "B": "79d1df546e3bdd185d960e8914b9534a08afb9b047b52b3b194e1b9217394eb0"
+  },
+  "segmentation_weights_sha256": "5c723d330cb2d8b7e83966630625dec6fe342ba1017a2c36bef13c5cb579d5bd"
+}

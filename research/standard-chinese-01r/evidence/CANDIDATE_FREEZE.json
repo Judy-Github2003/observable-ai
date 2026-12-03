@@ -1,0 +1,58 @@
+{
+  "commit": "364b2638ebe1f017565093c866a0bc2d6c51f4c8",
+  "scope": "Runtime, grading and sealed input/reference hashes pinned before prediction",
+  "runtime_weights_tools_sha256": {
+    "sse/assets.py": "f3a7ffdefb56f7cfde8d691fee0687faa416444b32e3d30068d339005228bebc",
+    "sse/cores.py": "081024d7c9614c3b1456b2c777b03795c23248b98f56b3a5458091be031e7262",
+    "sse/grammar.py": "9f955eaad7d892fad02794bdc96db698a7e2c47bfa94061e12ffa043f6a77c7e",
+    "sse/grammar_rules.py": "43cd5df73acb8f99394f452c0440857f4a48bbd4e450fdae94a8c4651caabe90",
+    "sse/observability.py": "fab95d42b440acc2b5c30e5c0119c079ace3c1e8bc930ab89689eabc3128e148",
+    "sse/reduction.py": "bbc04f831f880ded815e08675b8185230f5b544021812362fd2282570f91a5cc",
+    "sse/runtime.py": "472ce062e8e00c3da94ed74b55a00b005d6cea793dc1479fd5cc6db576f76093",
+    "tools/causal.py": "3dcf4f0f5e66098536b5276808a3a4c688d1767f1b4d0fa2809dc276447f840b",
+    "tools/grade.py": "056aa0a2c883b7e5d96bcc82ee6a9d6aae33475d88acdaefb9e261c64c1e945c",
+    "tools/history.py": "c81bb1505dbdef580514145ce87de84d6239f7f4dbff680c9cc85700ab26f13f",
+    "tools/learn.py": "8476de89be1a94a5dd4569edde50500a3d50939bf9a4f3fcd8ae149bd3615941",
+    "tools/offline.py": "108b32cc505ba498752c296092029e1163b7daa08136399a4620baccb0fedd4d",
+    "tools/predict.py": "56bd95fe0206aa7842fc008bd5b00b57535b3993221895b02a010118c17da51f",
+    "evidence/SEGMENTATION_WEIGHTS.json": "5c723d330cb2d8b7e83966630625dec6fe342ba1017a2c36bef13c5cb579d5bd"
+  },
+  "preregistration_sha256": "b6f0bcdd0e9d787db823f747daaf3e309c3a712ad9462e223df0acdf8c2022f2",
+  "data_freeze_sha256": "14aad9f0fb0ec7bff2e3349be709d3403219e23d250e37c37a9c43ddb534da40",
+  "sealed": {
+    "inputs_sha256": "05e7ab567af315fa2ab789ef0092c27f64a7231021fb8d3df926f0d0f7d8c50e",
+    "reference_sha256": "8d7d3bdf616d30bb65269508871a334342e76ad01139e63f0f9422f3f166075a",
+    "counts_by_expected_status": {
+      "UNRESOLVED": 19,
+      "ACCEPT": 270,
+      "REJECT": 170
+    },
+    "counts_by_stratum": {
+      "structured_controlled": 418,
+      "independently_authored_written": 41
+    },
+    "joint_status_by_stratum": {
+      "independently_authored_written": {
+        "REJECT": 8,
+        "ACCEPT": 28,
+        "UNRESOLVED": 5
+      },
+      "structured_controlled": {
+        "UNRESOLVED": 14,
+        "ACCEPT": 242,
+        "REJECT": 162
+      }
+    },
+    "family_count": 69,
+    "scenario_cluster_count": 22,
+    "excluded_near_duplicates_within_split": 0
+  },
+  "prior_ungraded_passes": [
+    "57e443928151cae8912aba692ca6ac78a9034be3",
+    "693c19333720eed07dc54e5359f5da607bcde0ed"
+  ],
+  "prior_ungraded_reason": [
+    "Initial ungraded blind staging omitted the requested segmentation file. No grades or reference data were read before corrected freeze.",
+    "Published supplementary input exposed post-object locative binding defect. Fixed and replayed locally before any sealed grades or labels were read."
+  ]
+}
