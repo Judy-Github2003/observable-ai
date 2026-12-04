@@ -1,0 +1,32 @@
+{
+  "phase": "formal",
+  "student_jar_sha256": "0b6b920034d8b73067f1b20364cfa7a0aa0001522a1516b99c3efb78e99a4f24",
+  "frozen_inputs": {
+    "teacher/A.json": "730113104552003edc7fb4cf9e1331b494a3627c9baf1b0b6fd60f224e1c0995",
+    "teacher/A.tsv": "4b7bd2a698f74fd2a0b1ea2d02c5836bd87f612ca3b757ac9cd83aef02c3f9d6",
+    "teacher/B.json": "c86b1de30d03c4771d566d29e34b1f6368559e82c7ed79f9a061bc214985cb22",
+    "teacher/B.tsv": "83f8800d02cf66c61892e99db49444f28176aeba101725cba7fd5efd815ca57b",
+    "teacher/direct-C.tsv": "45a1b7530f1953c5d961af6dab65f19d3a5ce6447b5586f19d982d13c47f1321",
+    "teacher/verify-composed-unlabeled.tsv": "98ede4d8c2d31b0a8b599729a6989729132ceaf87857754df61bee1b19f3daea",
+    "student/one-development-probe.tsv": "02908b9959b89d0846af52dd8986b9540db2061a31ee5582239b5724f5992f5f",
+    "student/X10.tsv": "1f3e4649c3e423378045c5669a8124f9da395decdaa876361a5b31dfc8fcc6e7",
+    "judge/gold.tsv": "e1adc4b00ef926801ad7d1e7edaad5fdfac110f6e5b4e6d44bfa5ed0ea8359e6"
+  },
+  "arms": [
+    "empty",
+    "only-A",
+    "only-B",
+    "A-plus-B",
+    "manual-reference",
+    "from-scratch-C"
+  ],
+  "teacher_in_A_plus_B": [
+    "A.json",
+    "A.tsv",
+    "B.json",
+    "B.tsv"
+  ],
+  "oracle_disconnected_from_student_process": true,
+  "goal_exposures": "C labels only in the separately scoped direct-teaching arm; compositional persistence consumes unlabeled public inputs.",
+  "research_inference": "Score configurations, independently observe true parent execution and version pin. Do not infer independent general-purpose program induction."
+}

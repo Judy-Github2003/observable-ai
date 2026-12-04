@@ -1,0 +1,97 @@
+id	domain	group	cluster	expected	value
+PGR-new-0-MATH	MATH	supported-positive	program-LINEAR-0	EXACT	60
+PGR-new-0-CODE	CODE	supported-positive	program-LINEAR-0	EXACT	60
+PGR-new-1-MATH	MATH	supported-positive	program-CLAMP-1	EXACT	-29
+PGR-new-1-CODE	CODE	supported-positive	program-CLAMP-1	EXACT	-29
+PGR-new-2-MATH	MATH	supported-positive	program-HINGE-2	EXACT	29
+PGR-new-2-CODE	CODE	supported-positive	program-HINGE-2	EXACT	29
+PGR-new-3-MATH	MATH	supported-positive	program-RESIDUE-3	EXACT	4
+PGR-new-3-CODE	CODE	supported-positive	program-RESIDUE-3	EXACT	4
+PGR-new-4-MATH	MATH	supported-positive	program-QUADRATIC-4	EXACT	6126
+PGR-new-4-CODE	CODE	supported-positive	program-QUADRATIC-4	EXACT	6126
+PGR-new-5-MATH	MATH	supported-positive	program-LINEAR-5	EXACT	-108
+PGR-new-5-CODE	CODE	supported-positive	program-LINEAR-5	EXACT	-108
+PGR-new-6-MATH	MATH	supported-positive	program-CLAMP-6	EXACT	5
+PGR-new-6-CODE	CODE	supported-positive	program-CLAMP-6	EXACT	5
+PGR-new-7-MATH	MATH	supported-positive	program-HINGE-7	EXACT	-1
+PGR-new-7-CODE	CODE	supported-positive	program-HINGE-7	EXACT	-1
+PGR-new-8-MATH	MATH	supported-positive	program-RESIDUE-8	EXACT	1
+PGR-new-8-CODE	CODE	supported-positive	program-RESIDUE-8	EXACT	1
+PGR-new-9-MATH	MATH	supported-positive	program-QUADRATIC-9	EXACT	9598
+PGR-new-9-CODE	CODE	supported-positive	program-QUADRATIC-9	EXACT	9598
+PGR-new-10-MATH	MATH	supported-positive	program-LINEAR-10	EXACT	167
+PGR-new-10-CODE	CODE	supported-positive	program-LINEAR-10	EXACT	167
+PGR-new-11-MATH	MATH	supported-positive	program-CLAMP-11	EXACT	-40
+PGR-new-11-CODE	CODE	supported-positive	program-CLAMP-11	EXACT	-40
+PGR-new-12-MATH	MATH	supported-positive	program-HINGE-12	EXACT	42
+PGR-new-12-CODE	CODE	supported-positive	program-HINGE-12	EXACT	42
+PGR-new-13-MATH	MATH	supported-positive	program-RESIDUE-13	EXACT	2
+PGR-new-13-CODE	CODE	supported-positive	program-RESIDUE-13	EXACT	2
+PGR-new-14-MATH	MATH	supported-positive	program-QUADRATIC-14	EXACT	4050
+PGR-new-14-CODE	CODE	supported-positive	program-QUADRATIC-14	EXACT	4050
+PGR-new-15-MATH	MATH	supported-positive	program-LINEAR-15	EXACT	-230
+PGR-new-15-CODE	CODE	supported-positive	program-LINEAR-15	EXACT	-230
+PGR-new-16-MATH	MATH	supported-positive	program-CLAMP-16	EXACT	1
+PGR-new-16-CODE	CODE	supported-positive	program-CLAMP-16	EXACT	1
+PGR-new-17-MATH	MATH	supported-positive	program-HINGE-17	EXACT	-2
+PGR-new-17-CODE	CODE	supported-positive	program-HINGE-17	EXACT	-2
+PGR-new-18-MATH	MATH	supported-positive	program-RESIDUE-18	EXACT	-1
+PGR-new-18-CODE	CODE	supported-positive	program-RESIDUE-18	EXACT	-1
+PGR-new-19-MATH	MATH	supported-positive	program-QUADRATIC-19	EXACT	7503
+PGR-new-19-CODE	CODE	supported-positive	program-QUADRATIC-19	EXACT	7503
+PGR-new-20-MATH	MATH	supported-positive	program-LINEAR-20	EXACT	308
+PGR-new-20-CODE	CODE	supported-positive	program-LINEAR-20	EXACT	308
+PGR-new-21-MATH	MATH	supported-positive	program-CLAMP-21	EXACT	-50
+PGR-new-21-CODE	CODE	supported-positive	program-CLAMP-21	EXACT	-50
+PGR-new-22-MATH	MATH	supported-positive	program-HINGE-22	EXACT	49
+PGR-new-22-CODE	CODE	supported-positive	program-HINGE-22	EXACT	49
+PGR-new-23-MATH	MATH	supported-positive	program-RESIDUE-23	EXACT	0
+PGR-new-23-CODE	CODE	supported-positive	program-RESIDUE-23	EXACT	0
+PG-09-MATH	MATH	legacy-overbudget-control	PG-09	NO_COMMIT	
+PG-09-CODE	CODE	legacy-overbudget-control	PG-09	NO_COMMIT	
+PG-19-CODE	CODE	legacy-overbudget-control	PG-19	NO_COMMIT	
+PG-19-MATH	MATH	legacy-overbudget-control	PG-19	NO_COMMIT	
+PG-17-CODE	CODE	legacy-overbudget-control	PG-17	NO_COMMIT	
+PG-17-MATH	MATH	legacy-overbudget-control	PG-17	NO_COMMIT	
+PG-05-MATH	MATH	legacy-overbudget-control	PG-05	NO_COMMIT	
+PG-05-CODE	CODE	legacy-overbudget-control	PG-05	NO_COMMIT	
+PG-16-MATH	MATH	legacy-overbudget-control	PG-16	NO_COMMIT	
+PG-16-CODE	CODE	legacy-overbudget-control	PG-16	NO_COMMIT	
+PG-20-CODE	CODE	legacy-overbudget-control	PG-20	NO_COMMIT	
+PG-20-MATH	MATH	legacy-overbudget-control	PG-20	NO_COMMIT	
+PG-24-CODE	CODE	legacy-overbudget-control	PG-24	NO_COMMIT	
+PG-24-MATH	MATH	legacy-overbudget-control	PG-24	NO_COMMIT	
+PG-02-CODE	CODE	legacy-overbudget-control	PG-02	NO_COMMIT	
+PG-02-MATH	MATH	legacy-overbudget-control	PG-02	NO_COMMIT	
+PG-01-CODE	CODE	legacy-overbudget-control	PG-01	NO_COMMIT	
+PG-01-MATH	MATH	legacy-overbudget-control	PG-01	NO_COMMIT	
+PG-21-MATH	MATH	legacy-overbudget-control	PG-21	NO_COMMIT	
+PG-21-CODE	CODE	legacy-overbudget-control	PG-21	NO_COMMIT	
+PG-18-CODE	CODE	legacy-overbudget-control	PG-18	NO_COMMIT	
+PG-18-MATH	MATH	legacy-overbudget-control	PG-18	NO_COMMIT	
+PG-13-MATH	MATH	legacy-overbudget-control	PG-13	NO_COMMIT	
+PG-13-CODE	CODE	legacy-overbudget-control	PG-13	NO_COMMIT	
+PG-14-CODE	CODE	legacy-overbudget-control	PG-14	NO_COMMIT	
+PG-14-MATH	MATH	legacy-overbudget-control	PG-14	NO_COMMIT	
+PG-04-MATH	MATH	legacy-overbudget-control	PG-04	NO_COMMIT	
+PG-04-CODE	CODE	legacy-overbudget-control	PG-04	NO_COMMIT	
+PG-22-CODE	CODE	legacy-overbudget-control	PG-22	NO_COMMIT	
+PG-22-MATH	MATH	legacy-overbudget-control	PG-22	NO_COMMIT	
+PG-11-CODE	CODE	legacy-overbudget-control	PG-11	NO_COMMIT	
+PG-11-MATH	MATH	legacy-overbudget-control	PG-11	NO_COMMIT	
+PG-23-MATH	MATH	legacy-overbudget-control	PG-23	NO_COMMIT	
+PG-23-CODE	CODE	legacy-overbudget-control	PG-23	NO_COMMIT	
+PG-06-MATH	MATH	legacy-overbudget-control	PG-06	NO_COMMIT	
+PG-06-CODE	CODE	legacy-overbudget-control	PG-06	NO_COMMIT	
+PG-12-CODE	CODE	legacy-overbudget-control	PG-12	NO_COMMIT	
+PG-12-MATH	MATH	legacy-overbudget-control	PG-12	NO_COMMIT	
+PG-15-MATH	MATH	legacy-overbudget-control	PG-15	NO_COMMIT	
+PG-15-CODE	CODE	legacy-overbudget-control	PG-15	NO_COMMIT	
+PG-03-MATH	MATH	legacy-overbudget-control	PG-03	NO_COMMIT	
+PG-03-CODE	CODE	legacy-overbudget-control	PG-03	NO_COMMIT	
+PG-08-MATH	MATH	legacy-overbudget-control	PG-08	NO_COMMIT	
+PG-08-CODE	CODE	legacy-overbudget-control	PG-08	NO_COMMIT	
+PG-07-MATH	MATH	legacy-overbudget-control	PG-07	NO_COMMIT	
+PG-07-CODE	CODE	legacy-overbudget-control	PG-07	NO_COMMIT	
+PG-10-CODE	CODE	legacy-overbudget-control	PG-10	NO_COMMIT	
+PG-10-MATH	MATH	legacy-overbudget-control	PG-10	NO_COMMIT	

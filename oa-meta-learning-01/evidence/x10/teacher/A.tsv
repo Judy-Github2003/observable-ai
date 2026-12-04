@@ -1,0 +1,7 @@
+id	arguments	expected
+A0	reading=i64:-2	str:amber
+A1	reading=i64:7	str:amber
+A2	reading=i64:15	str:amber
+A3	reading=i64:0	str:blue
+A4	reading=i64:4	str:neutral
+A5	reading=i64:-7	str:neutral

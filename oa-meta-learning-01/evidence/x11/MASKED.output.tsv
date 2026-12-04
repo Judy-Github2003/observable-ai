@@ -1,0 +1,3 @@
+case_id	arm	evidence_sha256	status	effective_stage	route	plan	plan_reason	logical_cost	search_budget	training_samples	revisions	learning_state_changes	independent_cause	elapsed_ns
+x10-revoked-pinned-parent	MASKED	d9e4f7575a59aa8a94771912ba60358711995186d3835d006851f5fc26ec5736	PLAN_ONLY	UNKNOWN	OBSERVE_STAGE	STOP	UNKNOWN_NEEDS_NEW_OBSERVATION	1	1	0	0	0	PENDING_ASSESSOR	38640700
+x09-dev-probe-parity	MASKED	166933862ca966585706eb63e72de29ae862ec9380fdefc88cf7c0434c36235a	PLAN_ONLY	UNKNOWN	OBSERVE_STAGE	STOP	UNKNOWN_NEEDS_NEW_OBSERVATION	1	1	0	0	0	PENDING_ASSESSOR	1473800

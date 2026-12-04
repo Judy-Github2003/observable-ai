@@ -1,0 +1,52 @@
+{
+  "files": [
+    {
+      "source": "sealed/pg/20261204-063012-179774/RECEIPT.json",
+      "file": "RECEIPT.json",
+      "sha256": "8c732b3890130ab15bb6d5d941ea19b5170a62fd2d5b3e796ee475037c6e326b",
+      "bytes": 803
+    },
+    {
+      "source": "sealed/pg/20261204-063012-179774/PREDICTIONS.tsv",
+      "file": "PREDICTIONS.tsv",
+      "sha256": "0821aea572d0fb5763905253d0d964b751ebbef9ee95251a16c66f195b404436",
+      "bytes": 4127
+    },
+    {
+      "source": "sealed/pg/20261204-063012-179774/SCORES.tsv",
+      "file": "SCORES.tsv",
+      "sha256": "ad37278998c014f2ad030bdfdac960a62e47cfff046afc058f09cc2598b6dd45",
+      "bytes": 8928
+    },
+    {
+      "source": "sealed/pg/20261204-063012-179774/TRACE.tsv",
+      "file": "TRACE.tsv",
+      "sha256": "84209f5a65f8c095fbcadc1fa9c9de2b5ca06d08531da8abbdfb8f456c19b4a6",
+      "bytes": 126489
+    },
+    {
+      "source": "sealed/pg/20261204-063012-179774/freeze/freeze.tsv",
+      "file": "freeze/freeze.tsv",
+      "sha256": "d24b03af1ca200db027950aa81af4c0663239ecf8d92c27f46b45a0393cb4029",
+      "bytes": 183
+    },
+    {
+      "source": "sealed/pg/20261204-063012-179774/freeze/PREREGISTRATION.md",
+      "file": "freeze/PREREGISTRATION.md",
+      "sha256": "bc9483655ca11297473af8d3460f767ebc5b96ea2ba9e6eeb5d49dd00a3585d9",
+      "bytes": 680
+    },
+    {
+      "source": "sealed/pg/20261204-063012-179774/freeze/student/PGR.tsv",
+      "file": "freeze/student/PGR.tsv",
+      "sha256": "00b445dae75fba2c6243bb51bb4f049f6d00b2273976f33841501746a3f4a42c",
+      "bytes": 5319
+    },
+    {
+      "source": "sealed/pg/20261204-063012-179774/freeze/judge/PGR.gold.tsv",
+      "file": "freeze/judge/PGR.gold.tsv",
+      "sha256": "bda333d92b3d50d053758e44a33adb996dd80b1e7c9a3a997e9d439690214e9c",
+      "bytes": 6083
+    }
+  ]
+}

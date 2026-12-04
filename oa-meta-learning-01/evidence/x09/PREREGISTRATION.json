@@ -1,0 +1,24 @@
+{
+  "seed": 4182026,
+  "jar": "0b6b920034d8b73067f1b20364cfa7a0aa0001522a1516b99c3efb78e99a4f24",
+  "files": {
+    "student/X09.tsv": "ceaeee854bc10d97951efbad28c1b9f635507bde385062b1fdd4b7088ce762a2",
+    "teacher/ADD_BINARY.tsv": "90704695c69ee03c1da83111c33aa565712e72c2c719179a7c51c0ed6596e1b2",
+    "teacher/ADD_MUX.tsv": "24544ac2bdb056813224855417ab4fcd3484693b1928afa81ec8d0a7f300fb16",
+    "teacher/ADD_PARITY3.tsv": "4e3b5bf7ff4d7028bca6d02886267ecc36bb0733dc8f163a2a3bb53ebb03a9ec",
+    "teacher/BASE_ONLY.tsv": "2e83cfd920817cacfa2c6264299c84130b694d50aa3294b8aee81674328fb79a",
+    "teacher/training-ids.txt": "391b3a87477fcad171c1c957a9f8fb23df95fbd037384ac100aec5bc4ac5b94a",
+    "judge/gold.tsv": "7d72f40e10fb287982f01740c382034fb1ce6c25620ad07e4b1853787ab6c63c"
+  },
+  "modes": [
+    "FIXED",
+    "RANDOM",
+    "GLOBAL",
+    "CONTEXT"
+  ],
+  "same_action_and_cost_limit": 44,
+  "training_truth_tables_disjoint_from_holdout": true,
+  "heldout_truth_tables_unique": 16,
+  "feedback": "training only, equal number per legal action; +0.75 correct, -0.75 otherwise, minus candidate_count/200",
+  "frozen_model_comparisons": "same prior state for fixed, random, global/context; four fixed-action replays adjudicate whether a legal alternative existed. Formal run uses read-only policy with no approved teaching IDs."
+}

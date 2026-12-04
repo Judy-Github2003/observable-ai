@@ -1,0 +1,17 @@
+id	domain	status	value	reason	elapsed_ns
+x09-heldout-15	LOGIC	UNKNOWN		no_identified_program	303132400
+x09-heldout-02	LOGIC	OK	true		13721900
+x09-heldout-11	LOGIC	OK	false		6456400
+x09-heldout-03	LOGIC	OK	true		2734700
+x09-heldout-06	LOGIC	UNKNOWN		no_identified_program	2483300
+x09-heldout-13	LOGIC	UNKNOWN		no_identified_program	2508900
+x09-heldout-16	LOGIC	UNKNOWN		no_identified_program	2274700
+x09-heldout-10	LOGIC	OK	false		3190600
+x09-heldout-04	LOGIC	OK	false		2853300
+x09-heldout-14	LOGIC	UNKNOWN		no_identified_program	2491500
+x09-heldout-07	LOGIC	UNKNOWN		no_identified_program	2400200
+x09-heldout-01	LOGIC	OK	false		2746200
+x09-heldout-12	LOGIC	OK	true		3032300
+x09-heldout-09	LOGIC	OK	false		3969600
+x09-heldout-05	LOGIC	UNKNOWN		no_identified_program	3004100
+x09-heldout-08	LOGIC	UNKNOWN		no_identified_program	3307500

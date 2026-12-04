@@ -1,0 +1,17 @@
+id	family	independent_rule	cluster	probe	expected
+x09-heldout-01	unary	id	0011001100110011	5	false
+x09-heldout-02	unary	id	0000000011111111	13	true
+x09-heldout-03	unary	not	1010101010101010	2	true
+x09-heldout-04	unary	not	1100110011001100	7	false
+x09-heldout-05	binary	or	0101111101011111	6	true
+x09-heldout-06	binary	xor	0011001111001100	4	false
+x09-heldout-07	binary	nand	1111111110101010	1	true
+x09-heldout-08	binary	xnor	1010010110100101	12	false
+x09-heldout-09	parity	parity	0101101010100101	5	false
+x09-heldout-10	parity	parity	0011110011000011	6	false
+x09-heldout-11	parity	antiparity	1001011010010110	1	false
+x09-heldout-12	parity	antiparity	1100001100111100	10	true
+x09-heldout-13	mux	mux	0001000111011101	14	false
+x09-heldout-14	mux	mux	0011000000111111	11	true
+x09-heldout-15	mux	mux	0011001100001111	5	false
+x09-heldout-16	mux	mux	0011010100110101	14	false

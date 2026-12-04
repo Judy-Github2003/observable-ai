@@ -1,0 +1,191 @@
+{
+  "op": "if",
+  "condition": {
+    "op": "or",
+    "left": {
+      "op": "or",
+      "left": {
+        "op": "or",
+        "left": {
+          "op": "or",
+          "left": {
+            "op": "or",
+            "left": {
+              "op": "or",
+              "left": {
+                "op": "or",
+                "left": {
+                  "op": "or",
+                  "left": {
+                    "op": "or",
+                    "left": {
+                      "op": "eq",
+                      "left": {
+                        "op": "arg",
+                        "name": "reading",
+                        "type": "Int64"
+                      },
+                      "right": {
+                        "op": "const",
+                        "type": "Int64",
+                        "value": "7"
+                      }
+                    },
+                    "right": {
+                      "op": "eq",
+                      "left": {
+                        "op": "arg",
+                        "name": "reading",
+                        "type": "Int64"
+                      },
+                      "right": {
+                        "op": "const",
+                        "type": "Int64",
+                        "value": "15"
+                      }
+                    }
+                  },
+                  "right": {
+                    "op": "eq",
+                    "left": {
+                      "op": "arg",
+                      "name": "reading",
+                      "type": "Int64"
+                    },
+                    "right": {
+                      "op": "const",
+                      "type": "Int64",
+                      "value": "23"
+                    }
+                  }
+                },
+                "right": {
+                  "op": "eq",
+                  "left": {
+                    "op": "arg",
+                    "name": "reading",
+                    "type": "Int64"
+                  },
+                  "right": {
+                    "op": "const",
+                    "type": "Int64",
+                    "value": "-2"
+                  }
+                }
+              },
+              "right": {
+                "op": "eq",
+                "left": {
+                  "op": "arg",
+                  "name": "reading",
+                  "type": "Int64"
+                },
+                "right": {
+                  "op": "const",
+                  "type": "Int64",
+                  "value": "31"
+                }
+              }
+            },
+            "right": {
+              "op": "eq",
+              "left": {
+                "op": "arg",
+                "name": "reading",
+                "type": "Int64"
+              },
+              "right": {
+                "op": "const",
+                "type": "Int64",
+                "value": "41"
+              }
+            }
+          },
+          "right": {
+            "op": "eq",
+            "left": {
+              "op": "arg",
+              "name": "reading",
+              "type": "Int64"
+            },
+            "right": {
+              "op": "const",
+              "type": "Int64",
+              "value": "53"
+            }
+          }
+        },
+        "right": {
+          "op": "eq",
+          "left": {
+            "op": "arg",
+            "name": "reading",
+            "type": "Int64"
+          },
+          "right": {
+            "op": "const",
+            "type": "Int64",
+            "value": "67"
+          }
+        }
+      },
+      "right": {
+        "op": "eq",
+        "left": {
+          "op": "arg",
+          "name": "reading",
+          "type": "Int64"
+        },
+        "right": {
+          "op": "const",
+          "type": "Int64",
+          "value": "79"
+        }
+      }
+    },
+    "right": {
+      "op": "eq",
+      "left": {
+        "op": "arg",
+        "name": "reading",
+        "type": "Int64"
+      },
+      "right": {
+        "op": "const",
+        "type": "Int64",
+        "value": "83"
+      }
+    }
+  },
+  "then": {
+    "op": "const",
+    "type": "String",
+    "value": "amber"
+  },
+  "else": {
+    "op": "if",
+    "condition": {
+      "op": "eq",
+      "left": {
+        "op": "arg",
+        "name": "reading",
+        "type": "Int64"
+      },
+      "right": {
+        "op": "const",
+        "type": "Int64",
+        "value": "0"
+      }
+    },
+    "then": {
+      "op": "const",
+      "type": "String",
+      "value": "blue"
+    },
+    "else": {
+      "op": "const",
+      "type": "String",
+      "value": "neutral"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+run_id	seq	mechanism	version	event	inputs	output	reason	operation_id	parent_operation_id	producer_refs	output_ref	content_sha256
+cli	1	INPUT	oa-fusion-01r-v1	PRODUCED		cli/out/1		cli/op/1			cli/out/1	059ce56d9fdb986958beecab5c8b2ced3a0290ff8551688d49ff9c95c17b90dd
+cli	2	REQUEST	oa-fusion-01r-v1	INVOKED	cli/out/1			cli/op/2		cli/op/1		
+cli	3	B0-COMBINE	oa-fusion-01r-v1	PRODUCED	cli/out/1	cli/out/3	mode=PERSISTED|generated=0|plan=e069e8a9616507a546ec88e47d5916a345ccc36efc413136cd073b520b1abec3|bridge=tag	cli/op/3	cli/op/2	cli/op/1	cli/out/3	9c8d3dc90730ec299e210cb278eda3a0777c358a435673aee65668fe74065b08
+cli	4	CAPABILITY-SNAPSHOT	1	PRODUCED	cli/out/3	cli/out/4	id=A-typed|version=1|sha256=157fa457bfde160097a11f1da10cd69b1d6d656dada74360dfcdf825ae09ca04	cli/op/4	cli/op/2	cli/op/3	cli/out/4	173c4681b99e838595323e7356b627f0bbf972fa38009744268accecd9529e7d
+cli	5	B0-INTERPRET	1	CONSUMED	cli/out/4,cli/out/3,cli/out/1		id=A-typed|version=1|sha256=157fa457bfde160097a11f1da10cd69b1d6d656dada74360dfcdf825ae09ca04	cli/op/5	cli/op/2	cli/op/4,cli/op/3,cli/op/1		
+cli	6	B0-INTERPRET	1	PRODUCED	cli/out/4,cli/out/3,cli/out/1	cli/out/6	id=A-typed|version=1|sha256=157fa457bfde160097a11f1da10cd69b1d6d656dada74360dfcdf825ae09ca04	cli/op/6	cli/op/2	cli/op/4,cli/op/3,cli/op/1	cli/out/6	55b640a59d4312e19de466d9207499d8dbf6393fb418eb3d7d166f19a7da81a9
+cli	7	CAPABILITY-SNAPSHOT	1	PRODUCED	cli/out/3	cli/out/7	id=B-typed|version=1|sha256=064879576c64da0d440163ba5a229618a94f236c394e462ca6e7bf2eb56dcdfa	cli/op/7	cli/op/2	cli/op/3	cli/out/7	adb1df306c8f830f290417da57a14389d5615c7954bb5be70480a0d3344c6825
+cli	8	B0-INTERPRET	1	CONSUMED	cli/out/7,cli/out/3,cli/out/6		id=B-typed|version=1|sha256=064879576c64da0d440163ba5a229618a94f236c394e462ca6e7bf2eb56dcdfa	cli/op/8	cli/op/2	cli/op/7,cli/op/3,cli/op/6		
+cli	9	B0-INTERPRET	1	PRODUCED	cli/out/7,cli/out/3,cli/out/6	cli/out/9	id=B-typed|version=1|sha256=064879576c64da0d440163ba5a229618a94f236c394e462ca6e7bf2eb56dcdfa	cli/op/9	cli/op/2	cli/op/7,cli/op/3,cli/op/6	cli/out/9	9cf4538dae85120d1544bbb9011695ebebe3b3fbacb4c9e6be3b905220f1faff
+cli	10	B0-COMBINE	oa-fusion-01r-v1	CONSUMED	cli/out/3,cli/out/6,cli/out/9		mode=PERSISTED|generated=0|plan=e069e8a9616507a546ec88e47d5916a345ccc36efc413136cd073b520b1abec3	cli/op/10	cli/op/2	cli/op/3,cli/op/6,cli/op/9		
+cli	11	B0-COMBINE	oa-fusion-01r-v1	PRODUCED	cli/out/3,cli/out/6,cli/out/9	cli/out/11	mode=PERSISTED|generated=0|plan=e069e8a9616507a546ec88e47d5916a345ccc36efc413136cd073b520b1abec3	cli/op/11	cli/op/2	cli/op/3,cli/op/6,cli/op/9	cli/out/11	26e06e17f94c5539439a8d7569bdb5f4de3d012266b9053caf04b056ad1563b3
+cli	12	DELIVERY	oa-fusion-01r-v1	CONSUMED	cli/out/11			cli/op/12		cli/op/11		
+cli	13	DELIVERY	oa-fusion-01r-v1	PRODUCED	cli/out/11	cli/out/13		cli/op/13		cli/op/11	cli/out/13	d7389e51a7ab6c4c6d6820c195fbd390ee980fada4b1c0f2836f6ed81100f929
