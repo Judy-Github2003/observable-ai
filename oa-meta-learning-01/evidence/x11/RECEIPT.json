@@ -1,0 +1,16 @@
+{
+  "path": "dev/x11/20261204-062946-591347",
+  "accepted_development_cases": [
+    "x10-revoked-pinned-parent",
+    "x09-dev-probe-parity"
+  ],
+  "arms": 3,
+  "learning_gain": "NOT_TESTED",
+  "unobserved_P3_fields": [
+    "training effects",
+    "revision effectiveness",
+    "independent heldout improvement",
+    "misrepair"
+  ],
+  "output": "DIAGNOSTIC_ASSESSMENT.json"
+}

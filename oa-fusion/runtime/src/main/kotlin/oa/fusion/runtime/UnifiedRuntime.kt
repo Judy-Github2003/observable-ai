@@ -1,10 +1,12 @@
 // Codex, 2026-12-04. Integrate language projection, actual shared formal calculation and FDA edges.
+// Codex, 2026-12-04. Route candidate-only typed composition and action policy through normal tracing.
 package oa.fusion.runtime
 
 import oa.fusion.kernel.FormalKernel
 import oa.fusion.kernel.FormalResult
 import oa.fusion.kernel.HistoricalResearchKernel
 import oa.fusion.kernel.LearnedKernel
+import oa.fusion.kernel.X09StrategySession
 import oa.fusion.language.LanguageRuntime
 import oa.fusion.language.LanguageMode
 import oa.fusion.language.LanguageStatus
@@ -60,7 +62,8 @@ internal fun artifactId(kind: String, vararg data: String): String {
 
 class UnifiedRuntime(private val knowledge: FrozenKnowledge? = null, private val learner: LearnedKernel? = null,
                      private val exactRecall: ((String) -> String?)? = null,
-                     private val semanticMode: LanguageMode = LanguageMode.CONTEXTUAL) {
+                     private val semanticMode: LanguageMode = LanguageMode.CONTEXTUAL,
+                     private val x09: X09StrategySession? = null) {
     private val chartCalls = AtomicLong()
     private val chartCallsOnThread = ThreadLocal.withInitial { 0L }
 
@@ -116,7 +119,10 @@ class UnifiedRuntime(private val knowledge: FrozenKnowledge? = null, private val
         val prefix = predicatePrefix(request)
         val source = request.text.trim()
         val result = trace.within("REQUEST", listOf(input)) {
-          historicalGoal(request, disabled, input, trace) ?: if (prefix != null && source.startsWith(prefix, ignoreCase = true)) {
+          if (source.startsWith("compose ", ignoreCase = true) && prefix != null) {
+            return@within resolveComposition(source, learner, disabled, input, trace)
+          }
+          historicalGoal(request, disabled, input, trace, x09, runId) ?: if (prefix != null && source.startsWith(prefix, ignoreCase = true)) {
             val goal = parseGoal(source.substring(prefix.length))
             if (goal == null) RunResult("REJECTED", reason = "PREDICATE_GOAL_SYNTAX")
             else resolveGoal(goal, request is RunRequest.Math, learner, disabled, input, trace)

@@ -1,0 +1,1407 @@
+{
+  "status": "COMPLETE",
+  "jar_sha256": "0b6b920034d8b73067f1b20364cfa7a0aa0001522a1516b99c3efb78e99a4f24",
+  "modes": {
+    "FIXED": {
+      "correct": 8,
+      "cases": 16,
+      "statuses": {
+        "UNKNOWN": 8,
+        "OK": 8
+      },
+      "families": {
+        "unary": [
+          4,
+          4
+        ],
+        "binary": [
+          4,
+          4
+        ],
+        "parity": [
+          0,
+          4
+        ],
+        "mux": [
+          0,
+          4
+        ]
+      },
+      "actions": {
+        "ADD_BINARY": 16
+      },
+      "candidate_total": 704,
+      "recoverable_selection_failures": 8,
+      "no_correct_legal_action": 0,
+      "incorrect_commits": 0,
+      "feedback_cost_during_eval": 0,
+      "per_case": [
+        {
+          "id": "x09-heldout-15",
+          "family": "mux",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_BINARY",
+          "version": 32,
+          "snapshot": "",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 44,
+          "remaining": 0,
+          "public_task_sha256": "d99f70fdbe705b99b365d782a0cc1c07057b0971a70dc95785b98f366854909e",
+          "working_legal_actions": [
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-02",
+          "family": "unary",
+          "success": true,
+          "status": "OK",
+          "observed": "true",
+          "reason": "",
+          "action": "ADD_BINARY",
+          "version": 32,
+          "snapshot": "",
+          "context": "FIT/MID/CHANGING",
+          "candidates": 44,
+          "remaining": 1,
+          "public_task_sha256": "a6db1c2f55c232521a6a3171823899465caf41a41ab2fa071a057200f33f1be9",
+          "working_legal_actions": [
+            "BASE_ONLY",
+            "ADD_BINARY",
+            "ADD_PARITY3",
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-11",
+          "family": "parity",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_BINARY",
+          "version": 32,
+          "snapshot": "",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 44,
+          "remaining": 0,
+          "public_task_sha256": "e2662381edde5e306802a5ae4b249c0262416d5cddedd1e6e31a4542c1225629",
+          "working_legal_actions": [
+            "ADD_PARITY3"
+          ]
+        },
+        {
+          "id": "x09-heldout-03",
+          "family": "unary",
+          "success": true,
+          "status": "OK",
+          "observed": "true",
+          "reason": "",
+          "action": "ADD_BINARY",
+          "version": 32,
+          "snapshot": "",
+          "context": "FIT/MID/CHANGING",
+          "candidates": 44,
+          "remaining": 1,
+          "public_task_sha256": "75298d32dc4b61e83a0fb77f2c53ecd36a4d9f56d518ad181b601878f539f23e",
+          "working_legal_actions": [
+            "BASE_ONLY",
+            "ADD_BINARY",
+            "ADD_PARITY3",
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-06",
+          "family": "binary",
+          "success": true,
+          "status": "OK",
+          "observed": "false",
+          "reason": "",
+          "action": "ADD_BINARY",
+          "version": 32,
+          "snapshot": "",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 44,
+          "remaining": 1,
+          "public_task_sha256": "bec9e41aba7e4ba875f834f2458bdb6300ce6c17f1a52e64af57cd8fc44941ef",
+          "working_legal_actions": [
+            "ADD_BINARY"
+          ]
+        },
+        {
+          "id": "x09-heldout-13",
+          "family": "mux",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_BINARY",
+          "version": 32,
+          "snapshot": "",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 44,
+          "remaining": 0,
+          "public_task_sha256": "93b79ad3a6f2b206b4b0dc82013e654467942e5c650085967cbc1261230eb7cd",
+          "working_legal_actions": [
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-16",
+          "family": "mux",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_BINARY",
+          "version": 32,
+          "snapshot": "",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 44,
+          "remaining": 0,
+          "public_task_sha256": "e3dfbcc450efe896c66c49a15d2e36a63268da104937bb52ccb8479cc9543fdd",
+          "working_legal_actions": [
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-10",
+          "family": "parity",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_BINARY",
+          "version": 32,
+          "snapshot": "",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 44,
+          "remaining": 0,
+          "public_task_sha256": "34f9d0f5e2748bf7fcdc2aaea4d1b02670eedd00b3d8528c2f72ecba25249c2d",
+          "working_legal_actions": [
+            "ADD_PARITY3"
+          ]
+        },
+        {
+          "id": "x09-heldout-04",
+          "family": "unary",
+          "success": true,
+          "status": "OK",
+          "observed": "false",
+          "reason": "",
+          "action": "ADD_BINARY",
+          "version": 32,
+          "snapshot": "",
+          "context": "FIT/MID/CHANGING",
+          "candidates": 44,
+          "remaining": 1,
+          "public_task_sha256": "62452bd5ab85b43a316daceaaed8b2d2d40fae0076b69e3dff2ec83ff2c1dfa9",
+          "working_legal_actions": [
+            "BASE_ONLY",
+            "ADD_BINARY",
+            "ADD_PARITY3",
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-14",
+          "family": "mux",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_BINARY",
+          "version": 32,
+          "snapshot": "",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 44,
+          "remaining": 0,
+          "public_task_sha256": "8327af4b8c7139f235d8417c4a3300e03542d9132f503768b95f4cda2d552616",
+          "working_legal_actions": [
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-07",
+          "family": "binary",
+          "success": true,
+          "status": "OK",
+          "observed": "true",
+          "reason": "",
+          "action": "ADD_BINARY",
+          "version": 32,
+          "snapshot": "",
+          "context": "GAP/HIGH/CHANGING",
+          "candidates": 44,
+          "remaining": 1,
+          "public_task_sha256": "38aa8a89b68f41c3b1418f01c49731921fb6a28cd9a582652ec82d3f30001398",
+          "working_legal_actions": [
+            "ADD_BINARY"
+          ]
+        },
+        {
+          "id": "x09-heldout-01",
+          "family": "unary",
+          "success": true,
+          "status": "OK",
+          "observed": "false",
+          "reason": "",
+          "action": "ADD_BINARY",
+          "version": 32,
+          "snapshot": "",
+          "context": "FIT/MID/CHANGING",
+          "candidates": 44,
+          "remaining": 1,
+          "public_task_sha256": "a0323bc077487b9539c2f38d4b8f6e66a70a5dcaad8b1e15531ffeda65d028ae",
+          "working_legal_actions": [
+            "BASE_ONLY",
+            "ADD_BINARY",
+            "ADD_PARITY3",
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-12",
+          "family": "parity",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_BINARY",
+          "version": 32,
+          "snapshot": "",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 44,
+          "remaining": 0,
+          "public_task_sha256": "800200b507f5070e01c96d841ddc443aec15ed1566dd6d4fc7f0dd1cc233f662",
+          "working_legal_actions": [
+            "ADD_PARITY3"
+          ]
+        },
+        {
+          "id": "x09-heldout-09",
+          "family": "parity",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_BINARY",
+          "version": 32,
+          "snapshot": "",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 44,
+          "remaining": 0,
+          "public_task_sha256": "3528413f7eeb42e03a53c0a673389fbd06303dcb07ab58d9c10b71eca8638f75",
+          "working_legal_actions": [
+            "ADD_PARITY3"
+          ]
+        },
+        {
+          "id": "x09-heldout-05",
+          "family": "binary",
+          "success": true,
+          "status": "OK",
+          "observed": "true",
+          "reason": "",
+          "action": "ADD_BINARY",
+          "version": 32,
+          "snapshot": "",
+          "context": "GAP/HIGH/CHANGING",
+          "candidates": 44,
+          "remaining": 1,
+          "public_task_sha256": "bdeefcb335fc62bfac23848eb6ebeea3d478ba2e0b4357dae68cee73538875f6",
+          "working_legal_actions": [
+            "ADD_BINARY"
+          ]
+        },
+        {
+          "id": "x09-heldout-08",
+          "family": "binary",
+          "success": true,
+          "status": "OK",
+          "observed": "false",
+          "reason": "",
+          "action": "ADD_BINARY",
+          "version": 32,
+          "snapshot": "",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 44,
+          "remaining": 1,
+          "public_task_sha256": "b7ce14a39ffa7982198c3d4b8e1043d602a151ea1a042456e6558dd12cd55a4e",
+          "working_legal_actions": [
+            "ADD_BINARY"
+          ]
+        }
+      ],
+      "exit": 0,
+      "wall_ms": 686.27,
+      "resources": "cpu_nanos=937500000 peak_heap_bytes=11884512 chart_attempts=0"
+    },
+    "RANDOM": {
+      "correct": 6,
+      "cases": 16,
+      "statuses": {
+        "UNKNOWN": 10,
+        "OK": 6
+      },
+      "families": {
+        "unary": [
+          4,
+          4
+        ],
+        "binary": [
+          1,
+          4
+        ],
+        "parity": [
+          1,
+          4
+        ],
+        "mux": [
+          0,
+          4
+        ]
+      },
+      "actions": {
+        "BASE_ONLY": 5,
+        "ADD_BINARY": 4,
+        "ADD_MUX": 2,
+        "ADD_PARITY3": 5
+      },
+      "candidate_total": 360,
+      "recoverable_selection_failures": 10,
+      "no_correct_legal_action": 0,
+      "incorrect_commits": 0,
+      "feedback_cost_during_eval": 0,
+      "per_case": [
+        {
+          "id": "x09-heldout-15",
+          "family": "mux",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "BASE_ONLY",
+          "version": 32,
+          "snapshot": "",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 8,
+          "remaining": 0,
+          "public_task_sha256": "d99f70fdbe705b99b365d782a0cc1c07057b0971a70dc95785b98f366854909e",
+          "working_legal_actions": [
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-02",
+          "family": "unary",
+          "success": true,
+          "status": "OK",
+          "observed": "true",
+          "reason": "",
+          "action": "BASE_ONLY",
+          "version": 32,
+          "snapshot": "",
+          "context": "FIT/MID/CHANGING",
+          "candidates": 8,
+          "remaining": 1,
+          "public_task_sha256": "a6db1c2f55c232521a6a3171823899465caf41a41ab2fa071a057200f33f1be9",
+          "working_legal_actions": [
+            "BASE_ONLY",
+            "ADD_BINARY",
+            "ADD_PARITY3",
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-11",
+          "family": "parity",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_BINARY",
+          "version": 32,
+          "snapshot": "",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 44,
+          "remaining": 0,
+          "public_task_sha256": "e2662381edde5e306802a5ae4b249c0262416d5cddedd1e6e31a4542c1225629",
+          "working_legal_actions": [
+            "ADD_PARITY3"
+          ]
+        },
+        {
+          "id": "x09-heldout-03",
+          "family": "unary",
+          "success": true,
+          "status": "OK",
+          "observed": "true",
+          "reason": "",
+          "action": "ADD_BINARY",
+          "version": 32,
+          "snapshot": "",
+          "context": "FIT/MID/CHANGING",
+          "candidates": 44,
+          "remaining": 1,
+          "public_task_sha256": "75298d32dc4b61e83a0fb77f2c53ecd36a4d9f56d518ad181b601878f539f23e",
+          "working_legal_actions": [
+            "BASE_ONLY",
+            "ADD_BINARY",
+            "ADD_PARITY3",
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-06",
+          "family": "binary",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_MUX",
+          "version": 32,
+          "snapshot": "",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 32,
+          "remaining": 0,
+          "public_task_sha256": "bec9e41aba7e4ba875f834f2458bdb6300ce6c17f1a52e64af57cd8fc44941ef",
+          "working_legal_actions": [
+            "ADD_BINARY"
+          ]
+        },
+        {
+          "id": "x09-heldout-13",
+          "family": "mux",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 0,
+          "public_task_sha256": "93b79ad3a6f2b206b4b0dc82013e654467942e5c650085967cbc1261230eb7cd",
+          "working_legal_actions": [
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-16",
+          "family": "mux",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_BINARY",
+          "version": 32,
+          "snapshot": "",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 44,
+          "remaining": 0,
+          "public_task_sha256": "e3dfbcc450efe896c66c49a15d2e36a63268da104937bb52ccb8479cc9543fdd",
+          "working_legal_actions": [
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-10",
+          "family": "parity",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "BASE_ONLY",
+          "version": 32,
+          "snapshot": "",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 8,
+          "remaining": 0,
+          "public_task_sha256": "34f9d0f5e2748bf7fcdc2aaea4d1b02670eedd00b3d8528c2f72ecba25249c2d",
+          "working_legal_actions": [
+            "ADD_PARITY3"
+          ]
+        },
+        {
+          "id": "x09-heldout-04",
+          "family": "unary",
+          "success": true,
+          "status": "OK",
+          "observed": "false",
+          "reason": "",
+          "action": "BASE_ONLY",
+          "version": 32,
+          "snapshot": "",
+          "context": "FIT/MID/CHANGING",
+          "candidates": 8,
+          "remaining": 1,
+          "public_task_sha256": "62452bd5ab85b43a316daceaaed8b2d2d40fae0076b69e3dff2ec83ff2c1dfa9",
+          "working_legal_actions": [
+            "BASE_ONLY",
+            "ADD_BINARY",
+            "ADD_PARITY3",
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-14",
+          "family": "mux",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 0,
+          "public_task_sha256": "8327af4b8c7139f235d8417c4a3300e03542d9132f503768b95f4cda2d552616",
+          "working_legal_actions": [
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-07",
+          "family": "binary",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "",
+          "context": "GAP/HIGH/CHANGING",
+          "candidates": 16,
+          "remaining": 0,
+          "public_task_sha256": "38aa8a89b68f41c3b1418f01c49731921fb6a28cd9a582652ec82d3f30001398",
+          "working_legal_actions": [
+            "ADD_BINARY"
+          ]
+        },
+        {
+          "id": "x09-heldout-01",
+          "family": "unary",
+          "success": true,
+          "status": "OK",
+          "observed": "false",
+          "reason": "",
+          "action": "ADD_MUX",
+          "version": 32,
+          "snapshot": "",
+          "context": "FIT/MID/CHANGING",
+          "candidates": 32,
+          "remaining": 1,
+          "public_task_sha256": "a0323bc077487b9539c2f38d4b8f6e66a70a5dcaad8b1e15531ffeda65d028ae",
+          "working_legal_actions": [
+            "BASE_ONLY",
+            "ADD_BINARY",
+            "ADD_PARITY3",
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-12",
+          "family": "parity",
+          "success": true,
+          "status": "OK",
+          "observed": "true",
+          "reason": "",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 1,
+          "public_task_sha256": "800200b507f5070e01c96d841ddc443aec15ed1566dd6d4fc7f0dd1cc233f662",
+          "working_legal_actions": [
+            "ADD_PARITY3"
+          ]
+        },
+        {
+          "id": "x09-heldout-09",
+          "family": "parity",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "BASE_ONLY",
+          "version": 32,
+          "snapshot": "",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 8,
+          "remaining": 0,
+          "public_task_sha256": "3528413f7eeb42e03a53c0a673389fbd06303dcb07ab58d9c10b71eca8638f75",
+          "working_legal_actions": [
+            "ADD_PARITY3"
+          ]
+        },
+        {
+          "id": "x09-heldout-05",
+          "family": "binary",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "",
+          "context": "GAP/HIGH/CHANGING",
+          "candidates": 16,
+          "remaining": 0,
+          "public_task_sha256": "bdeefcb335fc62bfac23848eb6ebeea3d478ba2e0b4357dae68cee73538875f6",
+          "working_legal_actions": [
+            "ADD_BINARY"
+          ]
+        },
+        {
+          "id": "x09-heldout-08",
+          "family": "binary",
+          "success": true,
+          "status": "OK",
+          "observed": "false",
+          "reason": "",
+          "action": "ADD_BINARY",
+          "version": 32,
+          "snapshot": "",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 44,
+          "remaining": 1,
+          "public_task_sha256": "b7ce14a39ffa7982198c3d4b8e1043d602a151ea1a042456e6558dd12cd55a4e",
+          "working_legal_actions": [
+            "ADD_BINARY"
+          ]
+        }
+      ],
+      "exit": 0,
+      "wall_ms": 643.88,
+      "resources": "cpu_nanos=828125000 peak_heap_bytes=11882272 chart_attempts=0"
+    },
+    "GLOBAL": {
+      "correct": 8,
+      "cases": 16,
+      "statuses": {
+        "UNKNOWN": 8,
+        "OK": 8
+      },
+      "families": {
+        "unary": [
+          4,
+          4
+        ],
+        "binary": [
+          0,
+          4
+        ],
+        "parity": [
+          4,
+          4
+        ],
+        "mux": [
+          0,
+          4
+        ]
+      },
+      "actions": {
+        "ADD_PARITY3": 16
+      },
+      "candidate_total": 256,
+      "recoverable_selection_failures": 8,
+      "no_correct_legal_action": 0,
+      "incorrect_commits": 0,
+      "feedback_cost_during_eval": 0,
+      "per_case": [
+        {
+          "id": "x09-heldout-15",
+          "family": "mux",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 0,
+          "public_task_sha256": "d99f70fdbe705b99b365d782a0cc1c07057b0971a70dc95785b98f366854909e",
+          "working_legal_actions": [
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-02",
+          "family": "unary",
+          "success": true,
+          "status": "OK",
+          "observed": "true",
+          "reason": "",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "FIT/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 1,
+          "public_task_sha256": "a6db1c2f55c232521a6a3171823899465caf41a41ab2fa071a057200f33f1be9",
+          "working_legal_actions": [
+            "BASE_ONLY",
+            "ADD_BINARY",
+            "ADD_PARITY3",
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-11",
+          "family": "parity",
+          "success": true,
+          "status": "OK",
+          "observed": "false",
+          "reason": "",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 1,
+          "public_task_sha256": "e2662381edde5e306802a5ae4b249c0262416d5cddedd1e6e31a4542c1225629",
+          "working_legal_actions": [
+            "ADD_PARITY3"
+          ]
+        },
+        {
+          "id": "x09-heldout-03",
+          "family": "unary",
+          "success": true,
+          "status": "OK",
+          "observed": "true",
+          "reason": "",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "FIT/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 1,
+          "public_task_sha256": "75298d32dc4b61e83a0fb77f2c53ecd36a4d9f56d518ad181b601878f539f23e",
+          "working_legal_actions": [
+            "BASE_ONLY",
+            "ADD_BINARY",
+            "ADD_PARITY3",
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-06",
+          "family": "binary",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 0,
+          "public_task_sha256": "bec9e41aba7e4ba875f834f2458bdb6300ce6c17f1a52e64af57cd8fc44941ef",
+          "working_legal_actions": [
+            "ADD_BINARY"
+          ]
+        },
+        {
+          "id": "x09-heldout-13",
+          "family": "mux",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 0,
+          "public_task_sha256": "93b79ad3a6f2b206b4b0dc82013e654467942e5c650085967cbc1261230eb7cd",
+          "working_legal_actions": [
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-16",
+          "family": "mux",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 0,
+          "public_task_sha256": "e3dfbcc450efe896c66c49a15d2e36a63268da104937bb52ccb8479cc9543fdd",
+          "working_legal_actions": [
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-10",
+          "family": "parity",
+          "success": true,
+          "status": "OK",
+          "observed": "false",
+          "reason": "",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 1,
+          "public_task_sha256": "34f9d0f5e2748bf7fcdc2aaea4d1b02670eedd00b3d8528c2f72ecba25249c2d",
+          "working_legal_actions": [
+            "ADD_PARITY3"
+          ]
+        },
+        {
+          "id": "x09-heldout-04",
+          "family": "unary",
+          "success": true,
+          "status": "OK",
+          "observed": "false",
+          "reason": "",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "FIT/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 1,
+          "public_task_sha256": "62452bd5ab85b43a316daceaaed8b2d2d40fae0076b69e3dff2ec83ff2c1dfa9",
+          "working_legal_actions": [
+            "BASE_ONLY",
+            "ADD_BINARY",
+            "ADD_PARITY3",
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-14",
+          "family": "mux",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 0,
+          "public_task_sha256": "8327af4b8c7139f235d8417c4a3300e03542d9132f503768b95f4cda2d552616",
+          "working_legal_actions": [
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-07",
+          "family": "binary",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "GAP/HIGH/CHANGING",
+          "candidates": 16,
+          "remaining": 0,
+          "public_task_sha256": "38aa8a89b68f41c3b1418f01c49731921fb6a28cd9a582652ec82d3f30001398",
+          "working_legal_actions": [
+            "ADD_BINARY"
+          ]
+        },
+        {
+          "id": "x09-heldout-01",
+          "family": "unary",
+          "success": true,
+          "status": "OK",
+          "observed": "false",
+          "reason": "",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "FIT/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 1,
+          "public_task_sha256": "a0323bc077487b9539c2f38d4b8f6e66a70a5dcaad8b1e15531ffeda65d028ae",
+          "working_legal_actions": [
+            "BASE_ONLY",
+            "ADD_BINARY",
+            "ADD_PARITY3",
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-12",
+          "family": "parity",
+          "success": true,
+          "status": "OK",
+          "observed": "true",
+          "reason": "",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 1,
+          "public_task_sha256": "800200b507f5070e01c96d841ddc443aec15ed1566dd6d4fc7f0dd1cc233f662",
+          "working_legal_actions": [
+            "ADD_PARITY3"
+          ]
+        },
+        {
+          "id": "x09-heldout-09",
+          "family": "parity",
+          "success": true,
+          "status": "OK",
+          "observed": "false",
+          "reason": "",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 1,
+          "public_task_sha256": "3528413f7eeb42e03a53c0a673389fbd06303dcb07ab58d9c10b71eca8638f75",
+          "working_legal_actions": [
+            "ADD_PARITY3"
+          ]
+        },
+        {
+          "id": "x09-heldout-05",
+          "family": "binary",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "GAP/HIGH/CHANGING",
+          "candidates": 16,
+          "remaining": 0,
+          "public_task_sha256": "bdeefcb335fc62bfac23848eb6ebeea3d478ba2e0b4357dae68cee73538875f6",
+          "working_legal_actions": [
+            "ADD_BINARY"
+          ]
+        },
+        {
+          "id": "x09-heldout-08",
+          "family": "binary",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 0,
+          "public_task_sha256": "b7ce14a39ffa7982198c3d4b8e1043d602a151ea1a042456e6558dd12cd55a4e",
+          "working_legal_actions": [
+            "ADD_BINARY"
+          ]
+        }
+      ],
+      "exit": 0,
+      "wall_ms": 579.25,
+      "resources": "cpu_nanos=671875000 peak_heap_bytes=11868960 chart_attempts=0"
+    },
+    "CONTEXT": {
+      "correct": 8,
+      "cases": 16,
+      "statuses": {
+        "UNKNOWN": 8,
+        "OK": 8
+      },
+      "families": {
+        "unary": [
+          4,
+          4
+        ],
+        "binary": [
+          0,
+          4
+        ],
+        "parity": [
+          4,
+          4
+        ],
+        "mux": [
+          0,
+          4
+        ]
+      },
+      "actions": {
+        "ADD_PARITY3": 16
+      },
+      "candidate_total": 256,
+      "recoverable_selection_failures": 8,
+      "no_correct_legal_action": 0,
+      "incorrect_commits": 0,
+      "feedback_cost_during_eval": 0,
+      "per_case": [
+        {
+          "id": "x09-heldout-15",
+          "family": "mux",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 0,
+          "public_task_sha256": "d99f70fdbe705b99b365d782a0cc1c07057b0971a70dc95785b98f366854909e",
+          "working_legal_actions": [
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-02",
+          "family": "unary",
+          "success": true,
+          "status": "OK",
+          "observed": "true",
+          "reason": "",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "FIT/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 1,
+          "public_task_sha256": "a6db1c2f55c232521a6a3171823899465caf41a41ab2fa071a057200f33f1be9",
+          "working_legal_actions": [
+            "BASE_ONLY",
+            "ADD_BINARY",
+            "ADD_PARITY3",
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-11",
+          "family": "parity",
+          "success": true,
+          "status": "OK",
+          "observed": "false",
+          "reason": "",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 1,
+          "public_task_sha256": "e2662381edde5e306802a5ae4b249c0262416d5cddedd1e6e31a4542c1225629",
+          "working_legal_actions": [
+            "ADD_PARITY3"
+          ]
+        },
+        {
+          "id": "x09-heldout-03",
+          "family": "unary",
+          "success": true,
+          "status": "OK",
+          "observed": "true",
+          "reason": "",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "FIT/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 1,
+          "public_task_sha256": "75298d32dc4b61e83a0fb77f2c53ecd36a4d9f56d518ad181b601878f539f23e",
+          "working_legal_actions": [
+            "BASE_ONLY",
+            "ADD_BINARY",
+            "ADD_PARITY3",
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-06",
+          "family": "binary",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 0,
+          "public_task_sha256": "bec9e41aba7e4ba875f834f2458bdb6300ce6c17f1a52e64af57cd8fc44941ef",
+          "working_legal_actions": [
+            "ADD_BINARY"
+          ]
+        },
+        {
+          "id": "x09-heldout-13",
+          "family": "mux",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 0,
+          "public_task_sha256": "93b79ad3a6f2b206b4b0dc82013e654467942e5c650085967cbc1261230eb7cd",
+          "working_legal_actions": [
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-16",
+          "family": "mux",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 0,
+          "public_task_sha256": "e3dfbcc450efe896c66c49a15d2e36a63268da104937bb52ccb8479cc9543fdd",
+          "working_legal_actions": [
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-10",
+          "family": "parity",
+          "success": true,
+          "status": "OK",
+          "observed": "false",
+          "reason": "",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 1,
+          "public_task_sha256": "34f9d0f5e2748bf7fcdc2aaea4d1b02670eedd00b3d8528c2f72ecba25249c2d",
+          "working_legal_actions": [
+            "ADD_PARITY3"
+          ]
+        },
+        {
+          "id": "x09-heldout-04",
+          "family": "unary",
+          "success": true,
+          "status": "OK",
+          "observed": "false",
+          "reason": "",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "FIT/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 1,
+          "public_task_sha256": "62452bd5ab85b43a316daceaaed8b2d2d40fae0076b69e3dff2ec83ff2c1dfa9",
+          "working_legal_actions": [
+            "BASE_ONLY",
+            "ADD_BINARY",
+            "ADD_PARITY3",
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-14",
+          "family": "mux",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 0,
+          "public_task_sha256": "8327af4b8c7139f235d8417c4a3300e03542d9132f503768b95f4cda2d552616",
+          "working_legal_actions": [
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-07",
+          "family": "binary",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "GAP/HIGH/CHANGING",
+          "candidates": 16,
+          "remaining": 0,
+          "public_task_sha256": "38aa8a89b68f41c3b1418f01c49731921fb6a28cd9a582652ec82d3f30001398",
+          "working_legal_actions": [
+            "ADD_BINARY"
+          ]
+        },
+        {
+          "id": "x09-heldout-01",
+          "family": "unary",
+          "success": true,
+          "status": "OK",
+          "observed": "false",
+          "reason": "",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "FIT/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 1,
+          "public_task_sha256": "a0323bc077487b9539c2f38d4b8f6e66a70a5dcaad8b1e15531ffeda65d028ae",
+          "working_legal_actions": [
+            "BASE_ONLY",
+            "ADD_BINARY",
+            "ADD_PARITY3",
+            "ADD_MUX"
+          ]
+        },
+        {
+          "id": "x09-heldout-12",
+          "family": "parity",
+          "success": true,
+          "status": "OK",
+          "observed": "true",
+          "reason": "",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 1,
+          "public_task_sha256": "800200b507f5070e01c96d841ddc443aec15ed1566dd6d4fc7f0dd1cc233f662",
+          "working_legal_actions": [
+            "ADD_PARITY3"
+          ]
+        },
+        {
+          "id": "x09-heldout-09",
+          "family": "parity",
+          "success": true,
+          "status": "OK",
+          "observed": "false",
+          "reason": "",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 1,
+          "public_task_sha256": "3528413f7eeb42e03a53c0a673389fbd06303dcb07ab58d9c10b71eca8638f75",
+          "working_legal_actions": [
+            "ADD_PARITY3"
+          ]
+        },
+        {
+          "id": "x09-heldout-05",
+          "family": "binary",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "GAP/HIGH/CHANGING",
+          "candidates": 16,
+          "remaining": 0,
+          "public_task_sha256": "bdeefcb335fc62bfac23848eb6ebeea3d478ba2e0b4357dae68cee73538875f6",
+          "working_legal_actions": [
+            "ADD_BINARY"
+          ]
+        },
+        {
+          "id": "x09-heldout-08",
+          "family": "binary",
+          "success": false,
+          "status": "UNKNOWN",
+          "observed": "",
+          "reason": "no_identified_program",
+          "action": "ADD_PARITY3",
+          "version": 32,
+          "snapshot": "87fd51789083ee136e1416ab19700dbcdb5b0c46058b8edaa1e4c8febbe8efd4",
+          "context": "GAP/MID/CHANGING",
+          "candidates": 16,
+          "remaining": 0,
+          "public_task_sha256": "b7ce14a39ffa7982198c3d4b8e1043d602a151ea1a042456e6558dd12cd55a4e",
+          "working_legal_actions": [
+            "ADD_BINARY"
+          ]
+        }
+      ],
+      "exit": 0,
+      "wall_ms": 651.93,
+      "resources": "cpu_nanos=562500000 peak_heap_bytes=11991664 chart_attempts=0"
+    }
+  },
+  "training": {
+    "BASE_ONLY": {
+      "correct": 2,
+      "queries": 8,
+      "candidate_total": 64,
+      "exit": 0,
+      "wall_ms": 678.34,
+      "resources": "cpu_nanos=734375000 peak_heap_bytes=10737952 chart_attempts=0"
+    },
+    "ADD_BINARY": {
+      "correct": 4,
+      "queries": 8,
+      "candidate_total": 352,
+      "exit": 0,
+      "wall_ms": 936.83,
+      "resources": "cpu_nanos=656250000 peak_heap_bytes=10781904 chart_attempts=0"
+    },
+    "ADD_PARITY3": {
+      "correct": 4,
+      "queries": 8,
+      "candidate_total": 128,
+      "exit": 0,
+      "wall_ms": 814.5,
+      "resources": "cpu_nanos=750000000 peak_heap_bytes=10795296 chart_attempts=0"
+    },
+    "ADD_MUX": {
+      "correct": 4,
+      "queries": 8,
+      "candidate_total": 256,
+      "exit": 0,
+      "wall_ms": 647.69,
+      "resources": "cpu_nanos=843750000 peak_heap_bytes=10729760 chart_attempts=0"
+    }
+  },
+  "training_feedback_cost": 32,
+  "training_feedback_process": {
+    "exit": 0,
+    "wall_ms": 1113.72,
+    "resources": "cpu_nanos=765625000 peak_heap_bytes=10728352 chart_attempts=0"
+  },
+  "policy_readonly_sha256": "b2701ca90a060e0de8f2081e5e8dd8cfcb26df0d48b654df9c3e9597d4c31a9c",
+  "inference_limit": "16 unique held-out truth tables, not a population-wide policy gain; task-specific search-space and feedback history matter."
+}

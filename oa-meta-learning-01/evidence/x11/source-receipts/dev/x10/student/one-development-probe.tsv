@@ -1,0 +1,2 @@
+id	domain	args
+lifecycle-1	LOGIC	compose accessMetric(reading=i64:7,armed=bool:true) -> Bool3

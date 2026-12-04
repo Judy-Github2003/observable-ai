@@ -1,0 +1,40 @@
+{
+  "scope": "DEVELOPMENT_ONLY",
+  "cases": [
+    {
+      "case_id": "x10-revoked-pinned-parent",
+      "scope": "DEVELOPMENT_ONLY",
+      "experiment": "X10_PARENT_WITHDRAWAL",
+      "request_sha256": "42a1d1f80d369609b136f07ffcdee35ac1cca72bd0bed3a7cc21f352dd14fc1d",
+      "expected_value": "true",
+      "files": {
+        "baseline": "dev/x10/measure/A-plus-B/active-v1.stdout.txt",
+        "fault": "dev/x10/measure/A-plus-B/invalidated.stdout.txt",
+        "comparison": "dev/x10/measure/A-plus-B/restored-C.stdout.txt",
+        "withdrawal": "dev/x10/measure/A-plus-B/revoke-A1.stdout.txt",
+        "restore": "dev/x10/measure/A-plus-B/restore-A2.stdout.txt",
+        "old_pin": "dev/x10/measure/A-plus-B/old-C-still-invalid.stdout.txt",
+        "recomposition": "dev/x10/measure/A-plus-B/persist-C-2.stdout.txt"
+      }
+    },
+    {
+      "case_id": "x09-dev-probe-parity",
+      "scope": "DEVELOPMENT_ONLY",
+      "experiment": "X09_ALTERNATIVE_ACTION",
+      "request_sha256": "52a3b452c657a0240d22f3061ab207b025e5c2666b9b739ff4b8e5ed98455906",
+      "expected_value": "true",
+      "files": {
+        "baseline": "dev/x09/dev-20261204-062558-881922/probe_counterfactual_add_parity3.pred.tsv",
+        "fault": "dev/x09/dev-20261204-062558-881922/probe_fixed.pred.tsv",
+        "comparison": "dev/x09/dev-20261204-062558-881922/probe_counterfactual_add_parity3.pred.tsv",
+        "fault_trace": "dev/x09/dev-20261204-062558-881922/probe_fixed.trace.tsv",
+        "comparison_trace": "dev/x09/dev-20261204-062558-881922/probe_counterfactual_add_parity3.trace.tsv"
+      },
+      "rows": {
+        "baseline": "dev-probe-parity",
+        "fault": "dev-probe-parity",
+        "comparison": "dev-probe-parity"
+      }
+    }
+  ]
+}

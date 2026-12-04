@@ -1,3 +1,4 @@
+// 修改：Codex，2026-12-04，X10 增加显式启用的两步类型组合搜索。
 // 修改：Codex，2026-12-04，为 OA-FUSION-01 增加单独受限的 If/Let 枚举，保留历史默认搜索。
 // 本文件实现：DeepSeek Harness（本会话），2026-11-05。
 // 原因：B0 M3-1a 有界、确定性、强类型候选枚举；只从已激活能力、IR 原语和公开字段/常量组合，不读隐藏 oracle。
@@ -9,6 +10,10 @@ const val COMPOSER_SOURCE = "composer_bounded_search"
 
 /** 合成时的临时能力 ID；只用于类型检查，不写入注册表。 */
 private const val COMPOSER_CANDIDATE_ID = "__candidate"
+private const val PIPELINE_BINDINGS = 8
+private const val PIPELINE_ATTEMPTS = 256
+
+internal data class PipelineCandidates(val plans: List<ComposedCandidate>, val generated: Int, val truncated: Boolean)
 
 data class ComposeBudget(
     /** 组合层数上限（叶子算第 1 层）。 */
@@ -74,6 +79,58 @@ data class ComposeResult(
  * 5) 输出按 (节点数, canonical) 稳定排序。
  */
 class CapabilityComposer {
+
+    /** X10 uses the B0 call enumerator without emitting untrained primitive programs. */
+    internal fun pipelines(
+        inputs: Map<String, CapType>,
+        output: CapType,
+        library: List<CapabilityDefinition>,
+        orderedPins: Pair<DependencyPin, DependencyPin>? = null,
+    ): PipelineCandidates {
+        val arguments = inputs.toSortedMap().map { (name, type) -> Expr.Arg(name, type) }
+            .groupBy { it.type }.mapValues { (_, values) -> values.toList<Expr>() }
+        val resolver = InMemoryResolver(library)
+        val checker = CapabilityTypeChecker(resolver)
+        val plans = linkedMapOf<String, ComposedCandidate>()
+        var generated = 0
+        fun pin(definition: CapabilityDefinition) = DependencyPin(definition.id, definition.version, definition.contentHash())
+        for (first in library) {
+            if (orderedPins != null && pin(first) != orderedPins.first) continue
+            // Only inspect an upstream binding when a downstream typed contract can use it.
+            val successors = library.filter { second ->
+                first.id != second.id && second.output == output && first.output in second.inputs.values &&
+                    second.inputs.values.all { it == first.output || it in arguments } &&
+                    (orderedPins == null || pin(second) == orderedPins.second)
+            }
+            if (successors.isEmpty()) continue
+            val firstCalls = buildCalls(first, arguments, PIPELINE_BINDINGS + 1)
+            if (firstCalls.size > PIPELINE_BINDINGS) return PipelineCandidates(emptyList(), generated, true)
+            for (firstCall in firstCalls) {
+                val candidates = arguments + (first.output to (listOf(firstCall) + arguments[first.output].orEmpty()))
+                for (second in successors) {
+                    val secondCalls = buildCalls(second, candidates, PIPELINE_BINDINGS + 1)
+                    if (secondCalls.size > PIPELINE_BINDINGS) return PipelineCandidates(emptyList(), generated, true)
+                    for (raw in secondCalls) {
+                        if (generated == PIPELINE_ATTEMPTS) return PipelineCandidates(emptyList(), generated, true)
+                        generated++
+                        val call = raw as Expr.Call
+                        if (call.args.values.count { it == firstCall } != 1) continue
+                        val firstArgs = (firstCall as Expr.Call).args.values
+                        val used = (firstArgs + call.args.values).filterIsInstance<Expr.Arg>().map { it.name }.toSet()
+                        if (used != inputs.keys) continue
+                        val definition = CapabilityDefinition(COMPOSER_CANDIDATE_ID, 1, inputs, output, call)
+                        if (!checker.check(definition).ok) continue
+                        val canonical = CanonicalJson.expr(call)
+                        val hash = CanonicalJson.astHash(call)
+                        plans.putIfAbsent(hash, ComposedCandidate(
+                            call, canonical, hash, countNodes(call), exprDepth(call), collectDependencies(call),
+                        ))
+                    }
+                }
+            }
+        }
+        return PipelineCandidates(plans.values.toList(), generated, false)
+    }
 
     fun compose(request: ComposeRequest): ComposeResult {
         require(request.budget.maxDepth >= 1) { "invalid_budget" }

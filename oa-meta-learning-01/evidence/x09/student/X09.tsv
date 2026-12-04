@@ -1,0 +1,17 @@
+id	domain	args
+x09-heldout-15	LOGIC	synthesize bit(5) from 0:false,1:false,2:true,3:true,4:false,6:true,7:true,8:false,9:false,10:false,11:false,12:true,13:true,14:true,15:true
+x09-heldout-02	LOGIC	synthesize bit(13) from 0:false,1:false,2:false,3:false,4:false,5:false,6:false,7:false,8:true,9:true,10:true,11:true,12:true,14:true,15:true
+x09-heldout-11	LOGIC	synthesize bit(1) from 0:true,2:false,3:true,4:false,5:true,6:true,7:false,8:true,9:false,10:false,11:true,12:false,13:true,14:true,15:false
+x09-heldout-03	LOGIC	synthesize bit(2) from 0:true,1:false,3:false,4:true,5:false,6:true,7:false,8:true,9:false,10:true,11:false,12:true,13:false,14:true,15:false
+x09-heldout-06	LOGIC	synthesize bit(4) from 0:false,1:false,2:true,3:true,5:false,6:true,7:true,8:true,9:true,10:false,11:false,12:true,13:true,14:false,15:false
+x09-heldout-13	LOGIC	synthesize bit(14) from 0:false,1:false,2:false,3:true,4:false,5:false,6:false,7:true,8:true,9:true,10:false,11:true,12:true,13:true,15:true
+x09-heldout-16	LOGIC	synthesize bit(14) from 0:false,1:false,2:true,3:true,4:false,5:true,6:false,7:true,8:false,9:false,10:true,11:true,12:false,13:true,15:true
+x09-heldout-10	LOGIC	synthesize bit(6) from 0:false,1:false,2:true,3:true,4:true,5:true,7:false,8:true,9:true,10:false,11:false,12:false,13:false,14:true,15:true
+x09-heldout-04	LOGIC	synthesize bit(7) from 0:true,1:true,2:false,3:false,4:true,5:true,6:false,8:true,9:true,10:false,11:false,12:true,13:true,14:false,15:false
+x09-heldout-14	LOGIC	synthesize bit(11) from 0:false,1:false,2:true,3:true,4:false,5:false,6:false,7:false,8:false,9:false,10:true,12:true,13:true,14:true,15:true
+x09-heldout-07	LOGIC	synthesize bit(1) from 0:true,2:true,3:true,4:true,5:true,6:true,7:true,8:true,9:false,10:true,11:false,12:true,13:false,14:true,15:false
+x09-heldout-01	LOGIC	synthesize bit(5) from 0:false,1:false,2:true,3:true,4:false,6:true,7:true,8:false,9:false,10:true,11:true,12:false,13:false,14:true,15:true
+x09-heldout-12	LOGIC	synthesize bit(10) from 0:true,1:true,2:false,3:false,4:false,5:false,6:true,7:true,8:false,9:false,11:true,12:true,13:true,14:false,15:false
+x09-heldout-09	LOGIC	synthesize bit(5) from 0:false,1:true,2:false,3:true,4:true,6:true,7:false,8:true,9:false,10:true,11:false,12:false,13:true,14:false,15:true
+x09-heldout-05	LOGIC	synthesize bit(6) from 0:false,1:true,2:false,3:true,4:true,5:true,7:true,8:false,9:true,10:false,11:true,12:true,13:true,14:true,15:true
+x09-heldout-08	LOGIC	synthesize bit(12) from 0:true,1:false,2:true,3:false,4:false,5:true,6:false,7:true,8:true,9:false,10:true,11:false,13:true,14:false,15:true

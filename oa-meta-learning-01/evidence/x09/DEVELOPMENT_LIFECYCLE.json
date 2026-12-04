@@ -1,0 +1,44 @@
+{
+  "classification": "DEVELOPMENT_ONLY",
+  "bound": 44,
+  "feedback_total": 16,
+  "feedback_guards": [
+    "X09_FEEDBACK_NO_PRIOR_REQUEST",
+    "IDENTICAL_DUPLICATE",
+    "X09_FEEDBACK_NOT_AUTHORIZED",
+    "X09_FEEDBACK_CONFLICT"
+  ],
+  "lifecycle": [
+    {
+      "version": 16,
+      "enabled": true,
+      "active_feedback": 16,
+      "spent_feedback": 16
+    },
+    {
+      "version": 17,
+      "enabled": false,
+      "active_feedback": 16,
+      "spent_feedback": 16
+    },
+    {
+      "version": 18,
+      "enabled": true,
+      "active_feedback": 16,
+      "spent_feedback": 16
+    },
+    {
+      "version": 19,
+      "enabled": true,
+      "active_feedback": 15,
+      "spent_feedback": 16
+    }
+  ],
+  "feedback_resource_cost": {
+    "jvm_wall_seconds": 1.1659,
+    "cpu_nanos": "656250000",
+    "peak_heap_bytes": "7843440",
+    "chart_attempts": "0"
+  },
+  "evaluation_read_only": true
+}

@@ -1,0 +1,6 @@
+run_id	seq	mechanism	version	event	inputs	output	reason	operation_id	parent_operation_id	producer_refs	output_ref	content_sha256
+cli	1	INPUT	oa-fusion-01r-v1	PRODUCED		cli/out/1		cli/op/1			cli/out/1	059ce56d9fdb986958beecab5c8b2ced3a0290ff8551688d49ff9c95c17b90dd
+cli	2	REQUEST	oa-fusion-01r-v1	INVOKED	cli/out/1			cli/op/2		cli/op/1		
+cli	3	B0-COMBINE	oa-fusion-01r-v1	REJECTED	cli/out/1		mode=PERSISTED|generated=0|plan=e069e8a9616507a546ec88e47d5916a345ccc36efc413136cd073b520b1abec3|dependency_revoked	cli/op/3	cli/op/2	cli/op/1		
+cli	4	DELIVERY	oa-fusion-01r-v1	CONSUMED	cli/out/1			cli/op/4		cli/op/1		
+cli	5	DELIVERY	oa-fusion-01r-v1	PRODUCED	cli/out/1	cli/out/5	dependency_revoked	cli/op/5		cli/op/1	cli/out/5	ef1b34fce749e8ebe6ab5f186823803be310089872903e7c49a3017c652df9d6

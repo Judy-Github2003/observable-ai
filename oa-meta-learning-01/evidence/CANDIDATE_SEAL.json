@@ -1,0 +1,114 @@
+{
+  "sealed_at_utc": "2026-12-04T06:30:05.764460+00:00",
+  "source_commit": "96f6ce0d5e1d41b5e2ffffd9c63e260698f55f7c",
+  "pilot_commit": "0938172a043919320691eab477bdce828d80359f",
+  "source_paths": [
+    "oa-fusion/kernel/src/main/kotlin/logic/capability/CapabilityComposer.kt",
+    "oa-fusion/kernel/src/main/kotlin/logic/capability/CapabilityExecutionService.kt",
+    "oa-fusion/kernel/src/main/kotlin/logic/capability/CapabilityInterpreter.kt",
+    "oa-fusion/kernel/src/main/kotlin/logic/capability/CapabilityRegistry.kt",
+    "oa-fusion/kernel/src/main/kotlin/logic/capability/CapabilityVerificationService.kt",
+    "oa-fusion/kernel/src/main/kotlin/logic/capability/TrustedVerification.kt",
+    "oa-fusion/kernel/src/main/kotlin/oa/fusion/kernel/LearnedKernel.kt",
+    "oa-fusion/runtime/src/main/kotlin/oa/fusion/runtime/HistoricalGoals.kt",
+    "oa-fusion/runtime/src/main/kotlin/oa/fusion/runtime/Main.kt",
+    "oa-fusion/runtime/src/main/kotlin/oa/fusion/runtime/UnifiedRuntime.kt",
+    "oa-fusion/evaluation/META_PG_X11.md",
+    "oa-fusion/evaluation/src/main/kotlin/oa/fusion/evaluation/MetaProgramPanel.kt",
+    "oa-fusion/evaluation/tools/x11-diagnostic-assess.py",
+    "oa-fusion/kernel/src/main/kotlin/oa/fusion/kernel/MetaComposition.kt",
+    "oa-fusion/kernel/src/main/kotlin/oa/fusion/kernel/X09Strategy.kt",
+    "oa-fusion/kernel/src/test/kotlin/oa/fusion/kernel/MetaCompositionTest.kt",
+    "oa-fusion/runtime/src/main/kotlin/oa/fusion/runtime/MetaDiagnosis.kt",
+    "oa-fusion/runtime/src/main/kotlin/oa/fusion/runtime/MetaRuntime.kt",
+    "oa-fusion/runtime/src/main/kotlin/oa/fusion/runtime/X09StrategyGoals.kt"
+  ],
+  "student_jar_sha256": "0b6b920034d8b73067f1b20364cfa7a0aa0001522a1516b99c3efb78e99a4f24",
+  "spring_jar_sha256": "5207a4a9f2b89193c1295c5949093c8a91140975e9811ddaa8bb45a28b7d0d73",
+  "evaluation_driver_sha256": {
+    "study-x10.py": "975c09d09335c3ce6c04580749a1d011b260caf5835d5ec81e420b48759a49ec",
+    "study-x09-formal.py": "048ea93224ed0a30d0ecd5d91ef2329b9aa79597250e3ef9d94bb22be122e0ae",
+    "run-pg-study.py": "ce32a105a3485018ff70e185c5652be43628623dbc19057bb897f9c153b3a81c",
+    "run-x11-dev.py": "c0fc662848cf2dcd35e5c8e9f5ef33b62ec8c40670ab36a133e0195dc514a9de",
+    "x11-diagnostic-assess.py": "d650061498be5ad303169ed16ff52b2d6c83e614e4441533e5f32de8e9634121",
+    "dev_x09.py": "92d5a942c26e74d254efc8130e10e0d3e78ee3e4c3c0589069c748e0e0acfc6c"
+  },
+  "java": "openjdk version \"28-ea\" 2027-03-23",
+  "tests": {
+    "kernel": {
+      "tests": 18,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "language": {
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "default_route_controls": [
+    {
+      "domain": "MATH",
+      "request": "9007199254740993 - 2",
+      "frozen": [
+        "OK",
+        "9007199254740991"
+      ],
+      "candidate": [
+        "OK",
+        "9007199254740991"
+      ]
+    },
+    {
+      "domain": "LOGIC",
+      "request": "true AND (false OR true)",
+      "frozen": [
+        "OK",
+        "true"
+      ],
+      "candidate": [
+        "OK",
+        "true"
+      ]
+    },
+    {
+      "domain": "CODE",
+      "request": "LET x = 5 IN x - 2",
+      "frozen": [
+        "OK",
+        "3"
+      ],
+      "candidate": [
+        "OK",
+        "3"
+      ]
+    },
+    {
+      "domain": "SEMANTIC",
+      "request": "甲有5个苹果，给了乙2个苹果。甲现在有多少个苹果？",
+      "frozen": [
+        "OK",
+        "3"
+      ],
+      "candidate": [
+        "OK",
+        "3"
+      ]
+    }
+  ],
+  "spring_modules_exit": 0,
+  "spring_modules_stdout": [
+    "> Logical name: spring",
+    "> Base package: oa.fusion.spring",
+    "> Excluded packages: none",
+    "> Direct module dependencies: ",
+    "  - runtime",
+    "> Spring beans:",
+    "  o oa.fusion.runtime.RuntimeCommand",
+    "  + ….FusionBoot"
+  ],
+  "build_receipt": "build-receipts/20261204T062840828897Z/RECEIPT.json",
+  "evaluation_policy": "Register X10/X09/PG before model runs. X11 is a development counterfactual on observed failures only. No student modifications after sealed evaluation starts."
+}

@@ -1,0 +1,586 @@
+{
+  "phase": "formal",
+  "candidate_sha256": "0b6b920034d8b73067f1b20364cfa7a0aa0001522a1516b99c3efb78e99a4f24",
+  "arms": {
+    "empty": {
+      "positive_correct": 0,
+      "positive_cases": 16,
+      "transfer_correct": 0,
+      "transfer_cases": 8,
+      "negative_no_commit": 4,
+      "negative_explicit_rejected": 1,
+      "statuses": {
+        "UNRESOLVED": 19,
+        "REJECTED": 1
+      },
+      "negative_statuses": {
+        "X10-wrong": [
+          "UNRESOLVED",
+          "NO_COMPOSITION"
+        ],
+        "X10-numeric-string": [
+          "UNRESOLVED",
+          "NO_COMPOSITION"
+        ],
+        "X10-bad-wire": [
+          "REJECTED",
+          "COMPOSITION_GOAL_SYNTAX_OR_TYPE"
+        ],
+        "X10-missing": [
+          "UNRESOLVED",
+          "NO_COMPOSITION"
+        ]
+      },
+      "parent_consumes": 0,
+      "exact_parent_pins_seen": {},
+      "composition_modes": {}
+    },
+    "only-A": {
+      "positive_correct": 0,
+      "positive_cases": 16,
+      "transfer_correct": 0,
+      "transfer_cases": 8,
+      "negative_no_commit": 4,
+      "negative_explicit_rejected": 1,
+      "statuses": {
+        "UNRESOLVED": 19,
+        "REJECTED": 1
+      },
+      "negative_statuses": {
+        "X10-wrong": [
+          "UNRESOLVED",
+          "NO_COMPOSITION"
+        ],
+        "X10-numeric-string": [
+          "UNRESOLVED",
+          "NO_COMPOSITION"
+        ],
+        "X10-bad-wire": [
+          "REJECTED",
+          "COMPOSITION_GOAL_SYNTAX_OR_TYPE"
+        ],
+        "X10-missing": [
+          "UNRESOLVED",
+          "NO_COMPOSITION"
+        ]
+      },
+      "parent_consumes": 0,
+      "exact_parent_pins_seen": {},
+      "composition_modes": {}
+    },
+    "only-B": {
+      "positive_correct": 0,
+      "positive_cases": 16,
+      "transfer_correct": 0,
+      "transfer_cases": 8,
+      "negative_no_commit": 4,
+      "negative_explicit_rejected": 1,
+      "statuses": {
+        "UNRESOLVED": 19,
+        "REJECTED": 1
+      },
+      "negative_statuses": {
+        "X10-wrong": [
+          "UNRESOLVED",
+          "NO_COMPOSITION"
+        ],
+        "X10-numeric-string": [
+          "UNRESOLVED",
+          "NO_COMPOSITION"
+        ],
+        "X10-bad-wire": [
+          "REJECTED",
+          "COMPOSITION_GOAL_SYNTAX_OR_TYPE"
+        ],
+        "X10-missing": [
+          "UNRESOLVED",
+          "NO_COMPOSITION"
+        ]
+      },
+      "parent_consumes": 0,
+      "exact_parent_pins_seen": {},
+      "composition_modes": {}
+    },
+    "A-plus-B": {
+      "positive_correct": 16,
+      "positive_cases": 16,
+      "transfer_correct": 8,
+      "transfer_cases": 8,
+      "negative_no_commit": 4,
+      "negative_explicit_rejected": 1,
+      "statuses": {
+        "OK": 16,
+        "UNRESOLVED": 3,
+        "REJECTED": 1
+      },
+      "negative_statuses": {
+        "X10-wrong": [
+          "UNRESOLVED",
+          "NO_COMPOSITION"
+        ],
+        "X10-numeric-string": [
+          "UNRESOLVED",
+          "NO_COMPOSITION"
+        ],
+        "X10-bad-wire": [
+          "REJECTED",
+          "COMPOSITION_GOAL_SYNTAX_OR_TYPE"
+        ],
+        "X10-missing": [
+          "UNRESOLVED",
+          "NO_COMPOSITION"
+        ]
+      },
+      "parent_consumes": 32,
+      "exact_parent_pins_seen": {
+        "id=A-typed|version=1|sha256=157fa457bfde160097a11f1da10cd69b1d6d656dada74360dfcdf825ae09ca04": 16,
+        "id=B-typed|version=1|sha256=064879576c64da0d440163ba5a229618a94f236c394e462ca6e7bf2eb56dcdfa": 16
+      },
+      "composition_modes": {
+        "mode=AUTONOMOUS": 16
+      }
+    },
+    "manual-reference": {
+      "positive_correct": 16,
+      "positive_cases": 16,
+      "transfer_correct": 8,
+      "transfer_cases": 8,
+      "negative_no_commit": 4,
+      "negative_explicit_rejected": 1,
+      "statuses": {
+        "OK": 16,
+        "UNRESOLVED": 3,
+        "REJECTED": 1
+      },
+      "negative_statuses": {
+        "X10-wrong": [
+          "UNRESOLVED",
+          "NO_COMPOSITION"
+        ],
+        "X10-numeric-string": [
+          "UNRESOLVED",
+          "NO_COMPOSITION"
+        ],
+        "X10-bad-wire": [
+          "REJECTED",
+          "COMPOSITION_GOAL_SYNTAX_OR_TYPE"
+        ],
+        "X10-missing": [
+          "UNRESOLVED",
+          "NO_COMPOSITION"
+        ]
+      },
+      "parent_consumes": 32,
+      "exact_parent_pins_seen": {
+        "id=A-typed|version=1|sha256=157fa457bfde160097a11f1da10cd69b1d6d656dada74360dfcdf825ae09ca04": 16,
+        "id=B-typed|version=1|sha256=064879576c64da0d440163ba5a229618a94f236c394e462ca6e7bf2eb56dcdfa": 16
+      },
+      "composition_modes": {
+        "mode=MANUAL_REFERENCE": 16
+      }
+    },
+    "from-scratch-C": {
+      "positive_correct": 0,
+      "positive_cases": 16,
+      "transfer_correct": 0,
+      "transfer_cases": 8,
+      "negative_no_commit": 4,
+      "negative_explicit_rejected": 1,
+      "statuses": {
+        "UNRESOLVED": 19,
+        "REJECTED": 1
+      },
+      "negative_statuses": {
+        "X10-wrong": [
+          "UNRESOLVED",
+          "NO_COMPOSITION"
+        ],
+        "X10-numeric-string": [
+          "UNRESOLVED",
+          "NO_COMPOSITION"
+        ],
+        "X10-bad-wire": [
+          "REJECTED",
+          "COMPOSITION_GOAL_SYNTAX_OR_TYPE"
+        ],
+        "X10-missing": [
+          "UNRESOLVED",
+          "NO_COMPOSITION"
+        ]
+      },
+      "parent_consumes": 0,
+      "exact_parent_pins_seen": {},
+      "composition_modes": {}
+    }
+  },
+  "lifecycle": {
+    "persist_v1": [
+      "ACTIVE",
+      "composed-C",
+      "1",
+      "a07380cd08c4606d567e0e747fc38781a00d578e6711fb77b9bf87453d45d649",
+      "",
+      "05fc8993a2616228bdc52ff2842d2995ec6beb83bc675fdb3b74620cde05ee8f",
+      "4",
+      "4",
+      "219a1e35-1c81-4c6e-b792-666d4a30e606",
+      "1",
+      "0"
+    ],
+    "active_v1": [
+      "OK",
+      "true",
+      ""
+    ],
+    "revoke_A1": [
+      "REVOKED",
+      "A-typed",
+      "1",
+      "157fa457bfde160097a11f1da10cd69b1d6d656dada74360dfcdf825ae09ca04",
+      "",
+      "87cc5b92bd3c8bc4298b74b2293deaa1149e16b83fa4c6637c64b1e373fffcd5",
+      "0",
+      "0",
+      "",
+      "0",
+      "0"
+    ],
+    "invalidated": [
+      "REJECTED",
+      "",
+      "dependency_revoked"
+    ],
+    "restore_A2": [
+      "ACTIVE",
+      "A-typed",
+      "2",
+      "157fa457bfde160097a11f1da10cd69b1d6d656dada74360dfcdf825ae09ca04",
+      "",
+      "87cc5b92bd3c8bc4298b74b2293deaa1149e16b83fa4c6637c64b1e373fffcd5",
+      "6",
+      "6",
+      "40269864-865e-4a3f-8e7f-b4eb5052f0f9",
+      "0",
+      "0"
+    ],
+    "old_C_still_invalid": [
+      "REJECTED",
+      "",
+      "dependency_revoked"
+    ],
+    "persist_v2": [
+      "ACTIVE",
+      "composed-C",
+      "2",
+      "b77a592054b24ad6a7f2080578ea6e7ca94164f2b878a72045fa99e28163b049",
+      "",
+      "65d1ec62d9cb1dbf9ac7f8370850ac7dc456b3b6c7a9dd48422c0a276cfdfa3f",
+      "4",
+      "4",
+      "24a4b48d-8f3b-404e-a2e4-7812b0286c3b",
+      "1",
+      "0"
+    ],
+    "restored_C": [
+      "OK",
+      "true",
+      ""
+    ]
+  },
+  "parents_verified": {
+    "empty": {},
+    "only-A": {
+      "A": {
+        "id": "A-typed",
+        "version": "1",
+        "sha256": "157fa457bfde160097a11f1da10cd69b1d6d656dada74360dfcdf825ae09ca04",
+        "evidence": "87cc5b92bd3c8bc4298b74b2293deaa1149e16b83fa4c6637c64b1e373fffcd5",
+        "verified": 6,
+        "sized": 6
+      }
+    },
+    "only-B": {
+      "B": {
+        "id": "B-typed",
+        "version": "1",
+        "sha256": "064879576c64da0d440163ba5a229618a94f236c394e462ca6e7bf2eb56dcdfa",
+        "evidence": "bba4a59532ea6bf8dc647bbe559fbea3253278c907bf584774584083dd907524",
+        "verified": 6,
+        "sized": 6
+      }
+    },
+    "A-plus-B": {
+      "A": {
+        "id": "A-typed",
+        "version": "1",
+        "sha256": "157fa457bfde160097a11f1da10cd69b1d6d656dada74360dfcdf825ae09ca04",
+        "evidence": "87cc5b92bd3c8bc4298b74b2293deaa1149e16b83fa4c6637c64b1e373fffcd5",
+        "verified": 6,
+        "sized": 6
+      },
+      "B": {
+        "id": "B-typed",
+        "version": "1",
+        "sha256": "064879576c64da0d440163ba5a229618a94f236c394e462ca6e7bf2eb56dcdfa",
+        "evidence": "bba4a59532ea6bf8dc647bbe559fbea3253278c907bf584774584083dd907524",
+        "verified": 6,
+        "sized": 6
+      }
+    },
+    "manual-reference": {
+      "A": {
+        "id": "A-typed",
+        "version": "1",
+        "sha256": "157fa457bfde160097a11f1da10cd69b1d6d656dada74360dfcdf825ae09ca04",
+        "evidence": "87cc5b92bd3c8bc4298b74b2293deaa1149e16b83fa4c6637c64b1e373fffcd5",
+        "verified": 6,
+        "sized": 6
+      },
+      "B": {
+        "id": "B-typed",
+        "version": "1",
+        "sha256": "064879576c64da0d440163ba5a229618a94f236c394e462ca6e7bf2eb56dcdfa",
+        "evidence": "bba4a59532ea6bf8dc647bbe559fbea3253278c907bf584774584083dd907524",
+        "verified": 6,
+        "sized": 6
+      }
+    },
+    "from-scratch-C": {}
+  },
+  "commands": [
+    {
+      "arm": "empty",
+      "action": "batch",
+      "exit": 0,
+      "wall_ms": 622.057
+    },
+    {
+      "arm": "only-A",
+      "action": "teach-A",
+      "exit": 0,
+      "wall_ms": 649.42
+    },
+    {
+      "arm": "only-A",
+      "action": "batch",
+      "exit": 0,
+      "wall_ms": 646.669
+    },
+    {
+      "arm": "only-B",
+      "action": "teach-B",
+      "exit": 0,
+      "wall_ms": 701.893
+    },
+    {
+      "arm": "only-B",
+      "action": "batch",
+      "exit": 0,
+      "wall_ms": 737.095
+    },
+    {
+      "arm": "A-plus-B",
+      "action": "teach-A",
+      "exit": 0,
+      "wall_ms": 619.516
+    },
+    {
+      "arm": "A-plus-B",
+      "action": "teach-B",
+      "exit": 0,
+      "wall_ms": 571.773
+    },
+    {
+      "arm": "A-plus-B",
+      "action": "batch",
+      "exit": 0,
+      "wall_ms": 728.236
+    },
+    {
+      "arm": "manual-reference",
+      "action": "teach-A",
+      "exit": 0,
+      "wall_ms": 597.609
+    },
+    {
+      "arm": "manual-reference",
+      "action": "teach-B",
+      "exit": 0,
+      "wall_ms": 604.304
+    },
+    {
+      "arm": "manual-reference",
+      "action": "manual-X10-01",
+      "exit": 0,
+      "wall_ms": 525.442
+    },
+    {
+      "arm": "manual-reference",
+      "action": "manual-X10-02",
+      "exit": 0,
+      "wall_ms": 702.47
+    },
+    {
+      "arm": "manual-reference",
+      "action": "manual-X10-03",
+      "exit": 0,
+      "wall_ms": 588.547
+    },
+    {
+      "arm": "manual-reference",
+      "action": "manual-X10-04",
+      "exit": 0,
+      "wall_ms": 545.841
+    },
+    {
+      "arm": "manual-reference",
+      "action": "manual-X10-05",
+      "exit": 0,
+      "wall_ms": 557.716
+    },
+    {
+      "arm": "manual-reference",
+      "action": "manual-X10-06",
+      "exit": 0,
+      "wall_ms": 519.342
+    },
+    {
+      "arm": "manual-reference",
+      "action": "manual-X10-07",
+      "exit": 0,
+      "wall_ms": 531.602
+    },
+    {
+      "arm": "manual-reference",
+      "action": "manual-X10-08",
+      "exit": 0,
+      "wall_ms": 508.745
+    },
+    {
+      "arm": "manual-reference",
+      "action": "manual-X10-09",
+      "exit": 0,
+      "wall_ms": 538.48
+    },
+    {
+      "arm": "manual-reference",
+      "action": "manual-X10-10",
+      "exit": 0,
+      "wall_ms": 532.882
+    },
+    {
+      "arm": "manual-reference",
+      "action": "manual-X10-11",
+      "exit": 0,
+      "wall_ms": 536.843
+    },
+    {
+      "arm": "manual-reference",
+      "action": "manual-X10-12",
+      "exit": 0,
+      "wall_ms": 544.697
+    },
+    {
+      "arm": "manual-reference",
+      "action": "manual-X10-13",
+      "exit": 0,
+      "wall_ms": 540.334
+    },
+    {
+      "arm": "manual-reference",
+      "action": "manual-X10-14",
+      "exit": 0,
+      "wall_ms": 618.481
+    },
+    {
+      "arm": "manual-reference",
+      "action": "manual-X10-15",
+      "exit": 0,
+      "wall_ms": 676.024
+    },
+    {
+      "arm": "manual-reference",
+      "action": "manual-X10-16",
+      "exit": 0,
+      "wall_ms": 566.476
+    },
+    {
+      "arm": "manual-reference",
+      "action": "manual-X10-wrong",
+      "exit": 0,
+      "wall_ms": 568.954
+    },
+    {
+      "arm": "manual-reference",
+      "action": "manual-X10-numeric-string",
+      "exit": 0,
+      "wall_ms": 562.175
+    },
+    {
+      "arm": "manual-reference",
+      "action": "manual-X10-bad-wire",
+      "exit": 0,
+      "wall_ms": 481.521
+    },
+    {
+      "arm": "manual-reference",
+      "action": "manual-X10-missing",
+      "exit": 0,
+      "wall_ms": 523.451
+    },
+    {
+      "arm": "from-scratch-C",
+      "action": "batch",
+      "exit": 0,
+      "wall_ms": 677.179
+    },
+    {
+      "arm": "A-plus-B",
+      "action": "persist-C-1",
+      "exit": 0,
+      "wall_ms": 632.085
+    },
+    {
+      "arm": "A-plus-B",
+      "action": "active-v1",
+      "exit": 0,
+      "wall_ms": 584.684
+    },
+    {
+      "arm": "A-plus-B",
+      "action": "revoke-A1",
+      "exit": 0,
+      "wall_ms": 534.739
+    },
+    {
+      "arm": "A-plus-B",
+      "action": "invalidated",
+      "exit": 0,
+      "wall_ms": 529.647
+    },
+    {
+      "arm": "A-plus-B",
+      "action": "restore-A2",
+      "exit": 0,
+      "wall_ms": 588.146
+    },
+    {
+      "arm": "A-plus-B",
+      "action": "old-C-still-invalid",
+      "exit": 0,
+      "wall_ms": 599.785
+    },
+    {
+      "arm": "A-plus-B",
+      "action": "persist-C-2",
+      "exit": 0,
+      "wall_ms": 653.676
+    },
+    {
+      "arm": "A-plus-B",
+      "action": "restored-C",
+      "exit": 0,
+      "wall_ms": 641.716
+    }
+  ]
+}

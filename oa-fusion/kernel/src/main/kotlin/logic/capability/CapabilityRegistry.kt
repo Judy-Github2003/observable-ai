@@ -1,3 +1,4 @@
+// 修改：Codex，2026-12-04，X10 在既有激活表中进行有界的类型能力查找。
 // 修改：Codex，2026-12-04，为独立融合状态增加 SQLite 应用标识、WAL 和事务事件游标。
 // 本文件实现：DeepSeek Harness（本会话），2026-11-04。
 // 原因：B0 M2a 最小能力注册表；只允许 candidate，不做激活/验证/压缩。
@@ -624,11 +625,26 @@ internal class SqliteCapabilityRegistry(
      * M3-1a：返回当前“逻辑上已激活且依赖链健康”的能力快照，供组合器使用。
      * 只读；撤销、验证失效、依赖失效或正文损坏的能力不会出现在结果里。
      */
-    internal fun activeCapabilities(): List<CapabilityDefinition> {
-        val keys = LinkedHashSet<Pair<String, Int>>()
-        connection.prepareStatement("SELECT capability_id,version FROM activations ORDER BY capability_id,version").use { statement ->
+    /** X10 reuses the activation rows, including revoked versions needed for pinned-route failure. */
+    internal fun x10Activations(limit: Int): List<Pair<String, Int>> = connection.prepareStatement(
+        """
+        SELECT a.capability_id, a.version FROM activations a
+        JOIN capabilities c ON c.capability_id = a.capability_id AND c.version = a.version
+        WHERE CASE WHEN json_valid(c.provenance_json) THEN json_extract(c.provenance_json, '$.x10_profile') END = 'oa_x10_v1'
+        ORDER BY a.capability_id, a.version LIMIT ?
+        """.trimIndent(),
+    ).use { statement ->
+        statement.setInt(1, limit)
+        statement.executeQuery().use { rows ->
+            buildList { while (rows.next()) add(rows.getString(1) to rows.getInt(2)) }
+        }
+    }
+
+    internal fun activeCapabilities(identities: Collection<Pair<String, Int>>? = null): List<CapabilityDefinition> {
+        // A scoped caller can reuse exactly the same activation and dependency checks without scanning the entire registry.
+        val keys = identities ?: connection.prepareStatement("SELECT capability_id,version FROM activations ORDER BY capability_id,version").use { statement ->
             statement.executeQuery().use { rows ->
-                while (rows.next()) keys += rows.getString(1) to rows.getInt(2)
+                buildList { while (rows.next()) add(rows.getString(1) to rows.getInt(2)) }
             }
         }
         val result = ArrayList<CapabilityDefinition>(keys.size)

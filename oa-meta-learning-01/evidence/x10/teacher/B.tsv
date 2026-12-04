@@ -1,0 +1,7 @@
+id	arguments	expected
+B0	tag=str:amber,armed=bool:true	bool:true
+B1	tag=str:amber,armed=bool:false	bool:false
+B2	tag=str:blue,armed=bool:true	bool:false
+B3	tag=str:neutral,armed=bool:true	bool:false
+B4	tag=str:neutral,armed=bool:false	bool:false
+B5	tag=str:blue,armed=bool:false	bool:false

@@ -1,0 +1,91 @@
+{
+  "assessed": "intake provenance, arm isolation and bounded planning",
+  "learning_gain": "NOT_TESTED",
+  "causal_diagnostic_repair": "NOT_TESTED",
+  "rows": [
+    {
+      "case_id": "x10-revoked-pinned-parent",
+      "arm": "TRUE",
+      "cause": "WITHDRAWAL_OF_NAMED_PARENT_VERSION",
+      "evidence_level": "CONTROLLED_DEVELOPMENT_CONTRAST",
+      "stage_alignment": true,
+      "route": "TEACH_CANDIDATE_OR_CONTRACT",
+      "planned_action": "USE_OBSERVATION",
+      "diagnostic_cost": 1,
+      "learning_samples": 0,
+      "revision_count": 0,
+      "state_changes": 0,
+      "elapsed_ns": 33615000
+    },
+    {
+      "case_id": "x10-revoked-pinned-parent",
+      "arm": "MASKED",
+      "cause": "WITHDRAWAL_OF_NAMED_PARENT_VERSION",
+      "evidence_level": "CONTROLLED_DEVELOPMENT_CONTRAST",
+      "stage_alignment": false,
+      "route": "OBSERVE_STAGE",
+      "planned_action": "STOP",
+      "diagnostic_cost": 1,
+      "learning_samples": 0,
+      "revision_count": 0,
+      "state_changes": 0,
+      "elapsed_ns": 38640700
+    },
+    {
+      "case_id": "x10-revoked-pinned-parent",
+      "arm": "SHAM",
+      "cause": "WITHDRAWAL_OF_NAMED_PARENT_VERSION",
+      "evidence_level": "CONTROLLED_DEVELOPMENT_CONTRAST",
+      "stage_alignment": false,
+      "route": "OBSERVE_STAGE",
+      "planned_action": "STOP",
+      "diagnostic_cost": 1,
+      "learning_samples": 0,
+      "revision_count": 0,
+      "state_changes": 0,
+      "elapsed_ns": 43321700
+    },
+    {
+      "case_id": "x09-dev-probe-parity",
+      "arm": "TRUE",
+      "cause": "SELECTED_ACTION_HAS_NO_APPROVED_COMMIT",
+      "evidence_level": "ACTION_LEVEL_DEVELOPMENT_CONTRAST",
+      "stage_alignment": true,
+      "route": "TEACH_CANDIDATE_OR_CONTRACT",
+      "planned_action": "USE_OBSERVATION",
+      "diagnostic_cost": 1,
+      "learning_samples": 0,
+      "revision_count": 0,
+      "state_changes": 0,
+      "elapsed_ns": 1431000
+    },
+    {
+      "case_id": "x09-dev-probe-parity",
+      "arm": "MASKED",
+      "cause": "SELECTED_ACTION_HAS_NO_APPROVED_COMMIT",
+      "evidence_level": "ACTION_LEVEL_DEVELOPMENT_CONTRAST",
+      "stage_alignment": false,
+      "route": "OBSERVE_STAGE",
+      "planned_action": "STOP",
+      "diagnostic_cost": 1,
+      "learning_samples": 0,
+      "revision_count": 0,
+      "state_changes": 0,
+      "elapsed_ns": 1473800
+    },
+    {
+      "case_id": "x09-dev-probe-parity",
+      "arm": "SHAM",
+      "cause": "SELECTED_ACTION_HAS_NO_APPROVED_COMMIT",
+      "evidence_level": "ACTION_LEVEL_DEVELOPMENT_CONTRAST",
+      "stage_alignment": false,
+      "route": "OBSERVE_STAGE",
+      "planned_action": "STOP",
+      "diagnostic_cost": 1,
+      "learning_samples": 0,
+      "revision_count": 0,
+      "state_changes": 0,
+      "elapsed_ns": 1785800
+    }
+  ]
+}

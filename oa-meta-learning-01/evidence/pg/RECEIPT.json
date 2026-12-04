@@ -1,0 +1,25 @@
+{
+  "candidate_runtime_sha256": "0b6b920034d8b73067f1b20364cfa7a0aa0001522a1516b99c3efb78e99a4f24",
+  "pilot_student_sha256": "8da4d2392ea4dfca46be60a20db9488a511f6aced3510d107fe5498997ddac29",
+  "student_input_sha256": "00b445dae75fba2c6243bb51bb4f049f6d00b2273976f33841501746a3f4a42c",
+  "evaluator_gold_sha256": "bda333d92b3d50d053758e44a33adb996dd80b1e7c9a3a997e9d439690214e9c",
+  "rc": 0,
+  "cases": 96,
+  "resource_ms": {
+    "prepare": 228.472,
+    "runtime": 267.247,
+    "score": 173.971
+  },
+  "scores": {
+    "legacy-overbudget-control": {
+      "correct": 48,
+      "incorrect": 0
+    },
+    "supported-positive": {
+      "correct": 48,
+      "incorrect": 0
+    }
+  },
+  "correctness_is_support_contract_only": true,
+  "report": "sealed/pg/20261204-063012-179774"
+}

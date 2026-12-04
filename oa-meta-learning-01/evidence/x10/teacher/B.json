@@ -1,0 +1,21 @@
+{
+  "op": "and",
+  "left": {
+    "op": "arg",
+    "name": "armed",
+    "type": "Bool3"
+  },
+  "right": {
+    "op": "eq",
+    "left": {
+      "op": "arg",
+      "name": "tag",
+      "type": "String"
+    },
+    "right": {
+      "op": "const",
+      "type": "String",
+      "value": "amber"
+    }
+  }
+}

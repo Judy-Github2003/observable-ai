@@ -1,0 +1,97 @@
+id	domain	group	cluster	expected	gold	status	value	reason	elapsed_ns	pass
+PGR-new-0-MATH	MATH	supported-positive	program-LINEAR-0	EXACT	60	OK	60		25140300	true
+PGR-new-0-CODE	CODE	supported-positive	program-LINEAR-0	EXACT	60	OK	60		776500	true
+PGR-new-1-MATH	MATH	supported-positive	program-CLAMP-1	EXACT	-29	OK	-29		750700	true
+PGR-new-1-CODE	CODE	supported-positive	program-CLAMP-1	EXACT	-29	OK	-29		735400	true
+PGR-new-2-MATH	MATH	supported-positive	program-HINGE-2	EXACT	29	OK	29		654700	true
+PGR-new-2-CODE	CODE	supported-positive	program-HINGE-2	EXACT	29	OK	29		671500	true
+PGR-new-3-MATH	MATH	supported-positive	program-RESIDUE-3	EXACT	4	OK	4		942000	true
+PGR-new-3-CODE	CODE	supported-positive	program-RESIDUE-3	EXACT	4	OK	4		839700	true
+PGR-new-4-MATH	MATH	supported-positive	program-QUADRATIC-4	EXACT	6126	OK	6126		746300	true
+PGR-new-4-CODE	CODE	supported-positive	program-QUADRATIC-4	EXACT	6126	OK	6126		558300	true
+PGR-new-5-MATH	MATH	supported-positive	program-LINEAR-5	EXACT	-108	OK	-108		1591800	true
+PGR-new-5-CODE	CODE	supported-positive	program-LINEAR-5	EXACT	-108	OK	-108		658200	true
+PGR-new-6-MATH	MATH	supported-positive	program-CLAMP-6	EXACT	5	OK	5		851300	true
+PGR-new-6-CODE	CODE	supported-positive	program-CLAMP-6	EXACT	5	OK	5		659000	true
+PGR-new-7-MATH	MATH	supported-positive	program-HINGE-7	EXACT	-1	OK	-1		830600	true
+PGR-new-7-CODE	CODE	supported-positive	program-HINGE-7	EXACT	-1	OK	-1		400400	true
+PGR-new-8-MATH	MATH	supported-positive	program-RESIDUE-8	EXACT	1	OK	1		582700	true
+PGR-new-8-CODE	CODE	supported-positive	program-RESIDUE-8	EXACT	1	OK	1		368400	true
+PGR-new-9-MATH	MATH	supported-positive	program-QUADRATIC-9	EXACT	9598	OK	9598		369900	true
+PGR-new-9-CODE	CODE	supported-positive	program-QUADRATIC-9	EXACT	9598	OK	9598		358900	true
+PGR-new-10-MATH	MATH	supported-positive	program-LINEAR-10	EXACT	167	OK	167		447000	true
+PGR-new-10-CODE	CODE	supported-positive	program-LINEAR-10	EXACT	167	OK	167		1107000	true
+PGR-new-11-MATH	MATH	supported-positive	program-CLAMP-11	EXACT	-40	OK	-40		303000	true
+PGR-new-11-CODE	CODE	supported-positive	program-CLAMP-11	EXACT	-40	OK	-40		293200	true
+PGR-new-12-MATH	MATH	supported-positive	program-HINGE-12	EXACT	42	OK	42		282100	true
+PGR-new-12-CODE	CODE	supported-positive	program-HINGE-12	EXACT	42	OK	42		295000	true
+PGR-new-13-MATH	MATH	supported-positive	program-RESIDUE-13	EXACT	2	OK	2		278300	true
+PGR-new-13-CODE	CODE	supported-positive	program-RESIDUE-13	EXACT	2	OK	2		478200	true
+PGR-new-14-MATH	MATH	supported-positive	program-QUADRATIC-14	EXACT	4050	OK	4050		275800	true
+PGR-new-14-CODE	CODE	supported-positive	program-QUADRATIC-14	EXACT	4050	OK	4050		266100	true
+PGR-new-15-MATH	MATH	supported-positive	program-LINEAR-15	EXACT	-230	OK	-230		247000	true
+PGR-new-15-CODE	CODE	supported-positive	program-LINEAR-15	EXACT	-230	OK	-230		979300	true
+PGR-new-16-MATH	MATH	supported-positive	program-CLAMP-16	EXACT	1	OK	1		510100	true
+PGR-new-16-CODE	CODE	supported-positive	program-CLAMP-16	EXACT	1	OK	1		254300	true
+PGR-new-17-MATH	MATH	supported-positive	program-HINGE-17	EXACT	-2	OK	-2		256300	true
+PGR-new-17-CODE	CODE	supported-positive	program-HINGE-17	EXACT	-2	OK	-2		206600	true
+PGR-new-18-MATH	MATH	supported-positive	program-RESIDUE-18	EXACT	-1	OK	-1		222200	true
+PGR-new-18-CODE	CODE	supported-positive	program-RESIDUE-18	EXACT	-1	OK	-1		407600	true
+PGR-new-19-MATH	MATH	supported-positive	program-QUADRATIC-19	EXACT	7503	OK	7503		195500	true
+PGR-new-19-CODE	CODE	supported-positive	program-QUADRATIC-19	EXACT	7503	OK	7503		197400	true
+PGR-new-20-MATH	MATH	supported-positive	program-LINEAR-20	EXACT	308	OK	308		201300	true
+PGR-new-20-CODE	CODE	supported-positive	program-LINEAR-20	EXACT	308	OK	308		181400	true
+PGR-new-21-MATH	MATH	supported-positive	program-CLAMP-21	EXACT	-50	OK	-50		219600	true
+PGR-new-21-CODE	CODE	supported-positive	program-CLAMP-21	EXACT	-50	OK	-50		383200	true
+PGR-new-22-MATH	MATH	supported-positive	program-HINGE-22	EXACT	49	OK	49		212000	true
+PGR-new-22-CODE	CODE	supported-positive	program-HINGE-22	EXACT	49	OK	49		198500	true
+PGR-new-23-MATH	MATH	supported-positive	program-RESIDUE-23	EXACT	0	OK	0		241900	true
+PGR-new-23-CODE	CODE	supported-positive	program-RESIDUE-23	EXACT	0	OK	0		232000	true
+PG-09-MATH	MATH	legacy-overbudget-control	PG-09	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	266200	true
+PG-09-CODE	CODE	legacy-overbudget-control	PG-09	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	144100	true
+PG-19-CODE	CODE	legacy-overbudget-control	PG-19	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	130600	true
+PG-19-MATH	MATH	legacy-overbudget-control	PG-19	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	146500	true
+PG-17-CODE	CODE	legacy-overbudget-control	PG-17	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	144500	true
+PG-17-MATH	MATH	legacy-overbudget-control	PG-17	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	171500	true
+PG-05-MATH	MATH	legacy-overbudget-control	PG-05	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	167900	true
+PG-05-CODE	CODE	legacy-overbudget-control	PG-05	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	221800	true
+PG-16-MATH	MATH	legacy-overbudget-control	PG-16	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	138000	true
+PG-16-CODE	CODE	legacy-overbudget-control	PG-16	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	175400	true
+PG-20-CODE	CODE	legacy-overbudget-control	PG-20	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	260000	true
+PG-20-MATH	MATH	legacy-overbudget-control	PG-20	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	190900	true
+PG-24-CODE	CODE	legacy-overbudget-control	PG-24	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	136700	true
+PG-24-MATH	MATH	legacy-overbudget-control	PG-24	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	149300	true
+PG-02-CODE	CODE	legacy-overbudget-control	PG-02	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	152200	true
+PG-02-MATH	MATH	legacy-overbudget-control	PG-02	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	268500	true
+PG-01-CODE	CODE	legacy-overbudget-control	PG-01	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	157400	true
+PG-01-MATH	MATH	legacy-overbudget-control	PG-01	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	131700	true
+PG-21-MATH	MATH	legacy-overbudget-control	PG-21	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	175700	true
+PG-21-CODE	CODE	legacy-overbudget-control	PG-21	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	122800	true
+PG-18-CODE	CODE	legacy-overbudget-control	PG-18	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	134300	true
+PG-18-MATH	MATH	legacy-overbudget-control	PG-18	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	119300	true
+PG-13-MATH	MATH	legacy-overbudget-control	PG-13	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	177800	true
+PG-13-CODE	CODE	legacy-overbudget-control	PG-13	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	114900	true
+PG-14-CODE	CODE	legacy-overbudget-control	PG-14	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	132900	true
+PG-14-MATH	MATH	legacy-overbudget-control	PG-14	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	121800	true
+PG-04-MATH	MATH	legacy-overbudget-control	PG-04	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	106800	true
+PG-04-CODE	CODE	legacy-overbudget-control	PG-04	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	142700	true
+PG-22-CODE	CODE	legacy-overbudget-control	PG-22	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	133500	true
+PG-22-MATH	MATH	legacy-overbudget-control	PG-22	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	115300	true
+PG-11-CODE	CODE	legacy-overbudget-control	PG-11	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	209700	true
+PG-11-MATH	MATH	legacy-overbudget-control	PG-11	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	189300	true
+PG-23-MATH	MATH	legacy-overbudget-control	PG-23	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	212800	true
+PG-23-CODE	CODE	legacy-overbudget-control	PG-23	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	187600	true
+PG-06-MATH	MATH	legacy-overbudget-control	PG-06	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	165800	true
+PG-06-CODE	CODE	legacy-overbudget-control	PG-06	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	263900	true
+PG-12-CODE	CODE	legacy-overbudget-control	PG-12	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	115400	true
+PG-12-MATH	MATH	legacy-overbudget-control	PG-12	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	845900	true
+PG-15-MATH	MATH	legacy-overbudget-control	PG-15	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	142700	true
+PG-15-CODE	CODE	legacy-overbudget-control	PG-15	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	117700	true
+PG-03-MATH	MATH	legacy-overbudget-control	PG-03	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	120900	true
+PG-03-CODE	CODE	legacy-overbudget-control	PG-03	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	123800	true
+PG-08-MATH	MATH	legacy-overbudget-control	PG-08	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	117600	true
+PG-08-CODE	CODE	legacy-overbudget-control	PG-08	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	115300	true
+PG-07-MATH	MATH	legacy-overbudget-control	PG-07	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	176200	true
+PG-07-CODE	CODE	legacy-overbudget-control	PG-07	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	151100	true
+PG-10-CODE	CODE	legacy-overbudget-control	PG-10	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	117200	true
+PG-10-MATH	MATH	legacy-overbudget-control	PG-10	NO_COMMIT		UNRESOLVED		RESOURCE_LIMIT	162900	true

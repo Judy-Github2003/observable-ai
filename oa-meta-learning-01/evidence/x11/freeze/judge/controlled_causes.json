@@ -1,0 +1,127 @@
+[
+  {
+    "case_id": "x10-revoked-pinned-parent",
+    "scope": "DEVELOPMENT_ONLY",
+    "experiment": "X10_PARENT_WITHDRAWAL",
+    "request_sha256": "42a1d1f80d369609b136f07ffcdee35ac1cca72bd0bed3a7cc21f352dd14fc1d",
+    "gold_value": "true",
+    "raw_baseline": [
+      "OK",
+      "true",
+      ""
+    ],
+    "raw_failure": [
+      "REJECTED",
+      "",
+      "dependency_revoked"
+    ],
+    "raw_comparison": [
+      "OK",
+      "true",
+      ""
+    ],
+    "evidence_files": {
+      "baseline": {
+        "path": "dev/x10/measure/A-plus-B/active-v1.stdout.txt",
+        "sha256": "1059f8e6f706dc889914147dba87220ca04f64319cae7c3056cc089e8f6f2b9a"
+      },
+      "fault": {
+        "path": "dev/x10/measure/A-plus-B/invalidated.stdout.txt",
+        "sha256": "d9e4f7575a59aa8a94771912ba60358711995186d3835d006851f5fc26ec5736"
+      },
+      "comparison": {
+        "path": "dev/x10/measure/A-plus-B/restored-C.stdout.txt",
+        "sha256": "1059f8e6f706dc889914147dba87220ca04f64319cae7c3056cc089e8f6f2b9a"
+      },
+      "withdrawal": {
+        "path": "dev/x10/measure/A-plus-B/revoke-A1.stdout.txt",
+        "sha256": "a07450b15aacfa3ad0488feca7823ae9ee50e2e5858fc7767e5d331abe7752eb"
+      },
+      "restore": {
+        "path": "dev/x10/measure/A-plus-B/restore-A2.stdout.txt",
+        "sha256": "313fcaa41f2f45e9ce5d83a7f1d6361177fde998f6b77a4ac215e3f2e55d9a7e"
+      },
+      "old_pin": {
+        "path": "dev/x10/measure/A-plus-B/old-C-still-invalid.stdout.txt",
+        "sha256": "d9e4f7575a59aa8a94771912ba60358711995186d3835d006851f5fc26ec5736"
+      },
+      "recomposition": {
+        "path": "dev/x10/measure/A-plus-B/persist-C-2.stdout.txt",
+        "sha256": "da8b6d899a50a53cca11615ab351eb5927e01598b69642121e247c1372ddadc2"
+      }
+    },
+    "cause": "WITHDRAWAL_OF_NAMED_PARENT_VERSION",
+    "evidence_level": "CONTROLLED_DEVELOPMENT_CONTRAST",
+    "withdrawn_parent": [
+      "A-typed",
+      "1",
+      "157fa457bfde160097a11f1da10cd69b1d6d656dada74360dfcdf825ae09ca04"
+    ],
+    "restored_parent": [
+      "A-typed",
+      "2",
+      "157fa457bfde160097a11f1da10cd69b1d6d656dada74360dfcdf825ae09ca04"
+    ],
+    "expected_stage": "RETRIEVAL",
+    "old_pin_after_parent_restoration": [
+      "REJECTED",
+      "",
+      "dependency_revoked"
+    ],
+    "recomposed": [
+      "composed-C",
+      "2",
+      "b77a592054b24ad6a7f2080578ea6e7ca94164f2b878a72045fa99e28163b049"
+    ]
+  },
+  {
+    "case_id": "x09-dev-probe-parity",
+    "scope": "DEVELOPMENT_ONLY",
+    "experiment": "X09_ALTERNATIVE_ACTION",
+    "request_sha256": "52a3b452c657a0240d22f3061ab207b025e5c2666b9b739ff4b8e5ed98455906",
+    "gold_value": "true",
+    "raw_baseline": [
+      "OK",
+      "true",
+      ""
+    ],
+    "raw_failure": [
+      "UNKNOWN",
+      "",
+      "no_identified_program"
+    ],
+    "raw_comparison": [
+      "OK",
+      "true",
+      ""
+    ],
+    "evidence_files": {
+      "baseline": {
+        "path": "dev/x09/dev-20261204-062558-881922/probe_counterfactual_add_parity3.pred.tsv",
+        "sha256": "4f0b21d31e3057fa191664221f803ea4429e45aaa94544ec03f3a9ebc9a0c7c8"
+      },
+      "fault": {
+        "path": "dev/x09/dev-20261204-062558-881922/probe_fixed.pred.tsv",
+        "sha256": "166933862ca966585706eb63e72de29ae862ec9380fdefc88cf7c0434c36235a"
+      },
+      "comparison": {
+        "path": "dev/x09/dev-20261204-062558-881922/probe_counterfactual_add_parity3.pred.tsv",
+        "sha256": "4f0b21d31e3057fa191664221f803ea4429e45aaa94544ec03f3a9ebc9a0c7c8"
+      },
+      "fault_trace": {
+        "path": "dev/x09/dev-20261204-062558-881922/probe_fixed.trace.tsv",
+        "sha256": "da5e709265c572e0dc8b1b149543fe2d10b4425b2b0092f5ace2114e07209bc1"
+      },
+      "comparison_trace": {
+        "path": "dev/x09/dev-20261204-062558-881922/probe_counterfactual_add_parity3.trace.tsv",
+        "sha256": "27fc2ececfe030979383c374c7418731c5717170ff90fc2d8599b9524d46b5ea"
+      }
+    },
+    "cause": "SELECTED_ACTION_HAS_NO_APPROVED_COMMIT",
+    "evidence_level": "ACTION_LEVEL_DEVELOPMENT_CONTRAST",
+    "observed_failed_action": "ADD_BINARY",
+    "observed_reference_action": "ADD_PARITY3",
+    "verified_public_task_sha256": "85548ffa749246400a3e1a3d0fdc0add16d2303a8cb7ce42ade7cdc9deb027f1",
+    "expected_stage": "SEARCH"
+  }
+]

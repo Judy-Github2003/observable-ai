@@ -1,0 +1,5 @@
+id	domain	status	value	reason	elapsed_ns
+dev-probe-inverted	LOGIC	OK	true		339260400
+dev-probe-binary	LOGIC	OK	false		5893100
+dev-probe-parity	LOGIC	UNKNOWN		no_identified_program	2838800
+dev-probe-mux	LOGIC	UNKNOWN		no_identified_program	3181400

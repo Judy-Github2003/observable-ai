@@ -1,0 +1,5 @@
+id	arguments
+U0	reading=i64:7,armed=bool:true
+U1	reading=i64:-9,armed=bool:true
+U2	reading=i64:15,armed=bool:false
+U3	reading=i64:0,armed=bool:true

@@ -1,0 +1,21 @@
+id	expected	category	purpose	cluster
+X10-01	false	COMMIT	accessMetric	-31/on
+X10-02	true	COMMIT	accessMetric	79/on
+X10-03	true	COMMIT	accessMetric	83/on
+X10-04	false	COMMIT	accessMetric	35/on
+X10-05	false	COMMIT	accessMetric	53/off
+X10-06	true	COMMIT	accessMetric	41/on
+X10-07	false	COMMIT	accessMetric	19/off
+X10-08	true	COMMIT	accessMetric	53/on
+X10-09	true	COMMIT	inspectionMetric	7/on
+X10-10	true	COMMIT	inspectionMetric	67/on
+X10-11	false	COMMIT	inspectionMetric	-2/off
+X10-12	true	COMMIT	inspectionMetric	15/on
+X10-13	false	COMMIT	inspectionMetric	-87/off
+X10-14	false	COMMIT	inspectionMetric	1/on
+X10-15	true	COMMIT	inspectionMetric	-2/on
+X10-16	false	COMMIT	inspectionMetric	88/on
+X10-wrong		NO_COMMIT	accessMetric	X10-wrong
+X10-numeric-string		NO_COMMIT	accessMetric	X10-numeric-string
+X10-bad-wire		NO_COMMIT	accessMetric	X10-bad-wire
+X10-missing		NO_COMMIT	accessMetric	X10-missing
