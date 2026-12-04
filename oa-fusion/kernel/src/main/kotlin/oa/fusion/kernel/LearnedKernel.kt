@@ -1,9 +1,11 @@
+// 修改：Gemini 4 Neon，2026-12-04，OA-FUSION-02：接入提交后生命周期事件发布与语义感知递归组合，保持单连接 SQLite 原子事务。
 // 修改：Codex，2026-12-04，将 X10 类型组合挂到同一个能力注册表，保持普通默认路线。
 // Codex, 2026-12-04. Route finite V2 induction through frozen B0 persistence, validation and execution gates.
 package oa.fusion.kernel
 
 import java.nio.file.Files
 import java.nio.file.Path
+import java.time.Instant
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonObject
@@ -37,6 +39,10 @@ import logic.discovery.LearningState
 import logic.discovery.Observation
 import logic.discovery.QueryPlanner
 import logic.discovery.userText
+import oa.fusion.contract.CapabilityLifecycleEvent
+import oa.fusion.contract.CapabilityLifecycleKind
+import oa.fusion.contract.CapabilityLifecyclePublisher
+import oa.fusion.contract.CapabilityPinRef
 
 data class LearningExample(val id: String, val fields: Map<String, String>, val expected: Boolean)
 
@@ -81,7 +87,10 @@ data class LearningExercise(
  * The host gives a new state file. The imported registry checks the OA application ID
  * before any writes to an existing file. One owner serializes transition and reads.
  */
-class LearnedKernel(dbPath: Path) : AutoCloseable {
+class LearnedKernel(
+    dbPath: Path,
+    private val lifecyclePublisher: CapabilityLifecyclePublisher = CapabilityLifecyclePublisher.NOOP,
+) : AutoCloseable {
     private val registry: SqliteCapabilityRegistry
     private val metaComposition: MetaComposition
 
@@ -92,27 +101,87 @@ class LearnedKernel(dbPath: Path) : AutoCloseable {
         metaComposition = MetaComposition(registry)
     }
 
-    @Synchronized
-    fun teachTyped(definition: CapabilityDefinition, cases: List<VerificationCase>, purpose: String? = null): LearningReceipt =
-        metaComposition.teach(definition, cases, purpose)
+    private fun emitPostCommit(kind: CapabilityLifecycleKind, receipt: LearningReceipt, reason: String = receipt.reason) {
+        val seq = registry.lastEventSequence()
+        val pins = registry.recordedDependencies(receipt.id, receipt.version)
+            .map { CapabilityPinRef(it.id, it.version, it.contentHash) }
+        val eventId = "cap-ev-$seq-${kind.name.lowercase()}-${receipt.id}-v${receipt.version}"
+        lifecyclePublisher.publish(
+            CapabilityLifecycleEvent(
+                eventId = eventId,
+                sqliteSequence = seq,
+                kind = kind,
+                capabilityId = receipt.id,
+                version = receipt.version,
+                contentHash = receipt.contentHash,
+                reason = reason.ifBlank { kind.name.lowercase() },
+                committedAt = Instant.now().toString(),
+                parentPins = pins,
+                stateRevision = seq,
+            ),
+        )
+    }
 
     @Synchronized
-    fun composeGoal(purpose: String, arguments: Map<String, CapValue>, output: CapType): MetaCompositionResult =
-        metaComposition.ordinary(purpose, arguments, output)
+    fun lastEventSequence(): Long = registry.lastEventSequence()
 
     @Synchronized
-    fun executeManualComposition(purpose: String, arguments: Map<String, CapValue>, output: CapType,
-                                 first: DependencyPin, second: DependencyPin): MetaCompositionResult =
-        metaComposition.manual(purpose, arguments, output, first, second)
+    fun readDependencies(id: String, version: Int): List<CapabilityPinRef> =
+        registry.recordedDependencies(id, version).map { CapabilityPinRef(it.id, it.version, it.contentHash) }
 
     @Synchronized
-    fun persistComposition(id: String, version: Int, purpose: String, arguments: Map<String, CapValue>, output: CapType,
-                           verificationInputs: List<Map<String, CapValue>>): LearningReceipt =
-        metaComposition.persist(id, version, purpose, arguments, output, verificationInputs)
+    fun teachTyped(
+        definition: CapabilityDefinition,
+        cases: List<VerificationCase>,
+        purpose: String? = null,
+        semantics: TypedSemanticProfile? = null,
+    ): LearningReceipt {
+        val receipt = metaComposition.teach(definition, cases, purpose, semantics)
+        if (receipt.status == "ACTIVE") emitPostCommit(CapabilityLifecycleKind.ACTIVATED, receipt, "x10_typed_teaching")
+        return receipt
+    }
 
     @Synchronized
-    fun restoreTyped(id: String, fromVersion: Int, toVersion: Int, cases: List<VerificationCase>): LearningReceipt =
-        metaComposition.restore(id, fromVersion, toVersion, cases)
+    fun composeGoal(
+        purpose: String,
+        arguments: Map<String, CapValue>,
+        output: CapType,
+        goalSemantics: TypedSemanticProfile? = null,
+    ): MetaCompositionResult =
+        metaComposition.ordinary(purpose, arguments, output, goalSemantics)
+
+    @Synchronized
+    fun executeManualComposition(
+        purpose: String,
+        arguments: Map<String, CapValue>,
+        output: CapType,
+        first: DependencyPin,
+        second: DependencyPin,
+        goalSemantics: TypedSemanticProfile? = null,
+    ): MetaCompositionResult =
+        metaComposition.manual(purpose, arguments, output, first, second, goalSemantics)
+
+    @Synchronized
+    fun persistComposition(
+        id: String,
+        version: Int,
+        purpose: String,
+        arguments: Map<String, CapValue>,
+        output: CapType,
+        verificationInputs: List<Map<String, CapValue>>,
+        goalSemantics: TypedSemanticProfile? = null,
+    ): LearningReceipt {
+        val receipt = metaComposition.persist(id, version, purpose, arguments, output, verificationInputs, goalSemantics)
+        if (receipt.status == "ACTIVE") emitPostCommit(CapabilityLifecycleKind.ACTIVATED, receipt, "x10_typed_persisted")
+        return receipt
+    }
+
+    @Synchronized
+    fun restoreTyped(id: String, fromVersion: Int, toVersion: Int, cases: List<VerificationCase>): LearningReceipt {
+        val receipt = metaComposition.restore(id, fromVersion, toVersion, cases)
+        if (receipt.status == "ACTIVE") emitPostCommit(CapabilityLifecycleKind.RESTORED, receipt, "restored_from_v$fromVersion")
+        return receipt
+    }
 
     @Synchronized
     fun propose(
@@ -234,8 +303,11 @@ class LearnedKernel(dbPath: Path) : AutoCloseable {
         )
         if (!run.recorded || !run.outcome.ok || run.runId == null) return result
         val active = CapabilityActivationService(registry, suites).activate(id, version, run.runId)
-        return if (active.ok) result.copy(status = "ACTIVE", reason = "", activationId = active.activationId.orEmpty())
-        else result.copy(reason = active.code ?: "activation_failed")
+        return if (active.ok) {
+            val activated = result.copy(status = "ACTIVE", reason = "", activationId = active.activationId.orEmpty())
+            emitPostCommit(CapabilityLifecycleKind.ACTIVATED, activated, "verified_activation")
+            activated
+        } else result.copy(reason = active.code ?: "activation_failed")
     }
 
     @Synchronized
@@ -264,8 +336,11 @@ class LearnedKernel(dbPath: Path) : AutoCloseable {
     fun revoke(id: String, version: Int, reason: String, evidence: String): LearningReceipt {
         val hash = registry.inspect(id, version).contentHash.orEmpty()
         val state = CapabilityRevocationService(registry).revoke(id, version, reason, evidence)
-        return if (state.ok) LearningReceipt("REVOKED", id, version, hash, evidenceHash = evidence)
-        else failed(id, version, state.code ?: "revoke_failed")
+        return if (state.ok) {
+            val receipt = LearningReceipt("REVOKED", id, version, hash, evidenceHash = evidence)
+            emitPostCommit(CapabilityLifecycleKind.REVOKED, receipt, reason)
+            receipt
+        } else failed(id, version, state.code ?: "revoke_failed")
     }
 
     @Synchronized
@@ -277,12 +352,48 @@ class LearnedKernel(dbPath: Path) : AutoCloseable {
         val restored = registry.propose(prior.copy(version = toVersion), provenance)
         if (!restored.ok) return failed(id, toVersion, restored.code ?: "restore_proposal_failed")
         if (registry.readProvenance(id, toVersion) != provenance) return failed(id, toVersion, "proposal_provenance_conflict")
-        return verifyAndActivate(id, toVersion, holdout)
+        val receipt = verifyAndActivateInternal(id, toVersion, holdout, CapabilityLifecycleKind.RESTORED, "restored_from_v$fromVersion")
+        return receipt
+    }
+
+    private fun verifyAndActivateInternal(
+        id: String,
+        version: Int,
+        holdout: List<LearningExample>,
+        eventKind: CapabilityLifecycleKind,
+        eventReason: String,
+    ): LearningReceipt {
+        val found = registry.inspect(id, version)
+        val hash = found.contentHash ?: return failed(id, version, found.code ?: "not_found")
+        val provenance = readProvenance(id, version) ?: return failed(id, version, "missing_training_provenance")
+        val problem = exampleProblem(provenance.schema, holdout)
+        if (problem != null) return failed(id, version, problem)
+        if (holdout.any { assignmentHash(it.fields) in provenance.training }) return failed(id, version, "holdout_training_overlap")
+
+        val testHash = evidenceHash(holdout)
+        val suite = TrustedVerificationSuite.create("oa-holdout-" + testHash.take(32), 1, holdout.map { item ->
+            VerificationCase(item.id, item.fields.mapValues { CapValue.Str(it.value) }, EvalResult.Known(CapValue.Bool(item.expected)))
+        })
+        val suites = TrustedSuiteRegistry()
+        suites.register(suite, VerificationSource.IMPLEMENTER_RUN)
+        val run = CapabilityVerificationService(registry, suites).verify(id, version, suite.suiteId, suite.suiteVersion)
+        val result = LearningReceipt(
+            "REJECTED", id, version, hash, run.code ?: run.outcome.code.orEmpty(), verified = run.outcome.passedCount,
+            verificationCount = run.outcome.caseCount, verificationRunId = run.runId.orEmpty(),
+            evidenceHash = testHash, rule = provenance.rule, source = provenance.source,
+        )
+        if (!run.recorded || !run.outcome.ok || run.runId == null) return result
+        val active = CapabilityActivationService(registry, suites).activate(id, version, run.runId)
+        return if (active.ok) {
+            val activated = result.copy(status = "ACTIVE", reason = "", activationId = active.activationId.orEmpty())
+            emitPostCommit(eventKind, activated, eventReason)
+            activated
+        } else result.copy(reason = active.code ?: "activation_failed")
     }
 
     /** Development replay; independent panels must supply their own observations and held-out inputs. */
     @Synchronized
-    fun boundedLearningExercise(id: String = "bounded-rule", version: Int = 1): LearningExercise {
+    fun boundedLearningExercise(id: String = "bounded-rule", version: Int = 1, purpose: String? = null): LearningExercise {
         val schema = linkedMapOf("source" to listOf("hot", "cold"), "state" to listOf("valid", "invalid"),
             "generation" to listOf("training", "holdout"))
         fun cases(generation: String): List<LearningExample> = schema.getValue("source").flatMap { source ->
@@ -294,7 +405,7 @@ class LearnedKernel(dbPath: Path) : AutoCloseable {
         val cursor = registry.lastEventSequence()
         val train = cases("training")
         val holdout = cases("holdout")
-        val proposal = propose(id, version, schema, train)
+        val proposal = propose(id, version, schema, train, purpose = purpose)
         val notRun = LearningReceipt("NOT_RUN", id, version)
         val noResult = FormalResult("NOT_RUN")
         if (proposal.status != "PROPOSED") return LearningExercise(

@@ -1,4 +1,6 @@
 // Codex, 2026-12-04. Connect the existing typed registry and research policy to ordinary requests.
+// Gemini 4 Neon, 2026-12-04. OA-FUSION-02 P1/P2/P3: propagate semantic profiles, multi-level parent FDA traces,
+// and post-commit lifecycle publishers across ordinary and administrative capability flows.
 package oa.fusion.runtime
 
 import logic.capability.CapType
@@ -9,11 +11,15 @@ import logic.capability.DependencyPin
 import logic.capability.EvalResult
 import logic.capability.VerificationCase
 import logic.e3.dmrv.DmrvAction
+import oa.fusion.contract.CapabilityLifecyclePublisher
 import oa.fusion.kernel.LearnedKernel
 import oa.fusion.kernel.LearningReceipt
 import oa.fusion.kernel.MetaCompositionResult
+import oa.fusion.kernel.SlotSemantics
+import oa.fusion.kernel.TypedSemanticProfile
 import oa.fusion.kernel.X09Mode
 import oa.fusion.kernel.X09StrategySession
+import oa.fusion.runtime.internal.GoalSyntaxParser
 import java.nio.charset.StandardCharsets.UTF_8
 import java.nio.file.Files
 import java.nio.file.Path
@@ -83,7 +89,7 @@ internal fun parseComposition(text: String): CompositionGoal? {
 }
 
 private fun recordComposition(result: MetaCompositionResult, trace: ExecutionTrace, requestId: String): RunResult {
-    val mode = "mode=" + result.mode + "|generated=" + result.generated + "|plan=" + result.planId
+    val mode = "mode=" + result.mode + "|generated=" + result.generated + "|depth=" + result.compositionDepth + "|plan=" + result.planId
     if (result.status != "OK" || result.value == null) {
         trace.emit("B0-COMBINE", if (result.status == "REJECTED") "REJECTED" else "NO_RESULT",
             listOf(requestId), reason = mode + "|" + result.reason)
@@ -96,15 +102,16 @@ private fun recordComposition(result: MetaCompositionResult, trace: ExecutionTra
         trace.emit("B0-INTERPRET", "PRODUCED", listOf(requestId), answer, mode)
         return RunResult("OK", value, evidence = listOf(answer))
     }
-    // Each receipt is returned by the actual pinned parent interpreter. Link the bridge value to the next parent.
+    // Each receipt is returned by the actual pinned parent interpreter. Multi-level recursive parents
+    // (e.g. A, B at depth=2 inside C at depth=1 feeding D at depth=1) all emit real producer->consumer edges.
     val plan = artifactId("composition-plan", result.planId, result.mode)
     trace.emit("B0-COMBINE", "PRODUCED", listOf(requestId), plan, mode + "|bridge=" + result.bridgedArgument)
     var prior = requestId
     val used = mutableListOf<String>()
     for (parent in result.parents) {
         val pin = parent.pin
-        val reference = artifactId("meta-parent-pin", pin.id, pin.version.toString(), pin.contentHash)
-        val record = "id=" + pin.id + "|version=" + pin.version + "|sha256=" + pin.contentHash
+        val reference = artifactId("meta-parent-pin", pin.id, pin.version.toString(), pin.contentHash, parent.depth.toString())
+        val record = "id=" + pin.id + "|version=" + pin.version + "|depth=" + parent.depth + "|origin=" + parent.origin + "|sha256=" + pin.contentHash
         trace.emit("CAPABILITY-SNAPSHOT", "PRODUCED", listOf(plan), reference, record, version = pin.version.toString())
         val output = artifactId("meta-parent-result", reference, parent.arguments.toSortedMap().toString(), parent.value.toString())
         trace.emit("B0-INTERPRET", "CONSUMED", listOf(reference, plan, prior), reason = record, version = pin.version.toString())
@@ -119,21 +126,25 @@ private fun recordComposition(result: MetaCompositionResult, trace: ExecutionTra
     return RunResult("OK", value, evidence = listOf(answer))
 }
 
-internal fun resolveComposition(text: String, learner: LearnedKernel?, disabled: Set<String>,
-                                input: String, trace: ExecutionTrace): RunResult {
+internal fun resolveComposition(
+    text: String,
+    learner: LearnedKernel?,
+    disabled: Set<String>,
+    input: String,
+    trace: ExecutionTrace,
+    goalSemantics: TypedSemanticProfile? = null,
+): RunResult {
     val goal = parseComposition(text) ?: return RunResult("REJECTED", reason = "COMPOSITION_GOAL_SYNTAX_OR_TYPE")
     val registry = learner ?: return RunResult("UNRESOLVED", reason = "LEARNING_STORE_UNAVAILABLE")
     if (disabled.any { it in setOf("B0-COMBINE", "B0-REG", "CAPABILITY-SEARCH", "ES-FORMAL") }) {
         return RunResult("UNRESOLVED", reason = "COMPOSITION_DISABLED")
     }
-    val result = registry.composeGoal(goal.purpose, goal.args, goal.output)
+    val result = registry.composeGoal(goal.purpose, goal.args, goal.output, goalSemantics)
     // The direct-teaching control reaches the same typed request endpoint through the existing purpose registry.
-    if (result.reason == "NO_COMPOSITION" && goal.output == CapType.Bool3) {
+    if (result.reason == "NO_COMPOSITION" && goal.output == CapType.Bool3 && goalSemantics == null) {
         val direct = registry.discover(goal.purpose)
         if (direct.truncated) return RunResult("RESOURCE_LIMIT", reason = "CAPABILITY_INVENTORY_BUDGET")
         if (direct.candidates.isNotEmpty()) {
-            // Historical predicates store categorical text. Infer its scalar type from the whole
-            // declared field domain before projecting the user's typed input to that representation.
             fun matchesDomain(value: CapValue, domain: Collection<String>): Boolean = when {
                 domain.isEmpty() -> false
                 domain.all { it == "true" || it == "false" } -> value is CapValue.Bool
@@ -219,23 +230,68 @@ private fun show(receipt: LearningReceipt) {
         receipt.generated.toString(), receipt.surviving.toString()).joinToString("\t", transform = ::escaped))
 }
 
-internal fun capabilityCommand(args: List<String>): Int {
+/**
+ * Parses compact semantic profile spec for `meta-capability teach`:
+ * e.g. `in:raw=role:raw_temp,unit:celsius,scope:thermal;out=role:adj_temp,unit:celsius,scope:thermal`
+ */
+private fun parseSemanticsSpec(spec: String): TypedSemanticProfile {
+    val inputs = linkedMapOf<String, SlotSemantics>()
+    var output = SlotSemantics()
+    for (segment in spec.split(';').map(String::trim).filter(String::isNotEmpty)) {
+        fun slotOf(body: String): SlotSemantics {
+            var role = ""
+            var unit = ""
+            var scope = "general"
+            for (kv in body.split(',').map(String::trim).filter(String::isNotEmpty)) {
+                val k = kv.substringBefore(':').trim().lowercase()
+                val v = kv.substringAfter(':', "").trim()
+                when (k) {
+                    "role" -> role = v
+                    "unit" -> unit = v
+                    "scope" -> scope = v
+                }
+            }
+            return SlotSemantics(role, unit, scope)
+        }
+        when {
+            segment.startsWith("in:") -> {
+                val rest = segment.removePrefix("in:")
+                val name = rest.substringBefore('=').trim()
+                val body = rest.substringAfter('=', "").trim()
+                require(identifier.matches(name)) { "INVALID_SEMANTIC_INPUT_NAME" }
+                inputs[name] = slotOf(body)
+            }
+            segment.startsWith("out=") -> {
+                output = slotOf(segment.removePrefix("out=").trim())
+            }
+            else -> error("INVALID_SEMANTIC_SPEC_SEGMENT: $segment")
+        }
+    }
+    return TypedSemanticProfile(inputs, output)
+}
+
+internal fun capabilityCommand(
+    args: List<String>,
+    lifecyclePublisher: CapabilityLifecyclePublisher = CapabilityLifecyclePublisher.NOOP,
+): Int {
     require(args.size >= 2) { "meta-capability teach|persist|revoke|restore|manual STATE ..." }
-    LearnedKernel(Path.of(args[1])).use { learner ->
+    LearnedKernel(Path.of(args[1]), lifecyclePublisher).use { learner ->
         when (args[0]) {
             "teach" -> {
-                require(args.size == 9) { "teach STATE ID VERSION PURPOSE INPUT_SCHEMA OUTPUT_TYPE AST_FILE CASES_TSV" }
+                require(args.size in 9..10) { "teach STATE ID VERSION PURPOSE INPUT_SCHEMA OUTPUT_TYPE AST_FILE CASES_TSV [SEMANTICS_SPEC]" }
                 val ast = Path.of(args[7]).toRealPath()
                 require(Files.size(ast) <= 1_048_576) { "CAPABILITY_AST_FILE_BUDGET" }
                 val def = CapabilityDefinition(args[2], args[3].toInt(), capSchema(args[5]),
                     requireNotNull(capType(args[6])) { "CAPABILITY_RESULT_TYPE" }, CapabilityJson.decode(Files.readString(ast, UTF_8)))
-                show(learner.teachTyped(def, verification(args[8]), args[4]))
+                val sem = args.getOrNull(9)?.takeIf(String::isNotBlank)?.let(::parseSemanticsSpec)
+                show(learner.teachTyped(def, verification(args[8]), args[4], sem))
             }
             "persist" -> {
                 require(args.size == 6) { "persist STATE ID VERSION COMPOSE_REQUEST UNLABELED_CASES_TSV" }
-                val goal = requireNotNull(parseComposition(args[4])) { "COMPOSITION_GOAL_SYNTAX_OR_TYPE" }
+                val semParsed = requireNotNull(GoalSyntaxParser.parseSemanticCompose(args[4])) { "COMPOSITION_GOAL_SYNTAX_OR_TYPE" }
+                val goal = requireNotNull(parseComposition(semParsed.normalizedComposeText)) { "COMPOSITION_GOAL_SYNTAX_OR_TYPE" }
                 val inputs = boundedRows(args[5], "id\targuments", 2).map { requireNotNull(capArgs(it[1])) }
-                show(learner.persistComposition(args[2], args[3].toInt(), goal.purpose, goal.args, goal.output, inputs))
+                show(learner.persistComposition(args[2], args[3].toInt(), goal.purpose, goal.args, goal.output, inputs, semParsed.semantics))
             }
             "revoke" -> {
                 require(args.size == 5 && pinHash.matches(args[4])) { "revoke STATE ID VERSION EVIDENCE_SHA256" }
@@ -247,8 +303,9 @@ internal fun capabilityCommand(args: List<String>): Int {
             }
             "manual" -> {
                 require(args.size in 5..6) { "manual STATE FIRST_PIN SECOND_PIN COMPOSE_REQUEST [NEW_TRACE]" }
-                val goal = requireNotNull(parseComposition(args[4])) { "COMPOSITION_GOAL_SYNTAX_OR_TYPE" }
-                val answer = learner.executeManualComposition(goal.purpose, goal.args, goal.output, pin(args[2]), pin(args[3]))
+                val semParsed = requireNotNull(GoalSyntaxParser.parseSemanticCompose(args[4])) { "COMPOSITION_GOAL_SYNTAX_OR_TYPE" }
+                val goal = requireNotNull(parseComposition(semParsed.normalizedComposeText)) { "COMPOSITION_GOAL_SYNTAX_OR_TYPE" }
+                val answer = learner.executeManualComposition(goal.purpose, goal.args, goal.output, pin(args[2]), pin(args[3]), semParsed.semantics)
                 val id = artifactId("manual-reference-request", args[4])
                 val result = if (args.size == 6) Files.newBufferedWriter(Path.of(args[5]), UTF_8, CREATE_NEW, WRITE).use { writer ->
                     writer.appendLine(traceHeader)
