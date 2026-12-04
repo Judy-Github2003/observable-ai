@@ -1,8 +1,0 @@
-{
-  "unique": 152544,
-  "alias_counts": {
-    "new_release": 80761
-  },
-  "ledger_sha256": "b40dc23fa835035bb5e13ec54c87801ac116d3cb60d614c948fdbe86d7c5194f",
-  "verified_early_role_capacity_at_least": 40000
-}
