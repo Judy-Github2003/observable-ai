@@ -1,0 +1,98 @@
+{
+  "total_tests": 37,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "suites": [
+    {
+      "module": "kernel",
+      "suite": "oa.fusion.kernel.HistoricalEvidenceTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "time_s": 0.577
+    },
+    {
+      "module": "kernel",
+      "suite": "oa.fusion.kernel.HistoricalLearningTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "time_s": 0.082
+    },
+    {
+      "module": "kernel",
+      "suite": "oa.fusion.kernel.HistoricalResearchTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "time_s": 0.045
+    },
+    {
+      "module": "kernel",
+      "suite": "oa.fusion.kernel.KernelTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "time_s": 0.339
+    },
+    {
+      "module": "kernel",
+      "suite": "oa.fusion.kernel.MetaCompositionTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "time_s": 0.167
+    },
+    {
+      "module": "kernel",
+      "suite": "oa.fusion.kernel.RecursiveCompositionTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "time_s": 0.358
+    },
+    {
+      "module": "kernel",
+      "suite": "oa.fusion.kernel.X01ResearchTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "time_s": 0.097
+    },
+    {
+      "module": "language",
+      "suite": "oa.fusion.language.LanguageRuntimeTest",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "time_s": 0.841
+    },
+    {
+      "module": "runtime",
+      "suite": "oa.fusion.runtime.UnifiedCapabilityNetworkTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "time_s": 0.79
+    },
+    {
+      "module": "spring-app",
+      "suite": "oa.fusion.spring.SpringModulithIntegrationTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "time_s": 15.71
+    }
+  ]
+}

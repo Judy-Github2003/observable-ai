@@ -1,0 +1,21 @@
+spring_context=ACTIVE	web_type=NONE	provider_beans=9	network_providers=9
+bean_provider	b0CapabilityProvider	provider-b0-capability	B0-COMBINE	domains=CODE,LOGIC,MATH
+bean_provider	diagnosticHookProvider	provider-diagnostic-hook	FDA-X11	domains=LOGIC
+bean_provider	dmrvStrategyProvider	provider-dmrv-strategy	DMRV-SELECT	domains=LOGIC
+bean_provider	formalCalculationProvider	provider-formal-kernel	ES-FORMAL	domains=CODE,LOGIC,MATH
+bean_provider	genericRangeNormalizationProvider	provider-ext-range-normalization	EXT-RANGE-NORM	domains=CODE,MATH
+bean_provider	iocDerivationProvider	provider-ioc-derivation	IOC-REG	domains=MATH
+bean_provider	pgInductionProvider	provider-pg-induction	PG-LEARN	domains=CODE,MATH
+bean_provider	semanticLanguageProvider	provider-semantic-language	GSC-CHART	domains=SEMANTIC,VALIDATE
+bean_provider	x09StatefulStrategyProvider	provider-x09-strategy	DMRV-SELECT	domains=LOGIC
+catalog	provider-x09-strategy|mech=DMRV-SELECT|ver=oa-fusion-02-v1|prio=12|domains=LOGIC
+catalog	provider-b0-capability|mech=B0-COMBINE|ver=oa-fusion-02-v1|prio=15|domains=CODE,LOGIC,MATH
+catalog	provider-dmrv-strategy|mech=DMRV-SELECT|ver=oa-fusion-02-v1|prio=20|domains=LOGIC
+catalog	provider-ioc-derivation|mech=IOC-REG|ver=oa-fusion-02-v1|prio=20|domains=MATH
+catalog	provider-pg-induction|mech=PG-LEARN|ver=oa-fusion-02-v1|prio=20|domains=CODE,MATH
+catalog	provider-semantic-language|mech=GSC-CHART|ver=oa-fusion-02-v1|prio=20|domains=SEMANTIC,VALIDATE
+catalog	provider-diagnostic-hook|mech=FDA-X11|ver=oa-fusion-02-v1|prio=30|domains=LOGIC
+catalog	provider-formal-kernel|mech=ES-FORMAL|ver=oa-fusion-02-v1|prio=50|domains=CODE,LOGIC,MATH
+catalog	provider-ext-range-normalization|mech=EXT-RANGE-NORM|ver=oa-fusion-02-ext-v1|prio=80|domains=CODE,MATH
+lifecycle_bridge	published=0	spring_deliveries=0
+metrics_total	invocations=0	errors=0

@@ -1,0 +1,35 @@
+{
+  "verified_at_utc": "2026-12-04T08:57:48.725494+00:00",
+  "pr27_delivery_commit": "a1c80d430807ab230d542b5c910547d49d31c8f3",
+  "pr27_source_commit": "96f6ce0d5e1d41b5e2ffffd9c63e260698f55f7c",
+  "fusion_01r_commit": "4728f7fe253330d443d3ae690f16d7d5cd218a1d",
+  "main_head": "c5f36c45652443dbf8c230f2e43477c9555ad7f5",
+  "all_frozen_assets_identical": true,
+  "mismatches": [],
+  "files": {
+    "build\\oa-meta-learning-01\\OA_META_LEARNING_01_RESULT_2026-12-04.zip": {
+      "bytes": 48439466,
+      "sha256": "49895e9a66587a441d30bef79b123844abc209ab16c1c914bd01379ef5980a8d"
+    },
+    "build\\sse02\\private\\lexical.sqlite": {
+      "bytes": 282914816,
+      "sha256": "0d3505898d9c23d750fa6ef2552f542d8b6a8d6f42cfa97c04557b56e56f3e11"
+    },
+    "build\\semantic-content-02\\private\\release.sqlite": {
+      "bytes": 5349056512,
+      "sha256": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991"
+    },
+    "build\\oa-fusion-01r\\contract-api.zip": {
+      "bytes": 13262,
+      "sha256": "507e055d2dff4c7d77a5edd18f016e3e2192f94a2fc388d9102976dce4e654ff"
+    },
+    "build\\oa-fusion-01r\\OA_FUSION_01R_CONTRACT_c46020c7.zip": {
+      "bytes": 13466,
+      "sha256": "54e813861bbd4ffba1340ce2dea646f081ea3a67c4a2afc5a7035ce3f09fedb4"
+    },
+    "build\\oa-fusion-01r\\OA_FUSION_01R_RESULT_2026-12-04.zip": {
+      "bytes": 355047770,
+      "sha256": "54cd73eb8f67de94a0b09ee56b2dfee86f61c80b34a0841aac84fa94dbcec496"
+    }
+  }
+}

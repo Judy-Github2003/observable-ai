@@ -1,0 +1,19 @@
+id	domain	args
+P01	MATH	9007199254740993 - 2
+P02	MATH	123456789 * 2
+P03	MATH	derive Density(block) from Mass(block)=10 kg; Volume(block)=2 m3
+P04	MATH	predict 5 from 0:1,1:3,2:5,3:7
+P05	MATH	invoke range_normalize(value=i64:75[unit=celsius],min=i64:0[unit=celsius],max=i64:100[unit=celsius]) -> Int64[unit=percent,role=normalized_ratio]
+P06	MATH	invoke range_normalize(value=i64:150[unit=celsius],min=i64:0[unit=celsius],max=i64:100[unit=celsius]) -> Int64[unit=percent]
+P07	MATH	invoke range_normalize(value=i64:50[unit=celsius],min=i64:0[unit=fahrenheit],max=i64:100[unit=celsius]) -> Int64[unit=percent]
+P08	MATH	invoke range_normalize(value=i64:50[unit=m],min=i64:100[unit=m],max=i64:100[unit=m]) -> Int64[unit=percent]
+P09	LOGIC	true AND (false OR true)
+P10	LOGIC	NOT (true AND false)
+P11	LOGIC	synthesize bit(7) from 0:false,1:true,2:false,3:true,4:false,5:true,6:false
+P12	LOGIC	diagnose RETRIEVAL
+P13	CODE	LET x = 5 IN x - 2
+P14	CODE	predict 6 from 0:0,1:2,2:4,3:6
+P15	CODE	invoke range_normalize(value=i64:20,min=i64:0,max=i64:80) -> Int64[unit=percent]
+P16	SEMANTIC	甲有5个苹果，给了乙2个苹果。甲现在有多少个苹果？
+P17	SEMANTIC	甲有10个苹果，给了乙3个苹果，又给了丙2个苹果。甲现在有多少个苹果？
+P18	SEMANTIC	甲想给乙2个苹果。

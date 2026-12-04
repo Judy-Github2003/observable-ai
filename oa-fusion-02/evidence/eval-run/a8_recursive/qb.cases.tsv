@@ -1,0 +1,5 @@
+id	arguments	expected
+qb1	limit=i64:100,req=i64:100	str:exact
+qb2	limit=i64:100,req=i64:50	str:other
+qb3	limit=i64:20,req=i64:20	str:exact
+qb4	limit=i64:20,req=i64:5	str:other

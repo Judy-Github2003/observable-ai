@@ -1,0 +1,1 @@
+{"op": "if", "condition": {"op": "eq", "left": {"op": "arg", "name": "cal", "type": "Int64"}, "right": {"op": "const", "type": "Int64", "value": "999"}}, "then": {"op": "const", "type": "String", "value": "burst"}, "else": {"op": "const", "type": "String", "value": "safe"}}

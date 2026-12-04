@@ -1,0 +1,5 @@
+id	arguments	expected
+b1	cal=i64:85	str:critical
+b2	cal=i64:65	str:elevated
+b3	cal=i64:40	str:normal
+b4	cal=i64:0	str:normal

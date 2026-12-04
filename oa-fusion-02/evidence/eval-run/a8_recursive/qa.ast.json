@@ -1,0 +1,1 @@
+{"op": "if", "condition": {"op": "eq", "left": {"op": "arg", "name": "tier", "type": "String"}, "right": {"op": "const", "type": "String", "value": "gold"}}, "then": {"op": "const", "type": "Int64", "value": "100"}, "else": {"op": "const", "type": "Int64", "value": "20"}}
