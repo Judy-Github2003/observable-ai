@@ -1,3 +1,4 @@
+// 修改：Codex，2026-12-04，X10 启用有覆盖约束的标量输出验证，旧入口仍按 Bool3 门禁。
 // 本文件实现：DeepSeek Harness（本会话），2026-11-04。
 // 原因：B0 M2b-1b 宿主可信验证套件与纯内存验证引擎；本步不写数据库、不激活能力。
 // 信任边界：套件由宿主机代码登记（TrustedSuiteRegistry），被验证能力只是数据，不能自己声明 source 或 verdict。
@@ -198,6 +199,7 @@ class TrustedVerificationEngine(
     private val resolver: CapabilityResolver,
     private val suites: TrustedSuiteRegistry,
     private val inspector: CapabilityInspector = ResolverInspector(resolver),
+    private val allowScalarOutput: Boolean = false,
 ) {
     private val interpreter = CapabilityInterpreter(resolver)
 
@@ -223,8 +225,8 @@ class TrustedVerificationEngine(
         val definition = (inspection as Inspection.Ok).definition
         val contentHash = inspection.contentHash
 
-        // 最小版本只验证 Bool3 预测能力；其它输出类型的覆盖度规则尚未定义，不冒充通过。
-        if (definition.output != CapType.Bool3) {
+        val scalarOutput = allowScalarOutput && definition.output in setOf(CapType.Str, CapType.Int64)
+        if (definition.output != CapType.Bool3 && !scalarOutput) {
             return failure(capabilityId, capabilityVersion, suiteId, suiteVersion, suite.suiteHash, registered.source, "unsupported_output_type", contentHash)
         }
         if (suite.cases.isEmpty()) {
@@ -238,6 +240,7 @@ class TrustedVerificationEngine(
         val results = ArrayList<VerificationCaseResult>(suite.cases.size)
         // 覆盖度按“独立输入”去重：同一输入重复写多条不能凑够 4 条确定用例。
         val definiteInputs = LinkedHashSet<String>()
+        val scalarValues = mutableSetOf<CapValue>()
         var trueCount = 0
         var falseCount = 0
         for (case in suite.cases) {
@@ -254,7 +257,11 @@ class TrustedVerificationEngine(
             if (status == VerificationCaseStatus.PASS) {
                 val expectedBool = (case.expected as? EvalResult.Known)?.value as? CapValue.Bool
                 val actualBool = (actual as? EvalResult.Known)?.value as? CapValue.Bool
-                if (expectedBool != null && actualBool != null && expectedBool == actualBool) {
+                if (scalarOutput && actual is EvalResult.Known && case.expected == actual) {
+                    // Distinct task inputs count once; two distinct scalar outputs are required.
+                    definite = definiteInputs.add(canonicalInputs(case.inputs))
+                    if (definite) scalarValues += actual.value
+                } else if (expectedBool != null && actualBool != null && expectedBool == actualBool) {
                     if (definiteInputs.add(canonicalInputs(case.inputs))) {
                         definite = true
                         if (actualBool.value) trueCount++ else falseCount++
@@ -269,7 +276,9 @@ class TrustedVerificationEngine(
         val code = when {
             results.any { it.status == VerificationCaseStatus.INVALID_EXPECTATION } -> "invalid_expectation"
             failed > 0 -> "case_failed"
-            definiteInputs.size < 4 || trueCount < 1 || falseCount < 1 -> "suite_inadequate"
+            definiteInputs.size < 4 -> "suite_inadequate"
+            scalarOutput && scalarValues.size < 2 -> "suite_inadequate"
+            !scalarOutput && (trueCount < 1 || falseCount < 1) -> "suite_inadequate"
             else -> null
         }
         return VerificationOutcome(

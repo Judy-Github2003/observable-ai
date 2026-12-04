@@ -1,3 +1,4 @@
+// 修改：Codex，2026-12-04，X10 仅对解释器实际完成的子调用提供可选观察点。
 // 参考实现：云端 ChatGPT，2026-11-04；DSH（本会话）集成、测试、修复。
 // B0 M1 reference: pure, deterministic evaluator. Unknown is not Error or false.
 package logic.capability
@@ -10,11 +11,14 @@ sealed interface EvalResult {
 
 data class EvalBudget(val maxSteps: Int = 10_000, val maxCallDepth: Int = 16)
 
+data class CapabilityCallObservation(val pin: DependencyPin, val arguments: Map<String, EvalResult>, val result: EvalResult)
+
 class CapabilityInterpreter(private val resolver: CapabilityResolver) {
     fun execute(
         def: CapabilityDefinition,
         args: Map<String, EvalResult>,
-        budget: EvalBudget = EvalBudget()
+        budget: EvalBudget = EvalBudget(),
+        observeCall: ((CapabilityCallObservation) -> Unit)? = null,
     ): EvalResult {
         if (budget.maxSteps < 1 || budget.maxCallDepth < 1) return EvalResult.Error("invalid_budget")
         val checked = CapabilityTypeChecker(resolver).check(def)
@@ -25,7 +29,7 @@ class CapabilityInterpreter(private val resolver: CapabilityResolver) {
             if (v is EvalResult.Known && !matches(v.value, typed)) return EvalResult.Error("input_type_mismatch")
             if (v is EvalResult.Error) return v
         }
-        return Session(budget).run(def, args, 1)
+        return Session(budget, observeCall).run(def, args, 1)
     }
 
     private fun matches(v: CapValue, type: CapType): Boolean = when (type) {
@@ -36,7 +40,7 @@ class CapabilityInterpreter(private val resolver: CapabilityResolver) {
             v.fields.all { (name, child) -> type.fields[name]?.let { matches(child, it) } == true }
     }
 
-    private inner class Session(val budget: EvalBudget) {
+    private inner class Session(val budget: EvalBudget, val observeCall: ((CapabilityCallObservation) -> Unit)?) {
         private var steps = 0
         fun run(def: CapabilityDefinition, args: Map<String, EvalResult>, depth: Int): EvalResult {
             if (depth > budget.maxCallDepth) return EvalResult.Error("resource_limit")
@@ -94,7 +98,10 @@ class CapabilityInterpreter(private val resolver: CapabilityResolver) {
                         if (result is EvalResult.Error) return result
                         callArgs[name] = result
                     }
-                    run(callee, callArgs, depth + 1)
+                    val result = run(callee, callArgs, depth + 1)
+                    // Called only after the callee consumed these runtime arguments.
+                    observeCall?.invoke(CapabilityCallObservation(DependencyPin(e.id, e.version, e.bodyHash), callArgs.toMap(), result))
+                    result
                 }
             }
         }

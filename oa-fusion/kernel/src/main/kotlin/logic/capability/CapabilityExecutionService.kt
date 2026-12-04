@@ -1,3 +1,4 @@
+// 修改：Codex，2026-12-04，将 X10 真实子调用回执穿过原有激活与撤销门禁。
 // 本文件实现：DeepSeek Harness（本会话），2026-11-04。
 // 原因：B0 M2b-2b 正式执行入口 executeActive：每次先过激活与传递依赖门禁，再交给 M1 解释器。
 // 边界：同进程内的 resolve/解释器仍是内部开发与验证接口，不是对恶意调用者的硬隔离；权限沙箱留后续。
@@ -40,6 +41,7 @@ internal class CapabilityExecutionService(private val registry: SqliteCapability
         capabilityVersion: Int,
         args: Map<String, EvalResult>,
         budget: EvalBudget = EvalBudget(),
+        observeCall: ((CapabilityCallObservation) -> Unit)? = null,
     ): ActiveExecutionResult {
         // 0) 撤销优先：被撤销的版本即使还有旧激活记录、旧验证记录，也不得再正式执行。
         if (registry.readRevocation(capabilityId, capabilityVersion) != null) {
@@ -81,7 +83,7 @@ internal class CapabilityExecutionService(private val registry: SqliteCapability
         }
 
         // 5) 门禁通过后交给 M1 解释器；预算与资源限制沿用 M1 语义。
-        val result = CapabilityInterpreter(registry).execute(definition, args, budget)
+        val result = CapabilityInterpreter(registry).execute(definition, args, budget, observeCall)
         return ActiveExecutionResult(true, null, result, capabilityId, capabilityVersion)
     }
 

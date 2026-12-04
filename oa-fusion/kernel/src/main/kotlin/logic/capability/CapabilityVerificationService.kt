@@ -1,3 +1,4 @@
+// 修改：Codex，2026-12-04，显式转发 X10 标量验证模式。
 // 本文件实现：DeepSeek Harness（本会话），2026-11-04。
 // 原因：B0 M2b-1c 把验证结果与事件原子写入 SQLite；不激活能力、不改旧四表。
 // 边界：通过只表示“该套件通过”，不代表开放世界正确；suite_hash 只证明套件内容一致，不证明测试集来源独立。
@@ -61,6 +62,7 @@ internal class RegistryInspector(private val registry: SqliteCapabilityRegistry)
 internal class CapabilityVerificationService(
     private val registry: SqliteCapabilityRegistry,
     private val suites: TrustedSuiteRegistry,
+    private val allowScalarOutput: Boolean = false,
 ) {
     fun verify(
         capabilityId: String,
@@ -69,7 +71,7 @@ internal class CapabilityVerificationService(
         suiteVersion: Int,
         budget: EvalBudget = EvalBudget(),
     ): VerificationRecordResult {
-        val engine = TrustedVerificationEngine(registry, suites, RegistryInspector(registry))
+        val engine = TrustedVerificationEngine(registry, suites, RegistryInspector(registry), allowScalarOutput)
         val outcome = engine.verify(capabilityId, capabilityVersion, suiteId, suiteVersion, budget)
         val contentHash = outcome.contentHash
         // 没有内容哈希说明 inspect 失败（库损坏/依赖断）；没有执行任何用例说明是套件前置拒绝。

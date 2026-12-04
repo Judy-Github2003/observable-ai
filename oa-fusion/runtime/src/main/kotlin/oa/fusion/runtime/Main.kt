@@ -1,4 +1,5 @@
 // Codex, 2026-12-04. CLI boundary and separate research batch inputs/outputs.
+// Codex, 2026-12-04. Expose bounded candidate administration and ordinary research request options.
 package oa.fusion.runtime
 
 import oa.fusion.kernel.X01Research
@@ -10,6 +11,8 @@ import java.lang.management.MemoryType
 import java.nio.charset.StandardCharsets.UTF_8
 import java.nio.file.Files
 import java.nio.file.Path
+import java.nio.file.StandardOpenOption.CREATE_NEW
+import java.nio.file.StandardOpenOption.WRITE
 import java.nio.file.StandardCopyOption
 import kotlin.io.path.Path
 import kotlin.system.exitProcess
@@ -23,6 +26,9 @@ class RuntimeCommand {
         when (args.firstOrNull()) {
             "batch" -> batch(options(args.drop(1)))
             "run" -> single(args.drop(1))
+            "meta-capability" -> capabilityCommand(args.drop(1))
+            "meta-policy" -> policyCommand(args.drop(1))
+            "meta-diagnose" -> diagnoseMeta(args.drop(1))
             "research" -> {
                 require(args.size >= 2) { "research requires a mechanism and its declared arguments" }
                 val result = UnifiedRuntime().research(args[1], args.drop(2))
@@ -53,7 +59,7 @@ class RuntimeCommand {
             }
             "version" -> { println("oa-fusion-01r JVM " + Runtime.version()); 0 }
             else -> {
-                println("Usage: run [--state FILE] DOMAIN INPUT | batch --input FILE --output FILE [--trace FILE] [--disable IDS] [--lexical FILE] [--knowledge FILE] [--memory FILE] [--semantic-mode MODE] [--state FILE] [--training TSV] [--phase PHASE] [--learning-algorithm ALGORITHM] | recall-demo NEW_DIRECTORY | learning-demo NEW_DIRECTORY | x01-demo NEW_DIRECTORY | research MECHANISM ARGS | version")
+                println("Usage: run [--state FILE] DOMAIN INPUT | batch --input FILE --output FILE [--trace FILE] [--disable IDS] [--lexical FILE] [--knowledge FILE] [--memory FILE] [--semantic-mode MODE] [--state FILE] [--training TSV] [--phase PHASE] [--learning-algorithm ALGORITHM] | recall-demo NEW_DIRECTORY | learning-demo NEW_DIRECTORY | x01-demo NEW_DIRECTORY | research MECHANISM ARGS | meta-capability ACTION ... | meta-policy ACTION ... | meta-diagnose INPUT OUTPUT [TRACE] | version")
                 if (args.isEmpty() || args[0] == "--help") 0 else 2
             }
         }
@@ -63,12 +69,34 @@ class RuntimeCommand {
     }
 
     private fun single(args: List<String>): Int {
-        val state = if (args.firstOrNull() == "--state") args.getOrNull(1)?.let(::Path) else null
-        val input = if (state == null) args else args.drop(2)
+        val options = linkedMapOf<String, String>()
+        val allowed = setOf("--state", "--trace", "--id") + policyOptions
+        var index = 0
+        while (index < args.size && args[index].startsWith("--")) {
+            val key = args[index]
+            require(key in allowed && key !in options && index + 1 < args.size) { "unknown or repeated run option " + key }
+            options[key] = args[index + 1]
+            index += 2
+        }
+        val input = args.drop(index)
         require(input.size >= 2) { "run requires DOMAIN and input" }
         val domain = Domain.valueOf(input.first().uppercase())
-        val result = state?.let(::LearnedKernel).use { registry ->
-            UnifiedRuntime(learner = registry).run("cli", RunRequest.of(domain, input.drop(1).joinToString(" ")))
+        val id = options["--id"] ?: "cli"
+        require(researchRequestId.matches(id)) { "invalid ordinary request id" }
+        val state = options["--state"]?.let { Path(it).toAbsolutePath().normalize() }
+        val policyPath = options["--policy-state"]?.let { Path(it).toAbsolutePath().normalize() }
+        val trace = options["--trace"]?.let { Path(it).toAbsolutePath().normalize() }
+        val policyInputs = options["--policy-training-ids"]?.let { Path(it).toRealPath() }
+        val outputs = listOfNotNull(state, policyPath, trace)
+        require(outputs.indices.all { i -> outputs.take(i).none { aliases(it, outputs[i]) } } &&
+            (policyInputs == null || outputs.none { aliases(it, policyInputs) })) { "run path aliases an independent input or output" }
+        fun run(observer: (TraceEvent) -> Unit): RunResult = state?.let(::LearnedKernel).use { registry ->
+            UnifiedRuntime(learner = registry, x09 = policySession(options)).run(id,
+                RunRequest.of(domain, input.drop(1).joinToString(" ")), observer = observer)
+        }
+        val result = if (trace == null) run({}) else Files.newBufferedWriter(trace, UTF_8, CREATE_NEW, WRITE).use { writer ->
+            writer.appendLine(traceHeader)
+            run { writer.appendLine(it.wire()) }
         }
         println(listOf(result.status, result.value, result.reason).joinToString("\t", transform = ::escaped))
         return 0
@@ -83,8 +111,13 @@ class RuntimeCommand {
         val memory = opts["--memory"]?.let { Path(it).toRealPath() }
         val training = opts["--training"]?.let { Path(it).toRealPath() }
         val storedState = opts["--state"]?.let { Path(it).toAbsolutePath().normalize() }
-        val destinations = listOfNotNull(output, trace, storedState)
-        val sources = listOfNotNull(input, lexical, knowledge, memory, training)
+        val policyPath = opts["--policy-state"]?.let { Path(it).toAbsolutePath().normalize() }
+        val policyInput = opts["--policy-training-ids"]?.let { Path(it).toRealPath() }
+        val destinations = listOfNotNull(output, trace, storedState, policyPath)
+        val sources = listOfNotNull(input, lexical, knowledge, memory, training, policyInput)
+        require(destinations.indices.all { i -> destinations.take(i).none { aliases(it, destinations[i]) } }) {
+            "independent policy, capability and report paths must differ"
+        }
         require(trace == null || !aliases(output, trace)) { "output and trace paths must differ" }
         require(storedState == null || listOfNotNull(output, trace).none { aliases(storedState, it) }) { "state cannot alias a report" }
         require(destinations.none { path -> sources.any { aliases(path, it) } }) { "a report aliases an input or frozen asset" }
@@ -105,7 +138,7 @@ class RuntimeCommand {
             val cpuBefore = processCpu()
             state?.let(::LearnedKernel).use { registry -> FrozenKnowledge(lexical, knowledge).use { data ->
                 val recall = memory?.let(::V1Recall)
-                val runtime = UnifiedRuntime(data, registry, recall?.let { old -> { text -> old.find(text)?.provenanceSha256 } }, mode)
+                val runtime = UnifiedRuntime(data, registry, recall?.let { old -> { text -> old.find(text)?.provenanceSha256 } }, mode, policySession(opts))
                 val learning = training?.let { LearningBatch(requireNotNull(registry), it, phase, algorithm, disabled) }
                 if (traceTemp == null) writeBatch(runtime, disabled, input, outputTemp, null, learning)
                 else Files.newBufferedWriter(traceTemp, UTF_8).use { writeBatch(runtime, disabled, input, outputTemp, it, learning) }
@@ -162,7 +195,7 @@ class RuntimeCommand {
     private fun options(words: List<String>): Map<String, String> {
         require(words.size % 2 == 0) { "each batch option requires a value" }
         val allowed = setOf("--input", "--output", "--trace", "--disable", "--lexical", "--knowledge", "--memory",
-            "--semantic-mode", "--state", "--training", "--phase", "--learning-algorithm")
+            "--semantic-mode", "--state", "--training", "--phase", "--learning-algorithm") + policyOptions
         return buildMap {
             words.chunked(2).forEach { (key, value) ->
                 require(key in allowed && key !in this) { "unknown or repeated option $key" }

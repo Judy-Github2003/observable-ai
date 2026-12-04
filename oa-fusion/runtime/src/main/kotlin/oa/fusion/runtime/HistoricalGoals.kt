@@ -1,4 +1,5 @@
 // Codex, 2026-12-04. Route typed ordinary requests into the historic IOC, numerical induction and strategy providers.
+// Codex (/root/meta_x09), 2026-12-04. Enable opt-in stateful DMRV on the ordinary logic route.
 package oa.fusion.runtime
 
 import logic.e3.dmrv.DmrvAction
@@ -8,6 +9,7 @@ import oa.fusion.kernel.HistoricalProgramLearning
 import oa.fusion.kernel.IocFact
 import oa.fusion.kernel.HistoricalResearchKernel
 import oa.fusion.kernel.ResearchRequest
+import oa.fusion.kernel.X09StrategySession
 
 private const val symbol = "[A-Za-z][A-Za-z0-9_-]{0,63}"
 private const val number = "[+-]?[0-9]{1,32}(?:\\.[0-9]{1,32})?"
@@ -16,12 +18,18 @@ private val fact = Regex("($symbol)\\(($symbol)\\)=($number) ([A-Za-z0-9/]{1,16}
 private val fit = Regex("predict ([+-]?[0-9]{1,10}) from (.+)")
 private val bits = Regex("synthesize bit\\(([0-9]{1,2})\\) from (.+)")
 
-internal fun historicalGoal(request: RunRequest, disabled: Set<String>, input: String, trace: ExecutionTrace): RunResult? {
+internal fun historicalGoal(
+    request: RunRequest, disabled: Set<String>, input: String, trace: ExecutionTrace,
+    x09: X09StrategySession? = null, runId: String = "",
+): RunResult? {
     val text = request.text.trim()
     return when {
         request is RunRequest.Math && text.startsWith("derive ") -> iocGoal(text, disabled, input, trace)
         (request is RunRequest.Math || request is RunRequest.Code) && text.startsWith("predict ") -> pgGoal(text, disabled, input, trace)
-        request is RunRequest.Logic && text.startsWith("synthesize ") -> bitGoal(text, disabled, input, trace)
+        request is RunRequest.Logic && x09 != null && text.startsWith("strategy feedback") ->
+            if ("DMRV-SELECT" in disabled) RunResult("REJECTED", reason = "X09_DISABLED")
+            else x09Feedback(x09, text, input, trace)
+        request is RunRequest.Logic && text.startsWith("synthesize ") -> bitGoal(text, disabled, input, trace, x09, runId)
         else -> null
     }
 }
@@ -81,7 +89,10 @@ private fun pgGoal(text: String, disabled: Set<String>, input: String, trace: Ex
     }
 }
 
-private fun bitGoal(text: String, disabled: Set<String>, input: String, trace: ExecutionTrace): RunResult {
+private fun bitGoal(
+    text: String, disabled: Set<String>, input: String, trace: ExecutionTrace,
+    x09: X09StrategySession?, runId: String,
+): RunResult {
     val request = bits.matchEntire(text) ?: return RunResult("REJECTED", reason = "FINITE_BIT_GOAL_SYNTAX")
     val observations = request.groupValues[2].split(',').map { raw ->
         val pair = raw.trim().split(':')
@@ -91,6 +102,8 @@ private fun bitGoal(text: String, disabled: Set<String>, input: String, trace: E
         DmrvExample(number, label)
     }
     val contextual = "DMRV-SELECT" !in disabled
+    if (x09 != null && contextual)
+        return x09BitGoal(x09, runId, request.groupValues[1].toInt(), observations, disabled, input, trace)
     val strategy = if (contextual) ResearchRequest.Strategy.Empirical(true) else ResearchRequest.Strategy.Fixed(DmrvAction.ADD_BINARY)
     val route = if (contextual) "DMRV-SELECT" else "FIXED-BINARY-STRATEGY"
     return trace.within(route, listOf(input), "BOUNDED_PROGRAM_SYNTHESIS") {

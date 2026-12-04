@@ -1,3 +1,4 @@
+// 修改：Codex，2026-12-04，将 X10 类型组合挂到同一个能力注册表，保持普通默认路线。
 // Codex, 2026-12-04. Route finite V2 induction through frozen B0 persistence, validation and execution gates.
 package oa.fusion.kernel
 
@@ -20,6 +21,7 @@ import logic.capability.CapabilityDefinition
 import logic.capability.CapabilityExecutionService
 import logic.capability.CapabilityRevocationService
 import logic.capability.CapabilityVerificationService
+import logic.capability.DependencyPin
 import logic.capability.EvalBudget
 import logic.capability.EvalResult
 import logic.capability.Expr
@@ -81,12 +83,36 @@ data class LearningExercise(
  */
 class LearnedKernel(dbPath: Path) : AutoCloseable {
     private val registry: SqliteCapabilityRegistry
+    private val metaComposition: MetaComposition
 
     init {
         val path = dbPath.toAbsolutePath().normalize()
         Files.createDirectories(path.parent)
         registry = SqliteCapabilityRegistry(path, fusionState = true)
+        metaComposition = MetaComposition(registry)
     }
+
+    @Synchronized
+    fun teachTyped(definition: CapabilityDefinition, cases: List<VerificationCase>, purpose: String? = null): LearningReceipt =
+        metaComposition.teach(definition, cases, purpose)
+
+    @Synchronized
+    fun composeGoal(purpose: String, arguments: Map<String, CapValue>, output: CapType): MetaCompositionResult =
+        metaComposition.ordinary(purpose, arguments, output)
+
+    @Synchronized
+    fun executeManualComposition(purpose: String, arguments: Map<String, CapValue>, output: CapType,
+                                 first: DependencyPin, second: DependencyPin): MetaCompositionResult =
+        metaComposition.manual(purpose, arguments, output, first, second)
+
+    @Synchronized
+    fun persistComposition(id: String, version: Int, purpose: String, arguments: Map<String, CapValue>, output: CapType,
+                           verificationInputs: List<Map<String, CapValue>>): LearningReceipt =
+        metaComposition.persist(id, version, purpose, arguments, output, verificationInputs)
+
+    @Synchronized
+    fun restoreTyped(id: String, fromVersion: Int, toVersion: Int, cases: List<VerificationCase>): LearningReceipt =
+        metaComposition.restore(id, fromVersion, toVersion, cases)
 
     @Synchronized
     fun propose(
