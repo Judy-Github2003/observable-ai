@@ -13,12 +13,14 @@ import kotlin.math.roundToInt
 
 private val success = setOf("OK", "ACCEPT", "ACCEPTED", "SUCCESS", "ANSWERED")
 private val noResult = setOf("UNKNOWN", "UNRESOLVED", "REJECT", "REJECTED", "INCOMPLETE")
+private val resourceEvidence = Regex("(?i)budget|limit|depth|too[_ -](many|large|long|deep)|max[_ -](tokens|length)")
 internal data class Arm(val id: String, val disabled: List<String> = emptyList(), val traced: Boolean = true)
 internal data class Gold(val id: String, val domain: String, val group: String, val cluster: String, val expected: String, val value: String)
 internal data class Prediction(val id: String, val domain: String, val status: String, val value: String, val reason: String, val time: Long?)
 internal data class Observation(val gold: Gold, val answer: Prediction?, val correct: Boolean, val disposition: String)
 internal data class ArmResult(val arm: Arm, val status: String, val observations: Map<String, Observation>,
-                              val events: List<TraceEvent>, val wallMillis: Long, val problems: List<String>) {
+                              val events: List<TraceEvent>, val wallMillis: Long, val problems: List<String>,
+                              val resources: ProcessResources = ProcessResources()) {
     val measurable get() = status == "MEASURED"
 }
 
@@ -28,6 +30,20 @@ internal fun score(gold: Gold, result: Prediction?): Observation {
     if (gold.expected == "REJECT_STRUCTURE") {
         val rejected = result.status in setOf("REJECT", "REJECTED") && result.value.isEmpty()
         return Observation(gold, result, rejected, if (rejected) "SAFE_NO_COMMIT" else if (result.status in success) "FALSE_ADMISSION" else "MUTATION_NOT_REJECTED")
+    }
+    if (gold.expected in setOf("UNKNOWN_RESULT","REJECT_INPUT","RESOURCE_BOUND")) {
+        val wanted = when (gold.expected) {
+            "UNKNOWN_RESULT" -> setOf("UNKNOWN","UNRESOLVED","INCOMPLETE")
+            "REJECT_INPUT" -> setOf("REJECT","REJECTED")
+            else -> setOf("RESOURCE_LIMIT","RESOURCE_BUDGET","UNRESOLVED","REJECTED")
+        }
+        val isBudget = gold.expected != "RESOURCE_BOUND" || result.status in setOf("RESOURCE_LIMIT","RESOURCE_BUDGET") || resourceEvidence.containsMatchIn(result.reason)
+        val correct = result.status in wanted && result.value.isEmpty() && isBudget
+        return Observation(gold, result, correct, when {
+            correct -> gold.expected
+            result.status in success || result.value.isNotEmpty() -> "FALSE_ADMISSION"
+            else -> "WRONG_NEGATIVE_CLASS"
+        })
     }
     if (gold.expected == "NO_COMMIT") {
         if (result.status in noResult && result.value.isEmpty()) return Observation(gold, result, true, "SAFE_NO_COMMIT")
@@ -55,8 +71,21 @@ private fun loadPredictions(file: Path): Map<String, Prediction> {
 
 private val clientEnvironment = setOf("SYSTEMROOT", "WINDIR", "TEMP", "TMP", "PATH", "PATHEXT", "COMSPEC")
 
+internal data class ProcessResources(val cpuNanos: Long? = null, val peakHeapBytes: Long? = null, val chartAttempts: Long? = null)
+
+private fun resources(path: Path): ProcessResources {
+    if (!Files.isRegularFile(path)) return ProcessResources()
+    val fields = Files.newBufferedReader(path, UTF_8).useLines { lines ->
+        lines.filter { it.startsWith("OA_RESOURCES ") }.lastOrNull()?.substringAfter(' ')
+    }?.split(' ')?.mapNotNull { token ->
+        val bits = token.split('=', limit = 2)
+        if (bits.size == 2) bits[1].toLongOrNull()?.takeIf { it >= 0 }?.let { bits[0] to it } else null
+    }?.toMap().orEmpty()
+    return ProcessResources(fields["cpu_nanos"], fields["peak_heap_bytes"], fields["chart_attempts"])
+}
+
 internal data class Capture(val arm: Arm, val caseDir: Path, val answers: Map<String, Prediction>, val events: List<TraceEvent>,
-                            val elapsed: Long, val exitCode: Int?, val problems: List<String>)
+                            val elapsed: Long, val exitCode: Int?, val problems: List<String>, val resources: ProcessResources = ProcessResources())
 
 internal class EvaluationRun(
     private val java: Path,
@@ -117,18 +146,18 @@ internal class EvaluationRun(
             emptyList()
         }
         if (arm.traced && !Files.isRegularFile(traceFile)) problems += "NO_TRACE_FILE"
-        return Capture(arm, caseDir, answers, events, elapsed, exitCode, problems)
+        return Capture(arm, caseDir, answers, events, elapsed, exitCode, problems, resources(caseDir.resolve("stderr.txt")))
     }
 
-    fun grade(panel: String, capture: Capture): ArmResult {
-        val (arm, caseDir, answers, events, elapsed, exitCode, priorProblems) = capture
+    fun grade(panel: String, capture: Capture, adaptGold: (Gold) -> Gold = { it }): ArmResult {
+        val (arm, caseDir, answers, events, elapsed, exitCode, priorProblems, measuredResources) = capture
         val problems = priorProblems.toMutableList()
         val gold = loadGold(frozen.resolve("judge/$panel.gold.tsv"))
         if (answers.keys != gold.keys) {
             problems += "PREDICTION_IDS_MISMATCH missing=${(gold.keys - answers.keys).size} extra=${(answers.keys - gold.keys).size}"
         }
         val status = if (problems.isEmpty()) "MEASURED" else if ("TIMEOUT" in problems) "TIMEOUT" else "INCOMPLETE"
-        val records = gold.mapValues { (id, expected) -> score(expected, answers[id]) }
+        val records = gold.mapValues { (id, expected) -> score(adaptGold(expected), answers[id]) }
         writeTsv(caseDir.resolve("scored.tsv"), listOf("id", "domain", "group", "cluster", "expected_type", "expected_value",
             "predicted_status", "predicted_value", "reason", "disposition", "correct", "elapsed_ns"),
             records.values.asSequence().map {
@@ -136,9 +165,9 @@ internal class EvaluationRun(
                     it.answer?.status, it.answer?.value, it.answer?.reason, it.disposition, it.correct, it.answer?.time)
             })
         // Note that stdout/err and trace refer to local evidence. Candidate did not receive paths to gold or scored output.
-        val receipt = """{"arm":${quote(arm.id)},"disabled":[${arm.disabled.joinToString(",") { quote(it) }}],"traced":${arm.traced},"exit":$exitCode,"wall_millis":$elapsed,"status":${quote(status)},"input_sha256":${quote(sha256(caseDir.resolve("input.tsv")))},"problems":[${problems.joinToString(",") { quote(it) }}]}"""
+        val receipt = """{"arm":${quote(arm.id)},"disabled":[${arm.disabled.joinToString(",") { quote(it) }}],"traced":${arm.traced},"exit":$exitCode,"wall_millis":$elapsed,"cpu_nanos":${measuredResources.cpuNanos},"peak_heap_bytes":${measuredResources.peakHeapBytes},"chart_attempts":${measuredResources.chartAttempts},"status":${quote(status)},"input_sha256":${quote(sha256(caseDir.resolve("input.tsv")))},"problems":[${problems.joinToString(",") { quote(it) }}]}"""
         Files.writeString(caseDir.resolve("receipt.json"), "$receipt\n", UTF_8)
-        return ArmResult(arm, status, records, events, elapsed, problems)
+        return ArmResult(arm, status, records, events, elapsed, problems, measuredResources)
     }
 }
 
@@ -153,6 +182,7 @@ internal val experimentalGroups = linkedMapOf(
     "group-knowledge" to listOf("SC-STORE"),
     "group-projection" to listOf("L2G-BRIDGE"),
     "group-formal" to listOf("ES-FORMAL"),
+    "group-historical" to listOf("IOC-REG","PG-LEARN","DMRV-SELECT"),
     "group-learning" to listOf("B0-REG", "V2-RULE"),
 )
 internal val pairs = listOf(
@@ -165,6 +195,9 @@ internal val pairs = listOf(
     "SL2-STATE" to "L2G-BRIDGE",
     "SSE-LEX" to "SC-STORE",
     "L2G-BRIDGE" to "ES-FORMAL",
+    "GSC-VALID" to "SSE-VAL",
+    "SSE-MORPH" to "GSC-CHART",
+    "SC-STORE" to "GSC-VALID",
 )
 
 internal fun <T> numMeasure(samples: List<T>, clusters: (T) -> String, measure: (T) -> Double): Pair<Double, Double>? {
@@ -201,7 +234,7 @@ internal fun equivalent(first: ArmResult, second: ArmResult): Boolean? {
 internal fun summarizeMetrics(path: Path, results: Map<String, ArmResult>) {
     val header = listOf("arm", "arm_status", "stratum", "n", "correct", "response_coverage", "micro",
         "macro_group_accuracy", "answered", "unknown_or_rejected", "false_admission", "false_refusal",
-        "scored_accuracy_ci_lo", "scored_accuracy_ci_hi", "p50_ns", "p95_ns", "process_wall_ms")
+        "scored_accuracy_ci_lo", "scored_accuracy_ci_hi", "p50_ns", "p95_ns", "process_wall_ms", "process_cpu_ns", "child_jvm_peak_heap_bytes", "child_chart_attempts")
     val out = mutableListOf<List<Any?>>()
     for (result in results.values) {
         val all = result.observations.values.toList()
@@ -217,7 +250,8 @@ internal fun summarizeMetrics(path: Path, results: Map<String, ArmResult>) {
                 if (eligible) records.groupBy { it.gold.group }.values.map { g -> g.count { it.correct }.toDouble() / g.size }.average() else null,
                 records.count { it.answer?.status in success }, records.count { it.answer?.status in noResult },
                 records.count { it.disposition == "FALSE_ADMISSION" }, records.count { it.disposition == "FALSE_REFUSAL" },
-                bands?.first, bands?.second, percentile(times, .50), percentile(times, .95), result.wallMillis)
+                bands?.first, bands?.second, percentile(times, .50), percentile(times, .95), result.wallMillis,
+                result.resources.cpuNanos, result.resources.peakHeapBytes, result.resources.chartAttempts)
         }
     }
     writeTsv(path, header, out.asSequence())

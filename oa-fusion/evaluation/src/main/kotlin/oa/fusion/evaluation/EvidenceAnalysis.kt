@@ -8,50 +8,108 @@ import java.util.SplittableRandom
 import kotlin.io.path.createDirectories
 
 internal data class TraceEvent(val run: String, val seq: Long, val mechanism: String, val version: String,
-                               val phase: String, val inputRefs: List<String>, val output: String, val reason: String)
+                               val phase: String, val inputRefs: List<String>, val output: String, val reason: String,
+                               val operationId: String? = null, val parentId: String? = null,
+                               val producerRefs: List<String>? = null, val outputRef: String? = null,
+                               val contentSha: String? = null)
 internal data class Link(val run: String, val reference: String, val producer: TraceEvent, val consumer: TraceEvent)
 
-internal fun loadTrace(path: Path): List<TraceEvent> = readTsv(path, traceHeader).map { row ->
-    require(row[0].isNotEmpty() && row[2].isNotEmpty()) { "Trace requires a run and mechanism" }
-    val seq = row[1].toLongOrNull() ?: throw IllegalArgumentException("Not a trace event sequence")
-    TraceEvent(row[0], seq, row[2], row[3], row[4], row[5].split(',').filter { it.isNotEmpty() }, row[6], row[7])
+internal fun loadTrace(path: Path): List<TraceEvent> = Files.newBufferedReader(path, UTF_8).useLines { lines ->
+    val iterator = lines.iterator()
+    require(iterator.hasNext()) { "Empty trace file" }
+    val header = iterator.next().removePrefix("\uFEFF").split('\t')
+    require(header == traceHeader || header == occurrenceTraceHeader) { "Unknown trace schema" }
+    val hasOccurrence = header == occurrenceTraceHeader
+    iterator.asSequence().map { line ->
+        val row = line.split('\t')
+        require(row.size == header.size && row[0].isNotEmpty() && row[2].isNotEmpty()) { "Invalid trace row" }
+        val seq = row[1].toLongOrNull() ?: throw IllegalArgumentException("Not a trace event sequence")
+        fun refs(value: String) = value.split(',').filter { it.isNotEmpty() }
+        TraceEvent(row[0], seq, row[2], row[3], row[4], refs(row[5]), row[6], row[7],
+            row.getOrNull(8), row.getOrNull(9), if (hasOccurrence) refs(row[10]) else null,
+            row.getOrNull(11), row.getOrNull(12))
+    }.toList()
 }
 
-private fun traceLinks(events: List<TraceEvent>): Triple<List<Link>, Int, List<String>> {
+private val validContentHash = Regex("[a-f0-9]{64}")
+
+private data class TraceAudit(val links: List<Link>, val unresolved: Int, val problems: List<String>)
+
+private fun traceLinks(events: List<TraceEvent>): TraceAudit {
     val result = mutableListOf<Link>()
     val problems = mutableListOf<String>()
     var unmapped = 0
     for ((run, from) in events.groupBy { it.run }) {
         val producers = mutableMapOf<String, TraceEvent>()
+        val operationOutputs = mutableMapOf<String, TraceEvent>()
+        val operations = mutableSetOf<String>()
         var lastSequence: Long? = null
         for (event in from) {
             if (lastSequence != null && event.seq <= lastSequence) problems += "$run: NON_MONOTONIC_SEQUENCE: ${event.seq}"
             lastSequence = event.seq
+            val operation = event.operationId
+            if (operation != null) {
+                if (operation.isBlank()) problems += "$run: MISSING_OPERATION_ID: ${event.seq}"
+                if (event.parentId?.isNotBlank() == true && event.parentId !in operations)
+                    problems += "$run: UNKNOWN_PARENT_OPERATION: ${event.parentId}"
+                if (event.parentId == operation) problems += "$run: SELF_PARENT_OPERATION: $operation"
+                if (operation in operations) problems += "$run: DUPLICATE_OPERATION: $operation"
+            }
             if (event.phase == "CONSUMED") {
-                for (ref in event.inputRefs) {
+                if (event.producerRefs != null) {
+                    // The extended protocol has both occurrence-level operation IDs and output IDs. Require both to agree.
+                    unmapped += event.inputRefs.count { it.startsWith("unresolved/") }
+                    for (output in event.inputRefs.filterNot { it.startsWith("unresolved/") }) {
+                        val source = producers[output]
+                        if (source?.operationId == null || source.operationId !in event.producerRefs) {
+                            unmapped++
+                            val nonProducer = event.producerRefs.firstNotNullOfOrNull { op ->
+                                operationOutputs[op]?.takeIf { it.outputRef == output }
+                            }
+                            problems += "$run: INVALID_CONSUMED_OCCURRENCE: ${event.mechanism}#$output:${nonProducer?.phase.orEmpty()}"
+                        } else result += Link(run,output,source,event)
+                    }
+                    val expectedOps = event.inputRefs.mapNotNull { producers[it]?.operationId }
+                    for (ref in event.producerRefs - expectedOps.toSet()) {
+                        if (ref !in operationOutputs) problems += "$run: NONPRIOR_CONSUMED_OPERATION: $ref"
+                        else if (operationOutputs.getValue(ref).outputRef !in event.inputRefs)
+                            problems += "$run: PRODUCER_OPERATION_OUTPUT_MISMATCH: $ref"
+                    }
+                } else for (ref in event.inputRefs) {
                     val source = producers[ref]
-                    if (source == null) unmapped++ else result += Link(run, ref, source, event)
+                    if (source == null) unmapped++ else result += Link(run,ref,source,event)
                 }
             }
-            if (event.phase == "PRODUCED" && event.output.isNotEmpty()) {
-                if (producers.putIfAbsent(event.output, event) != null) problems += "$run: DUPLICATE_OUTPUT: ${event.output}"
+            val output = event.outputRef ?: event.output
+            if (event.phase == "PRODUCED") {
+                if (event.outputRef != null && output.isBlank()) problems += "$run: MISSING_OUTPUT_OCCURRENCE: ${event.seq}"
+                if (output.isNotEmpty() && producers.putIfAbsent(output,event) != null) problems += "$run: DUPLICATE_OUTPUT: $output"
+                if (event.contentSha != null && !event.contentSha.matches(validContentHash))
+                    problems += "$run: MISSING_OR_BAD_CONTENT_HASH: ${event.seq}"
+            }
+            if (operation != null) {
+                operations += operation
+                if (output.isNotEmpty()) operationOutputs[operation] = event
             }
         }
     }
-    return Triple(result, unmapped, problems)
+    return TraceAudit(result,unmapped,problems)
 }
-
 internal fun writeGraph(out: Path, results: Map<String, ArmResult>) {
     val linksByArm = results.values.associateWith { traceLinks(it.events) }
     val metadata = linksByArm.entries.joinToString(",\n") { (run, audit) ->
         """{"arm":${quote(run.arm.id)},"invocations":${run.events.count { it.phase == "INVOKED" }},
              "explicit_consumptions":${run.events.count { it.phase == "CONSUMED" }},
              "produced_objects":${run.events.count { it.phase == "PRODUCED" }},
-             "observed_edges":${audit.first.size},"unmapped_consumed_refs":${audit.second},
-             "problems":[${audit.third.joinToString(",") { quote(it) }}]}"""
+             "observed_edges":${audit.links.size},"unmapped_consumed_refs":${audit.unresolved},
+             "occurrence_schema":${run.events.any { it.operationId != null }},
+             "configured":${run.events.count { it.phase == "CONFIGURED" }},
+             "pruned":${run.events.count { it.phase == "PRUNED" }},
+             "selected":${run.events.count { it.phase == "SELECTED" }},
+             "problems":[${audit.problems.joinToString(",") { quote(it) }}]}"""
     }
     val edges = linksByArm.entries.asSequence().flatMap { (run, audit) ->
-        audit.first.asSequence().map { edge ->
+        audit.links.asSequence().map { edge ->
             """{"arm":${quote(run.arm.id)},"run_id":${quote(edge.run)},"reference":${quote(edge.reference)},
                 "producer":${quote(edge.producer.mechanism)},"producer_version":${quote(edge.producer.version)},
                 "produce_seq":${edge.producer.seq},"consumer":${quote(edge.consumer.mechanism)},
@@ -60,14 +118,20 @@ internal fun writeGraph(out: Path, results: Map<String, ArmResult>) {
     }
     val nodes = results.values.asSequence().flatMap { run ->
         run.events.asSequence().map { node ->
-            """{"arm":${quote(run.arm.id)},"run_id":${quote(node.run)},"seq":${node.seq},"mechanism":${quote(node.mechanism)},"version":${quote(node.version)},"phase":${quote(node.phase)},"input":[${node.inputRefs.joinToString(",") { quote(it) }}],"output":${quote(node.output)},"reason":${quote(node.reason)}}"""
+            """{"arm":${quote(run.arm.id)},"run_id":${quote(node.run)},"seq":${node.seq},"mechanism":${quote(node.mechanism)},"version":${quote(node.version)},"phase":${quote(node.phase)},"input":[${node.inputRefs.joinToString(",") { quote(it) }}],"output":${quote(node.output)},"reason":${quote(node.reason)},"operation_id":${quote(node.operationId.orEmpty())},"parent_operation_id":${quote(node.parentId.orEmpty())},"producer_refs":[${node.producerRefs.orEmpty().joinToString(",") { quote(it) }}],"output_ref":${quote(node.outputRef.orEmpty())},"content_sha256":${quote(node.contentSha.orEmpty())}}"""
         }
     }
     Files.newBufferedWriter(out.resolve("FDA_EXECUTION_GRAPH.json"), UTF_8).use { writer ->
         writer.appendLine("""{"schema":"oa-fusion-evaluation-observation-1","basis":"PRODUCED followed by explicit CONSUMED in same run","trace_is_runtime_self_report":true,"runs":[$metadata],"nodes":[""")
-        writer.append(nodes.joinToString(",\n"))
+        nodes.forEachIndexed { index, node ->
+            if (index > 0) writer.appendLine(",")
+            writer.append(node)
+        }
         writer.appendLine("],\"edges\":[")
-        writer.append(edges.joinToString(",\n"))
+        edges.forEachIndexed { index, edge ->
+            if (index > 0) writer.appendLine(",")
+            writer.append(edge)
+        }
         writer.appendLine("]}")
     }
 }
@@ -85,7 +149,7 @@ internal fun writeOpportunities(out: Path, result: ArmResult, allMechanisms: Lis
             val opportunity = id in opportunities
             val produced = tagged.count { it.phase == "PRODUCED" }
             val consumedInputs = tagged.sumOf { if (it.phase == "CONSUMED") it.inputRefs.size else 0 }
-            val producedRefs = tagged.filter { it.phase == "PRODUCED" && it.output.isNotEmpty() }.map { it.output }.toSet()
+            val producedRefs = tagged.filter { it.phase == "PRODUCED" }.map { it.outputRef ?: it.output }.filter { it.isNotEmpty() }.toSet()
             val consumedOutputs = operations.filter { it.phase == "CONSUMED" }.sumOf { event -> event.inputRefs.count { it in producedRefs } }
             val state = when {
                 tagged.isNotEmpty() -> "TRACE_OBSERVED"
@@ -101,6 +165,29 @@ internal fun writeOpportunities(out: Path, result: ArmResult, allMechanisms: Lis
         "observation", "invoked_count", "produced_count", "input_refs_consumed", "output_refs_consumed"), found)
 }
 
+private fun writeSemanticStages(out: Path, result: ArmResult) {
+    val eventsByCase = result.events.groupBy(TraceEvent::run)
+    val stages = mapOf(
+        "boundaries" to setOf("STCN-SEG","TEACHER-SEG"),
+        "lexical_pos_morphology" to setOf("SSE-LEX","SSE-POS","SSE-MORPH"),
+        "structure" to setOf("GSC-CHART","GSC-VALID"),
+        "roles_and_scope" to setOf("SSE-VAL","SCVC-SEM","SL2-EVENT"),
+        "typed_projection" to setOf("L2G-BRIDGE"),
+        "answer_computation" to setOf("ES-FORMAL","SL2-STATE","RELATION-VIEW"),
+    )
+    val rows = result.observations.values.filter { it.gold.domain=="SEMANTIC" }.asSequence().flatMap { scored ->
+        val trace = eventsByCase[scored.gold.id].orEmpty()
+        stages.asSequence().map { (stage,mechanisms) ->
+            val steps = trace.filter { it.mechanism in mechanisms }
+            listOf(scored.gold.id,scored.gold.group,scored.gold.cluster,stage,
+                steps.count { it.phase=="INVOKED" },steps.count { it.phase=="PRODUCED" },steps.count { it.phase=="CONSUMED" },
+                steps.count { it.phase in setOf("REJECTED","NO_RESULT","PRUNED") },scored.answer?.status,
+                scored.disposition,if (stage=="answer_computation") scored.correct else null)
+        }
+    }
+    writeTsv(out.resolve("SEMANTIC_STAGE_OBSERVATIONS.tsv"),listOf("id","group","cluster","stage","invoked",
+        "produced","consumed","reject_no_result_pruned","final_status","final_disposition","independently_scored_answer_only"),rows)
+}
 private fun observedMechanisms(result: ArmResult): Set<String> = result.events
     .filter { it.phase in setOf("INVOKED", "PRODUCED", "CONSUMED") }.map { it.mechanism }.toSet()
 
@@ -114,7 +201,7 @@ private fun comparedRows(base: ArmResult, tested: ArmResult): List<Pair<Observat
 
 internal fun pairedAblations(out: Path, results: Map<String, ArmResult>, switches: Set<String>) {
     val full = results.getValue("full")
-    val links = traceLinks(full.events).first
+    val links = traceLinks(full.events).links
     val groups = mutableListOf<List<Any?>>()
     val flips = mutableListOf<List<Any?>>()
     for ((id, target) in experimentalGroups + switches.associate { "off-$it" to listOf(it) } + results.values.filter { it.arm.id == "random-single" }.associate { it.arm.id to it.arm.disabled }) {
@@ -141,16 +228,18 @@ internal fun pairedAblations(out: Path, results: Map<String, ArmResult>, switche
             (it.second.numeric() - it.first.numeric()).toDouble()
         }) else null
         val witnesses = affected.flatMap { invokedByCase(full, it) }.toSet().size
-        val consumptionWitnesses = links.asSequence().filter { it.producer.mechanism in affected }.map { it.run }.distinct().count()
+        val consumptionWitnesses = links.asSequence().filter { it.producer.mechanism in affected }.map { it.run }.toSet()
+        val causalWitnesses = matched.filter { (before,after) -> before.correct != after.correct && before.gold.id in consumptionWitnesses }.size
         val contribution = when {
             evidence != "MEASURED" -> "UNIDENTIFIED"
-            consumptionWitnesses == 0 -> "NO_PRODUCED_CONSUMED_EDGE"
+            consumptionWitnesses.isEmpty() -> "NO_PRODUCED_CONSUMED_EDGE"
             gains == 0 && losses == 0 -> "NO_SCORE_CHANGE_ON_PANEL"
-            else -> "PAIRED_SCORE_CHANGE_WITH_CONSUMPTION"
+            causalWitnesses > 0 -> "PAIRED_SCORE_CHANGE_WITH_SAME_CASE_CONSUMPTION"
+            else -> "SCORE_CHANGE_WITHOUT_SAME_CASE_CONSUMPTION"
         }
         groups += listOf(id, target.joinToString(","), evidence, matched.size, witnesses,
             gains.takeIf { evidence == "MEASURED" }, losses.takeIf { evidence == "MEASURED" },
-            changed.takeIf { evidence == "MEASURED" }, ci?.first, ci?.second, "$consumptionWitnesses/$contribution")
+            changed.takeIf { evidence == "MEASURED" }, ci?.first, ci?.second, "${consumptionWitnesses.size}/$causalWitnesses/$contribution")
         if (evidence == "MEASURED") {
             matched.forEach { (b, t) ->
                 flips += listOf(id, b.gold.id, b.gold.group, b.correct, t.correct, b.disposition, t.disposition,
@@ -159,7 +248,7 @@ internal fun pairedAblations(out: Path, results: Map<String, ArmResult>, switche
         }
     }
     writeTsv(out.resolve("G1_ABLATION_MATRIX.tsv"), listOf("arm", "disabled", "identification", "paired_n", "opportunity_witnesses",
-        "wrong_to_right", "right_to_wrong", "outcome_changed", "delta_ci_lo", "delta_ci_hi", "consumption_witnesses_and_disposition"), groups.asSequence())
+        "wrong_to_right", "right_to_wrong", "outcome_changed", "delta_ci_lo", "delta_ci_hi", "consumption_cases_score_flip_cases_and_disposition"), groups.asSequence())
     writeTsv(out.resolve("G1_PAIRED_OUTCOMES.tsv"), listOf("arm", "id", "group", "full_correct", "intervention_correct",
         "full_disposition", "intervention_disposition", "full_ns", "intervention_ns"), flips.asSequence())
 }
@@ -222,7 +311,7 @@ internal fun launchMatrix(
     validateFreeze(frozen, selected)
     require(Files.notExists(output.resolve("RUN_RECEIPT.json"))) { "Output already contains a completed run" }
     require(Files.isRegularFile(java) && Files.isRegularFile(runtimeJar)) { "Use absolute paths to a JVM and a runtime JAR" }
-    require(panels.all { Files.notExists(output.resolve(it)) }) { "Use a fresh run directory" }
+    require(supportedPanels.all { Files.notExists(output.resolve(it)) }) { "Use a fresh run directory" }
     val runner = EvaluationRun(java, runtimeJar, frozen, output, timeout, runtimeArgs)
     require(switches.all { it.matches(Regex("[A-Z0-9:_-]{1,64}")) }) { "Invalid intervention selector" }
     val artifactHash = sha256(runtimeJar)
@@ -233,14 +322,14 @@ internal fun launchMatrix(
         val dir = output.resolve(panel)
         Files.createDirectory(dir)
         val matrix = mutableListOf(Arm("full"), Arm("restored"), Arm("sham"))
-        if (panel == "G0") matrix += Arm("trace-off", traced = false)
-        if (panel == "G1") {
+        if (panel in setOf("G0","N0")) matrix += Arm("trace-off", traced = false)
+        if (panel in setOf("G1","N1","H")) {
             matrix += experimentalGroups.filterValues { switches.containsAll(it) }
                 .map { (id, targets) -> Arm(id, targets) }
             matrix += switches.sorted().map { Arm("off-$it", listOf(it)) }
         }
-        if (panel == "G2") {
-            val inherited = captures["G1"]?.firstOrNull { it.arm.id == "full" && it.problems.isEmpty() }
+        if (panel in setOf("G2","N2")) {
+            val inherited = captures[if (panel == "N2") "N1" else "G1"]?.firstOrNull { it.arm.id == "full" && it.problems.isEmpty() }
             val mechanismsByCase = inherited?.events?.filter { it.phase in setOf("PRODUCED","CONSUMED") }
                 ?.groupBy(TraceEvent::run)?.values?.map { steps -> steps.map(TraceEvent::mechanism).toSet() }
             val feasible = pairs.filter { (a, b) ->
@@ -249,7 +338,7 @@ internal fun launchMatrix(
             matrix += feasible.flatMap { listOf(it.first, it.second) }.distinct().sorted().map { Arm("off-$it", listOf(it)) }
             matrix += feasible.map { (a, b) -> Arm("pair-$a+$b", listOf(a, b)) }
         }
-        if (panel in listOf("G1", "G2") && switches.isNotEmpty()) {
+        if (panel in listOf("G1", "G2","N1","N2") && switches.isNotEmpty()) {
             val pool = switches.sorted()
             val random = SplittableRandom(42120 + panel.last().code.toLong())
             matrix += Arm("random-single", listOf(pool[random.nextInt(pool.size)]))
@@ -271,16 +360,17 @@ internal fun launchMatrix(
                      "restored_equals_full":$restored,"sham_equals_full":$sham,"trace_off_equals_full":$traceOff}"""
         summarizeMetrics(dir.resolve("METRICS.tsv"), results)
         writeGraph(dir, results)
-        if (panel == "G0") writeOpportunities(dir, full, mechanismInventory)
-        if (panel == "G1") pairedAblations(dir, results, switches)
-        if (panel == "G2") interactions(dir, results)
-        if (panel == "D") writeValidationAudit(dir, full)
+        if (panel in setOf("G0","N0","H")) writeOpportunities(dir, full, mechanismInventory)
+        if (panel in novelPanels || panel == "H") writeSemanticStages(dir, full)
+        if (panel in setOf("G1","N1","H")) pairedAblations(dir, results, switches)
+        if (panel in setOf("G2","N2")) interactions(dir, results)
+        if (panel in setOf("D","ND")) writeValidationAudit(dir, full)
     }
     Files.writeString(output.resolve("RUN_RECEIPT.json"), """
         {"status":"EVIDENCE_COLLECTED","independence":"PARTIAL_SAME_OS_ACCOUNT","runtime_jar_sha256":${quote(sha256(runtimeJar))},
          "oracle":"separate Kotlin process and generated answers","sham":"no-op separate run",
          "used_panel_titles":[${selected.joinToString(",") { quote(it) }}],"measured_jvm_process_wall":true,
-         "jvm_memory_and_cpu":"NOT_MEASURED","panels":[${allChecks.joinToString(",")}]}
+         "jvm_resources":"optional child CPU/peak-heap receipt; hardware RSS not measured","panels":[${allChecks.joinToString(",")}]}
     """.trimIndent() + "\n", UTF_8)
 }
 

@@ -1,4 +1,4 @@
-// Codex, 2026-12-04. Port bounded bottom-up GSC chart scheduling over frozen rule data.
+// Codex, 2026-12-04. Port the frozen GSC scheduler and observe rule applications when the chart accepts them.
 package oa.fusion.language
 
 internal data class ChartNode(
@@ -15,25 +15,57 @@ internal data class ChartNode(
     fun ancestry(): List<String> = (children.flatMap { it.ancestry() } + listOfNotNull(rule)).distinct()
 }
 
-internal data class ChartRun(val complete: List<ChartNode>, val attempts: Int, val exhausted: Boolean)
+internal data class ChartRun(
+    val complete: List<ChartNode>, val attempts: Int, val exhausted: Boolean,
+    val roots: Map<String,String> = emptyMap(),
+)
 
-internal class Chart(private val disabled: Set<String>, private val budget: Int = 2_048, private val width: Int = 8) {
+internal class Chart(
+    private val disabled: Set<String>, private val trace: LanguageTrace, private val path: String,
+    private val tokenOccurrences: Map<LanguageToken,String>, private val budget: Int = 2_048, private val width: Int = 8,
+) {
+    private val cache = mutableMapOf<Pair<List<LanguageToken>,String>,ChartRun>()
+    private val proofReads = mutableListOf<String>()
+    fun checkpoint() = proofReads.size
+    fun rootsSince(checkpoint: Int): List<String> = proofReads.drop(checkpoint).distinct()
+    fun proof(tokens: List<LanguageToken>,category: String): List<String> {
+        val run = build(tokens,category)
+        val selected = run.complete.firstOrNull() ?: return emptyList()
+        proofReads.add(run.roots.getValue(selected.id))
+        return selected.ancestry()
+    }
+
     fun enabled(rule: String): Boolean = rule in FrozenRules.knownRules && "GSC-RULE:$rule" !in disabled
 
-    fun build(tokens: List<LanguageToken>, resultCategory: String = "CLAUSE"): ChartRun {
+    fun build(tokens: List<LanguageToken>, resultCategory: String = "CLAUSE"): ChartRun =
+        cache.getOrPut(tokens to resultCategory) { calculate(tokens,resultCategory) }
+
+    private fun calculate(tokens: List<LanguageToken>, resultCategory: String): ChartRun {
         if (tokens.isEmpty()) return ChartRun(emptyList(), 0, false)
+        val arguments = listOf(path)+tokens.map { tokenOccurrences.getValue(it) }
+        trace.inspect("GSC-CHART","INVOKED",arguments,resultCategory)
         val table = HashMap<Pair<Int,Int>,MutableMap<String,MutableList<ChartNode>>>()
+        val occurrences = mutableMapOf<String,String>()
         val sort = compareByDescending<ChartNode> { it.score }.thenBy { it.id }
         val byRhs = FrozenRules.rules.groupBy { it.rhs }
         var attempts = 0
         var exhausted = false
+        var duplicate = 0
+        var pruned = 0
+        var disabledRules = 0
 
         fun offer(node: ChartNode): Boolean {
             val bucket = table.getOrPut(node.start to node.stop) { linkedMapOf() }.getOrPut(node.category) { mutableListOf() }
-            if (bucket.any { it.id == node.id }) return false
+            if (bucket.any { it.id == node.id }) {
+                duplicate++
+                return false
+            }
             bucket.add(node)
             bucket.sortWith(sort)
-            if (bucket.size > width && bucket.removeAt(bucket.lastIndex) == node) return false
+            if (bucket.size > width) {
+                pruned++
+                if (bucket.removeAt(bucket.lastIndex) == node) return false
+            }
             return true
         }
 
@@ -42,9 +74,15 @@ internal class Chart(private val disabled: Set<String>, private val budget: Int 
                 exhausted = true
                 return null
             }
-            if (!enabled(rule.id)) return null
+            if (!enabled(rule.id)) {
+                disabledRules++
+                return null
+            }
             val node = apply(rule, children, tokens) ?: return null
-            return node.takeIf(::offer)
+            if (!offer(node)) return null
+            occurrences[node.id] = trace.produce("GSC-RULE:" + rule.id,
+                children.map { occurrences.getValue(it.id) },node.id)
+            return node
         }
 
         fun close(start: Int, end: Int) {
@@ -59,7 +97,10 @@ internal class Chart(private val disabled: Set<String>, private val budget: Int 
 
         for ((index, token) in tokens.withIndex()) {
             if (exhausted) break
-            for (leaf in leaves(token, index)) offer(leaf)
+            for (leaf in leaves(token,index)) {
+                if (offer(leaf)) occurrences[leaf.id] = trace.produce("GSC-LEAF",
+                    listOf(path,tokenOccurrences.getValue(token)),leaf.id)
+            }
             close(index, index + 1)
         }
         loop@ for (length in 2..tokens.size) {
@@ -80,7 +121,10 @@ internal class Chart(private val disabled: Set<String>, private val budget: Int 
             }
         }
         val result = table[0 to tokens.size]?.get(resultCategory).orEmpty().sortedWith(sort).take(5)
-        return ChartRun(result, minOf(attempts,budget), exhausted)
+        val metrics = "attempts=" + attempts + "|duplicate=" + duplicate + "|pruned=" + pruned + "|disabled=" + disabledRules
+        if (exhausted) trace.inspect("GSC-CHART","BOUNDED_OUT",arguments,"CHART_RULE_BUDGET|" + metrics)
+        else trace.inspect("GSC-CHART","COMPLETED",arguments,metrics)
+        return ChartRun(result,minOf(attempts,budget),exhausted,result.associate { it.id to occurrences.getValue(it.id) })
     }
 
     private fun leaves(token: LanguageToken,index: Int): List<ChartNode> {

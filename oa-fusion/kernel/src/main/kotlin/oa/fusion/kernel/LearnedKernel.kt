@@ -12,6 +12,7 @@ import kotlinx.serialization.json.jsonArray
 import kotlinx.serialization.json.jsonObject
 import kotlinx.serialization.json.jsonPrimitive
 import kotlinx.serialization.json.put
+import kotlinx.serialization.json.contentOrNull
 import logic.capability.CapType
 import logic.capability.CapValue
 import logic.capability.CapabilityActivationService
@@ -36,6 +37,11 @@ import logic.discovery.QueryPlanner
 import logic.discovery.userText
 
 data class LearningExample(val id: String, val fields: Map<String, String>, val expected: Boolean)
+
+data class DiscoverableRule(val id: String, val version: Int, val contentHash: String,
+                            val schema: Map<String, List<String>>, val origin: String)
+
+data class RuleInventory(val revision: Long, val candidates: List<DiscoverableRule>, val truncated: Boolean)
 
 data class LearningReceipt(
     val status: String,
@@ -89,8 +95,12 @@ class LearnedKernel(dbPath: Path) : AutoCloseable {
         schema: Map<String, List<String>>,
         observations: List<LearningExample>,
         maxHypotheses: Int = 256,
+        purpose: String? = null,
+        activeQuery: Boolean = true,
+        historical: Boolean = false,
     ): LearningReceipt {
         if (!name.matches(id) || version < 1) return failed(id, version, "invalid_identity")
+        if (purpose != null && !name.matches(purpose)) return failed(id, version, "invalid_purpose")
         if (schema.isEmpty() || schema.size > 8 || maxHypotheses !in 1..256) return failed(id, version, "invalid_learning_budget")
         val ordered = linkedMapOf<String, List<String>>()
         var assignments = 1
@@ -108,6 +118,15 @@ class LearnedKernel(dbPath: Path) : AutoCloseable {
         }
         val problem = exampleProblem(ordered, observations)
         if (problem != null) return failed(id, version, problem)
+        if (historical) {
+            val selection = HistoricalLearning.select(ordered, observations, maxHypotheses)
+            val receipt = LearningReceipt("UNKNOWN", id, version, reason = selection.reason,
+                generated = selection.generated, surviving = selection.surviving, evidenceHash = evidenceHash(observations),
+                rule = selection.canonical, suggestion = if (activeQuery) selection.suggestion else emptyMap(),
+                source = "fusion_finite_b0_predicate_selection")
+            val program = selection.expression ?: return receipt
+            return registerProgram(program, ordered, observations, receipt, purpose)
+        }
 
         val objects = linkedMapOf<String, LinkedHashMap<String, String>>()
         val labels = observations.map { item ->
@@ -133,7 +152,7 @@ class LearnedKernel(dbPath: Path) : AutoCloseable {
                 "bounded-learning", ordered, queryPool, queryPool.keys.toList(),
                 mutableListOf(), mutableListOf(), null, null,
             )
-            val choice = QueryPlanner.choose(groups.map { it.first() }, state)
+            val choice = if (activeQuery) QueryPlanner.choose(groups.map { it.first() }, state) else null
             return initial.copy(reason = "ambiguous_hypotheses", suggestion = choice?.features.orEmpty())
         }
         val winner = groups.single().first()
@@ -141,22 +160,28 @@ class LearnedKernel(dbPath: Path) : AutoCloseable {
             Expr.Eq(Expr.Arg(it.field, CapType.Str), Expr.Const(CapValue.Str(it.eq)))
         }
         val body = clauses.reduce { left, right -> Expr.And(left, right) }
-        val definition = CapabilityDefinition(id, version, ordered.mapValues { CapType.Str }, CapType.Bool3, body)
+        return registerProgram(body, ordered, observations, initial.copy(rule = winner.userText()), purpose)
+    }
+
+    private fun registerProgram(body: Expr, schema: Map<String, List<String>>, observations: List<LearningExample>,
+                                initial: LearningReceipt, purpose: String?): LearningReceipt {
+        val definition = CapabilityDefinition(initial.id, initial.version, schema.mapValues { CapType.Str }, CapType.Bool3, body)
         val provenance = buildJsonObject {
-            put("acquisition_method", "historical_v2_finite_induction")
-            put("evidence_sha256", evidenceHash)
+            put("acquisition_method", initial.source)
+            put("evidence_sha256", initial.evidenceHash)
             put("training_assignments", JsonArray(observations.map { JsonPrimitive(assignmentHash(it.fields)) }))
-            put("schema", JsonObject(ordered.mapValues { (_, values) -> JsonArray(values.map(::JsonPrimitive)) }))
-            put("rule", winner.userText())
-            put("bounded_hypotheses", hypotheses.size)
+            put("schema", JsonObject(schema.mapValues { (_, values) -> JsonArray(values.map(::JsonPrimitive)) }))
+            put("rule", initial.rule)
+            put("bounded_hypotheses", initial.generated)
+            if (purpose != null) put("purpose", purpose)
         }.toString()
         val registered = registry.propose(definition, provenance)
         if (!registered.ok) return initial.copy(status = "REJECTED", reason = registered.code ?: "proposal_failed")
         // Repeated proposals agree on both executable content and immutable outcome evidence.
-        if (registry.readProvenance(id, version) != provenance) {
+        if (registry.readProvenance(initial.id, initial.version) != provenance) {
             return initial.copy(status = "REJECTED", reason = "proposal_provenance_conflict")
         }
-        return initial.copy(status = "PROPOSED", contentHash = definition.contentHash(), rule = winner.userText())
+        return initial.copy(status = "PROPOSED", reason = "", contentHash = definition.contentHash())
     }
 
     @Synchronized
@@ -276,6 +301,53 @@ class LearnedKernel(dbPath: Path) : AutoCloseable {
         return CapabilitySnapshot(sequence, active)
     }
 
+    /** Codex, 2026-12-04. Discover only versioned, active, typed programs in this capability store. */
+    @Synchronized
+    fun discover(purpose: String, budget: Int = 64): RuleInventory {
+        require(name.matches(purpose) && budget in 1..64)
+        val (revision, active) = registry.fusionSnapshot()
+        if (active.size > budget) return RuleInventory(revision, emptyList(), true)
+        val candidates = active.mapNotNull { (key, hash) ->
+            val (id, version) = key
+            val provenance = readProvenance(id, version) ?: return@mapNotNull null
+            if (provenance.purpose != purpose) return@mapNotNull null
+            DiscoverableRule(id, version, hash, provenance.schema, provenance.source)
+        }.sortedWith(compareBy<DiscoverableRule> { it.id }.thenByDescending { it.version })
+        return RuleInventory(revision, candidates, false)
+    }
+
+    /**
+     * Codex, 2026-12-04. A shared structure may execute only after ordinary discovery selected one exact pin.
+     * Auxiliary programs supply structure, leaving goal selection and the chosen rule's declared scope intact.
+     */
+    @Synchronized
+    fun tryStructural(candidate: DiscoverableRule, fields: Map<String, String>): StructuralUse? {
+        val (_, active) = registry.fusionSnapshot()
+        if (active.size > 64 || active[candidate.id to candidate.version] != candidate.contentHash) return null
+        val selected = readProvenance(candidate.id, candidate.version) ?: return null
+        if (selected.schema != candidate.schema || fields.keys != selected.schema.keys ||
+            fields.any { (name, value) -> value !in selected.schema.getValue(name) }
+        ) return null
+        val peers = active.entries.asSequence()
+            .filter { (key, hash) -> key.first != candidate.id && hash != candidate.contentHash }
+            .sortedWith(compareBy({ it.key.first }, { it.key.second }))
+            .mapNotNull { (key, hash) ->
+                val (id, version) = key
+                val provenance = readProvenance(id, version) ?: return@mapNotNull null
+                if (provenance.schema.keys != selected.schema.keys) return@mapNotNull null
+                DiscoverableRule(id, version, hash, provenance.schema, provenance.source)
+            }.take(8)
+        for (peer in peers) {
+            val structure = HistoricalStructuralLearning.use(registry, listOf(candidate, peer), candidate, fields)
+            if (structure.status == "KNOWN" && structure.value != null) return structure
+        }
+        return null
+    }
+
+    @Synchronized
+    fun issueExecutionEvidence(candidate: DiscoverableRule, fields: Map<String, String>): ExecutedEvidence? =
+        HistoricalExecutionEvidence.issue(registry, candidate, fields)
+
     @Synchronized
     override fun close() = registry.close()
 
@@ -284,6 +356,7 @@ class LearnedKernel(dbPath: Path) : AutoCloseable {
         val training: Set<String>,
         val source: String,
         val rule: String,
+        val purpose: String?,
     )
 
     private fun readProvenance(id: String, version: Int): Provenance? {
@@ -294,6 +367,7 @@ class LearnedKernel(dbPath: Path) : AutoCloseable {
                 parsed.getValue("schema").jsonObject.mapValues { (_, values) -> values.jsonArray.map { it.jsonPrimitive.content } },
                 parsed.getValue("training_assignments").jsonArray.map { it.jsonPrimitive.content }.toSet(),
                 parsed.getValue("acquisition_method").jsonPrimitive.content, parsed.getValue("rule").jsonPrimitive.content,
+                parsed["purpose"]?.jsonPrimitive?.contentOrNull,
             )
         }.getOrNull()
     }

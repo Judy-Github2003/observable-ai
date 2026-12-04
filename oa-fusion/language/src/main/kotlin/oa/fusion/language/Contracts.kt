@@ -4,7 +4,9 @@ package oa.fusion.language
 import java.math.BigInteger
 import java.security.MessageDigest
 import java.nio.ByteBuffer
+import java.util.HexFormat
 
+enum class LanguageMode { STRICT, CONTEXTUAL }
 enum class LanguageStatus { ACCEPT, UNRESOLVED, REJECT }
 enum class StructureKind { POSSESSION, TRANSFER, QUANTITY_QUERY, SURFACE }
 enum class Scope { ASSERTED, NEGATED, MODAL, CONDITIONAL, REPORTED, INTERROGATIVE, UNKNOWN }
@@ -72,11 +74,27 @@ data class QuantityGoal(
     val debit: BigInteger,
 )
 
+data class QuantityIdentity(val owner: String, val item: String, val unit: String)
+data class QuantityHolding(val identity: QuantityIdentity, val amount: BigInteger)
+data class QuantityMovement(val from: QuantityIdentity, val to: QuantityIdentity, val amount: BigInteger)
+data class QuantityPlan(val initial: List<QuantityHolding>, val movements: List<QuantityMovement>, val query: QuantityIdentity)
+
+enum class RelationKind { CLASSIFICATION, LOCATION, ATTRIBUTE }
+data class Proposition(
+    val kind: RelationKind,
+    val subject: Slot,
+    val complement: Slot,
+    val scope: Scope,
+    val evidence: List<String>,
+)
+
 data class LanguageStep(
     val mechanism: String,
     val inputs: List<String>,
     val output: String,
     val disposition: String,
+    val contentHash: String = output,
+    val reason: String = "",
 )
 
 data class LanguageResult(
@@ -87,6 +105,9 @@ data class LanguageResult(
     val events: List<LanguageEvent>,
     val goal: QuantityGoal?,
     val valencies: Map<StructureCandidate, PredicateCompatibility> = emptyMap(),
+    val quantityPlan: QuantityPlan? = null,
+    val propositions: List<Proposition> = emptyList(),
+    val projectionOccurrence: String? = null,
 )
 
 // Each field is length-prefixed so trace identities cannot collide through separators in user text.
@@ -101,7 +122,7 @@ internal fun digest(kind: String, vararg values: Any?): String {
             digest.update(bytes)
         }
     }
-    return kind + ":" + digest.digest().joinToString("") { "%02x".format(it) }
+    return kind + ":" + HexFormat.of().formatHex(digest.digest())
 }
 
 internal fun StructureCandidate.identity(): String = digest("structure", kind, span, predicate, slots, scope, ruleIds)

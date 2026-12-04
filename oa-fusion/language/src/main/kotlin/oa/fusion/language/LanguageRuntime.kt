@@ -1,216 +1,243 @@
-// Codex, 2026-12-04. Fuse lexical lattices, frozen chart structures, scoped events and shared computation requests.
+// Codex, 2026-12-04. Fuse lexical lattices, frozen chart structures, local scoped state and shared computation requests.
+// OA-FUSION-01R extends the typed chain and records the candidate and decision graph during calculation.
 package oa.fusion.language
 
-import java.text.Normalizer
-
 class LanguageRuntime(private val lexicon: LexicalPort = LexicalPort.EMPTY) {
-    private data class StateRead(val before: SessionSnapshot,val after: SessionSnapshot,val source: String?)
-
     private data class Analysis(
+        val path: String,
         val tokens: List<LanguageToken>,
-        val candidates: List<StructureCandidate>,
-        val events: List<LanguageEvent>,
-        val goal: QuantityGoal?,
+        val candidates: List<StructureCandidate> = emptyList(),
+        val events: List<LanguageEvent> = emptyList(),
+        val valencies: Map<StructureCandidate,PredicateCompatibility> = emptyMap(),
+        val quantity: QuantityProjection? = null,
+        val propositions: List<Proposition> = emptyList(),
+        val witness: String? = null,
         val reason: String,
-        val valencies: Map<StructureCandidate, PredicateCompatibility> = emptyMap(),
-        val states: Map<LanguageEvent, StateRead> = emptyMap(),
     )
 
-    /** The assessment is read-only. The caller must supply a separate kernel to execute the resulting exact goal. */
-    fun analyze(text: String, disabled: Set<String> = emptySet(), observe: (LanguageStep) -> Unit = {}): LanguageResult {
+    /** Read-only analysis. Only the caller's formal kernel executes a projected quantity plan. */
+    fun analyze(
+        text: String, disabled: Set<String> = emptySet(), mode: LanguageMode = LanguageMode.CONTEXTUAL,
+        teacherWords: List<String>? = null, observe: (LanguageStep) -> Unit = {},
+    ): LanguageResult {
+        val trace = LanguageTrace(observe)
+        fun invalid(status: LanguageStatus, reason: String): LanguageResult {
+            trace.inspect("GSC-INPUT","REJECTED",emptyList(),reason)
+            return empty(status,reason)
+        }
         if (text.length > 768 || text.codePointCount(0,text.length) > 384) {
-            return empty(LanguageStatus.UNRESOLVED,"LANGUAGE_INPUT_BUDGET")
+            return invalid(LanguageStatus.UNRESOLVED,"LANGUAGE_INPUT_BUDGET")
         }
-        if (text.isBlank()) return empty(LanguageStatus.REJECT,"BLANK_LANGUAGE_REQUEST")
-        if (!validScalars(text)) return empty(LanguageStatus.REJECT,"INVALID_UNICODE_SCALAR")
-        if ("GSC-INPUT" in disabled) return empty(LanguageStatus.UNRESOLVED,"LANGUAGE_INPUT_DISABLED")
+        if (text.isBlank()) return invalid(LanguageStatus.REJECT,"BLANK_LANGUAGE_REQUEST")
+        if (text.codePoints().anyMatch { it in 0xD800..0xDFFF }) return invalid(LanguageStatus.REJECT,"INVALID_UNICODE_SCALAR")
+        if ("GSC-INPUT" in disabled) return invalid(LanguageStatus.UNRESOLVED,"LANGUAGE_INPUT_DISABLED")
         val coordinates = TextCoordinates(text)
-        val inputId = digest("input",text)
-        observe(LanguageStep("GSC-INPUT", emptyList(), inputId,"PRODUCED"))
-        val paths = Lattice(lexicon).segment(coordinates,disabled,observe)
-        val pathMechanism = if ("STCN-SEG" in disabled) "GREEDY-SEG" else "STCN-SEG"
-        val pathId = digest("segmentation",paths.paths.map { path -> path.map { it.identity() } }, paths.attempts)
-        observe(LanguageStep(pathMechanism,listOf(inputId),pathId,if (paths.exhausted) "REJECTED" else "PRODUCED"))
-        if (paths.exhausted) return empty(LanguageStatus.UNRESOLVED,"SEGMENTATION_BUDGET")
-        if (paths.paths.isEmpty()) return empty(LanguageStatus.UNRESOLVED,"NO_ALIGNED_TOKEN_PATH")
-        val analyses = paths.paths.map { analyzePath(coordinates,it,disabled) }
-        val withGoals = analyses.filter { it.goal != null }
-        val conflicting = withGoals.map { it.goal }.distinct().size > 1
-        val selected = when {
-            conflicting -> withGoals.first().copy(goal=null,reason="ALTERNATE_GOALS")
-            withGoals.isNotEmpty() -> withGoals.first()
-            else -> analyses.firstOrNull { it.events.isNotEmpty() } ?: analyses.first()
+        val input = trace.produce("GSC-INPUT",emptyList(),digest("input",text))
+        val segmentation = Lattice(lexicon).segment(coordinates,disabled,trace,input,teacherWords)
+        val mechanism = when {
+            teacherWords != null -> "TEACHER-SEG"
+            "STCN-SEG" in disabled -> "GREEDY-SEG"
+            else -> "STCN-SEG"
         }
-        val ids = selected.tokens.map { token ->
-            val lexicalRefs = if (token.evidence.isEmpty()) emptyList() else listOf(digest("lexical",
-                Normalizer.normalize(token.text,Normalizer.Form.NFKC).trim(),token.evidence))
-            val mechanism = if ("SSE-POS" in disabled) "SHAPE-POS" else "SSE-POS"
-            val tokenId = token.identity()
-            if (token.evidence.firstOrNull()?.source == "SSE02-COMPOSITION") {
-                observe(LanguageStep("SSE-MORPH",listOf(pathId),lexicalRefs.single(),"PRODUCED"))
-            }
-            observe(LanguageStep(mechanism,listOf(pathId)+lexicalRefs,tokenId,"CONSUMED"))
-            for (use in token.classUses) {
-                observe(LanguageStep("ES-CLASS", listOf(tokenId),digest("class-use",use),"PRODUCED"))
-            }
-            tokenId
+        val segmentationFailure = when {
+            !segmentation.aligned -> "TEACHER_BOUNDARIES_MISMATCH"
+            segmentation.exhausted -> "SEGMENTATION_BUDGET"
+            segmentation.paths.isEmpty() -> "NO_ALIGNED_TOKEN_PATH"
+            else -> null
         }
-        selected.candidates.forEach { candidate ->
-            val candidateId = candidate.identity()
-            val backingTokens = selected.tokens.zip(ids).filter { (token,_) ->
-                coordinates.contains(candidate.span,token.span)
-            }.map { it.second }
-            val ruleRefs = candidate.ruleIds.map { rule ->
-                val ruleId = digest("grammar-rule-use",candidateId,rule)
-                observe(LanguageStep("GSC-RULE:$rule",backingTokens,ruleId,"PRODUCED"))
-                ruleId
-            }
-            observe(LanguageStep("GSC-CHART",backingTokens+ruleRefs,candidateId,"PRODUCED"))
-            if ("GSC-VALID" !in disabled) {
-                val validation = validate(text,candidate)
-                val validationId = digest("validation",candidateId,validation)
-                observe(LanguageStep("GSC-VALID",listOf(candidateId),validationId,
-                    if (validation.accepted) "CONSUMED" else "REJECTED"))
-                selected.valencies[candidate]?.let { permit ->
-                    observe(LanguageStep("SSE-VAL",listOf(validationId),permitIdentity(candidate,permit),
-                        if (permit.blocks) "REJECTED" else "CONSUMED"))
-                }
+        if (segmentationFailure != null) {
+            trace.inspect(mechanism,if (segmentation.exhausted) "BOUNDED_OUT" else "REJECTED",listOf(input),segmentationFailure)
+            return empty(if (segmentation.aligned) LanguageStatus.UNRESOLVED else LanguageStatus.REJECT,segmentationFailure)
+        }
+        val analyses = segmentation.paths.map { tokens ->
+            val path = trace.produce(mechanism,listOf(input)+tokens.map { segmentation.tokens.getValue(it) },
+                digest("segmentation-path",tokens.map(LanguageToken::identity)))
+            analyzePath(coordinates,tokens,disabled,mode,trace,path,segmentation.tokens)
+        }
+        val withPlans = analyses.filter { it.quantity?.plan != null }
+        val withPropositions = analyses.filter { it.propositions.isNotEmpty() }
+        val distinctPlans = withPlans.map { it.quantity?.plan }.distinct()
+        val distinctPropositions = withPropositions.map { it.propositions.map { p -> p.copy(evidence=emptyList()) } }.distinct()
+        val conflict = when {
+            distinctPlans.size > 1 -> "ALTERNATE_GOALS"
+            withPlans.isEmpty() && distinctPropositions.size > 1 -> "ALTERNATE_PROPOSITIONS"
+            else -> null
+        }
+        val selected = withPlans.firstOrNull() ?: withPropositions.firstOrNull() ?:
+            analyses.firstOrNull { it.events.isNotEmpty() } ?: analyses.first()
+        val reason = conflict ?: selected.reason
+        val decisionInputs = analyses.map { it.witness ?: it.path }
+        val selection = trace.produce("LANGUAGE-SELECT",decisionInputs,
+            digest("path-selection",selected.tokens.map(LanguageToken::identity),reason),reason)
+        val quantity = selected.quantity?.takeIf { conflict == null }
+        val propositions = if (conflict == null) selected.propositions else emptyList()
+        val projection = when {
+            quantity?.plan != null -> trace.produce("L2G-BRIDGE",listOf(selection,requireNotNull(selected.witness)),
+                quantity.legacy?.let(::goalIdentity) ?: digest("quantity-plan",quantity.plan),reason)
+            propositions.isNotEmpty() -> trace.produce("SEMANTIC-PROPOSITION",listOf(selection,requireNotNull(selected.witness)),
+                digest("propositions",propositions),reason)
+            else -> {
+                trace.inspect("L2G-BRIDGE","REJECTED",listOf(selection),reason)
+                null
             }
         }
-        val eventRefs = selected.events.map { event ->
-            val id = eventIdentity(event)
-            val candidateId = event.candidate.identity()
-            val validation = validate(text,event.candidate)
-            val input = digest("validation",candidateId,validation)
-            val scopeId = if ("SCVC-SEM" !in disabled) {
-                val scoped = digest("scope",event.scope,event.candidate.span)
-                observe(LanguageStep("SCVC-SEM",listOf(input),scoped,"CONSUMED"))
-                scoped
-            } else input
-            val stateRead = selected.states[event]
-            val inputs = listOf(input,scopeId) + listOfNotNull(
-                selected.valencies[event.candidate]?.let { permitIdentity(event.candidate,it) },
-                stateRead?.source?.let { stateRead.before.identity },
-            )
-            observe(LanguageStep("SL2-EVENT",inputs.distinct(),id,"CONSUMED"))
-            if (stateRead != null && stateRead.before != stateRead.after) {
-                observe(LanguageStep("SL2-STATE",listOf(id)+listOfNotNull(stateRead.source),stateRead.after.identity,"CONSUMED"))
-            }
-            id
-        }
-        if (selected.goal != null) {
-            val goalId = goalIdentity(selected.goal)
-            observe(LanguageStep("L2G-BRIDGE",eventRefs,goalId,"CONSUMED"))
-        } else if (selected.events.isNotEmpty()) {
-            observe(LanguageStep("L2G-BRIDGE",eventRefs,digest("unresolved",selected.reason,eventRefs),"REJECTED"))
-        }
-        val status = if (selected.goal != null) LanguageStatus.ACCEPT else LanguageStatus.UNRESOLVED
-        return LanguageResult(status,selected.reason,selected.tokens,selected.candidates,selected.events,selected.goal,selected.valencies)
+        return LanguageResult(if (projection == null) LanguageStatus.UNRESOLVED else LanguageStatus.ACCEPT,reason,
+            selected.tokens,selected.candidates,selected.events,quantity?.legacy,selected.valencies,quantity?.plan,
+            propositions,projection)
     }
 
     fun validate(text: String, candidate: StructureCandidate): Validation = StructureValidator.validate(text,candidate)
 
     fun goalIdentity(goal: QuantityGoal): String = digest("quantity-goal",goal)
 
-    private fun permitIdentity(candidate: StructureCandidate,permit: PredicateCompatibility): String =
-        digest("valency-permit",candidate.identity(),permit)
-
-    private fun analyzePath(text: TextCoordinates, tokens: List<LanguageToken>, disabled: Set<String>): Analysis {
-        if ("GSC-CHART" in disabled) return Analysis(tokens,emptyList(),emptyList(),null,"STRUCTURE_DISABLED")
-        val chart = Chart(disabled)
-        val clauses = FrameProjection.clauses(tokens)
-        if (clauses.size > 8 || clauses.any { it.tokens.size > 32 }) {
-            return Analysis(tokens,emptyList(),emptyList(),null,"STRUCTURE_INPUT_BUDGET")
+    private fun analyzePath(
+        text: TextCoordinates, tokens: List<LanguageToken>, disabled: Set<String>, mode: LanguageMode,
+        trace: LanguageTrace, path: String, tokenOccurrences: Map<LanguageToken,String>,
+    ): Analysis {
+        fun boundary(reason: String): Analysis {
+            trace.inspect("GSC-CHART","REJECTED",listOf(path),reason)
+            return Analysis(path,tokens,reason=reason)
         }
+        if ("GSC-CHART" in disabled) return boundary("STRUCTURE_DISABLED")
+        val clauses = FrameProjection.clauses(tokens)
+        if (clauses.size > 8 || clauses.any { it.tokens.size > 32 }) return boundary("STRUCTURE_INPUT_BUDGET")
         val scoped = "SCVC-SEM" !in disabled
-        val pairs = clauses.flatMap { clause ->
+        val chart = Chart(disabled,trace,path,tokenOccurrences)
+        val candidates = mutableListOf<StructureCandidate>()
+        val events = mutableListOf<LanguageEvent>()
+        val valencies = linkedMapOf<StructureCandidate,PredicateCompatibility>()
+        val eventOccurrences = mutableListOf<String>()
+        val propositionOccurrences = mutableListOf<String>()
+        val propositions = mutableListOf<Proposition>()
+        var state = HypotheticalSession.initial
+        var stateOccurrence: String? = null
+        val stateSupport = mutableMapOf<String,String>()
+        val quoted = tokens.any { it.text in FrozenRules.QUOTE_MARKS && it.text !in setOf("：",":") }
+
+        for (clause in clauses) {
+            val clauseInputs = listOf(path)+clause.tokens.map { tokenOccurrences.getValue(it) }
             val typed = FrameProjection.propose(clause,text,chart,scoped)
-            val surfaces = if (typed.isEmpty()) {
-                chart.build(clause.tokens).complete.map { root ->
+            val proposed = if (typed.isNotEmpty()) typed else {
+                val chartRun = chart.build(clause.tokens)
+                chartRun.complete.map { root ->
                     val predicate = FrameProjection.slot("predicate",clause.tokens[root.head])
                     val scope = when {
                         "negation" in root.flags -> Scope.NEGATED
                         "volition" in root.flags || "modal" in root.flags -> Scope.MODAL
                         else -> Scope.UNKNOWN
                     }
-                    StructureCandidate(StructureKind.SURFACE,clause.span,predicate,emptyList(),scope,root.ancestry())
+                    StructureCandidate(StructureKind.SURFACE,clause.span,predicate,emptyList(),scope,root.ancestry()) to
+                        listOf(chartRun.roots.getValue(root.id))
                 }
-            } else emptyList()
-            (typed+surfaces).map { clause.sentence to it }
-        }
-        val candidates = pairs.map { it.second }
-        if ("GSC-VALID" in disabled) return Analysis(tokens,candidates,emptyList(),null,"VALIDATION_DISABLED")
-        val validations = candidates.associateWith { validate(text.text,it) }
-        val permits = if ("SSE-VAL" in disabled) emptyMap() else validations.mapValues { (candidate,validation) ->
-            Valency.check(candidate,validation)
-        }
-        fun result(events: List<LanguageEvent>,goal: QuantityGoal?,reason: String,states: Map<LanguageEvent, StateRead> = emptyMap()) =
-            Analysis(tokens,candidates,events,goal,reason,permits,states)
-        if ("SL2-EVENT" in disabled) return result(emptyList(),null,"EVENT_PROJECTION_DISABLED")
-        val events = mutableListOf<LanguageEvent>()
-        val stateReads = linkedMapOf<LanguageEvent, StateRead>()
-        var state = HypotheticalSession.initial
-        val typed = pairs.filter { (_,candidate) -> candidate.kind != StructureKind.SURFACE &&
-            validations.getValue(candidate).accepted && permits[candidate]?.blocks != true }
-        val disambiguated = typed.groupBy { it.second.span }
-        for ((sentence,candidate) in typed) {
-            if (disambiguated.getValue(candidate.span).size > 1) continue
-            val roles = candidate.slots.associate { it.role to it.text }
-            val overtAspect = hasAspect(text,candidate)
-            val territory = text.surface(0,candidate.span.startCodePoint)
-            val antecedent = if ("SL2-STATE" !in disabled && roles["actor"] == null)
-                HypotheticalSession.owner(state,sentence,roles["item"],roles["unit"]) else null
-            val actor = roles["actor"] ?: antecedent?.actor
-            val scope = when {
-                candidate.kind == StructureKind.TRANSFER && overtAspect == null && candidate.scope == Scope.ASSERTED -> Scope.UNKNOWN
-                candidate.kind != StructureKind.QUANTITY_QUERY && uncertainDocumentTerritory(territory) -> Scope.UNKNOWN
-                else -> candidate.scope
             }
-            val event = LanguageEvent(candidate.kind,scope,actor,roles["recipient"],roles["item"],roles["unit"],
-                roles["quantity"]?.let(Numbers::parse),candidate,overtAspect)
-            events.add(event)
-            if ("SL2-STATE" !in disabled) {
-                val next = HypotheticalSession.accept(state,sentence,event)
-                stateReads[event] = StateRead(state,next,antecedent?.support)
-                state = next
+            val admitted = linkedMapOf<StructureCandidate,String>()
+            for ((candidate,proof) in proposed) {
+                candidates.add(candidate)
+                val structure = trace.produce("GSC-CHART",clauseInputs+proof,candidate.identity(),candidate.kind.name)
+                if ("GSC-VALID" in disabled) {
+                    trace.inspect("GSC-VALID","DISABLED",listOf(structure),"VALIDATION_DISABLED")
+                    continue
+                }
+                val validation = validate(text.text,candidate)
+                if (!validation.accepted) {
+                    trace.inspect("GSC-VALID","REJECTED",listOf(structure),validation.reason)
+                    continue
+                }
+                val validated = trace.produce("GSC-VALID",listOf(structure),digest("validation",candidate.identity(),validation),
+                    validation.reason)
+                if ("SSE-VAL" in disabled) {
+                    trace.inspect("SSE-VAL","DISABLED",listOf(validated),"VALENCY_REVIEW_DISABLED")
+                    admitted[candidate] = validated
+                    continue
+                }
+                val permit = Valency.check(candidate,validation)
+                valencies[candidate] = permit
+                if (permit.blocks) trace.inspect("SSE-VAL","REJECTED",listOf(validated),permit.status.name)
+                else admitted[candidate] = trace.produce("SSE-VAL",listOf(validated),
+                    digest("valency-permit",candidate.identity(),permit),permit.status.name)
+            }
+            val typedAdmission = admitted.filterKeys { it.kind != StructureKind.SURFACE }
+            if (typedAdmission.size > 1) {
+                trace.inspect("SL2-EVENT","REJECTED",typedAdmission.values.toList(),"AMBIGUOUS_CLAUSE_EVENTS")
+                continue
+            }
+            val applicable = typedAdmission.entries.singleOrNull()
+            if (applicable != null && "SL2-EVENT" !in disabled) {
+                val (candidate,admittedCandidate) = applicable
+                val roles = candidate.slots.associate { it.role to it.text }
+                val overtAspect = hasAspect(text,candidate)
+                val territory = text.surface(0,candidate.span.startCodePoint)
+                val antecedent = if (mode == LanguageMode.CONTEXTUAL && "SL2-STATE" !in disabled &&
+                    roles["actor"] == null && candidate.scope == Scope.ASSERTED)
+                    HypotheticalSession.owner(state,clause.sentence,roles["item"],roles["unit"]) else null
+                val antecedentInput = antecedent?.let {
+                    val support = listOfNotNull(stateOccurrence,stateSupport[it.support])
+                    trace.produce("SL2-STATE",support,digest("session-actor-read",it), "LOCAL_UNIQUE_OVERT_ACTOR")
+                }
+                val scope = when {
+                    candidate.kind == StructureKind.TRANSFER && overtAspect == null && candidate.scope == Scope.ASSERTED -> Scope.UNKNOWN
+                    candidate.kind != StructureKind.QUANTITY_QUERY && uncertainDocumentTerritory(territory) -> Scope.UNKNOWN
+                    else -> candidate.scope
+                }
+                val scopeInput = if (scoped) trace.produce("SCVC-SEM",listOf(admittedCandidate),
+                    digest("scope",scope,candidate.span),scope.name) else admittedCandidate
+                val event = LanguageEvent(candidate.kind,scope,roles["actor"] ?: antecedent?.actor,
+                    roles["recipient"],roles["item"],roles["unit"],roles["quantity"]?.let(Numbers::parse),candidate,overtAspect)
+                val eventOccurrence = trace.produce("SL2-EVENT",listOf(scopeInput)+listOfNotNull(antecedentInput),eventIdentity(event),
+                    if (antecedent == null) "OVERT_ROLES" else "CONTEXTUAL_ACTOR")
+                events.add(event)
+                eventOccurrences.add(eventOccurrence)
+                if ("SL2-STATE" !in disabled) {
+                    val next = HypotheticalSession.accept(state,clause.sentence,event)
+                    if (next != state) {
+                        stateOccurrence = trace.produce("SL2-STATE",listOf(eventOccurrence)+listOfNotNull(stateOccurrence),
+                            next.identity,"LOCAL_STATE_ADVANCE")
+                        stateSupport[eventIdentity(event)] = eventOccurrence
+                        state = next
+                    }
+                }
+            }
+            if (typed.isEmpty() && "SL2-RELATION" !in disabled && "GSC-VALID" !in disabled) {
+                val relation = PropositionProjection.propose(clause,text,chart,scoped)
+                for (proposal in relation) {
+                    val proposition = proposal.proposition
+                    val built = trace.produce("SL2-RELATION",clauseInputs+proposal.proof,
+                        digest("relation-candidate",proposition,proposal.predicate))
+                    val scope = when {
+                        quoted || uncertainDocumentTerritory(text.surface(0,clause.span.startCodePoint)) ->
+                            if (proposition.scope == Scope.ASSERTED) Scope.UNKNOWN else proposition.scope
+                        else -> proposition.scope
+                    }
+                    val raw = proposition.copy(scope=scope)
+                    val ref = if (scoped) trace.produce("SCVC-SEM",listOf(built),digest("relation-scope",scope,clause.span),
+                        scope.name) else built
+                    propositions.add(raw)
+                    propositionOccurrences.add(trace.produce("PROPOSITION-CANDIDATE",listOf(ref),digest("proposition",raw)))
+                }
             }
         }
-        // Disabling permit review cannot admit a calculation that would have failed the safety gate.
-        if ("SSE-VAL" in disabled) return result(events,null,"VALENCY_REVIEW_DISABLED",stateReads)
-        if ("L2G-BRIDGE" in disabled) return result(events,null,"GOAL_PROJECTION_DISABLED",stateReads)
-        if (clauses.size != 3 || events.size != 3) {
-            return result(events,null,"INCOMPLETE_OR_AMBIGUOUS_EVENT_CHAIN",stateReads)
+
+        fun result(reason: String, quantity: QuantityProjection? = null, relations: List<Proposition> = emptyList()): Analysis {
+            val inputs = listOf(path)+eventOccurrences+propositionOccurrences+quantity?.bindings.orEmpty()
+            val witness = trace.produce("LANGUAGE-PATH-RESULT",inputs,
+                digest("path-result",quantity?.plan,relations,reason),reason)
+            return Analysis(path,tokens,candidates,events,valencies,quantity,relations,witness,reason)
         }
-        if (tokens.any { it.text in FrozenRules.QUOTE_MARKS && it.text !in setOf("：",":") }) {
-            return result(events,null,"QUOTED_OR_REPORTED_CONTEXT",stateReads)
+        if ("GSC-VALID" in disabled) return result("VALIDATION_DISABLED")
+        if ("SSE-VAL" in disabled) return result("VALENCY_REVIEW_DISABLED")
+        if (events.isEmpty() && clauses.isNotEmpty() && clauses.size == propositions.size) {
+            return result("TYPED_PROPOSITIONS_PROJECTED",relations=propositions)
         }
-        val reason = when {
-            events.map { it.kind } != listOf(StructureKind.POSSESSION,StructureKind.TRANSFER,StructureKind.QUANTITY_QUERY) ->
-                "UNSUPPORTED_EVENT_ORDER"
-            events.take(2).any { it.scope != Scope.ASSERTED } -> "NON_ASSERTED_EVENT"
-            else -> null
-        }
-        if (reason != null) return result(events,null,reason,stateReads)
-        val (possession,transfer,query) = events
-        val owner = possession.actor ?: return result(events,null,"UNKNOWN_OWNER",stateReads)
-        val item = possession.item ?: return result(events,null,"UNKNOWN_ITEM",stateReads)
-        val unit = possession.unit ?: return result(events,null,"UNKNOWN_UNIT",stateReads)
-        val initial = possession.amount ?: return result(events,null,"UNKNOWN_INITIAL_QUANTITY",stateReads)
-        val debit = transfer.amount ?: return result(events,null,"UNKNOWN_TRANSFER_QUANTITY",stateReads)
-        if (owner != query.actor || owner != transfer.actor || transfer.recipient == null || owner == transfer.recipient) {
-            return result(events,null,"INCOMPATIBLE_EVENT_IDENTITIES",stateReads)
-        }
-        if (item != query.item || item != transfer.item || unit != query.unit || unit != transfer.unit) {
-            return result(events,null,"INCOMPATIBLE_ITEM_OR_UNIT",stateReads)
-        }
-        if (debit > initial) return result(events,null,"INCONSISTENT_EVENT_QUANTITIES",stateReads)
-        return result(events,QuantityGoal(owner,item,unit,initial,debit),"EXACT_GOAL_PROJECTED",stateReads)
+        if ("SL2-EVENT" in disabled) return result("EVENT_PROJECTION_DISABLED")
+        if ("L2G-BRIDGE" in disabled) return result("GOAL_PROJECTION_DISABLED")
+        if (quoted) return result("QUOTED_OR_REPORTED_CONTEXT")
+        val quantity = QuantityPlanning.project(events,clauses.size,eventOccurrences,trace)
+        return result(quantity.reason,quantity)
     }
 
     private fun uncertainDocumentTerritory(prefix: String): Boolean {
-        // No open discourse carry-over from a higher-order reported or conditional proposition.
         val trimmed = prefix.trimStart()
-        return (SurfaceClasses.condition + SurfaceClasses.reporting.filter { it.length > 1 }).any(trimmed::startsWith)
+        return (SurfaceClasses.condition+SurfaceClasses.reporting.filter { it.length > 1 }).any(trimmed::startsWith)
     }
 
     private fun hasAspect(text: TextCoordinates, candidate: StructureCandidate): String? {
@@ -223,7 +250,6 @@ class LanguageRuntime(private val lexicon: LexicalPort = LexicalPort.EMPTY) {
         return listOf("已经","刚刚","曾经","已","刚","曾").firstOrNull(prefix::endsWith)
     }
 
-    private fun validScalars(text: String): Boolean = text.codePoints().noneMatch { it in 0xD800..0xDFFF }
     private fun empty(status: LanguageStatus,reason: String) =
         LanguageResult(status,reason,emptyList(),emptyList(),emptyList(),null)
 }

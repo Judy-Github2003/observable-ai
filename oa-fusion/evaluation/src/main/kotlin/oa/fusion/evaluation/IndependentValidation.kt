@@ -58,13 +58,52 @@ internal fun writeValidationAudit(out: Path, full: ArmResult) {
         val explicitZero = linked.any { it.mechanism == "GSC-VALID" && it.reason.contains("search_attempts=0|") }
         val oracleProof = when {
             chartUsed -> "UNEXPECTED_SEARCH"
-            explicitZero -> "ZERO_EXPLICIT_AND_NO_CHART_TRACE"
+            full.resources.chartAttempts == 0L -> "ZERO_BATCH_COUNTER_AND_NO_CHART_TRACE"
+            full.resources.chartAttempts != null -> "BATCH_HAS_SEARCH"
+            explicitZero -> "ZERO_TEXT_ONLY_LEGACY_RECEIPT"
             else -> "ZERO_NOT_PROVEN"
         }
         listOf(row.gold.id, row.gold.group, row.gold.expected, row.answer?.status, row.answer?.reason,
-            row.correct, explicitZero, chartUsed, oracleProof)
+            row.correct, explicitZero, chartUsed, full.resources.chartAttempts, oracleProof)
     }
     writeTsv(out.resolve("D_D2_VALIDATION_RECEIPT.tsv"), listOf("id", "group", "expected", "actual_status",
-        "actual_reason", "correct", "zero_search_receipt", "search_trace_detected", "observation"), checks)
+        "actual_reason", "correct", "zero_search_receipt", "search_trace_detected", "batch_actual_chart_attempts", "observation"), checks)
 }
 
+
+internal fun freshValidationCases(): List<Case> {
+    val names = listOf("任紫" to "白倩", "徐平" to "韩秋", "梁山" to "范嘉", "文𠮷" to "谭英")
+    val goods = listOf("盒" to "墨水", "本" to "字典", "袋" to "栗子", "支" to "铅笔")
+    val verbs = listOf("送","赠送","交给","给")
+    return (0 until 24).flatMap { index ->
+        val (actor, recipient) = names[index % names.size]
+        val (unit, item) = goods[(index / names.size) % goods.size]
+        val verb = verbs[(index + index / names.size) % verbs.size]
+        val quantity = (103 + 29 * index).toString()
+        val text = "$actor${verb}了$recipient$quantity$unit$item"
+        val actorSize = actor.codePointCount(0, actor.length)
+        val receiverSize = recipient.codePointCount(0, recipient.length)
+        val subject = Part("actor",0,actorSize)
+        val predicate = Part("predicate",actorSize,verb.length)
+        val receiver = Part("recipient",actorSize+verb.length+1,receiverSize)
+        val amount = Part("quantity",receiver.offset+receiver.length,quantity.length)
+        val measure = Part("unit",amount.offset+amount.length,unit.length)
+        val goodsPart = Part("item",measure.offset+measure.length,item.length)
+        val correct = listOf(subject,receiver,amount,measure,goodsPart)
+        val good = build(text,correct,predicate,"ASSERTED")
+        val (label, changed) = when (index % 8) {
+            0 -> "no_receiver" to build(text,correct - receiver,predicate,"ASSERTED")
+            1 -> "unknown_role" to build(text,correct + measure.copy(label="invented"),predicate,"ASSERTED")
+            2 -> "short_literal" to build(text,correct.map { if (it == amount) amount.copy(length=amount.length - 1) else it },predicate,"ASSERTED")
+            3 -> "inverted_relation" to build(text,correct.map { if (it == subject) subject.copy(label="recipient") else if (it == receiver) receiver.copy(label="actor") else it },predicate,"ASSERTED")
+            4 -> "forged_scope" to build(text,correct,predicate,"MODAL")
+            5 -> "wrong_predicate_span" to build(text,correct,goodsPart,"ASSERTED")
+            6 -> "crossing_span" to build(text,correct.map { if (it == receiver) receiver.copy(length=receiver.length+1) else it },predicate,"ASSERTED")
+            else -> "out_of_bounds" to build(text,correct,predicate,"ASSERTED",end=goodsPart.offset+goodsPart.length+1)
+        }
+        listOf(
+            Case("ND-$index","VALIDATE",good,"direct-valid","direct-$verb","EXACT","valid"),
+            Case("ND2-$index","VALIDATE",changed,"mutation-$label","mutation-$label","REJECT_STRUCTURE",""),
+        )
+    }
+}
