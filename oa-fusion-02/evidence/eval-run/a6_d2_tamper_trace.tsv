@@ -1,0 +1,11 @@
+run_id	seq	mechanism	version	event	inputs	output	reason	operation_id	parent_operation_id	producer_refs	output_ref	content_sha256
+cli	1	INPUT	oa-fusion-01r-v1	PRODUCED		cli/out/1		cli/op/1			cli/out/1	b113ed60738e83af5e21e020e528a406f2427608d6a76aeea9a676c1177db3d1
+cli	2	REQUEST	oa-fusion-01r-v1	INVOKED	cli/out/1			cli/op/2		cli/op/1		
+cli	3	NETWORK-DISCOVER	oa-fusion-01r-v1	PRODUCED	cli/out/1	cli/out/3	candidates=1|cache=MISS|rev=0	cli/op/3	cli/op/2	cli/op/1	cli/out/3	363965cc73b002733a2c9ebbbdd42a0ddb98e4a623e8c5e4d5f62348be7dd0f4
+cli	4	NETWORK-BIND	oa-fusion-01r-v1	CONSUMED	cli/out/3		provider=provider-semantic-language|cap=language.validate_reference@1	cli/op/4	cli/op/2	cli/op/3		
+cli	5	NETWORK-BIND	oa-fusion-01r-v1	PRODUCED	cli/out/3	cli/out/5	provider=provider-semantic-language|mech=GSC-VALID	cli/op/5	cli/op/2	cli/op/3	cli/out/5	a5dd0a9a44869e7a5e6b6a3db4ecdb845e24199b48f4378f9b8da8de1655b989
+cli	6	GSC-VALID	oa-fusion-01r-v1	INVOKED	cli/out/1,cli/out/5		UNIFIED_DISPATCH	cli/op/6	cli/op/2	cli/op/1,cli/op/5		
+cli	7	GSC-VALID	oa-fusion-01r-v1	REJECTED	cli/out/1		search_attempts=0|SCOPE_CONFLICT	cli/op/7	cli/op/6	cli/op/1		
+cli	8	GSC-VALID	oa-fusion-01r-v1	PRODUCED	cli/out/1	cli/out/8	OUTCOME_OF_REJECTED|search_attempts=0|SCOPE_CONFLICT	cli/op/8	cli/op/6	cli/op/1	cli/out/8	aeaf960fbc783c4c0023e1cd16db647ccf9f7ceab9d092e10dd155fc7cc31ae7
+cli	9	DELIVERY	oa-fusion-01r-v1	CONSUMED	cli/out/8			cli/op/9		cli/op/8		
+cli	10	DELIVERY	oa-fusion-01r-v1	PRODUCED	cli/out/8	cli/out/10	SCOPE_CONFLICT	cli/op/10		cli/op/8	cli/out/10	92acd283d693f522a61438e124615228f2abfd0e97328f528c01c81ab6acef68

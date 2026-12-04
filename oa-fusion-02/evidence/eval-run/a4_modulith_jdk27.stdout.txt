@@ -1,0 +1,86 @@
+16:55:07.863 [main] INFO com.tngtech.archunit.core.PluginLoader -- Detected Java version 27.0.1.1
+=== OA-FUSION-02 SPRING MODULITH VERIFIED MODULE GRAPH ===
+module_count=7
+module	contract	base=oa.fusion.contract	direct_deps=	all_deps=
+module	kernel	base=oa.fusion.kernel	direct_deps=contract	all_deps=contract
+module	language	base=oa.fusion.language	direct_deps=	all_deps=
+module	observation	base=oa.fusion.observation	direct_deps=contract,runtime	all_deps=contract,kernel,language,runtime
+module	providers	base=oa.fusion.providers	direct_deps=contract,kernel,runtime	all_deps=contract,kernel,language,runtime
+module	runtime	base=oa.fusion.runtime	direct_deps=contract,kernel,language	all_deps=contract,kernel,language
+module	spring	base=oa.fusion.spring	direct_deps=contract,observation,providers,runtime	all_deps=contract,kernel,language,observation,providers,runtime
+=== FULL MODULITH DESCRIPTION ===
+# Contract
+> Logical name: contract
+> Base package: oa.fusion.contract
+> Excluded packages: none
+> Direct module dependencies: none
+> Spring beans: none
+
+# Kernel
+> Logical name: kernel
+> Base package: oa.fusion.kernel
+> Excluded packages: none
+> Direct module dependencies: 
+  - contract
+> Spring beans: none
+
+# Language
+> Logical name: language
+> Base package: oa.fusion.language
+> Excluded packages: none
+> Direct module dependencies: none
+> Spring beans: none
+
+# OA Observation and Post-Commit Lifecycle Events
+> Logical name: observation
+> Base package: oa.fusion.observation
+> Excluded packages: none
+> Direct module dependencies: 
+  - contract
+  + runtime
+> Spring beans:
+  + ….ObservationModuleConfiguration
+  + ….SpringInvocationMetricsObserver
+  + ….SpringLifecycleEventBridge
+  + ….SpringLifecycleEventListeners
+  o oa.fusion.runtime.FdaLifecycleAuditLog
+  o oa.fusion.runtime.VersionedDiscoveryCache
+
+# OA Mechanism Providers and Extension Registration
+> Logical name: providers
+> Base package: oa.fusion.providers
+> Excluded packages: none
+> Direct module dependencies: 
+  - contract
+  - kernel
+  - runtime
+> Spring beans:
+  o oa.fusion.contract.MechanismProvider
+  + ….CoreProvidersConfiguration
+  + ….ExtensionProviderConfiguration
+  + ….ProviderCatalogView
+
+# Runtime
+> Logical name: runtime
+> Base package: oa.fusion.runtime
+> Excluded packages: none
+> Direct module dependencies: 
+  - contract
+  - kernel
+  - language
+> Spring beans: none
+
+# OA Spring Modulith Host Shell
+> Logical name: spring
+> Base package: oa.fusion.spring
+> Excluded packages: none
+> Direct module dependencies: 
+  - contract
+  - observation
+  - providers
+  - runtime
+> Spring beans:
+  o oa.fusion.runtime.RuntimeCommand
+  o oa.fusion.runtime.UnifiedCapabilityNetwork
+  + ….FusionBoot
+

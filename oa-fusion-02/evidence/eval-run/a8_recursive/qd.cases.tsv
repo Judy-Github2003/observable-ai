@@ -1,0 +1,5 @@
+id	arguments	expected
+qd1	verdict=str:exact	bool:true
+qd2	verdict=str:other	bool:false
+qd3	verdict=str:deny	bool:false
+qd4	verdict=str:none	bool:false

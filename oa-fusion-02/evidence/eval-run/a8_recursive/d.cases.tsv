@@ -1,0 +1,5 @@
+id	arguments	expected
+d1	band=str:critical,armed=bool:true	bool:true
+d2	band=str:critical,armed=bool:false	bool:false
+d3	band=str:elevated,armed=bool:true	bool:false
+d4	band=str:normal,armed=bool:false	bool:false

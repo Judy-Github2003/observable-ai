@@ -1,0 +1,1 @@
+host=PURE_KOTLIN_CLI	activated=ACTIVE	revoked=REVOKED	rejected_after_revoke=REJECTED:revoked	restored=ACTIVE	bad_revoke_status=REJECTED	bad_revoke_false_events=0	q1=OK:true	q2=OK:true	cache_hits=1	cache_invalidations=3	audit_processed=3	cache_dup_ignored=1	audit_dup_ignored=1

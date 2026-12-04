@@ -80,25 +80,42 @@ data class ComposeResult(
  */
 class CapabilityComposer {
 
-    /** X10 uses the B0 call enumerator without emitting untrained primitive programs. */
+    /**
+     * X10 + OA-FUSION-02 P3: uses the B0 call enumerator without emitting untrained primitive programs.
+     * Supports optional semantic compatibility filtering and transitive dependency resolution when
+     * persisted composed capabilities (C = A + B) participate as first-class parents in E = C + D.
+     */
     internal fun pipelines(
         inputs: Map<String, CapType>,
         output: CapType,
         library: List<CapabilityDefinition>,
         orderedPins: Pair<DependencyPin, DependencyPin>? = null,
+        resolverLibrary: List<CapabilityDefinition> = library,
+        semanticFilter: ((
+            first: CapabilityDefinition,
+            second: CapabilityDefinition,
+            bridgeArg: String,
+            firstArgBindings: Map<String, String>,
+            secondArgBindings: Map<String, String>,
+        ) -> Boolean)? = null,
     ): PipelineCandidates {
         val arguments = inputs.toSortedMap().map { (name, type) -> Expr.Arg(name, type) }
             .groupBy { it.type }.mapValues { (_, values) -> values.toList<Expr>() }
-        val resolver = InMemoryResolver(library)
+        val resolver = InMemoryResolver(resolverLibrary)
         val checker = CapabilityTypeChecker(resolver)
         val plans = linkedMapOf<String, ComposedCandidate>()
         var generated = 0
         fun pin(definition: CapabilityDefinition) = DependencyPin(definition.id, definition.version, definition.contentHash())
+        fun dependsOn(def: CapabilityDefinition, targetId: String): Boolean =
+            collectDependencies(def.body).any { it.id == targetId }
         for (first in library) {
             if (orderedPins != null && pin(first) != orderedPins.first) continue
-            // Only inspect an upstream binding when a downstream typed contract can use it.
+            // Only inspect an upstream binding when a downstream typed contract can use it without cycles.
             val successors = library.filter { second ->
-                first.id != second.id && second.output == output && first.output in second.inputs.values &&
+                first.id != second.id &&
+                    !dependsOn(first, second.id) &&
+                    !dependsOn(second, first.id) &&
+                    second.output == output && first.output in second.inputs.values &&
                     second.inputs.values.all { it == first.output || it in arguments } &&
                     (orderedPins == null || pin(second) == orderedPins.second)
             }
@@ -115,9 +132,18 @@ class CapabilityComposer {
                         generated++
                         val call = raw as Expr.Call
                         if (call.args.values.count { it == firstCall } != 1) continue
-                        val firstArgs = (firstCall as Expr.Call).args.values
+                        val firstExpr = firstCall as Expr.Call
+                        val firstArgs = firstExpr.args.values
                         val used = (firstArgs + call.args.values).filterIsInstance<Expr.Arg>().map { it.name }.toSet()
                         if (used != inputs.keys) continue
+                        val bridgeArg = call.args.entries.single { it.value == firstCall }.key
+                        if (semanticFilter != null) {
+                            val firstBindings = firstExpr.args.mapValues { (_, expr) -> (expr as Expr.Arg).name }
+                            val secondBindings = call.args.mapNotNull { (k, expr) ->
+                                (expr as? Expr.Arg)?.let { k to it.name }
+                            }.toMap()
+                            if (!semanticFilter(first, second, bridgeArg, firstBindings, secondBindings)) continue
+                        }
                         val definition = CapabilityDefinition(COMPOSER_CANDIDATE_ID, 1, inputs, output, call)
                         if (!checker.check(definition).ok) continue
                         val canonical = CanonicalJson.expr(call)

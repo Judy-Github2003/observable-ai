@@ -1,0 +1,4 @@
+host=SPRING_MODULITH_HOST	activated=ACTIVE	revoked=REVOKED	rejected_after_revoke=REJECTED:revoked	restored=ACTIVE	bad_revoke_status=REJECTED	bad_revoke_false_events=0	q1=OK:true	q2=OK:true	cache_hits=1	cache_invalidations=3	audit_processed=3	cache_dup_ignored=1	audit_dup_ignored=1
+spring_lifecycle	published=4	spring_deliveries=4
+metrics_total	invocations=2	errors=0
+metrics_mech	B0-REG	invocations=2	errors=0	total_ns=24911200	max_ns=17014200

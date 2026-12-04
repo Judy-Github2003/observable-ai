@@ -1,0 +1,25 @@
+{
+  "verified_at_utc": "2026-12-04T09:02:07.134264+00:00",
+  "zip_file": "OA_FUSION_02_RESULT_2026-12-04.zip",
+  "zip_size_bytes": 48526821,
+  "zip_sha256": "5bb96ee650be125bdb08e661405d16c27b489e03db69b2c4f11f280aef0a4917",
+  "member_count_total": 64,
+  "sha256sums_verified_members": 63,
+  "crc_testzip": "OK (None)",
+  "forbidden_files_found": 0,
+  "clean_extract_smoke": {
+    "spring_verify_modules_jdk27": {
+      "exit": 0,
+      "module_count_7": true
+    },
+    "spring_ext_provider_jdk28": {
+      "exit": 0,
+      "output": "OK\t75"
+    },
+    "cli_semantic_l2g_formal_jdk28": {
+      "exit": 0,
+      "output": "OK\t3"
+    }
+  },
+  "all_checks_passed": true
+}

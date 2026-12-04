@@ -1,0 +1,5 @@
+id	arguments
+u1	tier=str:gold,req=i64:100
+u2	tier=str:gold,req=i64:10
+u3	tier=str:silver,req=i64:20
+u4	tier=str:free,req=i64:9

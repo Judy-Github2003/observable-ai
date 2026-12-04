@@ -1,0 +1,1 @@
+{"op": "and", "left": {"op": "eq", "left": {"op": "arg", "name": "band", "type": "String"}, "right": {"op": "const", "type": "String", "value": "critical"}}, "right": {"op": "arg", "name": "armed", "type": "Bool3"}}

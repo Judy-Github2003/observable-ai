@@ -1,0 +1,28 @@
+{
+  "task_id": "OA-FUSION-02",
+  "sealed_at_utc": "2026-12-04T08:49:56.998823+00:00",
+  "branch": "gemini/oa-fusion-02",
+  "base_commit": "a1c80d430807ab230d542b5c910547d49d31c8f3",
+  "source_commit": "2074842a60b47b259ddc1dc0ce74bb74aee4d989",
+  "cli_jar": {
+    "path": "artifacts/oa-fusion-runtime.jar",
+    "size_bytes": 16443277,
+    "sha256": "2bdb8f93b0ac1b19ff7497ddacb79dd32dd4d78917e71020ea40d5179d098319"
+  },
+  "spring_jar": {
+    "path": "artifacts/oa-fusion-spring.jar",
+    "size_bytes": 34473800,
+    "sha256": "a733dea62fe8ebcf702f9b93c42b046bacbd7bc17d4bc7000da935350a1c635e"
+  },
+  "junit_total": 37,
+  "junit_failures": 0,
+  "toolchain": {
+    "gradle": "9.9.3",
+    "compile_and_modulith_jdk": "27.0.1.1",
+    "runtime_jdk": "28-ea",
+    "kotlin": "2.5.0",
+    "spring_boot": "4.2.0",
+    "spring_modulith": "2.2.0",
+    "sqlite_jdbc": "3.54.1.0"
+  }
+}

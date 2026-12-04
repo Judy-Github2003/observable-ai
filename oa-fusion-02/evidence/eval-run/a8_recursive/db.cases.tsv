@@ -1,0 +1,5 @@
+id	arguments	expected
+db1	cal=i64:999	str:burst
+db2	cal=i64:100	str:safe
+db3	cal=i64:50	str:safe
+db4	cal=i64:0	str:safe

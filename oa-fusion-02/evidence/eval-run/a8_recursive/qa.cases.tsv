@@ -1,0 +1,5 @@
+id	arguments	expected
+qa1	tier=str:gold	i64:100
+qa2	tier=str:silver	i64:20
+qa3	tier=str:bronze	i64:20
+qa4	tier=str:free	i64:20

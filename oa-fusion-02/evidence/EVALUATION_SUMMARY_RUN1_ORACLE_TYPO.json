@@ -1,0 +1,783 @@
+{
+  "evaluated_at_utc": "2026-12-04T08:51:26.939563+00:00",
+  "cli_jar": "c:\\自研逻辑模型\\build\\oa-fusion-02\\artifacts\\oa-fusion-runtime.jar",
+  "cli_jar_sha256": "2bdb8f93b0ac1b19ff7497ddacb79dd32dd4d78917e71020ea40d5179d098319",
+  "spring_jar": "c:\\自研逻辑模型\\build\\oa-fusion-02\\artifacts\\oa-fusion-spring.jar",
+  "spring_jar_sha256": "a733dea62fe8ebcf702f9b93c42b046bacbd7bc17d4bc7000da935350a1c635e",
+  "jdk_compile_modulith": "27.0.1.1",
+  "jdk_runtime": "28-ea",
+  "isolation_note": "Out-of-process independent Python evaluator spawning student JARs; same host/filesystem (no OS container jail).",
+  "a4_modulith": {
+    "criterion": "A4",
+    "status": "PASS",
+    "jdk": "JDK 27 (27.0.1.1)",
+    "exit": 0,
+    "elapsed_ms": 3728.23,
+    "module_count": 7,
+    "modules": {
+      "contract": {
+        "base": "oa.fusion.contract",
+        "direct_deps": "",
+        "all_deps": ""
+      },
+      "kernel": {
+        "base": "oa.fusion.kernel",
+        "direct_deps": "contract",
+        "all_deps": "contract"
+      },
+      "language": {
+        "base": "oa.fusion.language",
+        "direct_deps": "",
+        "all_deps": ""
+      },
+      "observation": {
+        "base": "oa.fusion.observation",
+        "direct_deps": "contract,runtime",
+        "all_deps": "contract,kernel,language,runtime"
+      },
+      "providers": {
+        "base": "oa.fusion.providers",
+        "direct_deps": "contract,kernel,runtime",
+        "all_deps": "contract,kernel,language,runtime"
+      },
+      "runtime": {
+        "base": "oa.fusion.runtime",
+        "direct_deps": "contract,kernel,language",
+        "all_deps": "contract,kernel,language"
+      },
+      "spring": {
+        "base": "oa.fusion.spring",
+        "direct_deps": "contract,observation,providers,runtime",
+        "all_deps": "contract,kernel,language,observation,providers,runtime"
+      }
+    }
+  },
+  "a1_network": {
+    "status": "FAIL",
+    "oracle_pass": "17/18",
+    "distinct_mechanisms_observed": [
+      "B0-INTERPRET",
+      "B0-IR",
+      "DELIVERY",
+      "DMRV-SELECT",
+      "ES-FORMAL",
+      "EXACT-ARITH",
+      "EXT-RANGE-NORM",
+      "FDA-X11",
+      "FORMAL-CODE",
+      "FORMAL-LOGIC",
+      "GSC-CHART",
+      "GSC-INPUT",
+      "GSC-LEAF",
+      "GSC-RULE:gsc-clause-sv",
+      "GSC-RULE:gsc-clause-svo",
+      "GSC-RULE:gsc-exv-base",
+      "GSC-RULE:gsc-np-atom",
+      "GSC-RULE:gsc-np-noun-attr",
+      "GSC-RULE:gsc-np-qty",
+      "GSC-RULE:gsc-pp-prep-np",
+      "GSC-RULE:gsc-qp-num-clf",
+      "GSC-RULE:gsc-v-aspect",
+      "GSC-RULE:gsc-v-verb",
+      "GSC-RULE:gsc-vp-exist",
+      "GSC-RULE:gsc-vp-obj",
+      "GSC-VALID",
+      "INPUT",
+      "IOC-FACT-PORT",
+      "IOC-REG",
+      "KVA-EBP",
+      "L2G-BRIDGE",
+      "L2G-PLAN",
+      "LANGUAGE-ANALYZE",
+      "LANGUAGE-PATH-RESULT",
+      "LANGUAGE-SELECT",
+      "MRX-SEARCH",
+      "NETWORK-BIND",
+      "NETWORK-DISCOVER",
+      "PG-EXECUTE",
+      "PG-LEARN",
+      "REQUEST",
+      "SC-STORE",
+      "SCVC-SEM",
+      "SL2-EVENT",
+      "SL2-STATE",
+      "SSE-POS",
+      "SSE-VAL",
+      "STCN-SEG"
+    ],
+    "cross_mechanism_l2g_formal_events": 91
+  },
+  "a2_extensibility": {
+    "status": "PASS",
+    "zero_central_hardcoding": true,
+    "cli_without_ext_flag": [
+      "UNRESOLVED",
+      "",
+      "NO_MATCHING_CAPABILITY_PROVIDER"
+    ],
+    "spring_with_ext_disabled": [
+      "UNRESOLVED",
+      "",
+      "NO_MATCHING_CAPABILITY_PROVIDER"
+    ],
+    "ext_fda_events_on_P05": 3
+  },
+  "a3_spring_di": {
+    "status": "PASS",
+    "spring_provider_beans": 9,
+    "bean_names": [
+      "b0CapabilityProvider",
+      "diagnosticHookProvider",
+      "dmrvStrategyProvider",
+      "formalCalculationProvider",
+      "genericRangeNormalizationProvider",
+      "iocDerivationProvider",
+      "pgInductionProvider",
+      "semanticLanguageProvider",
+      "x09StatefulStrategyProvider"
+    ],
+    "cli_vs_spring_parity": "18/18",
+    "cli_wall_ms": 526.13,
+    "spring_wall_ms": 1859.9,
+    "cli_compute_ms_sum": 256.835,
+    "spring_compute_ms_sum": 248.489
+  },
+  "a7_fda_trace_parity": {
+    "status": "PASS",
+    "cli_trace_on_vs_off": "18/18",
+    "spring_trace_on_vs_off": "18/18",
+    "cli_trace_event_count": 1845,
+    "spring_trace_event_count": 1845
+  },
+  "a5_lifecycle": {
+    "criterion": "A5",
+    "status": "PASS",
+    "cli": {
+      "host": "PURE_KOTLIN_CLI",
+      "activated": "ACTIVE",
+      "revoked": "REVOKED",
+      "rejected_after_revoke": "REJECTED:revoked",
+      "restored": "ACTIVE",
+      "bad_revoke_status": "REJECTED",
+      "bad_revoke_false_events": "0",
+      "q1": "OK:true",
+      "q2": "OK:true",
+      "cache_hits": "1",
+      "cache_invalidations": "3",
+      "audit_processed": "3",
+      "cache_dup_ignored": "1",
+      "audit_dup_ignored": "1"
+    },
+    "spring": {
+      "host": "SPRING_MODULITH_HOST",
+      "activated": "ACTIVE",
+      "revoked": "REVOKED",
+      "rejected_after_revoke": "REJECTED:revoked",
+      "restored": "ACTIVE",
+      "bad_revoke_status": "REJECTED",
+      "bad_revoke_false_events": "0",
+      "q1": "OK:true",
+      "q2": "OK:true",
+      "cache_hits": "1",
+      "cache_invalidations": "3",
+      "audit_processed": "3",
+      "cache_dup_ignored": "1",
+      "audit_dup_ignored": "1",
+      "published": "4",
+      "spring_deliveries": "4",
+      "invocations": "2",
+      "errors": "0",
+      "total_ns": "26006500",
+      "max_ns": "18363700"
+    },
+    "reopen_query": [
+      "OK",
+      "true",
+      ""
+    ]
+  },
+  "a6_frozen_regression": {
+    "criterion": "A6",
+    "status": "PASS",
+    "four_domain_controls": [
+      {
+        "domain": "MATH",
+        "request": "9007199254740993 - 2",
+        "expected": [
+          "OK",
+          "9007199254740991"
+        ],
+        "cli": [
+          "OK",
+          "9007199254740991"
+        ],
+        "spring": [
+          "OK",
+          "9007199254740991"
+        ],
+        "ok": true
+      },
+      {
+        "domain": "LOGIC",
+        "request": "true AND (false OR true)",
+        "expected": [
+          "OK",
+          "true"
+        ],
+        "cli": [
+          "OK",
+          "true"
+        ],
+        "spring": [
+          "OK",
+          "true"
+        ],
+        "ok": true
+      },
+      {
+        "domain": "CODE",
+        "request": "LET x = 5 IN x - 2",
+        "expected": [
+          "OK",
+          "3"
+        ],
+        "cli": [
+          "OK",
+          "3"
+        ],
+        "spring": [
+          "OK",
+          "3"
+        ],
+        "ok": true
+      },
+      {
+        "domain": "SEMANTIC",
+        "request": "甲有5个苹果，给了乙2个苹果。甲现在有多少个苹果？",
+        "expected": [
+          "OK",
+          "3"
+        ],
+        "cli": [
+          "OK",
+          "3"
+        ],
+        "spring": [
+          "OK",
+          "3"
+        ],
+        "ok": true
+      }
+    ],
+    "d_valid_out": [
+      "OK",
+      "valid",
+      ""
+    ],
+    "d_zero_search": true,
+    "d2_tamper_out": [
+      "REJECTED",
+      "",
+      "SCOPE_CONFLICT"
+    ],
+    "d2_zero_search": true
+  },
+  "a8_recursive_composition": {
+    "criterion": "A8",
+    "status": "PASS",
+    "chain1_thermal": {
+      "leaves_and_distractors_taught": [
+        {
+          "id": "thermal-cal",
+          "exit": 0,
+          "line": "ACTIVE\tthermal-cal\t1\t18d5e44e860de9fb0a31fe40d6ec4e4c53dacf50ecd70bf5deb06c6dcfb83553\t\td68b1bd5b8f79d15f2b535e0b3a4bcc14a9953ce43db4294dcc503dd01c99b8b\t4\t4\t79fd1307-1e07-4d40-bf0d-9d5a26ca5249\t0\t0"
+        },
+        {
+          "id": "thermal-band",
+          "exit": 0,
+          "line": "ACTIVE\tthermal-band\t1\t47271eb270cc8165e80bc6b0c923c65921feca2c138f2bcdb955c22e82b515e1\t\t2d846e97a27d0d78b5300e2248dc822cdf32e2d5fc45333fd1ed33c01aa9ee8b\t4\t4\tb83dcf84-78b5-49b4-a820-93f7a9c9d280\t0\t0"
+        },
+        {
+          "id": "thermal-dispatch",
+          "exit": 0,
+          "line": "ACTIVE\tthermal-dispatch\t1\t89d6db72429f3d2fba4b3ece4a85d371c73d7635d3cd2426d72321554f35e2ca\t\t9fc4f194ed970b69de8c0d5270621872c0e69594b6ec5c78e306c53e3b2a5ca1\t4\t4\t8a4ddd5a-96e1-448b-995b-157d68da2678\t0\t0"
+        },
+        {
+          "id": "pressure-cal",
+          "exit": 0,
+          "line": "ACTIVE\tpressure-cal\t1\t0d3663101f6843336b076d2772b5f427e4948677f6e5a91f5f169ad8f3cc3a72\t\tefafbafa6308912d422429471a0bfe185e3dea8f4f50c897272a503a589f8509\t4\t4\ta19c71c7-ae02-4f58-9125-613f8b1d79c7\t0\t0"
+        },
+        {
+          "id": "pressure-band",
+          "exit": 0,
+          "line": "ACTIVE\tpressure-band\t1\t24bc7c79f9cc8b8eef8f00a08dea4cbc13d4b5f0ef7da4d0ceb838432fe945bc\t\tc637483e89ba9b25f9d74c93974d835333378d343e8188a6917c3b2d53c906d2\t4\t4\t42d3c810-2702-4c67-9c74-7c88edaf2407\t0\t0"
+        }
+      ],
+      "level1_c_autonomous_unseen": "6/6",
+      "level1_c_persist": "ACTIVE\tthermal-band-c\t1\t9ef3c5284ddee280244c8c77669a4cbd4605f951535881384b2bca047a897816\t\t2af9280aecb22499af49b15737eaf088b929dbccb65ca0cf876a77bf887cd47a\t4\t4\t114bd022-47e0-4482-9897-9679f8aade81\t8\t0",
+      "level2_e_autonomous_unseen": "8/8",
+      "level2_e_two_level_parent_trace_verified": "8/8",
+      "level2_e_sample_parent_snaps": [
+        "id=thermal-cal|version=1|depth=2|origin=x10_typed_teaching|sha256=18d5e44e860de9fb0a31fe40d6ec4e4c53dacf50ecd70bf5deb06c6dcfb83553",
+        "id=thermal-band|version=1|depth=2|origin=x10_typed_teaching|sha256=47271eb270cc8165e80bc6b0c923c65921feca2c138f2bcdb955c22e82b515e1",
+        "id=thermal-band-c|version=1|depth=1|origin=x10_typed_persisted|sha256=9ef3c5284ddee280244c8c77669a4cbd4605f951535881384b2bca047a897816",
+        "id=thermal-dispatch|version=1|depth=1|origin=x10_typed_teaching|sha256=89d6db72429f3d2fba4b3ece4a85d371c73d7635d3cd2426d72321554f35e2ca"
+      ],
+      "level2_e_persist": "ACTIVE\tthermal-alarm-e\t1\t4d1ac2e1884499cd744f1b98ed596ec8ad37afd27fc6f5fa736157d30d75f326\t\t090bf8a7723767dd3b38977e5756cd2975cc225e06463e181d99740fb267ef44\t4\t4\tcbe14c18-c043-4d70-b795-853f273fa460\t3\t0",
+      "after_revoke_a_v1": {
+        "c_v1": [
+          "REJECTED",
+          "",
+          "dependency_revoked"
+        ],
+        "e_v1": [
+          "REJECTED",
+          "",
+          "dependency_revoked"
+        ]
+      },
+      "after_restore_a_v2_before_rebind": {
+        "c_v1": [
+          "REJECTED",
+          "",
+          "dependency_revoked"
+        ],
+        "e_v1": [
+          "REJECTED",
+          "",
+          "dependency_revoked"
+        ]
+      },
+      "after_rebind_c_v2_before_e2": {
+        "c_v2": [
+          "OK",
+          "critical",
+          ""
+        ],
+        "e_v1": [
+          "REJECTED",
+          "",
+          "dependency_revoked"
+        ]
+      },
+      "after_rebind_e_v2_unseen_cli_reopen": "8/8",
+      "e_v2_exact_pinned_versions_2_1_2_1": true,
+      "e_v2_parent_snaps": [
+        "id=thermal-cal|version=2|depth=2|origin=x10_typed_teaching|sha256=18d5e44e860de9fb0a31fe40d6ec4e4c53dacf50ecd70bf5deb06c6dcfb83553",
+        "id=thermal-band|version=1|depth=2|origin=x10_typed_teaching|sha256=47271eb270cc8165e80bc6b0c923c65921feca2c138f2bcdb955c22e82b515e1",
+        "id=thermal-band-c|version=2|depth=1|origin=x10_typed_persisted|sha256=176811547884322d8ef3b336fd0195c78644eea8117a4a008e4e0a28acac1bc7",
+        "id=thermal-dispatch|version=1|depth=1|origin=x10_typed_teaching|sha256=89d6db72429f3d2fba4b3ece4a85d371c73d7635d3cd2426d72321554f35e2ca"
+      ]
+    },
+    "chain2_quota_heterogeneous": {
+      "level1_c_persist": "ACTIVE\tquota-c\t1\tdb3932dd8f3cd4865153a45b9b79f108c97016cccd9f6a5561f47c554438e899\t\t7c17f29e0230241f9b495968af4e97180b6360f51e9a1fd11081612abe78a2a4\t4\t4\t108db8d7-688c-47a4-908f-611376c26a86\t4\t0",
+      "level2_e_autonomous_unseen": "6/6"
+    },
+    "competing_candidate_conservative_refusal": {
+      "result": [
+        "UNRESOLVED",
+        "",
+        "COMPETING_TYPED_COMPOSITIONS"
+      ],
+      "refused_conservatively": true
+    }
+  },
+  "parity_per_item": [
+    {
+      "id": "P01",
+      "domain": "MATH",
+      "expected_status": "OK",
+      "expected_value": "9007199254740991",
+      "cli": [
+        "OK",
+        "9007199254740991",
+        "",
+        37059700
+      ],
+      "spring": [
+        "OK",
+        "9007199254740991",
+        "",
+        21229600
+      ],
+      "oracle_ok": true,
+      "cli_spring_parity": true,
+      "cli_trace_parity": true,
+      "spring_trace_parity": true
+    },
+    {
+      "id": "P02",
+      "domain": "MATH",
+      "expected_status": "OK",
+      "expected_value": "246913578",
+      "cli": [
+        "OK",
+        "246913578",
+        "",
+        1120500
+      ],
+      "spring": [
+        "OK",
+        "246913578",
+        "",
+        1550900
+      ],
+      "oracle_ok": true,
+      "cli_spring_parity": true,
+      "cli_trace_parity": true,
+      "spring_trace_parity": true
+    },
+    {
+      "id": "P03",
+      "domain": "MATH",
+      "expected_status": "OK",
+      "expected_value": "5 kg/m3",
+      "cli": [
+        "OK",
+        "5 kg/m3",
+        "",
+        27236500
+      ],
+      "spring": [
+        "OK",
+        "5 kg/m3",
+        "",
+        19468400
+      ],
+      "oracle_ok": true,
+      "cli_spring_parity": true,
+      "cli_trace_parity": true,
+      "spring_trace_parity": true
+    },
+    {
+      "id": "P04",
+      "domain": "MATH",
+      "expected_status": "OK",
+      "expected_value": "11",
+      "cli": [
+        "OK",
+        "11",
+        "",
+        5260700
+      ],
+      "spring": [
+        "OK",
+        "11",
+        "",
+        3889000
+      ],
+      "oracle_ok": true,
+      "cli_spring_parity": true,
+      "cli_trace_parity": true,
+      "spring_trace_parity": true
+    },
+    {
+      "id": "P05",
+      "domain": "MATH",
+      "expected_status": "OK",
+      "expected_value": "75",
+      "cli": [
+        "OK",
+        "75",
+        "",
+        4815700
+      ],
+      "spring": [
+        "OK",
+        "75",
+        "",
+        3937100
+      ],
+      "oracle_ok": true,
+      "cli_spring_parity": true,
+      "cli_trace_parity": true,
+      "spring_trace_parity": true
+    },
+    {
+      "id": "P06",
+      "domain": "MATH",
+      "expected_status": "OK",
+      "expected_value": "100",
+      "cli": [
+        "OK",
+        "100",
+        "",
+        1305400
+      ],
+      "spring": [
+        "OK",
+        "100",
+        "",
+        1573000
+      ],
+      "oracle_ok": true,
+      "cli_spring_parity": true,
+      "cli_trace_parity": true,
+      "spring_trace_parity": true
+    },
+    {
+      "id": "P07",
+      "domain": "MATH",
+      "expected_status": "REJECTED",
+      "expected_value": "",
+      "cli": [
+        "REJECTED",
+        "",
+        "INCONSISTENT_INPUT_UNITS",
+        1091800
+      ],
+      "spring": [
+        "REJECTED",
+        "",
+        "INCONSISTENT_INPUT_UNITS",
+        578100
+      ],
+      "oracle_ok": true,
+      "cli_spring_parity": true,
+      "cli_trace_parity": true,
+      "spring_trace_parity": true
+    },
+    {
+      "id": "P08",
+      "domain": "MATH",
+      "expected_status": "REJECTED",
+      "expected_value": "",
+      "cli": [
+        "REJECTED",
+        "",
+        "INVALID_RANGE_BOUNDS",
+        1305700
+      ],
+      "spring": [
+        "REJECTED",
+        "",
+        "INVALID_RANGE_BOUNDS",
+        1106200
+      ],
+      "oracle_ok": true,
+      "cli_spring_parity": true,
+      "cli_trace_parity": true,
+      "spring_trace_parity": true
+    },
+    {
+      "id": "P09",
+      "domain": "LOGIC",
+      "expected_status": "OK",
+      "expected_value": "true",
+      "cli": [
+        "OK",
+        "true",
+        "",
+        12991400
+      ],
+      "spring": [
+        "OK",
+        "true",
+        "",
+        8662500
+      ],
+      "oracle_ok": true,
+      "cli_spring_parity": true,
+      "cli_trace_parity": true,
+      "spring_trace_parity": true
+    },
+    {
+      "id": "P10",
+      "domain": "LOGIC",
+      "expected_status": "OK",
+      "expected_value": "true",
+      "cli": [
+        "OK",
+        "true",
+        "",
+        1061100
+      ],
+      "spring": [
+        "OK",
+        "true",
+        "",
+        876100
+      ],
+      "oracle_ok": true,
+      "cli_spring_parity": true,
+      "cli_trace_parity": true,
+      "spring_trace_parity": true
+    },
+    {
+      "id": "P11",
+      "domain": "LOGIC",
+      "expected_status": "OK",
+      "expected_value": "true",
+      "cli": [
+        "OK",
+        "true",
+        "",
+        13289000
+      ],
+      "spring": [
+        "OK",
+        "true",
+        "",
+        11244200
+      ],
+      "oracle_ok": true,
+      "cli_spring_parity": true,
+      "cli_trace_parity": true,
+      "spring_trace_parity": true
+    },
+    {
+      "id": "P12",
+      "domain": "LOGIC",
+      "expected_status": "OK",
+      "expected_value": "TEACH_CANDIDATE_OR_CONTRACT:USE_OBSERVATION",
+      "cli": [
+        "OK",
+        "DIAGNOSE_SEARCH_OR_GET_LOCAL_REFERENCE:OBSERVE_STAGE",
+        "",
+        8451100
+      ],
+      "spring": [
+        "OK",
+        "DIAGNOSE_SEARCH_OR_GET_LOCAL_REFERENCE:OBSERVE_STAGE",
+        "",
+        10692600
+      ],
+      "oracle_ok": false,
+      "cli_spring_parity": true,
+      "cli_trace_parity": true,
+      "spring_trace_parity": true
+    },
+    {
+      "id": "P13",
+      "domain": "CODE",
+      "expected_status": "OK",
+      "expected_value": "3",
+      "cli": [
+        "OK",
+        "3",
+        "",
+        2221600
+      ],
+      "spring": [
+        "OK",
+        "3",
+        "",
+        3278700
+      ],
+      "oracle_ok": true,
+      "cli_spring_parity": true,
+      "cli_trace_parity": true,
+      "spring_trace_parity": true
+    },
+    {
+      "id": "P14",
+      "domain": "CODE",
+      "expected_status": "OK",
+      "expected_value": "12",
+      "cli": [
+        "OK",
+        "12",
+        "",
+        597200
+      ],
+      "spring": [
+        "OK",
+        "12",
+        "",
+        1641900
+      ],
+      "oracle_ok": true,
+      "cli_spring_parity": true,
+      "cli_trace_parity": true,
+      "spring_trace_parity": true
+    },
+    {
+      "id": "P15",
+      "domain": "CODE",
+      "expected_status": "OK",
+      "expected_value": "25",
+      "cli": [
+        "OK",
+        "25",
+        "",
+        526800
+      ],
+      "spring": [
+        "OK",
+        "25",
+        "",
+        2527300
+      ],
+      "oracle_ok": true,
+      "cli_spring_parity": true,
+      "cli_trace_parity": true,
+      "spring_trace_parity": true
+    },
+    {
+      "id": "P16",
+      "domain": "SEMANTIC",
+      "expected_status": "OK",
+      "expected_value": "3",
+      "cli": [
+        "OK",
+        "3",
+        "",
+        94349600
+      ],
+      "spring": [
+        "OK",
+        "3",
+        "",
+        120221800
+      ],
+      "oracle_ok": true,
+      "cli_spring_parity": true,
+      "cli_trace_parity": true,
+      "spring_trace_parity": true
+    },
+    {
+      "id": "P17",
+      "domain": "SEMANTIC",
+      "expected_status": "OK",
+      "expected_value": "5",
+      "cli": [
+        "OK",
+        "5",
+        "",
+        42328400
+      ],
+      "spring": [
+        "OK",
+        "5",
+        "",
+        32912100
+      ],
+      "oracle_ok": true,
+      "cli_spring_parity": true,
+      "cli_trace_parity": true,
+      "spring_trace_parity": true
+    },
+    {
+      "id": "P18",
+      "domain": "SEMANTIC",
+      "expected_status": "UNRESOLVED",
+      "expected_value": "",
+      "cli": [
+        "UNRESOLVED",
+        "",
+        "INCOMPLETE_OR_AMBIGUOUS_EVENT_CHAIN",
+        1823000
+      ],
+      "spring": [
+        "UNRESOLVED",
+        "",
+        "INCOMPLETE_OR_AMBIGUOUS_EVENT_CHAIN",
+        3099500
+      ],
+      "oracle_ok": true,
+      "cli_spring_parity": true,
+      "cli_trace_parity": true,
+      "spring_trace_parity": true
+    }
+  ]
+}

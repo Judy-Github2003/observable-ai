@@ -1,0 +1,5 @@
+id	arguments
+eu1	raw=i64:80,armed=bool:true
+eu2	raw=i64:80,armed=bool:false
+eu3	raw=i64:60,armed=bool:true
+eu4	raw=i64:15,armed=bool:false
