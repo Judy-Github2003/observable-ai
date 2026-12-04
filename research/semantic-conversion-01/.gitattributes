@@ -1,3 +1,0 @@
-* text=auto eol=lf
-# Preserve the exact tested runtime bytes across checkouts and archives.
-scv2/*.py -text -eol whitespace=cr-at-eol,-blank-at-eof

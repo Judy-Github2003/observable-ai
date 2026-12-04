@@ -1,1 +1,0 @@
-32 task instances / 128 arms frozen before examiner truth

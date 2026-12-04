@@ -1,3 +1,0 @@
-* text=auto eol=lf
-# This independent evaluator receipt is byte-pinned in the frozen Release.
-evidence/SEALED_CUSTODY_STRICT.json -text -eol whitespace=cr-at-eol

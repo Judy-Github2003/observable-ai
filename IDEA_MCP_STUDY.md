@@ -1,0 +1,14 @@
+# IDEA MCP 专项调查：从配置到错误复核
+## 1. 官方资料与现场
+现有本机技术资料库优先使用，必要时补查JetBrains官方 MCP 及 agentic debugging： https://www.jetbrains.com/help/idea/mcp-server.html ; https://www.jetbrains.com/help/idea/agentic-debugging.html ; https://support.jetbrains.com/hc/en-us/articles/40158173063186-MCP-Available-Tools 。记录具体文档版本/日期/网址；官方可用不等于本机暴露。核对上轮IDEA 2026.3.1、64342端口、握手/检索/符号/可逆写入通过、诊断项目根限制、调用关系超时；现场核实实际版本、客户端/传输协议、项目级/全局配置、插件（MCP Server、Debugger MCP toolset）、Exposed Tools/router、工作区与Gradle根、索引状态、Project SDK/JBR/Gradle daemon JVM/编译字节码/运行JVM、Gradle9.9.3、Kotlin2.5.0、Boot4.2.0。以实际已锁定JDK27构建/JVM27字节码/JDK28 EA运行为基线，JDK28 ArchUnit回退如实追查，不升级重构工具链。禁止修改全局用户配置或强开无确认权限。需要重连时仅在授权范围内修复连接/观察配置，无法完成列启动前置条件。
+## 2. 逐类实测矩阵（全部通过 IDEA MCP）
+I0 握手及工具发现：实际工具清单、可用router与schema，两个项目/路径边界（仅观察既有可读授权项目，不能访问无权项目）；核对冻结HEAD/根与相对路径，调用ID、结果。记录缺失的配置工具，不编造create_run_configuration等接口。
+I1 配置：检查实际SDK/Gradle/JDK、运行配置与运行点、工作目录、参数、VM options、环境变量、动态启动覆盖supportsDynamicLaunchOverrides；测试合法临时覆盖与恢复，不泄露私有值。原生工具没有持久配置功能时，研究在独立观察项目经MCP设置/读写合法临时配置及IDEA识别，实际读回验证；否则BLOCKED。总结AI怎样创建、选取、修改、持久化与恢复配置，哪些仅临时覆盖、哪些需用户前置操作。
+I2 构建：原生build_project及必要Gradle构建/定向测试运行配置，检查是否实际委托Gradle、模块、参数、工具链及目标JAR；不要默默触发旧Gradle8.14.6/JDK21。只做必要编译/快速测试，至少一次实际增量构建及锁定配置下的构建验证（可合并）；JDK27模块验证和JDK28应用实跑。构建输出保存errors/warnings、返回码、artifact SHA；不要以空返回或无报错当成功。原生构建不能提供权威Gradle参数时，按政策经IDEA MCP执行准确的既有Gradle命令并单列。
+I3 运行与测试：get_run_configurations发现现有配置/运行点，execute_run_configuration按实际schema调用；四域各一条现有正例、至少一条负例、已有定向测试、一个已有冻结评估/消融小面板；记录真实入口、参数、JVM、输出及退出。允许复用已有JAR和配置；禁止新写算法或评估器。正式构建与独立评分的子进程必须保持原来的隔离合同。用真实结果核对IDEA触发是否改变功能或预算。
+I4 调试：若本机暴露xdebug工具，用现有运行点与断点工具（先实际发现schema）设断点，xdebug_start_debugger_session → 暂停 → xdebug_get_stack / xdebug_get_frame_values → STEP_INTO/OVER（实际控制工具）→ RESUME/WAIT_FOR_PAUSE或完成→STOP/清理；只读观察候选检索、语义规划或有限学习的真实调用之一。使用现有源码行/会话ID，不改变量、不执行有副作用表达式、不伪造断点。原生调试不可用明确BLOCKED，不用终端打印代替调试。收集实际栈、变量、线程和分支依据（脱敏），记录超时/断点未绑定/会话退出等真实情况。
+I5 诊断：实际 get_file_problems、符号/引用或调用关系工具；复现前轮项目根限制/超时或在配置修正后证明恢复。做安全的负控（不存在的项目内路径/错误运行配置名/已存在的无效输入；不改源码制造编译错、不访问未授权路径）。如现有编译诊断或配置错误真实存在，保留原始返回；若当前无构建错误，标未触发，不伪造异常。注意IDEA inspections、Gradle/Kotlin编译、Spring/ArchUnit运行错误、MCP transport错误不同层。
+## 3. AI与IDEA错误账本
+MCP_CALLS.jsonl：时间、调用ID、tool、schema/模式、project、参数摘要、状态、实际返回（或脱敏文件/哈希）、退出码、输出截断、耗时、产物、父配置、是否NATIVE_MCP。ERROR_CATALOG.tsv：error_id、来源层（MCP/路由/项目路径/索引/权限/SDK/Gradle/编译/测试/运行/调试/第三方）、原始消息与异常类型、复现步骤、相关配置/版本、实际根因证据与推测分离、AI先前错误行为（如工具参数误用/选错项目/超时误判/直接CLI绕过）、已采取可逆配置修复、复验结果、尚未解决、推荐下次处置、能否自动化。归纳历史错误时引用真实回执，找不到原记录则标仅历史报告，不能补写虚构日志。区分错误、警告、回退告警与预期拒绝。总结耗时/调用次数/失败重试、是否存在AI多次重复配置问题、可简化操作步骤；不做无必要全量构建与反复无效重试。
+## 4. 输出
+IDEA_MCP_TOOL_MATRIX.csv（动作/实际工具/schema/输入/输出/原生vs终端/能力状态/限制）；IDEA_CONFIGURATION_REPORT.md（目标与实际设置、可逆操作及证据）；IDEA_BUILD_RUN_DEBUG_REPORT.md（全过程、真实截图或原始回执链接如已有、测试与错误）；AI_IDEA_ERROR_PLAYBOOK.md（按错误类别给正确操作、停止/重试条件、配置恢复）；MCP_CALLS.jsonl、ERROR_CATALOG.tsv；IDEA_MCP_ENGINEERING_STANDARD.md、短AGENTS增补候选。给出可以直接执行的下一轮IDEA MCP流程，明确真实工具和参数，不把官方示例当本机配置。
