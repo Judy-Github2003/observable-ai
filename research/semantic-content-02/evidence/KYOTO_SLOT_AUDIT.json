@@ -1,1 +1,0 @@
-{"counts": {"positive_attestations": 2321, "unsupported_namespace_abstentions": 2321, "unsupported_signature_abstentions": 2321}, "semantic_topology": "match only attested source scoped argument signatures", "strata": {"sample:SELECTION_CONSTRAINT": {"COPULAR": 83, "LEXICAL_PREDICATE": 1600}, "sample:VALENCY_FRAME": {"COPULAR": 9, "LEXICAL_PREDICATE": 629}}}
