@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "scope": "developer and contract tests; not an independent sealed exam",
+  "gradle": "8.14.6",
+  "kotlin": "2.2.21",
+  "java": "Temurin 21.0.13+9",
+  "isolated_build": true,
+  "suites": [
+    {
+      "suite": "oa.fusion.kernel.HistoricalResearchTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "time_seconds": 0.139,
+      "report_sha256": "75cad79b7379a37d792c0c7ccbf977c1f17e42b26d878e2c11397e759c7c70fb",
+      "report_path": "oa-fusion\\kernel\\build\\private-verify\\output-kernel\\test-results\\test\\TEST-oa.fusion.kernel.HistoricalResearchTest.xml",
+      "cases": [
+        {
+          "status": "PASS",
+          "name": "bmnvRoutesTheLearnedConceptIntoDifferentTargetWrappers"
+        },
+        {
+          "status": "PASS",
+          "name": "gnjvUpdatesFromDisclosedInterventionsAndRejectsHiddenTarget"
+        },
+        {
+          "status": "PASS",
+          "name": "dmrvEmpiricalStrategySelectsTypedProgramForUnseenProbe"
+        }
+      ]
+    },
+    {
+      "suite": "oa.fusion.kernel.KernelTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "time_seconds": 0.705,
+      "report_sha256": "45fe1140fb7b6cb54c92bd3b9e4341d4d95cafb7634c48f2e4a36c3d9af1d9f7",
+      "report_path": "oa-fusion\\kernel\\build\\private-verify\\output-kernel\\test-results\\test\\TEST-oa.fusion.kernel.KernelTest.xml",
+      "cases": [
+        {
+          "status": "PASS",
+          "name": "nativeB0BooleanLogicKeepsUnknownAndLazyArms"
+        },
+        {
+          "status": "PASS",
+          "name": "typedCodeSharesExactArithmeticAndRejectsUnsupportedTokens"
+        },
+        {
+          "status": "PASS",
+          "name": "underdeterminedHypothesesSuggestANewAssignmentInsteadOfActivating"
+        },
+        {
+          "status": "PASS",
+          "name": "compositionControlGrammarIsBoundedAndReplaysHistoricalSearch"
+        },
+        {
+          "status": "PASS",
+          "name": "exactArithmeticAndUnits"
+        },
+        {
+          "status": "PASS",
+          "name": "applicationIdentityProtectsExistingHistoryFile"
+        },
+        {
+          "status": "PASS",
+          "name": "finiteInductionConsumesPinnedVersionsAndPreservesRevocation"
+        }
+      ]
+    },
+    {
+      "suite": "oa.fusion.kernel.X01ResearchTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "time_seconds": 0.105,
+      "report_sha256": "611633b5742d713226bbd6ad7c0462e3f9981f13cf0139bf3f4a8a6d55172956",
+      "report_path": "oa-fusion\\kernel\\build\\private-verify\\output-kernel\\test-results\\test\\TEST-oa.fusion.kernel.X01ResearchTest.xml",
+      "cases": [
+        {
+          "status": "PASS",
+          "name": "inducedM1CategoryNeedsBridgeAndB0VerificationBeforeConsumption"
+        }
+      ]
+    }
+  ],
+  "total": 11,
+  "failures": 0
+}

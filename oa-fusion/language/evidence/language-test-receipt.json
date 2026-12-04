@@ -1,0 +1,10 @@
+{
+  "compiler": "Kotlin compiler embeddable 2.2.21",
+  "jvm": "Temurin 21.0.13+9",
+  "runner": "JUnit 4.13.2",
+  "bundle_class": "oa.fusion.language.LanguageRuntimeTest",
+  "status": "PASS",
+  "tests": 8,
+  "elapsed_seconds": 2.103,
+  "note": "Compiled language main and test sources into an independent local output and executed JUnit directly while the target Gradle build ran. Runtime and evaluation separate."
+}
