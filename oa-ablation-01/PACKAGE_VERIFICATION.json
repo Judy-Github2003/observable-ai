@@ -1,0 +1,10 @@
+{
+  "archive": "OA_ABLATION_01_RESULT_2026-12-04.zip",
+  "bytes": 60667106,
+  "crc_ok": true,
+  "manifest_sha256": "89b79351642718137b2e983997923713fafe49e0e4a2099b0476139ee44e386b",
+  "members": 130,
+  "per_member_sha256_ok": true,
+  "sha256": "adc5b2f1b0f9588be104daf977ef481907a699a08e8878ffb62f04dda3219cfd",
+  "source_tree_frozen": true
+}

@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "head": "4728f7fe253330d443d3ae690f16d7d5cd218a1d",
+  "tracked_clean": true,
+  "protected": {
+    "oa-fusion-runtime.jar": {
+      "same_sha256": true,
+      "same_bytes": true,
+      "same_mtime_ns": true
+    },
+    "lexical.sqlite": {
+      "same_sha256": true,
+      "same_bytes": true,
+      "same_mtime_ns": true
+    },
+    "release.sqlite": {
+      "same_sha256": true,
+      "same_bytes": true,
+      "same_mtime_ns": true
+    }
+  },
+  "evaluator_jars": {
+    "annotations-13.0.jar": true,
+    "evaluation.jar": true,
+    "kotlin-stdlib-2.5.0.jar": true
+  },
+  "registered_manifest_verified": true
+}
