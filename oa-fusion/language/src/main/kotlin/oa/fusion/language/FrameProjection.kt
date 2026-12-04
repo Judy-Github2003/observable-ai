@@ -1,4 +1,4 @@
-// Codex, 2026-12-04. Adapt GSC qualified phrase shapes and SL02 overt role proposals to a bounded quantity frame.
+// Codex, 2026-12-04. Adapt GSC phrase shapes and SL02 overt roles, exposing actual proofs for each proposal.
 package oa.fusion.language
 
 internal data class Clause(val tokens: List<LanguageToken>, val sentence: Int) {
@@ -29,22 +29,29 @@ internal object FrameProjection {
         return result
     }
 
-    fun propose(clause: Clause, text: TextCoordinates, chart: Chart, scopesEnabled: Boolean): List<StructureCandidate> {
+    fun propose(
+        clause: Clause, text: TextCoordinates, chart: Chart, scopesEnabled: Boolean,
+    ): List<Pair<StructureCandidate,List<String>>> {
         val tokens = clause.tokens
-        val candidates = mutableListOf<StructureCandidate>()
+        val candidates = linkedMapOf<StructureCandidate,List<String>>()
+        fun track(proposal: () -> StructureCandidate?) {
+            val from = chart.checkpoint()
+            val proposed = proposal() ?: return
+            candidates.putIfAbsent(proposed,chart.rootsSince(from))
+        }
         for ((i, token) in tokens.withIndex()) {
             val isQueryVerb = token.text in SurfaceClasses.possession || token.text in SurfaceClasses.remaining
             if (isQueryVerb && i+1 < tokens.size && tokens[i+1].text in QUERY_WORDS) {
-                query(clause,i,text,chart)?.let(candidates::add)
+                track { query(clause,i,text,chart) }
             }
             if (token.text in SurfaceClasses.possession) {
-                possession(clause,i,text,chart,scopesEnabled)?.let(candidates::add)
+                track { possession(clause,i,text,chart,scopesEnabled) }
             }
             if (token.text in SurfaceClasses.transfer) {
-                transfer(clause,i,text,chart,scopesEnabled)?.let(candidates::add)
+                track { transfer(clause,i,text,chart,scopesEnabled) }
             }
         }
-        return candidates.distinct()
+        return candidates.toList()
     }
 
     private fun query(clause: Clause, i: Int, text: TextCoordinates, chart: Chart): StructureCandidate? {
@@ -94,19 +101,19 @@ internal object FrameProjection {
     }
 
     private fun proof(chart: Chart,tokens: List<LanguageToken>,category: String): List<String> =
-        chart.build(tokens,category).complete.firstOrNull()?.ancestry().orEmpty()
+        chart.proof(tokens,category)
 
     private fun actor(tokens: List<LanguageToken>, text: TextCoordinates): Slot? {
         val candidates = tokens.dropWhile(::modifier).dropLastWhile(::modifier)
         return entity(candidates,"actor",text)
     }
 
-    private fun modifier(token: LanguageToken): Boolean = token.text in nominalMarkers ||
+    fun modifier(token: LanguageToken): Boolean = token.text in nominalMarkers ||
         token.text in SurfaceClasses.negation || token.text in SurfaceClasses.volition || token.text in SurfaceClasses.modal ||
         token.text in SurfaceClasses.condition || token.text in SurfaceClasses.reporting || token.text in SurfaceClasses.time ||
         token.text in overtAspect || (token.text.startsWith("不") && token.text.drop(1) in SurfaceClasses.volition + SurfaceClasses.modal)
 
-    private fun entity(tokens: List<LanguageToken>, role: String, text: TextCoordinates): Slot? {
+    fun entity(tokens: List<LanguageToken>, role: String, text: TextCoordinates): Slot? {
         val body = covered(tokens,role,text) ?: return null
         if (body.text in unresolvedPronouns || tokens.any { token -> token.text in classStops || token.pos == "NUM"
                     || token.text in SurfaceClasses.possession || token.text in SurfaceClasses.transfer ||
@@ -152,7 +159,7 @@ internal object FrameProjection {
         return Quantity(slot("quantity",query),slot("unit",all[index+1]),item)
     }
 
-    private fun covered(tokens: List<LanguageToken>,role: String,text: TextCoordinates): Slot? {
+    fun covered(tokens: List<LanguageToken>,role: String,text: TextCoordinates): Slot? {
         if (tokens.isEmpty()) return null
         val span = text.span(tokens.first().span.startCodePoint,tokens.last().span.endCodePoint)
         val known = text.surface(span.startCodePoint,span.endCodePoint)

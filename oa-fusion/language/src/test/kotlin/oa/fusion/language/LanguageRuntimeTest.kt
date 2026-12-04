@@ -1,4 +1,4 @@
-// Codex, 2026-12-04. Exercise local semantic contributions and independent validator injections.
+// Codex, 2026-12-04. Exercise independent injection and 01R language behavior through the public entry point.
 package oa.fusion.language
 
 import java.math.BigInteger
@@ -47,6 +47,7 @@ class LanguageRuntimeTest {
         for (input in cases) {
             val actual = runtime.analyze(input)
             assertNull(actual.goal,input)
+            assertNull(actual.quantityPlan,input)
             assertTrue(actual.tokens.isNotEmpty(),input)
         }
     }
@@ -103,9 +104,11 @@ class LanguageRuntimeTest {
         assertNotNull(linked.goal)
         val calls = mutableListOf<LanguageStep>()
         runtime.analyze(text,observe=calls::add)
-        val localWrites = calls.filter { it.mechanism == "SL2-STATE" }
-        assertEquals(2,localWrites.size)
-        assertTrue(calls.any { it.mechanism == "SL2-EVENT" && localWrites.first().output in it.inputs })
+        val selectedProjection = calls.single { it.mechanism == "L2G-BRIDGE" && it.disposition == "PRODUCED" }
+        val eventReads = calls.filter { it.mechanism == "SL2-STATE" && it.reason == "LOCAL_UNIQUE_OVERT_ACTOR" }
+        assertTrue(eventReads.size > 1) // All competing token paths execute their own request-local state.
+        assertTrue(eventReads.all { read -> calls.any { it.mechanism == "SL2-EVENT" && read.output in it.inputs } })
+        assertEquals(linked.projectionOccurrence,selectedProjection.output)
         val disabled = runtime.analyze(text,setOf("SL2-STATE"))
         assertNull(disabled.goal)
         assertNull(disabled.events.first { it.kind == StructureKind.TRANSFER }.actor)
@@ -135,5 +138,77 @@ class LanguageRuntimeTest {
         assertNull(Numbers.parse("几百"))
         assertNull(Numbers.parse("十十"))
     }
+    @Test fun orderedMovementAndIndependentHoldingsStayTyped() {
+        val runtime = LanguageRuntime()
+        val input = "丁有9支铅笔，辛有4支铅笔。丁给了辛3支铅笔，辛给了庚2支铅笔。辛还有多少支铅笔？"
+        val result = runtime.analyze(input,mode=LanguageMode.STRICT)
+        assertEquals(LanguageStatus.ACCEPT,result.status,result.reason)
+        val plan = assertNotNull(result.quantityPlan)
+        assertNull(result.goal)
+        assertEquals(listOf("丁","辛"),plan.initial.map { it.identity.owner })
+        assertEquals(listOf("丁" to "辛","辛" to "庚"),plan.movements.map { it.from.owner to it.to.owner })
+        assertEquals(listOf(BigInteger.valueOf(3),BigInteger.valueOf(2)),plan.movements.map { it.amount })
+        assertEquals(QuantityIdentity("辛","铅笔","支"),plan.query)
+        assertNull(runtime.analyze(input.replace("辛有4支铅笔。",""),mode=LanguageMode.STRICT).quantityPlan)
+    }
+
+    @Test fun strictOvertAndTeacherBoundaryContracts() {
+        val runtime = LanguageRuntime()
+        assertNull(runtime.analyze(text,mode=LanguageMode.STRICT).quantityPlan)
+        assertNotNull(runtime.analyze(text.replace("，给了","，甲给了"),mode=LanguageMode.STRICT).quantityPlan)
+        val exposed = mutableListOf<LanguageStep>()
+        val teacher = runtime.analyze("🙂 木 盒",teacherWords=listOf("🙂","木","盒"),observe=exposed::add)
+        assertEquals(listOf("🙂","木","盒"),teacher.tokens.map { it.text })
+        assertEquals(TextSpan(4,5,5,6),teacher.tokens.last().span)
+        assertTrue(exposed.any { it.mechanism == "TEACHER-SEG" && it.disposition == "PRODUCED" })
+        assertFalse(exposed.any { it.mechanism == "STCN-SEG" })
+        assertEquals(LanguageStatus.REJECT,runtime.analyze("🙂 木 盒",teacherWords=listOf("🙂","木盒")).status)
+        assertEquals(LanguageStatus.REJECT,runtime.analyze("甲乙",teacherWords=listOf("甲")).status)
+    }
+
+    @Test fun propositionsProjectExactScopedArguments() {
+        val lexicon = LexicalPort { form ->
+            if (form == "坚固") listOf(LexicalEntry(form,"ADJ","fixture","1","adjective",3)) else emptyList()
+        }
+        val runtime = LanguageRuntime(lexicon)
+        val cases = listOf(
+            Triple("台灯是一种灯具。",RelationKind.CLASSIFICATION,Scope.ASSERTED),
+            Triple("木箱位于实验室。",RelationKind.LOCATION,Scope.ASSERTED),
+            Triple("木箱不在实验室。",RelationKind.LOCATION,Scope.NEGATED),
+            Triple("木箱可能在实验室。",RelationKind.LOCATION,Scope.MODAL),
+            Triple("木箱在何处？",RelationKind.LOCATION,Scope.INTERROGATIVE),
+            Triple("木箱很坚固。",RelationKind.ATTRIBUTE,Scope.ASSERTED),
+        )
+        for ((input,kind,scope) in cases) {
+            val result = runtime.analyze(input)
+            val p = assertNotNull(result.propositions.singleOrNull(),input + " " + result.reason)
+            assertEquals(kind,p.kind,input)
+            assertEquals(scope,p.scope,input)
+            assertEquals(p.subject.text,input.substring(p.subject.span.startUtf16,p.subject.span.endUtf16))
+            assertEquals(p.complement.text,input.substring(p.complement.span.startUtf16,p.complement.span.endUtf16))
+            assertNull(result.quantityPlan,input)
+        }
+        assertTrue(runtime.analyze("木箱在编写材料。").propositions.isEmpty())
+        assertTrue(runtime.analyze("木箱位于实验室。",setOf("SL2-RELATION")).propositions.isEmpty())
+    }
+
+    @Test fun provenanceContainsBothWinningAndCompetingCalculations() {
+        val trace = mutableListOf<LanguageStep>()
+        val result = LanguageRuntime().analyze(text,observe=trace::add)
+        val producers = mutableSetOf<String>()
+        for (entry in trace) {
+            assertTrue(entry.inputs.all { it in producers },entry.toString())
+            if (entry.output.isNotEmpty()) {
+                assertTrue(producers.add(entry.output),entry.output)
+                assertTrue(entry.output != entry.contentHash)
+            }
+        }
+        val paths = trace.filter { it.mechanism == "STCN-SEG" && it.output.isNotEmpty() }
+        assertTrue(paths.size > 1)
+        assertTrue(paths.all { path -> trace.any { it.mechanism == "LANGUAGE-PATH-RESULT" && path.output in it.inputs } })
+        assertTrue(trace.any { it.mechanism.startsWith("GSC-RULE:") && it.inputs.isNotEmpty() })
+        assertEquals(result.projectionOccurrence,trace.last().output)
+    }
+
 }
 

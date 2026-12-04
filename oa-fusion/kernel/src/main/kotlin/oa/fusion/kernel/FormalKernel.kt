@@ -33,6 +33,7 @@ object FormalKernel {
         right: String,
         leftUnit: String = "",
         rightUnit: String = leftUnit,
+        onOperation: (String) -> Unit = {},
     ): FormalResult = guarded {
         if (leftUnit.length > 32 || rightUnit.length > 32) reject("invalid_unit")
         if (operation in setOf("+", "-", "=", "==", "EQ") && leftUnit != rightUnit) reject("unit_mismatch")
@@ -40,6 +41,9 @@ object FormalKernel {
         val a = exact(left)
         val b = exact(right)
         if (operation in setOf("=", "==", "EQ")) {
+            onOperation("EXACT-ARITH")
+            onOperation("B0-IR")
+            onOperation("B0-INTERPRET")
             val comparison = evaluator.execute(
                 CapabilityDefinition("math-equality", 1, emptyMap(), CapType.Bool3, Expr.Eq(const(a), const(b))),
                 emptyMap(),
@@ -51,10 +55,11 @@ object FormalKernel {
             "/" -> if (rightUnit == leftUnit) "" else leftUnit
             else -> leftUnit
         }
+        onOperation("EXACT-ARITH")
         FormalResult("OK", display(arithmetic(operation, a, b)), unit = unit, mechanisms = setOf("EXACT-ARITH"))
     }
 
-    fun logic(expression: String): FormalResult = expression(expression, truthRequired = true)
+    fun logic(expression: String, onOperation: (String) -> Unit = {}): FormalResult = expression(expression, true, onOperation)
 
     fun logic(operation: String, operands: List<String>): FormalResult {
         val operator = operation.uppercase(Locale.ROOT)
@@ -78,24 +83,26 @@ object FormalKernel {
         }
     }
 
-    fun code(program: String): FormalResult = expression(program, truthRequired = false)
+    fun code(program: String, onOperation: (String) -> Unit = {}): FormalResult = expression(program, false, onOperation)
 
     internal fun evaluateBoolean(body: Expr): FormalResult = wire(
         evaluator.execute(CapabilityDefinition("research-boolean", 1, emptyMap(), CapType.Bool3, body), emptyMap(), EvalBudget(512)),
         b0Mechanisms,
     )
 
-    private fun expression(source: String, truthRequired: Boolean): FormalResult = guarded {
+    private fun expression(source: String, truthRequired: Boolean, onOperation: (String) -> Unit): FormalResult = guarded {
         val tree = Parser(source).parse()
         val shape = shape(tree, emptyMap())
         if (truthRequired && shape.type != Kind.TRUTH) reject("expected_truth")
         if (!shape.arithmetic) {
+            onOperation("B0-IR")
             val program = CapabilityDefinition(
                 "formal-expression", 1, mapOf(unknownInput to CapType.Bool3), shape.type.b0, lower(tree),
             )
+            onOperation("B0-INTERPRET")
             wire(evaluator.execute(program, mapOf(unknownInput to EvalResult.Unknown("unknown_input")), EvalBudget(512)), b0Mechanisms)
         } else {
-            val execution = NumericProgram()
+            val execution = NumericProgram(onOperation)
             val value = execution.run(tree)
             when (value) {
                 is Value.Truth -> wire(value.result, execution.mechanisms)
@@ -105,7 +112,7 @@ object FormalKernel {
         }
     }
 
-    private class NumericProgram {
+    private class NumericProgram(private val onOperation: (String) -> Unit) {
         private var steps = 0
         private val consumed = linkedSetOf<String>()
         val mechanisms: Set<String> get() = consumed.toSet()
@@ -141,6 +148,7 @@ object FormalKernel {
                             is Value.Truth -> truth("EQ", left, child(node.right))
                             is Value.Number -> when (val right = child(node.right)) {
                                 is Value.Number -> {
+                                    onOperation("EXACT-ARITH")
                                     consumed += "EXACT-ARITH"
                                     truth("EQ", Value.Truth(EvalResult.Known(const(left.value).value)), Value.Truth(EvalResult.Known(const(right.value).value)))
                                 }
@@ -154,6 +162,7 @@ object FormalKernel {
                             if (left is Value.UnknownNumber) left
                             else if (right is Value.UnknownNumber) right
                             else {
+                                onOperation("EXACT-ARITH")
                                 consumed += "EXACT-ARITH"
                                 Value.Number(arithmetic(node.op, (left as Value.Number).value, (right as Value.Number).value))
                             }
@@ -165,6 +174,8 @@ object FormalKernel {
 
         private fun truth(op: String, vararg args: Value): Value.Truth {
             consumed += b0Mechanisms
+            onOperation("B0-IR")
+            onOperation("B0-INTERPRET")
             return Value.Truth(boolOp(op, args.map { (it as Value.Truth).result }))
         }
     }

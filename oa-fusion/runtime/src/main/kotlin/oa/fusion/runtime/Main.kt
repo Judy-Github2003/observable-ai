@@ -2,7 +2,11 @@
 package oa.fusion.runtime
 
 import oa.fusion.kernel.X01Research
+import oa.fusion.kernel.LearnedKernel
+import oa.fusion.language.LanguageMode
 import java.io.BufferedWriter
+import java.lang.management.ManagementFactory
+import java.lang.management.MemoryType
 import java.nio.charset.StandardCharsets.UTF_8
 import java.nio.file.Files
 import java.nio.file.Path
@@ -47,21 +51,25 @@ class RuntimeCommand {
                 require(args.size == 2) { "learning-demo requires a new output directory" }
                 learningDemo(Path(args[1]).toAbsolutePath().normalize())
             }
-            "version" -> { println("oa-fusion-01 JVM " + Runtime.version()); 0 }
+            "version" -> { println("oa-fusion-01r JVM " + Runtime.version()); 0 }
             else -> {
-                println("Usage: run DOMAIN INPUT | batch --input FILE --output FILE [--trace FILE] [--disable IDS] [--lexical FILE] [--knowledge FILE] [--memory FILE] | recall-demo NEW_DIRECTORY | learning-demo NEW_DIRECTORY | x01-demo NEW_DIRECTORY | research MECHANISM ARGS | version")
+                println("Usage: run [--state FILE] DOMAIN INPUT | batch --input FILE --output FILE [--trace FILE] [--disable IDS] [--lexical FILE] [--knowledge FILE] [--memory FILE] [--semantic-mode MODE] [--state FILE] [--training TSV] [--phase PHASE] [--learning-algorithm ALGORITHM] | recall-demo NEW_DIRECTORY | learning-demo NEW_DIRECTORY | x01-demo NEW_DIRECTORY | research MECHANISM ARGS | version")
                 if (args.isEmpty() || args[0] == "--help") 0 else 2
             }
         }
     } catch (error: Exception) {
-        System.err.println("OA-FUSION-01: " + (error.message ?: error.javaClass.simpleName))
+        System.err.println("OA-FUSION-01R: " + (error.message ?: error.javaClass.simpleName))
         2
     }
 
     private fun single(args: List<String>): Int {
-        require(args.size >= 2) { "run requires DOMAIN and input" }
-        val domain = Domain.valueOf(args.first().uppercase())
-        val result = UnifiedRuntime().run("cli", RunRequest.of(domain, args.drop(1).joinToString(" ")))
+        val state = if (args.firstOrNull() == "--state") args.getOrNull(1)?.let(::Path) else null
+        val input = if (state == null) args else args.drop(2)
+        require(input.size >= 2) { "run requires DOMAIN and input" }
+        val domain = Domain.valueOf(input.first().uppercase())
+        val result = state?.let(::LearnedKernel).use { registry ->
+            UnifiedRuntime(learner = registry).run("cli", RunRequest.of(domain, input.drop(1).joinToString(" ")))
+        }
         println(listOf(result.status, result.value, result.reason).joinToString("\t", transform = ::escaped))
         return 0
     }
@@ -73,38 +81,60 @@ class RuntimeCommand {
         val lexical = opts["--lexical"]?.let { Path(it).toRealPath() }
         val knowledge = opts["--knowledge"]?.let { Path(it).toRealPath() }
         val memory = opts["--memory"]?.let { Path(it).toRealPath() }
-        val destinations = listOfNotNull(output, trace)
-        val sources = listOfNotNull(input, lexical, knowledge, memory)
+        val training = opts["--training"]?.let { Path(it).toRealPath() }
+        val storedState = opts["--state"]?.let { Path(it).toAbsolutePath().normalize() }
+        val destinations = listOfNotNull(output, trace, storedState)
+        val sources = listOfNotNull(input, lexical, knowledge, memory, training)
         require(trace == null || !aliases(output, trace)) { "output and trace paths must differ" }
+        require(storedState == null || listOfNotNull(output, trace).none { aliases(storedState, it) }) { "state cannot alias a report" }
         require(destinations.none { path -> sources.any { aliases(path, it) } }) { "a report aliases an input or frozen asset" }
+        require(training != null || opts.keys.none { it in setOf("--phase", "--learning-algorithm") }) { "study options require training input" }
 
         val disabled = opts["--disable"].orEmpty().split(',').filter(String::isNotBlank).toSet()
         require(disabled.intersect(setOf("B0-IR", "B0-INTERPRET", "INPUT", "DELIVERY")).isEmpty()) {
             "core safety and infrastructure mechanisms cannot be disabled"
         }
+        val phase = opts["--phase"]?.let(LearningPhase::valueOf) ?: LearningPhase.ACTIVE
+        val algorithm = opts["--learning-algorithm"]?.let(LearningAlgorithm::valueOf) ?: LearningAlgorithm.V2
+        val mode = opts["--semantic-mode"]?.let(LanguageMode::valueOf) ?: LanguageMode.CONTEXTUAL
         val outputTemp = tempSibling(output)
         val traceTemp = trace?.let(::tempSibling)
+        val study = if (storedState == null && training != null) Files.createTempDirectory("oa-fusion-01r-learning-") else null
+        val state = storedState ?: study?.resolve("capability.sqlite")
         try {
-            FrozenKnowledge(lexical, knowledge).use { data ->
+            val cpuBefore = processCpu()
+            state?.let(::LearnedKernel).use { registry -> FrozenKnowledge(lexical, knowledge).use { data ->
                 val recall = memory?.let(::V1Recall)
-                val runtime = UnifiedRuntime(data, exactRecall = recall?.let { old -> { text -> old.find(text)?.provenanceSha256 } })
-                if (traceTemp == null) writeBatch(runtime, disabled, input, outputTemp, null)
-                else Files.newBufferedWriter(traceTemp, UTF_8).use { writeBatch(runtime, disabled, input, outputTemp, it) }
+                val runtime = UnifiedRuntime(data, registry, recall?.let { old -> { text -> old.find(text)?.provenanceSha256 } }, mode)
+                val learning = training?.let { LearningBatch(requireNotNull(registry), it, phase, algorithm, disabled) }
+                if (traceTemp == null) writeBatch(runtime, disabled, input, outputTemp, null, learning)
+                else Files.newBufferedWriter(traceTemp, UTF_8).use { writeBatch(runtime, disabled, input, outputTemp, it, learning) }
                 if (trace != null && traceTemp != null) publish(traceTemp, trace)
                 publish(outputTemp, output)
                 val c = data.counters()
                 System.err.println("OA_KNOWLEDGE lexical_queries=" + c.lexicalQueries + " lexical_misses=" + c.lexicalMisses +
                     " semantic_queries=" + c.semanticQueries + " semantic_misses=" + c.semanticMisses)
-            }
+                val cpu = processCpu()?.let { end -> cpuBefore?.let { start -> (end - start).coerceAtLeast(0) } }
+                val heap = ManagementFactory.getMemoryPoolMXBeans().filter { it.type == MemoryType.HEAP }.sumOf { it.peakUsage?.used ?: 0 }
+                System.err.println("OA_RESOURCES cpu_nanos=$cpu peak_heap_bytes=$heap chart_attempts=${runtime.chartAttempts()}")
+            } }
         } finally {
             Files.deleteIfExists(outputTemp)
             if (traceTemp != null) Files.deleteIfExists(traceTemp)
+            if (study != null) {
+                for (name in listOf("capability.sqlite", "capability.sqlite-shm", "capability.sqlite-wal", "capability.sqlite-journal"))
+                    Files.deleteIfExists(study.resolve(name))
+                Files.deleteIfExists(study)
+            }
         }
         return 0
     }
 
-    private fun writeBatch(runtime: UnifiedRuntime, disabled: Set<String>, input: Path, output: Path, trace: BufferedWriter?) {
-        trace?.appendLine("run_id\tseq\tmechanism\tversion\tevent\tinputs\toutput\treason")
+    private fun writeBatch(runtime: UnifiedRuntime, disabled: Set<String>, input: Path, output: Path, trace: BufferedWriter?,
+                           learning: LearningBatch?) {
+        trace?.appendLine(traceHeader)
+        val observe: (TraceEvent) -> Unit = { trace?.appendLine(it.wire()) }
+        learning?.initialize(observe)
         Files.newBufferedReader(input, UTF_8).use { reader ->
             require(reader.readLine()?.removePrefix("\uFEFF") == "id\tdomain\targs") { "unexpected input header" }
             Files.newBufferedWriter(output, UTF_8).use { writer ->
@@ -118,10 +148,10 @@ class RuntimeCommand {
                     require(seen.size <= 3000) { "too many batch records" }
                     val domain = Domain.valueOf(cells[1])
                     val start = System.nanoTime()
-                    val result = runtime.run(cells[0], RunRequest.of(domain, cells[2]), disabled) { event ->
-                        trace?.appendLine(listOf(event.runId, event.sequence, event.mechanism, event.version, event.event,
-                            event.inputs.joinToString(","), event.output, event.reason).joinToString("\t") { escaped(it.toString()) })
-                    }
+                    val request = RunRequest.of(domain, cells[2])
+                    val initial = runtime.run(cells[0], request, disabled, observe)
+                    val result = if (learning?.afterMiss(request, initial, cells[0], observe) == true)
+                        runtime.run(cells[0] + "~after-update", request, disabled, observe) else initial
                     writer.appendLine(listOf(cells[0], domain.name, result.status, result.value, result.reason,
                         (System.nanoTime() - start).toString()).joinToString("\t", transform = ::escaped))
                 }
@@ -131,7 +161,8 @@ class RuntimeCommand {
 
     private fun options(words: List<String>): Map<String, String> {
         require(words.size % 2 == 0) { "each batch option requires a value" }
-        val allowed = setOf("--input", "--output", "--trace", "--disable", "--lexical", "--knowledge", "--memory")
+        val allowed = setOf("--input", "--output", "--trace", "--disable", "--lexical", "--knowledge", "--memory",
+            "--semantic-mode", "--state", "--training", "--phase", "--learning-algorithm")
         return buildMap {
             words.chunked(2).forEach { (key, value) ->
                 require(key in allowed && key !in this) { "unknown or repeated option $key" }
@@ -153,5 +184,8 @@ class RuntimeCommand {
     }
 }
 
-private fun escaped(value: String): String = value.replace("\\", "\\\\")
+private fun processCpu(): Long? = (ManagementFactory.getOperatingSystemMXBean() as? com.sun.management.OperatingSystemMXBean)
+    ?.processCpuTime?.takeIf { it >= 0 }
+
+internal fun escaped(value: String): String = value.replace("\\", "\\\\")
     .replace("\t", "\\t").replace("\r", "\\r").replace("\n", "\\n")

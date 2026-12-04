@@ -13,9 +13,12 @@ import kotlin.io.path.createDirectories
 internal data class Case(val id: String, val domain: String, val request: String, val group: String,
                          val cluster: String, val expected: String, val value: String)
 internal val panels = listOf("G0", "G1", "G2", "D")
+internal val novelPanels = listOf("N0","N1","N2","ND")
+internal val supportedPanels = panels + novelPanels + "H"
 internal val domains = listOf("MATH", "LOGIC", "CODE", "SEMANTIC")
 internal val predictionHeader = listOf("id", "domain", "status", "value", "reason", "elapsed_ns")
 internal val traceHeader = listOf("run_id", "seq", "mechanism", "version", "event", "inputs", "output", "reason")
+internal val occurrenceTraceHeader = traceHeader + listOf("operation_id", "parent_operation_id", "producer_refs", "output_ref", "content_sha256")
 internal val inputHeader = listOf("id", "domain", "args")
 internal val goldHeader = listOf("id", "domain", "group", "cluster", "expected", "value")
 internal val freezeHeader = listOf("panel", "n", "input_sha256", "gold_sha256", "no_commit")
@@ -163,8 +166,11 @@ internal fun makePanels(): Map<String, List<Case>> = panels.take(3).mapIndexed {
 }.toMap() + ("D" to independentValidationCases())
 
 internal fun prepare(root: Path) {
+    freezePanels(root, makePanels(), preregistration)
+}
+
+internal fun freezePanels(root: Path, generated: Map<String,List<Case>>, registration: String) {
     require(Files.notExists(root.resolve("freeze.tsv"))) { "Freeze exists; choose a new evidence directory" }
-    val generated = makePanels()
     require(generated.values.flatten().groupBy { it.domain to it.request }.values.all {
         it.map { row -> row.id.substringBefore('-') }.distinct().size == 1
     }) { "Exact request overlap between frozen panels" }
@@ -177,7 +183,7 @@ internal fun prepare(root: Path) {
         records += listOf(panel, cases.size, sha256(inputs), sha256(gold), cases.count { it.expected == "NO_COMMIT" })
     }
     writeTsv(root.resolve("freeze.tsv"), freezeHeader, records.asSequence(), frozen = true)
-    Files.writeString(root.resolve("PREREGISTRATION.md"), preregistration, UTF_8, CREATE_NEW)
+    Files.writeString(root.resolve("PREREGISTRATION.md"), registration, UTF_8, CREATE_NEW)
 }
 
 private val preregistration = """

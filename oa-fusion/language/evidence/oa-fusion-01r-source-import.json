@@ -1,0 +1,42 @@
+[
+  {
+    "source_commit": "3bca1fd4369d5fe778ba4e9c1b3b785b57b49001",
+    "source_blob": "5b47ee23e9be4d57e6f5d022708c3f461278cab0",
+    "source_sha256": "beac87ddc34293f974a3091812cb749b9dc4a3ce1d1372af6b051021e171f0c0",
+    "source_path": "research/semantic-learning-02/sl02/source_frames.py",
+    "license": "MIT",
+    "source_symbols": "CLASS_CUES / select_contract class-marker / locative lexical boundaries",
+    "target": "PropositionProjection.kt",
+    "status": "PARTIAL_PORT"
+  },
+  {
+    "source_commit": "3bca1fd4369d5fe778ba4e9c1b3b785b57b49001",
+    "source_blob": "a60854c5162947def585590c68c62b43d649c81c",
+    "source_sha256": "1a5c33c6bb1863775195e2cd04131d103869f573bf4c4089a222fedeb99ea3b4",
+    "source_path": "research/semantic-learning-02/sl02/source_specs.py",
+    "license": "MIT",
+    "source_symbols": "is-a source frame with overt subject and class roles",
+    "target": "PropositionProjection.kt",
+    "status": "PARTIAL_PORT"
+  },
+  {
+    "source_commit": "3bca1fd4369d5fe778ba4e9c1b3b785b57b49001",
+    "source_blob": "12de879ca2be21595ef9144032fe6cd35312e8c7",
+    "source_sha256": "3462da932e0c5551261f521a1066ce6ad674a5814b76e7fed67915054bfddb39",
+    "source_path": "research/semantic-learning-02/sl02/dialogue_live.py",
+    "license": "MIT",
+    "source_symbols": "STATE / _spatial_layouts / _query_layouts overt locative state slice",
+    "target": "PropositionProjection.kt",
+    "status": "PARTIAL_PORT"
+  },
+  {
+    "source_commit": "f57bb6962acf372322a605d7e4f525424fedc82d",
+    "source_blob": "b3db51ceb989971306f85f77a2fe0a50e606e6b5",
+    "source_sha256": "4c8f7d6463c95eb46adf97786a509f42554fb5ce870cf4b511ba4359aeb97314",
+    "source_path": "research/gsc-01-pilot/gsc01/rules.py",
+    "license": "MIT",
+    "source_symbols": "gsc-ap-deg-adj; chart ADJ proof for adjective attribution",
+    "target": "Chart.kt and PropositionProjection.kt",
+    "status": "SHARED_INTERFACE"
+  }
+]
