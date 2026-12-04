@@ -1,0 +1,1 @@
+// Codex, 2026-12-04. No framework or external process dependency for language calculation.
