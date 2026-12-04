@@ -1,0 +1,13 @@
+arm	purpose	positive_n	positive_correct	missing	positive_wrong_answer	accept_ratio_per_8_train_examples	negative_n	negative_false_admissions	train_presented	verify_presented	candidate_breadth_generated	candidate_surviving	stages	whole_arm_wall_ms
+L-EMPTY	crate-dispatch	48	0	0	0	0.0	9	0	8	8				818.785
+L-EMPTY	service-alert	48	0	0	0	0.0	9	0	8	8				818.785
+L-SHAM	crate-dispatch	48	0	0	0	0.0	9	0	8	8				790.724
+L-SHAM	service-alert	48	0	0	0	0.0	9	0	8	8				790.724
+L-ACTIVE-H	crate-dispatch	48	48	0	0	6.0	9	0	8	8	90	1	propose:PROPOSED:1,activate:ACTIVE:1	1291.352
+L-ACTIVE-H	service-alert	48	48	0	0	6.0	9	0	8	8	90	1	propose:PROPOSED:1,activate:ACTIVE:1	1291.352
+L-ACTIVE-V2	crate-dispatch	48	48	0	0	6.0	9	0	8	8	50	1	propose:PROPOSED:1,activate:ACTIVE:1	1114.375
+L-ACTIVE-V2	service-alert	48	0	0	0	0.0	9	0	8	8	50	0	propose:UNKNOWN:1	1114.375
+L-REVOKE	crate-dispatch	48	0	0	0	0.0	9	0	8	8	50	1	propose:PROPOSED:1,activate:ACTIVE:1,revoke:REVOKED:1	877.194
+L-REVOKE	service-alert	48	0	0	0	0.0	9	0	8	8	50	0	propose:UNKNOWN:1	877.194
+L-RESTORE	crate-dispatch	48	48	0	0	6.0	9	0	8	8	50	1	propose:PROPOSED:1,activate:ACTIVE:1,revoke:REVOKED:1,restore:ACTIVE:2	1129.089
+L-RESTORE	service-alert	48	0	0	0	0.0	9	0	8	8	50	0	propose:UNKNOWN:1	1129.089

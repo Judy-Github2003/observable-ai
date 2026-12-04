@@ -1,0 +1,168 @@
+{
+  "status": "PASS",
+  "profile": "OBS-EVAL",
+  "parent": "IDEA_MCP_TERMINAL",
+  "decision": "Existing frozen release evaluator, no compile or new candidate",
+  "wall_seconds": 12.053,
+  "frozen_before": {
+    "oa-fusion-runtime.jar": {
+      "sha256": "0b1ecf60c8be843e16c284b8857b211ce9a9313468bf1dea49cd3947b5b14d3f",
+      "bytes": 16153838,
+      "mtime_ns": 1796354785633514000
+    },
+    "lexical.sqlite": {
+      "sha256": "0d3505898d9c23d750fa6ef2552f542d8b6a8d6f42cfa97c04557b56e56f3e11",
+      "bytes": 282914816,
+      "mtime_ns": 1796265823453115600
+    },
+    "release.sqlite": {
+      "sha256": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991",
+      "bytes": 5349056512,
+      "mtime_ns": 1796181316967595500
+    }
+  },
+  "panels": {
+    "N0": {
+      "n": 96,
+      "same_frozen_status_value_reason": 96,
+      "membership_equal": true,
+      "arms": {
+        "full": {
+          "exit": 0,
+          "status": "MEASURED",
+          "chart_attempts": 766,
+          "correct": 79,
+          "n": 96,
+          "equals_full": true,
+          "resources": {
+            "wall_millis": 1688,
+            "cpu_nanos": 5187500000,
+            "peak_heap_bytes": 54959720
+          }
+        },
+        "restored": {
+          "exit": 0,
+          "status": "MEASURED",
+          "chart_attempts": 766,
+          "correct": 79,
+          "n": 96,
+          "equals_full": true,
+          "resources": {
+            "wall_millis": 1748,
+            "cpu_nanos": 5515625000,
+            "peak_heap_bytes": 42395352
+          }
+        },
+        "sham": {
+          "exit": 0,
+          "status": "MEASURED",
+          "chart_attempts": 766,
+          "correct": 79,
+          "n": 96,
+          "equals_full": true,
+          "resources": {
+            "wall_millis": 1833,
+            "cpu_nanos": 5906250000,
+            "peak_heap_bytes": 47682192
+          }
+        },
+        "trace-off": {
+          "exit": 0,
+          "status": "MEASURED",
+          "chart_attempts": 766,
+          "correct": 79,
+          "n": 96,
+          "equals_full": true,
+          "resources": {
+            "wall_millis": 2081,
+            "cpu_nanos": 6812500000,
+            "peak_heap_bytes": 75747072
+          }
+        }
+      },
+      "forged_ND2_n": 0,
+      "forged_ND2_rejected": 0
+    },
+    "ND": {
+      "n": 48,
+      "same_frozen_status_value_reason": 48,
+      "membership_equal": true,
+      "arms": {
+        "full": {
+          "exit": 0,
+          "status": "MEASURED",
+          "chart_attempts": 0,
+          "correct": 48,
+          "n": 48,
+          "equals_full": true,
+          "resources": {
+            "wall_millis": 652,
+            "cpu_nanos": 875000000,
+            "peak_heap_bytes": 11057264
+          }
+        },
+        "restored": {
+          "exit": 0,
+          "status": "MEASURED",
+          "chart_attempts": 0,
+          "correct": 48,
+          "n": 48,
+          "equals_full": true,
+          "resources": {
+            "wall_millis": 786,
+            "cpu_nanos": 1000000000,
+            "peak_heap_bytes": 11113360
+          }
+        },
+        "sham": {
+          "exit": 0,
+          "status": "MEASURED",
+          "chart_attempts": 0,
+          "correct": 48,
+          "n": 48,
+          "equals_full": true,
+          "resources": {
+            "wall_millis": 685,
+            "cpu_nanos": 906250000,
+            "peak_heap_bytes": 11026488
+          }
+        }
+      },
+      "forged_ND2_n": 24,
+      "forged_ND2_rejected": 24
+    }
+  },
+  "evaluator": {
+    "status": "EVIDENCE_COLLECTED",
+    "independence": "PARTIAL_SAME_OS_ACCOUNT",
+    "runtime_jar_sha256": "0b1ecf60c8be843e16c284b8857b211ce9a9313468bf1dea49cd3947b5b14d3f",
+    "oracle": "separate Kotlin process and generated answers",
+    "sham": "no-op separate run",
+    "used_panel_titles": [
+      "N0",
+      "ND"
+    ],
+    "measured_jvm_process_wall": true,
+    "jvm_resources": "optional child CPU/peak-heap receipt; hardware RSS not measured",
+    "panels": [
+      {
+        "panel": "N0",
+        "arms": 4,
+        "measured": 4,
+        "restored_equals_full": true,
+        "sham_equals_full": true,
+        "trace_off_equals_full": true
+      },
+      {
+        "panel": "ND",
+        "arms": 3,
+        "measured": 3,
+        "restored_equals_full": true,
+        "sham_equals_full": true,
+        "trace_off_equals_full": null
+      }
+    ]
+  },
+  "p0_replay_jobs": 7,
+  "pilot_budget_consumed": 0
+}

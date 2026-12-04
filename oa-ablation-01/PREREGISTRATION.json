@@ -1,0 +1,171 @@
+{
+  "registered_before_candidate_outputs": true,
+  "task": "OA-ABLATION-01",
+  "pr25": "da0f6153f62a12980aa488741bcbf27cdd47af20",
+  "candidate_sha256": "0b1ecf60c8be843e16c284b8857b211ce9a9313468bf1dea49cd3947b5b14d3f",
+  "seed": 381427,
+  "total_config_batches": 24,
+  "config_batches": {
+    "normal": [
+      {
+        "id": "BASE",
+        "off": []
+      },
+      {
+        "id": "SHAM",
+        "off": []
+      },
+      {
+        "id": "X01-00",
+        "off": [
+          "STCN-SEG",
+          "SSE-LEX"
+        ]
+      },
+      {
+        "id": "IOC-OFF",
+        "off": [
+          "IOC-REG"
+        ]
+      },
+      {
+        "id": "X04-10",
+        "off": [
+          "L2G-BRIDGE"
+        ]
+      },
+      {
+        "id": "X04-00",
+        "off": [
+          "SL2-STATE",
+          "L2G-BRIDGE"
+        ]
+      },
+      {
+        "id": "X01-10",
+        "off": [
+          "SSE-LEX"
+        ]
+      },
+      {
+        "id": "X01-01",
+        "off": [
+          "STCN-SEG"
+        ]
+      },
+      {
+        "id": "PG-OFF",
+        "off": [
+          "PG-LEARN"
+        ]
+      },
+      {
+        "id": "DMRV-FIXED",
+        "off": [
+          "DMRV-SELECT"
+        ]
+      },
+      {
+        "id": "X04-01",
+        "off": [
+          "SL2-STATE"
+        ]
+      },
+      {
+        "id": "RESTORE",
+        "off": []
+      }
+    ],
+    "learning": [
+      {
+        "id": "L-EMPTY",
+        "phase": "EMPTY",
+        "algorithm": "V2"
+      },
+      {
+        "id": "L-SHAM",
+        "phase": "SHAM",
+        "algorithm": "V2"
+      },
+      {
+        "id": "L-ACTIVE-H",
+        "phase": "ACTIVE",
+        "algorithm": "HISTORICAL"
+      },
+      {
+        "id": "L-ACTIVE-V2",
+        "phase": "ACTIVE",
+        "algorithm": "V2"
+      },
+      {
+        "id": "L-REVOKE",
+        "phase": "REVOKED",
+        "algorithm": "V2"
+      },
+      {
+        "id": "L-RESTORE",
+        "phase": "RESTORED",
+        "algorithm": "V2"
+      }
+    ],
+    "dmrv_research": [
+      {
+        "id": "R-00",
+        "mode": "GLOBAL",
+        "feedback": false
+      },
+      {
+        "id": "R-01",
+        "mode": "GLOBAL",
+        "feedback": true
+      },
+      {
+        "id": "R-10",
+        "mode": "CONTEXT",
+        "feedback": false
+      },
+      {
+        "id": "R-11",
+        "mode": "CONTEXT",
+        "feedback": true
+      },
+      {
+        "id": "R-FIXED",
+        "mode": "ADD_BINARY",
+        "feedback": false
+      },
+      {
+        "id": "R-RESTORE",
+        "mode": "CONTEXT",
+        "feedback": true
+      }
+    ]
+  },
+  "primary_contrasts": [
+    "X01 licensed competing plain spans",
+    "X04 explicit two transfers",
+    "PG/IOC eligible direct entry",
+    "DMRV separated ordinary and special",
+    "learning original gold by purpose and same supervision"
+  ],
+  "limits": {
+    "child_timeout_s": 90,
+    "child_heap_max_mb": 256,
+    "simultaneous_child_processes": 1,
+    "p0_frozen_replay_jobs_excluded_as_gate": 7,
+    "no_extra_learning_doses_or_new_interfaces": true,
+    "arm_order": "shared BASE and SHAM, nine seeded intervention batches, RESTORE last; rows interleaved by fixed randomized cluster and within-cluster order; identical row order across arms",
+    "scope": "pilot with same OS account, 24 varied content clusters in respective synthetic panels, repeated prompt templates; exposed H and L2 separately labelled",
+    "independence": "oracle code independent of solver. Judge data never added to child argument list or cwd. OS-account isolation unavailable",
+    "comparability": "Each normal arm receives all groups with identical assets and budgets. Only its intended group's contrasts identify effects. Research mode allocations differ by search space; report counts.",
+    "analysis": "matched proportions and 2000 cluster-resampling draws; clustered by parent case. Only pilot uncertainty, no confirmatory decisions",
+    "stops": "reject protected cases, configuration adheres to predeclared factors, no missing or duplicate outputs, freeze changes stop"
+  },
+  "case_counts": {
+    "normal": 333,
+    "research": 12,
+    "learning": 114,
+    "x01_eligible": 13
+  },
+  "licenses": "only two existing read-only assets from P0 integrity proof; no private records copied"
+}
