@@ -1,0 +1,32 @@
+{
+  "storage_verified": true,
+  "live_idea_model_reload_verified": false,
+  "mode": "IDEA_MCP_TERMINAL",
+  "sdk": "openjdk-27 (2)",
+  "gradle": "9.9.3",
+  "compile_jvm": "27",
+  "app_jvm": "28 EA",
+  "gradle_proxy": "127.0.0.1:7897",
+  "global_idea_proxy_changed": false,
+  "gradle_home": "build/oa-observation-01/i",
+  "run_configuration": "OA Local Runtime (JDK 28 EA)",
+  "backup_directory": "build/oa-observation-01/closeout-ops/idea-backup-20261204T051329502280Z",
+  "projects": {
+    "fusion_01r": {
+      "build/oa-fusion-01r/worktree/oa-fusion/.idea/gradle.xml": "1197c040bd75ddef9834c0ff043d73bea305266e5ec8c3d3699f611f03a0f05f",
+      "build/oa-fusion-01r/worktree/oa-fusion/.idea/misc.xml": "4a0c15883f6828bffb6667b04112698638c52830d479cfd2cb91a4635e592f6d",
+      "build/oa-fusion-01r/worktree/oa-fusion/.idea/runConfigurations/OA_Local_Runtime_JDK28.xml": "161ed2081a91ea2fec7c1bddccecef05681e09601deb18403c36538e03393c34"
+    },
+    "observer": {
+      "build/oa-observation-01/worktree/oa-fusion/.idea/gradle.xml": "1197c040bd75ddef9834c0ff043d73bea305266e5ec8c3d3699f611f03a0f05f",
+      "build/oa-observation-01/worktree/oa-fusion/.idea/misc.xml": "f343f9b08040557edda53532a8cd08d193940c7cc43e812277fbfaacbdf58bf9",
+      "build/oa-observation-01/worktree/oa-fusion/.idea/runConfigurations/OA_Local_Runtime_JDK28.xml": "161ed2081a91ea2fec7c1bddccecef05681e09601deb18403c36538e03393c34"
+    }
+  },
+  "git_tracked_changes": 0,
+  "gradle_home_prepared": true,
+  "gradle_home_applied_in_idea": false,
+  "gradle_proxy_scope": "prepared Gradle user home; effective when selected in IDEA",
+  "local_home_selection": "IDEA Settings | Build Tools | Gradle | Gradle user home",
+  "gradle_installation_xml_field": "myGradleHome"
+}

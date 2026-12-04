@@ -1,0 +1,834 @@
+{
+  "status": "PASS",
+  "observation_only": true,
+  "parent_route": "IDEA_MCP_TERMINAL_REQUIRED",
+  "id": "20261204T051644510397Z",
+  "source_commit": "4728f7fe253330d443d3ae690f16d7d5cd218a1d",
+  "commands": [
+    {
+      "name": "frozen-head-before",
+      "argv": [
+        "<LOCAL_GIT>",
+        "-C",
+        "<OA_REPO>\\build\\oa-fusion-01r\\worktree\\oa-fusion",
+        "rev-parse",
+        "HEAD"
+      ],
+      "cwd": "<OA_REPO>\\build\\oa-fusion-01r\\worktree\\oa-fusion",
+      "timeout_s": 8,
+      "exit_code": 0,
+      "timed_out": false,
+      "job_assigned": true,
+      "stdout_file": "frozen-head-before.stdout.txt",
+      "stderr_file": "frozen-head-before.stderr.txt",
+      "elapsed_s": 0.071
+    },
+    {
+      "name": "frozen-tree-before",
+      "argv": [
+        "<LOCAL_GIT>",
+        "-C",
+        "<OA_REPO>\\build\\oa-fusion-01r\\worktree\\oa-fusion",
+        "status",
+        "--porcelain=v1",
+        "--untracked-files=no"
+      ],
+      "cwd": "<OA_REPO>\\build\\oa-fusion-01r\\worktree\\oa-fusion",
+      "timeout_s": 12,
+      "exit_code": 0,
+      "timed_out": false,
+      "job_assigned": true,
+      "stdout_file": "frozen-tree-before.stdout.txt",
+      "stderr_file": "frozen-tree-before.stderr.txt",
+      "elapsed_s": 0.081
+    },
+    {
+      "name": "observer-head-before",
+      "argv": [
+        "<LOCAL_GIT>",
+        "-C",
+        "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion",
+        "rev-parse",
+        "HEAD"
+      ],
+      "cwd": "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion",
+      "timeout_s": 8,
+      "exit_code": 0,
+      "timed_out": false,
+      "job_assigned": true,
+      "stdout_file": "observer-head-before.stdout.txt",
+      "stderr_file": "observer-head-before.stderr.txt",
+      "elapsed_s": 0.06
+    },
+    {
+      "name": "observer-tree-before",
+      "argv": [
+        "<LOCAL_GIT>",
+        "-C",
+        "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion",
+        "status",
+        "--porcelain=v1",
+        "--untracked-files=no"
+      ],
+      "cwd": "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion",
+      "timeout_s": 12,
+      "exit_code": 0,
+      "timed_out": false,
+      "job_assigned": true,
+      "stdout_file": "observer-tree-before.stdout.txt",
+      "stderr_file": "observer-tree-before.stderr.txt",
+      "elapsed_s": 0.074
+    },
+    {
+      "name": "jdk27-version",
+      "argv": [
+        "<OA_REPO>\\build\\oa-fusion-01-prestart\\toolchains\\jdk27\\jdk-27.0.1.1\\bin\\java.exe",
+        "--version"
+      ],
+      "cwd": "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion",
+      "timeout_s": 10,
+      "exit_code": 0,
+      "timed_out": false,
+      "job_assigned": true,
+      "stdout_file": "jdk27-version.stdout.txt",
+      "stderr_file": "jdk27-version.stderr.txt",
+      "elapsed_s": 0.079
+    },
+    {
+      "name": "jdk28-version",
+      "argv": [
+        "<OA_REPO>\\build\\oa-fusion-01-prestart\\toolchains\\jdk28\\jdk-28\\bin\\java.exe",
+        "--version"
+      ],
+      "cwd": "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion",
+      "timeout_s": 10,
+      "exit_code": 0,
+      "timed_out": false,
+      "job_assigned": true,
+      "stdout_file": "jdk28-version.stdout.txt",
+      "stderr_file": "jdk28-version.stderr.txt",
+      "elapsed_s": 0.064
+    },
+    {
+      "name": "gradle-version",
+      "argv": [
+        "<OA_REPO>\\build\\oa-fusion-01-prestart\\toolchains\\gradle\\gradle-9.9.3\\bin\\gradle.bat",
+        "--version"
+      ],
+      "cwd": "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion",
+      "timeout_s": 35,
+      "exit_code": 0,
+      "timed_out": false,
+      "job_assigned": true,
+      "stdout_file": "gradle-version.stdout.txt",
+      "stderr_file": "gradle-version.stderr.txt",
+      "elapsed_s": 0.967
+    },
+    {
+      "name": "gradle-locked-build-and-tests",
+      "argv": [
+        "<OA_REPO>\\build\\oa-fusion-01-prestart\\toolchains\\gradle\\gradle-9.9.3\\bin\\gradle.bat",
+        "--offline",
+        "--no-daemon",
+        "--no-watch-fs",
+        "--rerun-tasks",
+        "--no-build-cache",
+        "--console=plain",
+        "--max-workers=2",
+        "-Pkotlin.compiler.execution.strategy=in-process",
+        "-Porg.gradle.java.installations.auto-download=false",
+        "-Porg.gradle.java.installations.auto-detect=false",
+        "-Porg.gradle.java.installations.paths=<OA_REPO>\\build\\oa-fusion-01-prestart\\toolchains\\jdk27\\jdk-27.0.1.1",
+        "-PoaJvm=27",
+        "-PoaKotlinVersion=2.5.0",
+        "-PoaSqliteVersion=3.54.1.0",
+        "-PoaSerializationVersion=1.13.0",
+        "-PoaSpring=true",
+        ":kernel:test",
+        ":language:test",
+        ":runtime:standaloneJar",
+        ":spring-app:bootJar"
+      ],
+      "cwd": "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion",
+      "timeout_s": 240,
+      "exit_code": 0,
+      "timed_out": false,
+      "job_assigned": true,
+      "stdout_file": "gradle-locked-build-and-tests.stdout.txt",
+      "stderr_file": "gradle-locked-build-and-tests.stderr.txt",
+      "elapsed_s": 121.176
+    },
+    {
+      "name": "observer-run-math",
+      "argv": [
+        "<OA_REPO>\\build\\oa-fusion-01-prestart\\toolchains\\jdk28\\jdk-28\\bin\\java.exe",
+        "-Dfile.encoding=UTF-8",
+        "-jar",
+        "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion\\runtime\\build\\libs\\oa-fusion-runtime.jar",
+        "run",
+        "MATH",
+        "9007199254740993 - 2"
+      ],
+      "cwd": "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion",
+      "timeout_s": 25,
+      "exit_code": 0,
+      "timed_out": false,
+      "job_assigned": true,
+      "stdout_file": "observer-run-math.stdout.txt",
+      "stderr_file": "observer-run-math.stderr.txt",
+      "elapsed_s": 0.224
+    },
+    {
+      "name": "observer-run-logic",
+      "argv": [
+        "<OA_REPO>\\build\\oa-fusion-01-prestart\\toolchains\\jdk28\\jdk-28\\bin\\java.exe",
+        "-Dfile.encoding=UTF-8",
+        "-jar",
+        "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion\\runtime\\build\\libs\\oa-fusion-runtime.jar",
+        "run",
+        "LOGIC",
+        "true AND (false OR true)"
+      ],
+      "cwd": "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion",
+      "timeout_s": 25,
+      "exit_code": 0,
+      "timed_out": false,
+      "job_assigned": true,
+      "stdout_file": "observer-run-logic.stdout.txt",
+      "stderr_file": "observer-run-logic.stderr.txt",
+      "elapsed_s": 0.224
+    },
+    {
+      "name": "observer-run-code",
+      "argv": [
+        "<OA_REPO>\\build\\oa-fusion-01-prestart\\toolchains\\jdk28\\jdk-28\\bin\\java.exe",
+        "-Dfile.encoding=UTF-8",
+        "-jar",
+        "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion\\runtime\\build\\libs\\oa-fusion-runtime.jar",
+        "run",
+        "CODE",
+        "LET x = 5 IN x - 2"
+      ],
+      "cwd": "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion",
+      "timeout_s": 25,
+      "exit_code": 0,
+      "timed_out": false,
+      "job_assigned": true,
+      "stdout_file": "observer-run-code.stdout.txt",
+      "stderr_file": "observer-run-code.stderr.txt",
+      "elapsed_s": 0.277
+    },
+    {
+      "name": "observer-run-semantic",
+      "argv": [
+        "<OA_REPO>\\build\\oa-fusion-01-prestart\\toolchains\\jdk28\\jdk-28\\bin\\java.exe",
+        "-Dfile.encoding=UTF-8",
+        "-jar",
+        "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion\\runtime\\build\\libs\\oa-fusion-runtime.jar",
+        "run",
+        "SEMANTIC",
+        "台灯是一种灯具。"
+      ],
+      "cwd": "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion",
+      "timeout_s": 25,
+      "exit_code": 0,
+      "timed_out": false,
+      "job_assigned": true,
+      "stdout_file": "observer-run-semantic.stdout.txt",
+      "stderr_file": "observer-run-semantic.stderr.txt",
+      "elapsed_s": 0.334
+    },
+    {
+      "name": "observer-run-invalid-math",
+      "argv": [
+        "<OA_REPO>\\build\\oa-fusion-01-prestart\\toolchains\\jdk28\\jdk-28\\bin\\java.exe",
+        "-Dfile.encoding=UTF-8",
+        "-jar",
+        "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion\\runtime\\build\\libs\\oa-fusion-runtime.jar",
+        "run",
+        "MATH",
+        "this is not a mathematical expression"
+      ],
+      "cwd": "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion",
+      "timeout_s": 25,
+      "exit_code": 0,
+      "timed_out": false,
+      "job_assigned": true,
+      "stdout_file": "observer-run-invalid-math.stdout.txt",
+      "stderr_file": "observer-run-invalid-math.stderr.txt",
+      "elapsed_s": 0.194
+    },
+    {
+      "name": "observer-spring-verify-modules",
+      "argv": [
+        "<OA_REPO>\\build\\oa-fusion-01-prestart\\toolchains\\jdk27\\jdk-27.0.1.1\\bin\\java.exe",
+        "-Dfile.encoding=UTF-8",
+        "-jar",
+        "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion\\spring-app\\build\\libs\\spring-app.jar",
+        "verify-modules"
+      ],
+      "cwd": "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion",
+      "timeout_s": 50,
+      "exit_code": 0,
+      "timed_out": false,
+      "job_assigned": true,
+      "stdout_file": "observer-spring-verify-modules.stdout.txt",
+      "stderr_file": "observer-spring-verify-modules.stderr.txt",
+      "elapsed_s": 3.468
+    },
+    {
+      "name": "frozen-run-math",
+      "argv": [
+        "<OA_REPO>\\build\\oa-fusion-01-prestart\\toolchains\\jdk28\\jdk-28\\bin\\java.exe",
+        "-Dfile.encoding=UTF-8",
+        "-jar",
+        "<OA_REPO>\\build\\oa-fusion-01r\\worktree\\oa-fusion\\runtime\\build\\libs\\oa-fusion-runtime.jar",
+        "run",
+        "MATH",
+        "9007199254740993 - 2"
+      ],
+      "cwd": "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion",
+      "timeout_s": 25,
+      "exit_code": 0,
+      "timed_out": false,
+      "job_assigned": true,
+      "stdout_file": "frozen-run-math.stdout.txt",
+      "stderr_file": "frozen-run-math.stderr.txt",
+      "elapsed_s": 0.202
+    },
+    {
+      "name": "frozen-run-logic",
+      "argv": [
+        "<OA_REPO>\\build\\oa-fusion-01-prestart\\toolchains\\jdk28\\jdk-28\\bin\\java.exe",
+        "-Dfile.encoding=UTF-8",
+        "-jar",
+        "<OA_REPO>\\build\\oa-fusion-01r\\worktree\\oa-fusion\\runtime\\build\\libs\\oa-fusion-runtime.jar",
+        "run",
+        "LOGIC",
+        "true AND (false OR true)"
+      ],
+      "cwd": "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion",
+      "timeout_s": 25,
+      "exit_code": 0,
+      "timed_out": false,
+      "job_assigned": true,
+      "stdout_file": "frozen-run-logic.stdout.txt",
+      "stderr_file": "frozen-run-logic.stderr.txt",
+      "elapsed_s": 0.315
+    },
+    {
+      "name": "frozen-run-code",
+      "argv": [
+        "<OA_REPO>\\build\\oa-fusion-01-prestart\\toolchains\\jdk28\\jdk-28\\bin\\java.exe",
+        "-Dfile.encoding=UTF-8",
+        "-jar",
+        "<OA_REPO>\\build\\oa-fusion-01r\\worktree\\oa-fusion\\runtime\\build\\libs\\oa-fusion-runtime.jar",
+        "run",
+        "CODE",
+        "LET x = 5 IN x - 2"
+      ],
+      "cwd": "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion",
+      "timeout_s": 25,
+      "exit_code": 0,
+      "timed_out": false,
+      "job_assigned": true,
+      "stdout_file": "frozen-run-code.stdout.txt",
+      "stderr_file": "frozen-run-code.stderr.txt",
+      "elapsed_s": 0.21
+    },
+    {
+      "name": "frozen-run-semantic",
+      "argv": [
+        "<OA_REPO>\\build\\oa-fusion-01-prestart\\toolchains\\jdk28\\jdk-28\\bin\\java.exe",
+        "-Dfile.encoding=UTF-8",
+        "-jar",
+        "<OA_REPO>\\build\\oa-fusion-01r\\worktree\\oa-fusion\\runtime\\build\\libs\\oa-fusion-runtime.jar",
+        "run",
+        "SEMANTIC",
+        "台灯是一种灯具。"
+      ],
+      "cwd": "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion",
+      "timeout_s": 25,
+      "exit_code": 0,
+      "timed_out": false,
+      "job_assigned": true,
+      "stdout_file": "frozen-run-semantic.stdout.txt",
+      "stderr_file": "frozen-run-semantic.stderr.txt",
+      "elapsed_s": 0.267
+    },
+    {
+      "name": "frozen-run-invalid-math",
+      "argv": [
+        "<OA_REPO>\\build\\oa-fusion-01-prestart\\toolchains\\jdk28\\jdk-28\\bin\\java.exe",
+        "-Dfile.encoding=UTF-8",
+        "-jar",
+        "<OA_REPO>\\build\\oa-fusion-01r\\worktree\\oa-fusion\\runtime\\build\\libs\\oa-fusion-runtime.jar",
+        "run",
+        "MATH",
+        "this is not a mathematical expression"
+      ],
+      "cwd": "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion",
+      "timeout_s": 25,
+      "exit_code": 0,
+      "timed_out": false,
+      "job_assigned": true,
+      "stdout_file": "frozen-run-invalid-math.stdout.txt",
+      "stderr_file": "frozen-run-invalid-math.stderr.txt",
+      "elapsed_s": 0.203
+    },
+    {
+      "name": "frozen-spring-verify-modules",
+      "argv": [
+        "<OA_REPO>\\build\\oa-fusion-01-prestart\\toolchains\\jdk27\\jdk-27.0.1.1\\bin\\java.exe",
+        "-Dfile.encoding=UTF-8",
+        "-jar",
+        "<OA_REPO>\\build\\oa-fusion-01r\\worktree\\oa-fusion\\spring-app\\build\\libs\\spring-app.jar",
+        "verify-modules"
+      ],
+      "cwd": "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion",
+      "timeout_s": 50,
+      "exit_code": 0,
+      "timed_out": false,
+      "job_assigned": true,
+      "stdout_file": "frozen-spring-verify-modules.stdout.txt",
+      "stderr_file": "frozen-spring-verify-modules.stderr.txt",
+      "elapsed_s": 3.499
+    },
+    {
+      "name": "frozen-head-after",
+      "argv": [
+        "<LOCAL_GIT>",
+        "-C",
+        "<OA_REPO>\\build\\oa-fusion-01r\\worktree\\oa-fusion",
+        "rev-parse",
+        "HEAD"
+      ],
+      "cwd": "<OA_REPO>\\build\\oa-fusion-01r\\worktree\\oa-fusion",
+      "timeout_s": 8,
+      "exit_code": 0,
+      "timed_out": false,
+      "job_assigned": true,
+      "stdout_file": "frozen-head-after.stdout.txt",
+      "stderr_file": "frozen-head-after.stderr.txt",
+      "elapsed_s": 0.08
+    },
+    {
+      "name": "frozen-tree-after",
+      "argv": [
+        "<LOCAL_GIT>",
+        "-C",
+        "<OA_REPO>\\build\\oa-fusion-01r\\worktree\\oa-fusion",
+        "status",
+        "--porcelain=v1",
+        "--untracked-files=no"
+      ],
+      "cwd": "<OA_REPO>\\build\\oa-fusion-01r\\worktree\\oa-fusion",
+      "timeout_s": 12,
+      "exit_code": 0,
+      "timed_out": false,
+      "job_assigned": true,
+      "stdout_file": "frozen-tree-after.stdout.txt",
+      "stderr_file": "frozen-tree-after.stderr.txt",
+      "elapsed_s": 0.094
+    },
+    {
+      "name": "observer-head-after",
+      "argv": [
+        "<LOCAL_GIT>",
+        "-C",
+        "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion",
+        "rev-parse",
+        "HEAD"
+      ],
+      "cwd": "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion",
+      "timeout_s": 8,
+      "exit_code": 0,
+      "timed_out": false,
+      "job_assigned": true,
+      "stdout_file": "observer-head-after.stdout.txt",
+      "stderr_file": "observer-head-after.stderr.txt",
+      "elapsed_s": 0.067
+    },
+    {
+      "name": "observer-tree-after",
+      "argv": [
+        "<LOCAL_GIT>",
+        "-C",
+        "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion",
+        "status",
+        "--porcelain=v1",
+        "--untracked-files=no"
+      ],
+      "cwd": "<OA_REPO>\\build\\oa-observation-01\\worktree\\oa-fusion",
+      "timeout_s": 12,
+      "exit_code": 0,
+      "timed_out": false,
+      "job_assigned": true,
+      "stdout_file": "observer-tree-after.stdout.txt",
+      "stderr_file": "observer-tree-after.stderr.txt",
+      "elapsed_s": 0.083
+    }
+  ],
+  "native_ide_build_test_or_debug_claimed": false,
+  "source_before": {
+    "frozen": {
+      "head": "4728f7fe253330d443d3ae690f16d7d5cd218a1d",
+      "tracked_changes": 0
+    },
+    "observer": {
+      "head": "4728f7fe253330d443d3ae690f16d7d5cd218a1d",
+      "tracked_changes": 0
+    }
+  },
+  "frozen_jars_before": {
+    "runtime": {
+      "sha256": "0b1ecf60c8be843e16c284b8857b211ce9a9313468bf1dea49cd3947b5b14d3f",
+      "bytes": 16153838,
+      "java_major": 71,
+      "java_minor": 0
+    },
+    "spring": {
+      "sha256": "1e5f43c56df84d13273d629bb96d5e9196b699fb94e58f2f352165d4092638bd",
+      "bytes": 34155479,
+      "java_major": 71,
+      "java_minor": 0
+    }
+  },
+  "research_console_preflight": "{\n  \"git_head\": \"b9c1c820885a68ef0c29a8d9813219232841ac99\",\n  \"current_task_id\": \"OA-OBSERVATION-01\",\n  \"authorized_action\": \"OA-OBSERVATION-01\",\n  \"active_pack\": {\n    \"id\": \"OA-OBSERVATION-01\",\n    \"title\": \"OA-OBSERVATION-01 / IDEA-MCP-01 冻结观察与工程验证\",\n    \"status\": \"IN_PROGRESS\",\n    \"tasks\": [\n      \"OA-OBSERVATION-01\"\n    ],\n    \"authorized_by\": \"research_owner\",\n    \"started_at\": \"2026-12-04\",\n    \"authorized_action\": \"OA-OBSERVATION-01\",\n    \"boundary\": \"只读观察及复核、独立观察工程和可逆局部配置、有限冻结校验与已有入口验证、研究文档和审查。暂停算法、迁移、训练及下一轮正式消融。\",\n    \"patch_used\": \"0/1\",\n    \"patch_scope\": \"仅观察收尾\",\n    \"approval_reference\": {\n      \"at\": \"2026-12-04T04:57:48.048404+00:00\",\n      \"actor\": \"research_owner\",\n      \"decision\": \"只读观察及复核、独立观察工程和可逆局部配置、有限冻结校验与已有入口验证、研究文档和审查。暂停算法、迁移、训练及下一轮正式消融。\",\n      \"authority_source\": \"Current user request to finish OA-OBSERVATION-01 / IDEA-MCP-01; original observation request\",\n      \"executed_by\": \"Codex through IDEA MCP\",\n      \"implementation_base\": \"4728f7fe253330d443d3ae690f16d7d5cd218a1d\",\n      \"distribution_commit\": \"d8b064bb4581600eabb6d68ea2e276159947caed\",\n      \"bundle_sha256\": \"da6dfd631c0ba38b86ea584cc2e3b0a1e62f6040b28ffc66cb0bcdbd74e1cdc2\"\n    }\n  },\n  \"patch_used\": null,\n  \"repair_authorizations\": [],\n  \"workstate\": {\n    \"ok\": true,\n    \"problems\": [],\n    \"path\": \"experiments\\\\representation-evolution-e3\\\\WORKSTATE.md\"\n  }\n}\nAUTHORIZED: OA-OBSERVATION-01\n",
+  "toolchain": {
+    "stable": [
+      "openjdk 27.0.1.1 2026-11-17",
+      "OpenJDK Runtime Environment (build 27.0.1.1+4-22)",
+      "OpenJDK 64-Bit Server VM (build 27.0.1.1+4-22, mixed mode, sharing)"
+    ],
+    "application": [
+      "openjdk 28-ea 2027-03-23",
+      "OpenJDK Runtime Environment (build 28-ea+26-2195)",
+      "OpenJDK 64-Bit Server VM (build 28-ea+26-2195, mixed mode, sharing)"
+    ],
+    "gradle": [
+      "",
+      "Welcome to Gradle 9.9.3!",
+      "",
+      "Here are the highlights of this release:",
+      " - Performance improvements for Kotlin DSL compilation",
+      " - Test filtering for non-method JUnit Platform tests",
+      " - Wrapper settings preserved on upgrade",
+      " - Predefined groups in the Problems API",
+      "",
+      "For more details see https://docs.gradle.org/9.9.3/release-notes.html",
+      "",
+      "",
+      "------------------------------------------------------------",
+      "Gradle 9.9.3",
+      "------------------------------------------------------------",
+      "",
+      "Build time:    2026-11-27 14:04:14 UTC",
+      "Revision:      0dd6ee0b627383856db81ba6635c3fc6718160ce",
+      "",
+      "Kotlin:        2.4.21",
+      "Groovy:        4.0.33",
+      "Ant:           Apache Ant(TM) version 1.10.17 compiled on April 6 2026",
+      "Launcher JVM:  27.0.1.1 (Oracle Corporation 27.0.1.1+4-22)",
+      "Daemon JVM:    <OA_REPO>\\build\\oa-fusion-01-prestart\\toolchains\\jdk27\\jdk-27.0.1.1 (no Daemon JVM specified, using current Java home)",
+      "OS:            Windows 11 10.0 amd64",
+      ""
+    ]
+  },
+  "dependency_cache": {
+    "mutable_home": "<OA_REPO>\\build\\oa-observation-01\\g\\44510397",
+    "copied_from_01r": "<OA_REPO>\\build\\oa-fusion-01r\\gradle-target\\caches\\modules-2",
+    "shared_read_only_01_dependency_cache": "<OA_REPO>\\build\\oa-fusion-01\\gradle-target\\caches"
+  },
+  "tests": {
+    "kernel": {
+      "tests": 17,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "suites": [
+        {
+          "suite": "oa.fusion.kernel.HistoricalEvidenceTest",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "sha256": "88d271e03c7de40161173c82a7f84487d19e12add5f994f3c9dd0255b27e352c"
+        },
+        {
+          "suite": "oa.fusion.kernel.HistoricalLearningTest",
+          "tests": 4,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "sha256": "55f26d0e875b56ce9d546854d76ea974c1c8bd86ec0c010208c846c22c1020a1"
+        },
+        {
+          "suite": "oa.fusion.kernel.HistoricalResearchTest",
+          "tests": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "sha256": "e7f5a69224a4cf05afc2f848589b99a963b83fc3f2271fec9ec6944eae9271e7"
+        },
+        {
+          "suite": "oa.fusion.kernel.KernelTest",
+          "tests": 7,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "sha256": "491a3ca3b7ddf7e814b2904e40fe2de625bef28501c967888ddc62a686e85ddf"
+        },
+        {
+          "suite": "oa.fusion.kernel.X01ResearchTest",
+          "tests": 1,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "sha256": "c22d4c7415875783fb02e8df35ef9044c2fd5be09de69a9a515c541aa0c312a8"
+        }
+      ]
+    },
+    "language": {
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "suites": [
+        {
+          "suite": "oa.fusion.language.LanguageRuntimeTest",
+          "tests": 12,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "sha256": "e47879b5b13c82a05712606c3c0e9356fca52ed2f0cbd9774a18ff8933f564fe"
+        }
+      ]
+    }
+  },
+  "observer_jars": {
+    "runtime": {
+      "sha256": "0b1ecf60c8be843e16c284b8857b211ce9a9313468bf1dea49cd3947b5b14d3f",
+      "bytes": 16153838,
+      "java_major": 71,
+      "java_minor": 0
+    },
+    "spring": {
+      "sha256": "1e5f43c56df84d13273d629bb96d5e9196b699fb94e58f2f352165d4092638bd",
+      "bytes": 34155479,
+      "java_major": 71,
+      "java_minor": 0
+    }
+  },
+  "smokes": [
+    {
+      "artifact": "observer",
+      "checks": [
+        {
+          "case": "math",
+          "domain": "MATH",
+          "input": "9007199254740993 - 2",
+          "actual": [
+            "OK",
+            "9007199254740991",
+            ""
+          ],
+          "expected": [
+            "OK",
+            "9007199254740991",
+            ""
+          ],
+          "passed": true
+        },
+        {
+          "case": "logic",
+          "domain": "LOGIC",
+          "input": "true AND (false OR true)",
+          "actual": [
+            "OK",
+            "true",
+            ""
+          ],
+          "expected": [
+            "OK",
+            "true",
+            ""
+          ],
+          "passed": true
+        },
+        {
+          "case": "code",
+          "domain": "CODE",
+          "input": "LET x = 5 IN x - 2",
+          "actual": [
+            "OK",
+            "3",
+            ""
+          ],
+          "expected": [
+            "OK",
+            "3",
+            ""
+          ],
+          "passed": true
+        },
+        {
+          "case": "semantic",
+          "domain": "SEMANTIC",
+          "input": "台灯是一种灯具。",
+          "actual": [
+            "OK",
+            "CLASSIFICATION:台灯:灯具",
+            ""
+          ],
+          "expected": [
+            "OK",
+            "CLASSIFICATION:台灯:灯具",
+            ""
+          ],
+          "passed": true
+        },
+        {
+          "case": "invalid-math",
+          "domain": "MATH",
+          "input": "this is not a mathematical expression",
+          "actual": [
+            "REJECTED",
+            "",
+            "MATH_SYNTAX"
+          ],
+          "expected": [
+            "REJECTED",
+            "",
+            "MATH_SYNTAX"
+          ],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "artifact": "frozen",
+      "checks": [
+        {
+          "case": "math",
+          "domain": "MATH",
+          "input": "9007199254740993 - 2",
+          "actual": [
+            "OK",
+            "9007199254740991",
+            ""
+          ],
+          "expected": [
+            "OK",
+            "9007199254740991",
+            ""
+          ],
+          "passed": true
+        },
+        {
+          "case": "logic",
+          "domain": "LOGIC",
+          "input": "true AND (false OR true)",
+          "actual": [
+            "OK",
+            "true",
+            ""
+          ],
+          "expected": [
+            "OK",
+            "true",
+            ""
+          ],
+          "passed": true
+        },
+        {
+          "case": "code",
+          "domain": "CODE",
+          "input": "LET x = 5 IN x - 2",
+          "actual": [
+            "OK",
+            "3",
+            ""
+          ],
+          "expected": [
+            "OK",
+            "3",
+            ""
+          ],
+          "passed": true
+        },
+        {
+          "case": "semantic",
+          "domain": "SEMANTIC",
+          "input": "台灯是一种灯具。",
+          "actual": [
+            "OK",
+            "CLASSIFICATION:台灯:灯具",
+            ""
+          ],
+          "expected": [
+            "OK",
+            "CLASSIFICATION:台灯:灯具",
+            ""
+          ],
+          "passed": true
+        },
+        {
+          "case": "invalid-math",
+          "domain": "MATH",
+          "input": "this is not a mathematical expression",
+          "actual": [
+            "REJECTED",
+            "",
+            "MATH_SYNTAX"
+          ],
+          "expected": [
+            "REJECTED",
+            "",
+            "MATH_SYNTAX"
+          ],
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "spring_verify_modules": [
+    {
+      "artifact": "observer",
+      "exit": 0,
+      "fallback_warnings": 0,
+      "observed_module_names": true
+    },
+    {
+      "artifact": "frozen",
+      "exit": 0,
+      "fallback_warnings": 0,
+      "observed_module_names": true
+    }
+  ],
+  "observer_runtime_semantically_matches_frozen_smokes": true,
+  "source_after": {
+    "frozen": {
+      "head": "4728f7fe253330d443d3ae690f16d7d5cd218a1d",
+      "tracked_changes": 0
+    },
+    "observer": {
+      "head": "4728f7fe253330d443d3ae690f16d7d5cd218a1d",
+      "tracked_changes": 0
+    }
+  },
+  "frozen_jars_after": {
+    "runtime": {
+      "sha256": "0b1ecf60c8be843e16c284b8857b211ce9a9313468bf1dea49cd3947b5b14d3f",
+      "bytes": 16153838,
+      "java_major": 71,
+      "java_minor": 0
+    },
+    "spring": {
+      "sha256": "1e5f43c56df84d13273d629bb96d5e9196b699fb94e58f2f352165d4092638bd",
+      "bytes": 34155479,
+      "java_major": 71,
+      "java_minor": 0
+    }
+  }
+}

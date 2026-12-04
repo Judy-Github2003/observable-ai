@@ -1,0 +1,10 @@
+{
+  "authorization_event": "ev-1796360268111-19f5bc",
+  "git_head": "b9c1c820885a68ef0c29a8d9813219232841ac99",
+  "authorized_action": "OA-OBSERVATION-01",
+  "patch_used": "0/1",
+  "workstate_ok": true,
+  "base": "4728f7fe253330d443d3ae690f16d7d5cd218a1d",
+  "mode": "IDEA_MCP_TERMINAL",
+  "worktree": "CREATED_EXACT_BASE"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "AWAITING_IDEA_USER_ACTION",
+  "timestamp": "2026-12-04T04:54:07.745Z",
+  "scope": "observation closeout",
+  "finding": {
+    "minimized_initial_window": true,
+    "approval_dialog_observed": true,
+    "old_command": "preflight --task OA-OBSERVATION-01",
+    "brave_unchecked": true,
+    "response_before_user_approval": "historical client timeout",
+    "window_action": "activated solely to observe; no permission action"
+  },
+  "route": {
+    "verified_01_old_open": true,
+    "missing_open_projects": [
+      "oa-fusion-01r",
+      "oa-observation-01"
+    ],
+    "call_ids": [
+      1003,
+      1004,
+      1005
+    ]
+  },
+  "runtime_error": "NOT_TESTED",
+  "stage": "No test or setup process started in this closeout until user action"
+}

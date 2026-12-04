@@ -1,0 +1,30 @@
+{
+  "mode": "IDEA_MCP_TERMINAL",
+  "utc": "2026-12-04T05:14:50.427270+00:00",
+  "steps": [
+    {
+      "label": "jdk28-version-local",
+      "exit_code": 0,
+      "timed_out": false,
+      "elapsed_seconds": 0.086,
+      "stdout": "openjdk 28-ea 2027-03-23\nOpenJDK Runtime Environment (build 28-ea+26-2195)\nOpenJDK 64-Bit Server VM (build 28-ea+26-2195, mixed mode, sharing)",
+      "stderr": ""
+    },
+    {
+      "label": "frozen-runtime-math-local",
+      "exit_code": 0,
+      "timed_out": false,
+      "elapsed_seconds": 0.308,
+      "stdout": "OK\t13",
+      "stderr": ""
+    },
+    {
+      "label": "gradle-bat-version-local",
+      "exit_code": 0,
+      "timed_out": false,
+      "elapsed_seconds": 14.267,
+      "stdout": "Welcome to Gradle 9.9.3!\n\nHere are the highlights of this release:\n - Performance improvements for Kotlin DSL compilation\n - Test filtering for non-method JUnit Platform tests\n - Wrapper settings preserved on upgrade\n - Predefined groups in the Problems API\n\nFor more details see https://docs.gradle.org/9.9.3/release-notes.html\n\n\n------------------------------------------------------------\nGradle 9.9.3\n------------------------------------------------------------\n\nBuild time:    2026-11-27 14:04:14 UTC\nRevision:      0dd6ee0b627383856db81ba6635c3fc6718160ce\n\nKotlin:        2.4.21\nGroovy:        4.0.33\nAnt:           Apache Ant(TM) version 1.10.17 compiled on April 6 2026\nLauncher JVM:  27.0.1.1 (Oracle Corporation 27.0.1.1+4-22)\nDaemon JVM:    <OA_REPO>\\build\\oa-fusion-01-prestart\\toolchains\\jdk27\\jdk-27.0.1.1 (from org.gradle.java.home)\nOS:            Windows 11 10.0 amd64",
+      "stderr": ""
+    }
+  ]
+}
