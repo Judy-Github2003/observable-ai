@@ -1,0 +1,49 @@
+{
+  "mode": "IDEA_MCP_TERMINAL",
+  "utc": "2026-12-04T05:08:16.337580+00:00",
+  "url": "https://services.gradle.org/distributions/gradle-8.14.6-src.zip",
+  "sample_bytes_limit_per_route": 65536,
+  "results": [
+    {
+      "route": "direct",
+      "hops": [
+        {
+          "status": 307,
+          "host": "github.com"
+        },
+        {
+          "status": 302,
+          "host": "release-assets.githubusercontent.com"
+        }
+      ],
+      "status": 206,
+      "final_host": "release-assets.githubusercontent.com",
+      "headers_ms": 5864,
+      "range_supported": true,
+      "sample_bytes": 65536,
+      "zip_signature": true,
+      "total_ms": 6842
+    },
+    {
+      "route": "explicit_http_proxy",
+      "hops": [
+        {
+          "status": 307,
+          "host": "github.com"
+        },
+        {
+          "status": 302,
+          "host": "release-assets.githubusercontent.com"
+        }
+      ],
+      "proxy_tcp": "listening",
+      "status": 206,
+      "final_host": "release-assets.githubusercontent.com",
+      "headers_ms": 1153,
+      "range_supported": true,
+      "sample_bytes": 65536,
+      "zip_signature": true,
+      "total_ms": 1162
+    }
+  ]
+}

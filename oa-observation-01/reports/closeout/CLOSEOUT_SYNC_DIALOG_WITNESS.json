@@ -1,0 +1,18 @@
+{
+  "evidence_type": "USER_SUPPLIED_SCREENSHOT_TRANSCRIPTION",
+  "project": "build/oa-fusion-01r/worktree/oa-fusion",
+  "git_branch": "research/oa-fusion-01r",
+  "visible_terminal_target": "build/oa-observation-01/worktree/oa-fusion",
+  "modal": {
+    "title": "进程 oa-fusion 同步 正在运行",
+    "prompt": "是否要终止进程 oa-fusion 同步？",
+    "actions": [
+      "终止",
+      "取消"
+    ],
+    "dont_ask_again_checked": false
+  },
+  "progress": "正在导入 oa-fusion Gradle 项目",
+  "confirmed": "The UI displayed a Gradle sync termination confirmation while 01R was the visible project and an observer-launch command was present in the terminal.",
+  "unverified": "Which operation created this prompt, and whether dismissing it restores other terminal requests."
+}

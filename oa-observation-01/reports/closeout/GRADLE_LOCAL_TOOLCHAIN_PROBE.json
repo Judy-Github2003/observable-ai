@@ -1,0 +1,48 @@
+{
+  "mode": "IDEA_MCP_TERMINAL",
+  "utc": "2026-12-04T05:09:19.811322+00:00",
+  "jdk_candidates": [
+    {
+      "source": "prestart",
+      "version": "27.0.1.1",
+      "repo_relative": "build/oa-fusion-01-prestart/toolchains/jdk27/jdk-27.0.1.1"
+    },
+    {
+      "source": "prestart",
+      "version": "28",
+      "repo_relative": "build/oa-fusion-01-prestart/toolchains/jdk28/jdk-28"
+    },
+    {
+      "source": "idea_jdks",
+      "version": "24.0.2"
+    },
+    {
+      "source": "idea_jdks",
+      "version": "27.0.1.1"
+    }
+  ],
+  "idea_registered_java_sdk": [
+    {
+      "label": "openjdk-27",
+      "version": null
+    },
+    {
+      "label": "jbr-21",
+      "version": null
+    },
+    {
+      "label": "openjdk-24",
+      "version": "24.0.2"
+    },
+    {
+      "label": "openjdk-27 (2)",
+      "version": "27.0.1.1"
+    }
+  ],
+  "jdk21_found_in_inspected_locations": false,
+  "gradle_9_9_3_installation": {
+    "repo_relative": "build/oa-fusion-01-prestart/toolchains/gradle/gradle-9.9.3",
+    "windows_launcher_present": true,
+    "cli_jar_present": true
+  }
+}

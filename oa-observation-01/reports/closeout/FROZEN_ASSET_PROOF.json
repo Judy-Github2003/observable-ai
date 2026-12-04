@@ -1,0 +1,27 @@
+{
+  "head": "4728f7fe253330d443d3ae690f16d7d5cd218a1d",
+  "tracked_delta": 0,
+  "archive": "OA_FUSION_01R_RESULT_2026-12-04.zip",
+  "zip_sha256": "54cd73eb8f67de94a0b09ee56b2dfee86f61c80b34a0841aac84fa94dbcec496",
+  "member_count": 676,
+  "crc_ok": true,
+  "member_hashes_ok": true,
+  "jars": {
+    "oa-fusion-runtime.jar": "0b1ecf60c8be843e16c284b8857b211ce9a9313468bf1dea49cd3947b5b14d3f",
+    "spring-app.jar": "1e5f43c56df84d13273d629bb96d5e9196b699fb94e58f2f352165d4092638bd"
+  },
+  "asset_hashes_verified_read_only": [
+    {
+      "asset": "lexical.sqlite",
+      "sha256": "0d3505898d9c23d750fa6ef2552f542d8b6a8d6f42cfa97c04557b56e56f3e11",
+      "bytes": 282914816,
+      "mtime_ns": 1796265823453115600
+    },
+    {
+      "asset": "release.sqlite",
+      "sha256": "42904e1a6b079d1635359253c8eac5bbd90dae3d9a4b98242da436c622e68991",
+      "bytes": 5349056512,
+      "mtime_ns": 1796181316967595500
+    }
+  ]
+}

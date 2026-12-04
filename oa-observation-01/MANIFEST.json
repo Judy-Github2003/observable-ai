@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-04",
+  "entries": [
+    {
+      "bytes": 134200,
+      "path": "reports/ABLATION_COVERAGE_MATRIX.csv",
+      "sha256": "a9da18e1e794667d622914862a7a3acb5afc41446450cd94b31bee7ec4905b0b"
+    },
+    {
+      "bytes": 821,
+      "path": "reports/AGENTS_ADDENDUM_PROPOSAL.md",
+      "sha256": "6e6a46eadda7299acbf6e0c8335e6179dfb6dc6f8b17c21ccc20935387cafc5f"
+    },
+    {
+      "bytes": 9345,
+      "path": "reports/AI_IDEA_ERROR_PLAYBOOK.md",
+      "sha256": "f8035c78630ee99c5014caa6e49fe6e8d1bdbc3133e7fdfa7d8b3cf57e104d32"
+    },
+    {
+      "bytes": 11919,
+      "path": "reports/CONSUMPTION_AND_CAUSAL_GAPS.md",
+      "sha256": "6da64ca2ccf7c23e16661e90dcc61ed7e8d01ba78646bb57f5057ae7a9e9cb8b"
+    },
+    {
+      "bytes": 7983,
+      "path": "reports/ERROR_CATALOG.tsv",
+      "sha256": "353691a0036337e3ff1aa1aeef82e1f4fc84fc81594e45fb66c0b82b8d063ea8"
+    },
+    {
+      "bytes": 21308,
+      "path": "reports/EXISTING_EFFECT_REVIEW.md",
+      "sha256": "195f2e2cf26ead7ce71e867b6dacc1bc3a908691b9d99b02415fbd15788be1c6"
+    },
+    {
+      "bytes": 9888,
+      "path": "reports/G1_EFFECT_RECOUNT.tsv",
+      "sha256": "e8e17e0bc39c2cfa354126c85e0c70983a4e9052838f739a474e5e58df13302e"
+    },
+    {
+      "bytes": 3099,
+      "path": "reports/G2_INTERACTION_RECOUNT.tsv",
+      "sha256": "c707330503e32ae36195715cb6c041abf7993eda34315ba7116edc1198426a03"
+    },
+    {
+      "bytes": 3408,
+      "path": "reports/IDEA_BUILD_RUN_DEBUG_REPORT.md",
+      "sha256": "9b46636c4c3748b38fc4eb073aa7b54363bef6047d6a091a89d5df42f7149bcc"
+    },
+    {
+      "bytes": 3691,
+      "path": "reports/IDEA_CONFIGURATION_REPORT.md",
+      "sha256": "dcae0d3f5694c5b6d3520d7e66c14ee1a1c01c3093ac9d475007ac8876f4b994"
+    },
+    {
+      "bytes": 3977,
+      "path": "reports/IDEA_MCP_ENGINEERING_STANDARD.md",
+      "sha256": "83965e47cdc17a515f5fedc6e22df425df9bf5956e5c5e94a30bae9e4d25cf02"
+    },
+    {
+      "bytes": 23809,
+      "path": "reports/IDEA_MCP_TOOL_MATRIX.csv",
+      "sha256": "487d904fb10b6ebcee29355f10339a423283f0062b4bfcebc6a3c7fa36fd5708"
+    },
+    {
+      "bytes": 340326,
+      "path": "reports/IDEA_MCP_TOOL_SCHEMAS.json",
+      "sha256": "67c8549704d02d597794a2130c6018377a0339f3f99074386e343e040850efe4"
+    },
+    {
+      "bytes": 1793,
+      "path": "reports/INPUT_AND_FREEZE_PROVENANCE.json",
+      "sha256": "b477c05fb566e468fc021786027cb141b5352b5b1208fa203f13c0812bcdd535"
+    },
+    {
+      "bytes": 267637,
+      "original_sha256": "c273a3b6e744c7db47bb1440d1c8faa528c53246febcb7f0c2cfbafc16e0ae2d",
+      "path": "reports/MCP_CALLS.jsonl",
+      "redactions": {
+        "interpreter_path": 3
+      },
+      "sha256": "f260daaf3c696bc41734824896111f2decb3592941a5c81b50b56d750fcaac02"
+    },
+    {
+      "bytes": 148842,
+      "path": "reports/NEXT_ABLATION_MATRIX.csv",
+      "sha256": "ada2ab8929d9e1e38d61e36429d753fed095ba60735ccaf03ea7b514142e9aa3"
+    },
+    {
+      "bytes": 20404,
+      "path": "reports/NEXT_ABLATION_PLAN.md",
+      "sha256": "3182acfc73b8db5c200a844adf254f0bd748509504a657340201d03412da1ea2"
+    },
+    {
+      "bytes": 2782,
+      "path": "reports/OBSERVATION_REPLAY_RECEIPTS.jsonl",
+      "sha256": "04dbcb6e56cac7d5917d69df8bfaf805c34d551dbd3ac57aae81a1538cc9b28a"
+    },
+    {
+      "bytes": 95770,
+      "path": "reports/PANEL_ARM_AUDIT.tsv",
+      "sha256": "874071dd43ebe7950201373d524defe9296676287e9518f75c85d054c16e06ce"
+    },
+    {
+      "bytes": 1351,
+      "path": "reports/REPORT_INDEX.md",
+      "sha256": "d3bce74741ac6047fec230e4816baf83195dd33b6343bc4d310a3b480d7d89f2"
+    },
+    {
+      "bytes": 1416,
+      "path": "reports/RESTORE_SHAM_CONCORDANCE.tsv",
+      "sha256": "e9f6f2b71a476abd3618965d7286bdbf2867d328330d9b31630b83f4923ce16d"
+    },
+    {
+      "bytes": 4347,
+      "path": "reports/START_REPORT.md",
+      "sha256": "dbee82ef49ee8ec5c0eb9050a68eb8fe9c540956af0356acb166ab090928df55"
+    },
+    {
+      "bytes": 756,
+      "path": "reports/closeout/CLOSEOUT_APPROVAL_WITNESS.json",
+      "sha256": "70605d82c1a07a9913918d7d869da3ad76678145cfeb7717ef08f541b381e2de"
+    },
+    {
+      "bytes": 57137,
+      "path": "reports/closeout/CLOSEOUT_MCP_PUBLIC.jsonl",
+      "sha256": "d1994b2891c0519209510cb72ffce152290f8442293c1867a3ae749fe4d6ce26"
+    },
+    {
+      "bytes": 3720,
+      "path": "reports/closeout/CLOSEOUT_STATUS.md",
+      "sha256": "d58e77b9247da28620a62f5b47a37c7470399d3fa26411440776cc1270f3f07b"
+    },
+    {
+      "bytes": 795,
+      "path": "reports/closeout/CLOSEOUT_SYNC_DIALOG_WITNESS.json",
+      "sha256": "0a6cd5fa32ea5aabf9ad95da70dc0d8cd68b44354d41a175d459205248856030"
+    },
+    {
+      "bytes": 27707,
+      "path": "reports/closeout/ENGINEERING_VERIFICATION.json",
+      "sha256": "3e9169d1db497056651117d8ce1f351ec35fe7e8fa9935f75f2522b6dfe98ce9"
+    },
+    {
+      "bytes": 946,
+      "path": "reports/closeout/FROZEN_ASSET_PROOF.json",
+      "sha256": "6a4a720ae9a0e06193be84d8d548d0238010ff99e5b396f7b560edcf275e1ec3"
+    },
+    {
+      "bytes": 1231,
+      "path": "reports/closeout/GRADLE_DOWNLOAD_NETWORK_PROBE.json",
+      "sha256": "fefec8458c6599155f485d0bfbb028e072c26267dbf99fc4959843f7d85f340c"
+    },
+    {
+      "bytes": 1121,
+      "path": "reports/closeout/GRADLE_LOCAL_TOOLCHAIN_PROBE.json",
+      "sha256": "f0e609646653ff1d22f036029b1beb5a2f2032a1e6165ab9341f5ffca7cb52d8"
+    },
+    {
+      "bytes": 1769,
+      "path": "reports/closeout/IDEA_LOCAL_PROFILE_RECEIPT.json",
+      "sha256": "5417e5f8dadcd1dc269915a2042cd0395b6eb1af7bfec25bff79e3f922394993"
+    },
+    {
+      "bytes": 1710,
+      "path": "reports/closeout/IDEA_LOCAL_PROFILE_RUNTIME.json",
+      "sha256": "fc140693b0253f90cb0d0d2f4794097a38b64f1cb958f965e7ced066c9aa7a2b"
+    },
+    {
+      "bytes": 335,
+      "path": "reports/closeout/OBSERVATION_BOOTSTRAP.json",
+      "sha256": "cc478ae08b0cdd5cba997e1fd3649a50ff909c479f2bdb39344f62eafe5c0e9d"
+    },
+    {
+      "bytes": 298,
+      "path": "reports/closeout/OBSERVATION_PREFLIGHT.json",
+      "sha256": "2b45c3cea5e17d121f979aeca293e92b9f08fce6f0b40656b2ff157a46f74318"
+    }
+  ],
+  "frozen_commit": "4728f7fe253330d443d3ae690f16d7d5cd218a1d",
+  "frozen_proof": "reports/closeout/FROZEN_ASSET_PROOF.json",
+  "integrity": "SHA256SUMS.txt covers each report and MANIFEST.json. The external .sha256 covers the ZIP.",
+  "related_task": "IDEA-MCP-01",
+  "schema_version": 1,
+  "task": "OA-OBSERVATION-01"
+}

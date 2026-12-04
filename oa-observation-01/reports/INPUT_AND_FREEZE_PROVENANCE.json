@@ -1,0 +1,60 @@
+{
+  "task": "OA-OBSERVATION-01",
+  "related": "IDEA-MCP-01",
+  "status": "PARTIAL",
+  "archive": {
+    "commit": "d8b064bb4581600eabb6d68ea2e276159947caed",
+    "sha256": "da6dfd631c0ba38b86ea584cc2e3b0a1e62f6040b28ffc66cb0bcdbd74e1cdc2",
+    "bytes": 14199,
+    "zip_crc_checked_if_supported": true,
+    "verified_blobs": [
+      [
+        "ABLATION_STUDY.md",
+        "b9d4ce844a892018c647b251d4d4e9b986583ae7"
+      ],
+      [
+        "DELIVERY.md",
+        "a027c1406aef18f5cc75e8f03bd4a076c75b677b"
+      ],
+      [
+        "IDEA_MCP_POLICY.md",
+        "a73b7c16349bf4ddd0a1a1aca2b6362f57a10c88"
+      ],
+      [
+        "IDEA_MCP_STUDY.md",
+        "ababd76048e1830e0d8eecadbac65e32376a190f"
+      ],
+      [
+        "START_HERE.md",
+        "6f1deca026518c0577b9407d7f5ffa6423e1f01d"
+      ]
+    ]
+  },
+  "frozen": {
+    "pr": 24,
+    "url": "https://github.com/Judy-Github2003/observable-ai/pull/24",
+    "draft": true,
+    "merged": false,
+    "candidate": "4728f7fe253330d443d3ae690f16d7d5cd218a1d",
+    "archive_sha256": "54cd73eb8f67de94a0b09ee56b2dfee86f61c80b34a0841aac84fa94dbcec496",
+    "prior_archive_verification": {
+      "task": "OA-FUSION-01R",
+      "filename": "OA_FUSION_01R_RESULT_2026-12-04.zip",
+      "sha256": "54cd73eb8f67de94a0b09ee56b2dfee86f61c80b34a0841aac84fa94dbcec496",
+      "bytes": 355047770,
+      "members": 676,
+      "source_commit": "4728f7fe253330d443d3ae690f16d7d5cd218a1d",
+      "crc_ok": true,
+      "manifest_hashes_ok": true,
+      "public_payload_scan_passed": true,
+      "unzip_smoke_passed": true
+    },
+    "fresh_MCP_full_rehash": "BLOCKED"
+  },
+  "terminal_attempts": [
+    7,
+    8,
+    31
+  ],
+  "privacy": "Loopback endpoint retained. User home, workspace root, credentials and environment values redacted in public receipts."
+}
