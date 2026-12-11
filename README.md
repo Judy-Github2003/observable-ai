@@ -8,7 +8,7 @@
 
 Observable AI 从一个问题出发：当系统学会一道原本不会的题，我们能否找到起作用的知识、规则与计算，并在出现错误时有针对性地修正，同时保留已有能力？
 
-项目围绕语义、逻辑、数学和代码开展实验，逐步扩展到 Linux 操作、常识与历史。研究包括显式知识与规则、MiniCPM 神经执行器，以及采用 Unicode/Class 双表示的自研模型。我们希望系统能够学习知识、执行方法，并改进自己的学习策略；这些目标分别通过受控实验验证。
+项目围绕语义、数学、逻辑和代码研究显式知识、可执行计算与学习策略；同时保留 MiniCPM 神经执行器，以及 Unicode/Class 表征和自研模型等独立实验路线。当前显式学习主线探索：用 Function 提供计算原语，用 Class 与语义合同描述对象和意义，用 Typed IR / Program 表达可验证的组合，再将通过独立评估的程序登记为可复用 Capability。Goal / GoalGraph 表示待解决任务；ObjectPolicy 与 MetaLearningPolicy 是拟议的能力选择和学习方法选择机制，尚未形成完整实现。
 
 > **项目状态 · 2026-12-11**
 >
@@ -16,7 +16,7 @@ Observable AI 从一个问题出发：当系统学会一道原本不会的题，
 >
 > 近期交付还包括 OA-ABLATION-01 的 62 项机制复核及 24 个先导配置，以及 OA-META-LEARNING-01 的 X10 自主组合、X09 策略反馈与 X11 诊断辅助。OA-GCPS-01 为 **PROPOSED / TASK PACKAGE PREPARED / NOT EXECUTED**。[消融报告](https://github.com/Judy-Github2003/observable-ai/blob/0938172a043919320691eab477bdce828d80359f/oa-ablation-01/START_REPORT.md) · [元学习报告](https://github.com/Judy-Github2003/observable-ai/blob/a1c80d430807ab230d542b5c910547d49d31c8f3/oa-meta-learning-01/START_REPORT.md)
 
-[项目状态](docs/PROJECT_STATUS.md) · [项目架构](docs/ARCHITECTURE_OVERVIEW.md) · [研究路线图](docs/RESEARCH_ROADMAP.md) · [研究决策](docs/RESEARCH_DECISIONS.md) · [研发历史](README.history.md)
+[项目介绍与新成员导读](docs/PROJECT_INTRODUCTION.md) · [项目状态](docs/PROJECT_STATUS.md) · [项目架构](docs/ARCHITECTURE_OVERVIEW.md) · [研究路线图](docs/RESEARCH_ROADMAP.md) · [研究决策](docs/RESEARCH_DECISIONS.md) · [研发历史](README.history.md)
 
 ## 我们在研究什么
 

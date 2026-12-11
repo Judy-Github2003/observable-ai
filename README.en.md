@@ -8,7 +8,7 @@
 
 When a system learns to solve a task it previously failed, can we identify the knowledge, rules, and computation responsible—and correct mistakes without losing existing capabilities?
 
-Observable AI investigates this question through experiments in semantics, logic, mathematics, and code, with a growing scope that includes Linux operations, general knowledge, and history. The project combines explicit knowledge and rules, MiniCPM as a neural executor, and a native model using Unicode and Class representations. Learning knowledge, learning executable methods, and improving learning strategies are separate research goals evaluated through controlled experiments.
+Observable AI investigates explicit knowledge, executable computation, and learning strategies through work in semantics, mathematics, logic, and code. It also preserves separate research tracks involving MiniCPM as a neural executor and Unicode/Class representations in native-model experiments. The current explicit-learning line explores Function as computational primitives, Class and semantic contracts as representations of objects and meaning, and Typed IR / Program as verifiable compositions; programs become reusable Capabilities only after independent evaluation. Goal / GoalGraph represents tasks, while ObjectPolicy and MetaLearningPolicy are proposed mechanisms for selecting capabilities and learning methods, not completed general-purpose components.
 
 > **Project status · 2026-12-11**
 >
@@ -16,7 +16,7 @@ Observable AI investigates this question through experiments in semantics, logic
 >
 > Recent deliveries also include the 62-mechanism review and 24 pilot configurations in OA-ABLATION-01, and X10 autonomous composition, X09 strategy feedback, and X11 diagnostic assistance in OA-META-LEARNING-01. OA-GCPS-01 is **PROPOSED / TASK PACKAGE PREPARED / NOT EXECUTED**. [Ablation report](https://github.com/Judy-Github2003/observable-ai/blob/0938172a043919320691eab477bdce828d80359f/oa-ablation-01/START_REPORT.md) · [Meta-learning report](https://github.com/Judy-Github2003/observable-ai/blob/a1c80d430807ab230d542b5c910547d49d31c8f3/oa-meta-learning-01/START_REPORT.md)
 
-[Project status](docs/PROJECT_STATUS.md) · [Architecture](docs/ARCHITECTURE_OVERVIEW.md) · [Research roadmap](docs/RESEARCH_ROADMAP.md) · [Research decisions](docs/RESEARCH_DECISIONS.md) · [Project history](README.history.md)
+[Project introduction (Chinese)](docs/PROJECT_INTRODUCTION.md) · [Project status](docs/PROJECT_STATUS.md) · [Architecture](docs/ARCHITECTURE_OVERVIEW.md) · [Research roadmap](docs/RESEARCH_ROADMAP.md) · [Research decisions](docs/RESEARCH_DECISIONS.md) · [Project history](README.history.md)
 
 ## Research questions
 
