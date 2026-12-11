@@ -6,6 +6,26 @@
 
 ---
 
+<!-- Codex，2026-12-11。补录 12 月研究交付、审查状态及来源。 -->
+
+## 近期研发记录（截至 2026-12-11）
+
+日期为北京时间。表中研究结论采用当时的交付证据。PR #21–#28 在本次核对时均为开放的草稿。代码基线、项目状态和 PR 依赖见[项目状态](docs/PROJECT_STATUS.md)。
+
+| 日期 | 研发阶段 | 交付记录与证据 |
+| --- | --- | --- |
+| 12-03 | SSE-02 / LEX-GRAM-01 · [#21](https://github.com/Judy-Github2003/observable-ai/pull/21) | **PARTIAL**。交付中文词法侧车、独立词性学习和受约束配价。2,030 条封存题的正式验收未通过。[独立验收](https://github.com/Judy-Github2003/observable-ai/blob/fe99036110945e150d67592b9d83836cbd6248ea/research/sse-02-lexical/evidence/INDEPENDENT_ACCEPTANCE.md) |
+| 12-03 | GSC-01-PILOT / FDA-04A · [#22](https://github.com/Judy-Github2003/observable-ai/pull/22) | 独立结构构造、验证与观测小试达到预设目标。120 条新封存题中，未登记动词的 48 个正例有 46 个首选结构和主干正确。[小试报告](https://github.com/Judy-Github2003/observable-ai/blob/f57bb6962acf372322a605d7e4f525424fedc82d/research/gsc-01-pilot/PILOT_REPORT.md) |
+| 12-04 | OA-FUSION-01 · [#23](https://github.com/Judy-Github2003/observable-ai/pull/23) | **PARTIAL**。建立共享非神经 Kotlin/JVM 四域运行时及独立进程评估，移植范围依历史机制逐项记录。[运行时与证据入口](https://github.com/Judy-Github2003/observable-ai/blob/bba59840e26b42dd6624ba62cbb82f8ac2e31cec/oa-fusion/README.md) |
+| 12-04 | OA-FUSION-01R · [#24](https://github.com/Judy-Github2003/observable-ai/pull/24) | **PARTIAL**。补入类型化能力发现、版本化绑定和执行证据，记录原始引用与实际消费。[01R 运行说明](https://github.com/Judy-Github2003/observable-ai/blob/4728f7fe253330d443d3ae690f16d7d5cd218a1d/oa-fusion/README.md) |
+| 12-04 | OA-OBSERVATION-01 / IDEA-MCP-01 · [#25](https://github.com/Judy-Github2003/observable-ai/pull/25) | 初期预检和工程入口曾受阻。后续通过 IDEA MCP 完成构建、测试、运行和断点调试，逐项核验 676 个冻结归档成员的 CRC 和哈希，并核验两个冻结 JAR、两份历史 SQLite 资产及跟踪文件状态。Research Console 最终进入 `REVIEW`。下一轮超级消融未启动。[收尾复验](https://github.com/Judy-Github2003/observable-ai/blob/da0f6153f62a12980aa488741bcbf27cdd47af20/oa-observation-01/reports/closeout/CLOSEOUT_STATUS.md) |
+| 12-04 | OA-ABLATION-01 · [#26](https://github.com/Judy-Github2003/observable-ai/pull/26) | 复核 62 项历史机制，完成 24 个先导配置批次。记录配置总效应、串行依赖及交互证据的边界。Research Console 核准先导研究结论。[先导报告](https://github.com/Judy-Github2003/observable-ai/blob/0938172a043919320691eab477bdce828d80359f/oa-ablation-01/START_REPORT.md) |
+| 12-04 | OA-META-LEARNING-01 · [#27](https://github.com/Judy-Github2003/observable-ai/pull/27) | **REVIEW**。X10 自主组合 16/16，包含同类型合同下的新目标。X09 比较反馈与固定策略，X11 提供诊断合同与证据链。[结果报告](https://github.com/Judy-Github2003/observable-ai/blob/a1c80d430807ab230d542b5c910547d49d31c8f3/oa-meta-learning-01/START_REPORT.md) |
+| 12-04 | OA-FUSION-02 · [#28](https://github.com/Judy-Github2003/observable-ai/pull/28) | **REVIEW**。Gemini 4 Neon 交付统一能力网络、Spring Modulith 接入与两级递归组合。历史回执记录单元测试 37/37、A1–A8 通过、CLI/Spring 18/18 一致。[交付报告](https://github.com/Judy-Github2003/observable-ai/blob/e70ba202e42fc6e269402b2396301630ebd5004d/oa-fusion-02/START_REPORT.md) · [封存源码](https://github.com/Judy-Github2003/observable-ai/commit/2074842a60b47b259ddc1dc0ce74bb74aee4d989) |
+| 12-11 | 项目记录同步与 OA-GCPS-01 | 整理已交付研究、Git 交付链与理论路线。OA-GCPS-01 状态为 **PROPOSED / TASK PACKAGE PREPARED / NOT EXECUTED**。 |
+
+[截至 11 月 30 日的历史工作项登记](https://github.com/Judy-Github2003/observable-ai/blob/9ce17f53e1ccaead35245ed87d6b69ef44662448/docs/project/WORK_ITEM_REGISTER_2026-11-30.csv)
+
 ## 现在到哪一步（2026-11-07）
 
 | 阶段 | 内容 | 状态 |

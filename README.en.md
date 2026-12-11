@@ -1,3 +1,4 @@
+<!-- Codex, 2026-12-11. Synchronize delivered research status, pinned evidence, and project documentation links. -->
 <!-- Documentation update by ChatGPT, 2026-11-21: describe Classizer and the R03 development snapshot, distinguish published evidence from pending materials, and preserve historical entry points. -->
 # Observable AI
 
@@ -7,10 +8,15 @@
 
 When a system learns to solve a task it previously failed, can we identify the knowledge, rules, and computation responsible—and correct mistakes without losing existing capabilities?
 
-Observable AI investigates this question through experiments in semantics, logic, mathematics, and code, with a growing scope that includes Linux operations, general knowledge, and history. The project combines explicit knowledge and rules, MiniCPM as a neural executor, and a native model using Unicode and Class representations. Learning knowledge, learning executable methods, and improving learning strategies are separate research goals evaluated through controlled experiments.
+Observable AI investigates explicit knowledge, executable computation, and learning strategies through work in semantics, mathematics, logic, and code. It also preserves separate research tracks involving MiniCPM as a neural executor and Unicode/Class representations in native-model experiments. The current explicit-learning line explores Function as computational primitives, Class and semantic contracts as representations of objects and meaning, and Typed IR / Program as verifiable compositions; programs become reusable Capabilities only after independent evaluation. Goal / GoalGraph represents tasks, while ObjectPolicy and MetaLearningPolicy are proposed mechanisms for selecting capabilities and learning methods, not completed general-purpose components.
 
-> **Research status · 2026-11-21**  
-> This repository contains the Kotlin learning core, ONI model-injection experiments, and a runnable Classizer3D prototype. The latest ARLS R03 development materials include an approximately **987M-parameter** model and training-metering prototype. The complete pilot bundle has not yet been published here and is described separately below. R03 has **0 optimizer updates on the full-size model**; it is not a pretrained general-purpose model release or a demonstrated capability improvement over baselines.
+> **Project status · 2026-12-11**
+>
+> The latest delivered research baseline is **OA-FUSION-02** at `e70ba202e42fc6e269402b2396301630ebd5004d`. The delivery records a unified capability network, Spring Modulith integration, and two-level recursive capability composition. Its GitHub pull request is an open draft and its Research Console review is pending. [PR #28](https://github.com/Judy-Github2003/observable-ai/pull/28) · [Pinned delivery report](https://github.com/Judy-Github2003/observable-ai/blob/e70ba202e42fc6e269402b2396301630ebd5004d/oa-fusion-02/START_REPORT.md)
+>
+> Recent deliveries also include the 62-mechanism review and 24 pilot configurations in OA-ABLATION-01, and X10 autonomous composition, X09 strategy feedback, and X11 diagnostic assistance in OA-META-LEARNING-01. OA-GCPS-01 is **PROPOSED / TASK PACKAGE PREPARED / NOT EXECUTED**. [Ablation report](https://github.com/Judy-Github2003/observable-ai/blob/0938172a043919320691eab477bdce828d80359f/oa-ablation-01/START_REPORT.md) · [Meta-learning report](https://github.com/Judy-Github2003/observable-ai/blob/a1c80d430807ab230d542b5c910547d49d31c8f3/oa-meta-learning-01/START_REPORT.md)
+
+[Project introduction (Chinese)](docs/PROJECT_INTRODUCTION.md) · [Project status](docs/PROJECT_STATUS.md) · [Architecture](docs/ARCHITECTURE_OVERVIEW.md) · [Research roadmap](docs/RESEARCH_ROADMAP.md) · [Research decisions](docs/RESEARCH_DECISIONS.md) · [Project history](README.history.md)
 
 ## Research questions
 
@@ -143,7 +149,7 @@ On Windows PowerShell:
 
 Use the targeted checks in the [engineering test guide](docs/engineering/TESTING.md) for routine work. An unfiltered `gradlew test` runs lengthy research regressions; read the guide first.
 
-## Next evaluations
+## Follow-up evaluations for R03 and representations
 
 1. **Publish reproducible experiments.** Package R03 source, required fixtures, data provenance, verification records, and runnable entry points for independent review.
 2. **Compare representations.** Use the same raw inputs and supervision for BPE, Unicode, Class, and hybrid paths; report parameters, actual computation, and final-answer quality.

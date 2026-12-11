@@ -1,3 +1,4 @@
+<!-- Codex，2026-12-11。同步最新交付状态、固定证据入口和项目文档索引。 -->
 <!-- Documentation update by ChatGPT, 2026-11-21: describe Classizer and the R03 development snapshot, distinguish published evidence from pending materials, and preserve historical entry points. -->
 # Observable AI
 
@@ -7,10 +8,15 @@
 
 Observable AI 从一个问题出发：当系统学会一道原本不会的题，我们能否找到起作用的知识、规则与计算，并在出现错误时有针对性地修正，同时保留已有能力？
 
-项目围绕语义、逻辑、数学和代码开展实验，逐步扩展到 Linux 操作、常识与历史。研究包括显式知识与规则、MiniCPM 神经执行器，以及采用 Unicode/Class 双表示的自研模型。我们希望系统能够学习知识、执行方法，并改进自己的学习策略；这些目标分别通过受控实验验证。
+项目围绕语义、数学、逻辑和代码研究显式知识、可执行计算与学习策略；同时保留 MiniCPM 神经执行器，以及 Unicode/Class 表征和自研模型等独立实验路线。当前显式学习主线探索：用 Function 提供计算原语，用 Class 与语义合同描述对象和意义，用 Typed IR / Program 表达可验证的组合，再将通过独立评估的程序登记为可复用 Capability。Goal / GoalGraph 表示待解决任务；ObjectPolicy 与 MetaLearningPolicy 是拟议的能力选择和学习方法选择机制，尚未形成完整实现。
 
-> **研究状态 · 2026-11-21**  
-> 当前仓库提供 Kotlin 学习内核、ONI 模型注入实验和 Classizer3D 可运行原型。最新 ARLS R03 研发材料已推进到约 **987M 参数**的模型与训练计量原型，完整试跑包尚未发布到本仓库；下文将其单列为研发快照。R03 正式主干优化器更新数为 **0**，尚无训练完成的通用模型或相对基线的能力优势结论。
+> **项目状态 · 2026-12-11**
+>
+> 最新已交付研发基线为 **OA-FUSION-02**，交付提交 `e70ba202e42fc6e269402b2396301630ebd5004d`。统一能力网络、Spring Modulith 和两级递归能力组合已有交付证据。GitHub PR 为开放草稿，Research Console 状态为 `REVIEW`。[PR #28](https://github.com/Judy-Github2003/observable-ai/pull/28) · [固定交付报告](https://github.com/Judy-Github2003/observable-ai/blob/e70ba202e42fc6e269402b2396301630ebd5004d/oa-fusion-02/START_REPORT.md)
+>
+> 近期交付还包括 OA-ABLATION-01 的 62 项机制复核及 24 个先导配置，以及 OA-META-LEARNING-01 的 X10 自主组合、X09 策略反馈与 X11 诊断辅助。OA-GCPS-01 为 **PROPOSED / TASK PACKAGE PREPARED / NOT EXECUTED**。[消融报告](https://github.com/Judy-Github2003/observable-ai/blob/0938172a043919320691eab477bdce828d80359f/oa-ablation-01/START_REPORT.md) · [元学习报告](https://github.com/Judy-Github2003/observable-ai/blob/a1c80d430807ab230d542b5c910547d49d31c8f3/oa-meta-learning-01/START_REPORT.md)
+
+[项目介绍与新成员导读](docs/PROJECT_INTRODUCTION.md) · [项目状态](docs/PROJECT_STATUS.md) · [项目架构](docs/ARCHITECTURE_OVERVIEW.md) · [研究路线图](docs/RESEARCH_ROADMAP.md) · [研究决策](docs/RESEARCH_DECISIONS.md) · [研发历史](README.history.md)
 
 ## 我们在研究什么
 
@@ -143,7 +149,7 @@ Windows PowerShell：
 
 日常验证应使用 [工程测试说明](docs/engineering/TESTING.md) 中的针对性入口。无筛选的 `gradlew test` 会运行较长的科研回归，请先阅读说明。
 
-## 接下来的验证
+## R03 与表示研究的后续验证
 
 1. **公开可复现实验。** 整理 R03 源码、必要夹具、数据来源、验收记录和可运行入口，使结果能被第三方检查。
 2. **比较不同表示。** 在相同原文和监督下比较 BPE、Unicode、Class 与混合路径，同时报告参数、实际计算量和最终答案质量。
